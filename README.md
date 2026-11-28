@@ -8,3 +8,6 @@ Four free browser projects by Honest Little Apps. Each tool can also run as a st
 - [Parking meter vs. flat rate calculator](https://funappsworld.github.io/pocket-field-tools/parking-meter-vs-flat-rate-calculator.html) — A cheap first hour can become an expensive afternoon. Compare your stay and find the first minute the flat rate wins.
 
 [All four tools](https://funappsworld.github.io/pocket-field-tools/) · [App directory](https://funappsworld.github.io/pocket-field-tools/apps.html) · [Studio](https://github.com/FunAppsWorld)
+
+
+[Alternate browser edition](https://headless-vewgdsetogj-simpletonfacts-140e.wix-site-host.com/) · [Download the offline release](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/v1.0.0) · [Toronto and Manila call schedule](https://beforeyougohla.blogspot.com/2026/11/toronto-to-manila-family-calls-four.html)
