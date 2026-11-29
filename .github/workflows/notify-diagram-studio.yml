@@ -1,0 +1,14 @@
+name: Verify public diagram makers and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['diagram-studio/sitemap.xml', '.github/workflows/notify-diagram-studio.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/diagram-studio/verify_deployment.py

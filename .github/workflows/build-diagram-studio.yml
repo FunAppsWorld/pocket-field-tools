@@ -1,0 +1,35 @@
+name: Build and validate Pocket Diagram Studio
+on:
+  push:
+    branches: [main, diagram-studio-launch]
+    paths: ['scripts/diagram-studio/**', '.github/workflows/build-diagram-studio.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: diagram-studio-build-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install reportlab==4.4.9 cairosvg==2.7.1
+      - name: Generate, check and publish the static files
+        run: |
+          python scripts/diagram-studio/prepare.py scripts/diagram-studio diagram-studio
+          node scripts/diagram-studio/build.cjs diagram-studio
+          python scripts/diagram-studio/render_png.py diagram-studio
+          python scripts/diagram-studio/verify.py diagram-studio
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- diagram-studio
+          if ! git diff --cached --quiet; then
+            git commit -m "Build 200 editable diagram makers and their example images"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
