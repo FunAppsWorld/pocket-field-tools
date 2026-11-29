@@ -31,7 +31,7 @@ const DeskMath = (() => {
     const rows=[],messages=[];let shifted=0;
     for(let i=0;i<3;i++){
       const actual=Math.max(starts[i],available),delay=actual-starts[i],ordinal=['First','Second','Third'][i];
-      rows.push([ordinal+' booking � '+clockText(starts[i]),clockText(actual)+(delay?' (+'+delay+' min)':' (on time)')]);
+      rows.push([ordinal+' booking · '+clockText(starts[i]),clockText(actual)+(delay?' (+'+delay+' min)':' (on time)')]);
       if(delay){shifted++;messages.push(ordinal+' client\nMy schedule is running '+delay+' minutes behind. Would '+clockText(actual)+' instead of '+clockText(starts[i])+' still work for you?');}
       available=actual+durations[i]+gap;
     }

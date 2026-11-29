@@ -17,7 +17,7 @@
     out.hidden=false;document.querySelector('#value').focus({preventScroll:true});out.scrollIntoView({block:'nearest'});
   });
   form.querySelector('[type=submit]').disabled=false;
-  copy.addEventListener('click',async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText(note.value);status.textContent='Copied.';}catch{note.focus();note.select();status.textContent='The note is selected. Use your device's copy command.';}});
+  copy.addEventListener('click',async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText(note.value);status.textContent='Copied.';}catch{note.focus();note.select();status.textContent='The note is selected. Use your device’s copy command.';}});
   const via=new URLSearchParams(location.search).get('via');
   const from=['article','profile','tool','directory'].includes(via)?via:'web';
   for(const link of document.querySelectorAll('[data-install]')){const u=new URL(link.href);u.searchParams.set('ct','desk-'+form.dataset.tag+'-'+from);link.href=u.href;}
