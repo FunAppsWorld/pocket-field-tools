@@ -1,5 +1,12 @@
 (() => {
   const params = new URLSearchParams(location.search);
+  if (params.get('from') === 'github') {
+    document.querySelectorAll('.card a, .cover a, .groups a').forEach(link => {
+      const destination = new URL(link.href);
+      destination.searchParams.set('from', 'github');
+      link.href = destination.href;
+    });
+  }
   const find = document.querySelector('[data-find]');
   if (find) {
     const cards = [...document.querySelectorAll('.card')];
