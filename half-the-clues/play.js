@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const query = new URLSearchParams(location.search);
-  const sources = { friend: "pair-friend-round", profile: "hc-profile", partner: "hc-partner", classroom: "hc-lesson", lesson: "hc-lesson", embed: "hc-embed", slowden: "hc-arcade" };
+  const sources = { friend: "pair-friend-round", profile: "hc-profile", ghdirectory: "hc-gh-directory", release: "hc-release", partner: "hc-partner", classroom: "hc-lesson", lesson: "hc-lesson", embed: "hc-embed", slowden: "hc-arcade" };
   let source = query.get("via");
   if (source === "embed" && query.get("utm_source") === "slowden") source = "slowden";
   if (document.body.dataset.lesson === "yes") source = "lesson";
