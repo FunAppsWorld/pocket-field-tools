@@ -4,10 +4,17 @@
   const items = JSON.parse(document.getElementById("messages").textContent);
   const params = new URLSearchParams(location.search);
   const course = document.body.dataset.course === "yes";
-  const origin = ["game","blog","catalog","social","teacher","github"].includes(params.get("via")) ? params.get("via") : "web";
+  const origin = ["game","blog","catalog","social","teacher","github","launchpad","ignlab"].includes(params.get("via")) ? params.get("via") : "web";
   const storeLink = new URL("https://apps.apple.com/app/id6824098747");
   storeLink.search = new URLSearchParams({pt:"129123876",ct:"ec-change-"+(course?"course":origin),mt:"8"});
   document.querySelectorAll("[data-store]").forEach(a => { a.href=storeLink.href; });
+  function nextCase(label, placement, style) {
+    const url = new URL(storeLink);
+    url.searchParams.set("ct",url.searchParams.get("ct")+"-"+placement);
+    const link=el("a",label,style);
+    link.href=url.href;link.target="_blank";link.rel="noopener";
+    return link;
+  }
   const answers = Array(items.length).fill(null);
   const requested = Number(params.get("message"));
   let current = Number.isInteger(requested) && requested >= 1 && requested <= items.length ? requested-1 : 0;
@@ -79,11 +86,15 @@
       board.append(feedback);
       const next=answers.findIndex((x,j)=>x===null && j>i);
       const first=answers.indexOf(null);
-      if(first!==-1) board.append(button("Next unanswered message",()=>show(next===-1?first:next),"primary"));
+      if(first!==-1) {
+        board.append(button("Next unanswered message",()=>show(next===-1?first:next),"primary"));
+        if(i===0) board.append(nextCase("Try the free Noon Bell case on iPhone","round","minor"));
+      }
       else {
         const right=answers.filter((x,j)=>x===items[j].answer).length;
         board.append(el("p","Finished · "+right+" of "+items.length+" changes caught.","score"));
-        const cta=el("a","Practice more listening with EchoMallow","primary");cta.href=storeLink.href;cta.target="_blank";cta.rel="noopener";board.append(cta);
+        board.append(el("p","All nine casebook mysteries are free in EchoMallow. For longer scenes with several speakers, EchoMallow Plus includes Conversation Labs."));
+        board.append(nextCase("Solve The Noon Bell on iPhone","end","primary"));
         if(!course)board.append(button("Start a fresh attempt",()=>{answers.fill(null);show(0);},"minor"));
       }
     }
