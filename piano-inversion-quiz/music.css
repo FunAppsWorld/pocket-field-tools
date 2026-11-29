@@ -16,3 +16,5 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:"Instrument Serif",Georgia,serif}h1{fo
 @media(max-width:370px){.stamp{display:none}.mast span{font-size:.78rem}.answers>div{grid-template-columns:1fr}.answers button{text-align:left;padding-left:.8rem}}
 @media(prefers-reduced-motion:no-preference){.key,.answers button{transition:background .14s}.play:hover,.next:hover{background:#2f4c70}}
 .finishlinks{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.continue{background:var(--ink);color:white;border-radius:4px;font-weight:700;text-decoration:none;padding:.62rem .95rem}.continue:hover{text-decoration:underline}
+.teacher-note{margin:1.2rem 0 0;border-block:1px solid #89948d;padding:.5rem 0;color:var(--ink)}
+.teacher-note summary{cursor:pointer;font-weight:700;padding:.6rem 0}.teacher-note p{margin:.4rem 0;max-width:62ch}.teacher-note a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:.2em}.teacher-note a[hidden]{display:none}

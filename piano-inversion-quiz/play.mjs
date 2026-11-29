@@ -151,8 +151,27 @@ document.querySelectorAll('[data-example]').forEach(b=>b.onclick=()=>{
   el('exstatus').textContent=positions[v.inversion]+' · '+v.notes.map(n=>n.name+n.octave).join(', ');
   play(v.notes,.095,'exstatus');
 });
+function setLink(source) {
+  const url = new URL(location.href);
+  url.search = '';
+  if (source) url.searchParams.set('via', source);
+  url.hash = 'day=' + day;
+  return url;
+}
+const classroom = el('classroom-share');
+const composer = new URL('https://classroom.google.com/share');
+composer.searchParams.set('url', setLink('classroom').href);
+classroom.href = composer.href;
+classroom.hidden = false;
+if (new URL(location.href).searchParams.get('via') === 'classroom') {
+  document.querySelectorAll('a[href^="https://apps.apple.com/app/id6832183767"]').forEach(link => {
+    const destination = new URL(link.href);
+    destination.searchParams.set('ct', 'encore-classroom');
+    link.href = destination.href;
+  });
+}
 el('share').onclick=async()=>{
-  const url=new URL(location.href);url.search='';url.hash='day='+day;
+  const url = setLink();
   const hint=el('sharehint'),fallback=el('copyfallback');
   try{await navigator.clipboard.writeText(url.href);hint.textContent='Challenge link copied for '+prettyDay+'.';fallback.hidden=true;}
   catch{fallback.value=url.href;fallback.hidden=false;fallback.focus();fallback.select();hint.textContent='Copy the selected link to send this set.';}
