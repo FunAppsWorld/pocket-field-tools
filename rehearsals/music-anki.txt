@@ -1,0 +1,7 @@
+#separator:Tab
+#html:true
+#notetype:Basic
+#deck:Everyday Rehearsals::Music and listening
+C-D-E-D rises two semitones, rises two more, then falls two. Which tune starts on E and keeps those exact intervals? The # sign means sharp.	E-F#-G#-F# — E to F# and F# to G# each rise two semitones. G# to F# falls two.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/grimebloom.html?via=anki#identify-a-transposed-four-note-tune">Open activity</a>
+A fox begins six squares from the arch and moves three per tick. A moth begins three away and moves one per tick. They start together. What happens?	The fox arrives one tick earlier. — Six divided by three is two ticks for the fox. The moth needs three ticks.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/moteparade.html?via=anki#predict-which-wind-up-toy-reaches-the-arch-first">Open activity</a>
+At a crowded lunch table, someone moves a bag off a chair and says, ‘Would you like to join us?’ What are they offering?	A place to sit and eat with the group. — The cleared chair and the words ‘join us’ both signal an invitation.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/echomallow.html?via=anki#understand-an-indirect-invitation-in-english">Open activity</a>
