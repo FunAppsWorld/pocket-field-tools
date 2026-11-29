@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parking Garage Rate Comparison Calculator | AheadSignal</title>
+<meta name="description" content="Compare two parking garages by entry fee, hourly or half-hour increments and maximum charge. See what one more minute costs and exactly when the cheaper choice changes.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/app-fieldnotes/parking-garage-rate-comparison.html">
+<meta property="og:title" content="Which parking garage costs less if you run late?"><meta property="og:description" content="Put two rate boards side by side. See the cheaper stay and the next price jump."><meta property="og:type" content="website">
+<meta name="theme-color" content="#12251f">
+<style>
+:root{color-scheme:light;--ink:#12251f;--muted:#4a5d54;--paper:#f4f6ed;--board:#102920;--line:#b8c5b6;--lime:#d4fc69;--teal:#096b55;--plum:#7d3260}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.52 'Atkinson Hyperlegible Next',system-ui,sans-serif}main,header>div,footer{width:min(64rem,calc(100% - 2rem));margin:auto}a{color:var(--teal);text-underline-offset:.18em}header{background:#11271e;color:#f4f6ed;border-bottom:5px solid var(--lime)}header>div{display:flex;align-items:center;justify-content:space-between;min-height:3.6rem;gap:1.2rem}header a{color:var(--lime)}.brand{font-weight:800;letter-spacing:.02em}.lead{padding:clamp(2rem,5vw,4rem) 0 1.8rem}h1{max-width:15ch;font:800 clamp(2.7rem,6.5vw,5.3rem)/.98 'Archivo Narrow',system-ui,sans-serif;letter-spacing:-.065em;margin:0}h2,h3,p{margin:0 0 .65rem}h2{font-size:clamp(1.45rem,4vw,2.15rem);letter-spacing:-.05em;line-height:1.15}p{max-width:73ch}.lead p{max-width:57ch;margin:1.2rem 0 0;font-size:1.12rem}.rates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}fieldset{margin:0;min-width:0;padding:.8rem 1.1rem 1.1rem;border:1px solid var(--line);border-radius:.65rem;background:#fff}legend{font-weight:850;padding:0 .35rem;font-size:1.2rem}legend span{font-family:monospace;display:inline-grid;place-items:center;width:1.9rem;height:1.9rem;color:white;background:var(--teal);border-radius:.3rem;margin-right:.3rem}.garage-b legend span{background:var(--plum)}.fields,.visit-fields{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}label{font-weight:680;font-size:.93rem;display:block}input,select,button{font:inherit}input,select{width:100%;margin-top:.25rem;border:1px solid #87988b;border-radius:.3rem;padding:.56rem .62rem;color:var(--ink);background:white;min-height:2.75rem}label small{font-weight:450;color:var(--muted)}:focus-visible{outline:3px solid #087aa5;outline-offset:3px}.visit{margin:1rem 0}.visit-fields{max-width:30rem;align-items:end}.tips{color:var(--muted);font-size:.95rem;margin:.8rem 0 1.2rem}.result{padding:clamp(1.1rem,3.5vw,2rem);border-radius:.75rem;background:var(--board);color:white;margin-top:.8rem}.result h2{color:var(--lime);font-size:clamp(1.9rem,4vw,3.1rem)}.receipt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px dashed #8eac98;gap:1rem;margin:.8rem 0;padding-top:.8rem}.receipt strong{display:block;font:700 clamp(1.65rem,4vw,2.45rem)/1.2 ui-monospace,monospace}.receipt small{font-size:.92rem;color:#d2e2d6}.next{background:#203e31;padding:.8rem 1rem;border-radius:.4rem;margin:0;max-width:none}.view,.example,.download{margin:1.45rem 0;padding:clamp(1rem,3vw,1.8rem);background:#fff;border:1px solid var(--line);border-radius:.75rem}.view-head{display:flex;justify-content:space-between;align-items:center;gap:.85rem;flex-wrap:wrap}.view-head select{width:10rem}.keys{display:flex;flex-wrap:wrap;column-gap:1.5rem;font-weight:600}.swatch{display:inline-block;width:1.6rem;border-top:4px solid var(--teal);vertical-align:.28rem;margin-right:.4rem}.swatch.b{border-top:4px dashed var(--plum)}svg{width:100%;height:auto;display:block}details{border-top:1px solid var(--line);padding:.75rem 0 0;margin-top:.6rem}summary{font-weight:700;color:var(--teal);cursor:pointer}table{width:100%;margin:.65rem 0;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:.48rem .36rem;text-align:left;border-bottom:1px solid #dae1d7}th{font-size:.9rem}td:last-child,th:last-child{text-align:right}caption{text-align:left;margin:.45rem 0;color:var(--muted)}.download{background:#e3eccf;display:grid;grid-template-columns:auto 1fr;align-items:start;gap:1rem}.download img{width:4rem;height:4rem;border-radius:1rem}.cta{display:inline-block;padding:.65rem 1.05rem;color:white;background:var(--ink);border-radius:.4rem;text-decoration:none;font-weight:750}.alert{font-weight:700;color:#771f29}footer{padding:1rem 0 2.4rem}.skip{position:absolute;left:-10000px}.skip:focus{left:.8rem;top:.4rem;background:white;padding:.5rem;z-index:1}
+@media(max-width:39rem){.rates{grid-template-columns:1fr}.rates fieldset{padding:.5rem .85rem .9rem}.lead{padding-top:1.7rem}.download{grid-template-columns:1fr}.download img{width:3rem;height:3rem}.view,.result{padding:.9rem}.receipt{gap:.55rem}.keys{font-size:.9rem}}@media(prefers-reduced-motion:no-preference){.cta{transition:background .15s ease}.cta:hover{background:#075440}}
+</style></head>
+<body><a href="#main" class="skip">Skip to calculator</a><header><div><span class="brand">AheadSignal</span><a href="index.html">Browse the app guide</a></div></header>
+<main id="main"><section class="lead"><h1>Compare two parking garage rates</h1><p>At 90 minutes, garage A wins. At 91, garage B wins. Enter the rates on two signs to see what one extra minute does to your own bill.</p></section>
+<form id="rates"><div class="rates">
+<fieldset><legend><span>A</span> Garage A</legend><div class="fields">
+<label>Price per block ($)<input id="a-rate" type="number" min="0" max="99999" step=".01" value="2.00" required></label><label>Block length (minutes)<input id="a-block" type="number" min="1" max="1440" step="1" value="30" required></label>
+<label>Entry fee ($)<input id="a-entry" type="number" min="0" max="99999" step=".01" value="0" required></label><label>Visit maximum ($)<input id="a-cap" type="number" min="0" max="99999" step=".01" value="18" placeholder="Uncapped"></label>
+</div></fieldset>
+<fieldset class="garage-b"><legend><span>B</span> Garage B</legend><div class="fields">
+<label>Price per block ($)<input id="b-rate" type="number" min="0" max="99999" step=".01" value="3.00" required></label><label>Block length (minutes)<input id="b-block" type="number" min="1" max="1440" step="1" value="60" required></label>
+<label>Entry fee ($)<input id="b-entry" type="number" min="0" max="99999" step=".01" value="1" required></label><label>Visit maximum ($)<input id="b-cap" type="number" min="0" max="99999" step=".01" value="14" placeholder="Uncapped"></label>
+</div></fieldset></div>
+<fieldset class="visit"><legend>Your stay</legend><div class="visit-fields"><label>Hours<input type="number" id="hours" min="0" max="24" step="1" value="1" required></label><label>Minutes<input type="number" id="minutes" min="0" max="59" step="1" value="30" required></label></div></fieldset>
+<p class="tips">Use the same currency for both garages. Leave the maximum blank for an uncapped rate. The maximum includes the entry fee. Enter a stay of 1 minute to 24 hours within one posted rate period.</p></form>
+<p id="error" class="alert" role="status"></p><div id="dynamic">
+<section class="result" aria-label="Your price comparison"><h2 id="winner" aria-live="polite">Garage A saves $1.00</h2><p id="duration">For a 1 h 30 min stay.</p>
+<div class="receipt"><div>Garage A<strong id="total-a">$6.00</strong><small id="math-a">3 blocks × $2.00 + $0.00 entry</small></div><div>Garage B<strong id="total-b">$7.00</strong><small id="math-b">2 blocks × $3.00 + $1.00 entry</small></div></div>
+<p class="next" id="next">At 1 h 31 min, garage B becomes cheaper. A costs $8.00 and B costs $7.00.</p>
+</section>
+<section class="view"><div class="view-head"><h2>Where the prices cross</h2><label>Chart window<select id="horizon"><option value="360">First 6 hours</option><option value="720">First 12 hours</option><option value="1440">Full 24 hours</option></select></label></div>
+<div class="keys"><span><i class="swatch"></i>Garage A</span><span><i class="swatch b"></i>Garage B</span></div>
+<svg id="plot" viewBox="0 0 620 200" role="img" aria-label="Step chart of both garage charges by stay length. Exact changes in which garage costs less appear in the table below."></svg>
+<details><summary>Exact cheaper-garage intervals</summary><table><caption id="caption">Each range includes both whole-minute endpoints.</caption><thead><tr><th scope="col">Stay length</th><th scope="col">Lower price</th></tr></thead><tbody id="rows"></tbody></table></details>
+</section></div><noscript><p>Enable JavaScript to compare your own rates. The displayed results use the example below.</p></noscript>
+<section class="example"><h2>Reading the rate board</h2><p>Suppose A charges $2 per started half hour and B charges $1 on entry plus $3 per started hour. At 90 minutes, A bills three blocks for $6. Stay one minute longer and A bills four blocks for $8. B still costs $7.</p><p>For a partial minute, round your stay up to the next minute. A flat visit fee can be entered as an entry fee with a block price of zero. If an operator switches tariffs at 6 p.m., only compare visits fully within one tariff. Fees outside the cap, grace periods, validations, tax add-ons and early-bird discounts need their own calculation.</p><p>Garage signs can specify different daytime and nighttime caps. <a href="https://parking.greenp.com/carpark/1_20-charles-street-east/">See a posted rate board from Toronto Parking Authority.</a></p></section>
+<section class="download"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/d1/7b/b1d17bc2-ab5d-1c92-7cc6-9357790f4b4e/Placeholder.mill/200x200Icon.ApSiOS01-75.webp" width="64" height="64" loading="lazy" alt=""><div><h2>Remember when to head back</h2><p>Picked a garage? AheadSignal remembers where you parked and helps you plan the walk back before your parking time runs out.</p><a class="cta" href="https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010?pt=129123876&amp;ct=fn-garage-rates&amp;mt=8">Get AheadSignal on the App Store</a></div></section></main>
+<footer>Honest Little Apps · <a href="index.html">Browse the app guide</a></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const money = cents => '$' + (cents / 100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const durationText = min => [Math.floor(min/60) ? Math.floor(min/60)+' h' : '',min%60 ? min%60+' min' : ''].filter(Boolean).join(' ') || '0 min';
+function readSign(prefix) {
+  const read = name => byId(prefix+'-'+name).value;
+  return {rate:Math.round(Number(read('rate'))*100),block:Number(read('block')),entry:Math.round(Number(read('entry'))*100),cap:read('cap')==='' ? Infinity : Math.round(Number(read('cap'))*100)};
+}
+function charge(sign, min) {
+  return min===0 ? 0 : Math.min(sign.cap,sign.entry + Math.ceil(min/sign.block)*sign.rate);
+}
+function resultAt(a,b,min) { return Math.sign(charge(a,min)-charge(b,min)); }
+function intervalRows(a,b,limit) {
+  const rows=[];
+  let start=1, result=resultAt(a,b,1);
+  for(let min=2;min<=limit;min++){
+    const next=resultAt(a,b,min);
+    if(next!==result){rows.push({start,end:min-1,result});start=min;result=next;}
+  }
+  rows.push({start,end:limit,result});return rows;
+}
+function cheapest(sign){return sign<0?'Garage A':sign>0?'Garage B':'Same price';}
+function draw(a,b,limit) {
+  const right=608,left=88,top=14,bottom=173;
+  const peak=Math.max(100,charge(a,limit),charge(b,limit));
+  const x = min => (left+(right-left)*min/limit).toFixed(2);
+  const y = cents => (bottom-(bottom-top)*cents/peak).toFixed(2);
+  // A height shift belongs immediately after the last minute covered by the preceding block.
+  function trace(sign) {
+    let path='M'+x(0)+' '+y(0)+' V'+y(charge(sign,1));
+    for(let min=sign.block;min<limit;min+=sign.block){
+      const before=charge(sign,min), after=charge(sign,min+1);
+      if(after!==before) path+=' H'+x(min)+' V'+y(after);
+    }
+    return path+' H'+x(limit);
+  }
+  let grid='';
+  for(let i=0;i<=2;i++){const cents=Math.round(peak*i/2);grid+='<line x1="'+left+'" x2="'+right+'" y1="'+y(cents)+'" y2="'+y(cents)+'" stroke="#cad4cb"/><text x="81" y="'+y(cents)+'" dy=".3em" text-anchor="end">'+money(cents)+'</text>';}
+  for(let i=0;i<=4;i++){const t=limit*i/4;grid+='<text x="'+x(t)+'" y="193" text-anchor="'+(i===0?'start':i===4?'end':'middle')+'">'+(t/60)+'h</text>';}
+  byId('plot').innerHTML='<g fill="#43574b" font-family="system-ui" font-size="13">'+grid+'</g><path d="'+trace(a)+'" fill="none" stroke="#096b55" stroke-width="3"/><path d="'+trace(b)+'" fill="none" stroke="#7d3260" stroke-width="3" stroke-dasharray="7 4"/>';
+}
+function render() {
+  const form=byId('rates'), hours=Number(byId('hours').value), mins=Number(byId('minutes').value), total=hours*60+mins;
+  const valid=form.checkValidity() && total>=1 && total<=1440;
+  byId('dynamic').hidden=!valid;
+  byId('error').textContent=valid?'':(form.checkValidity()?'Enter a total stay from 1 minute to 24 hours.':'Check the rates, block lengths and stay. Rates use up to two decimal places; time uses whole numbers.');
+  if(!valid)return;
+  const a=readSign('a'), b=readSign('b'), costA=charge(a,total), costB=charge(b,total), win=resultAt(a,b,total);
+  byId('winner').textContent=win ? cheapest(win)+' saves '+money(Math.abs(costA-costB)) : 'Both garages cost '+money(costA);
+  byId('duration').textContent='For a '+durationText(total)+' stay.';
+  for(const [key,sign] of [['a',a],['b',b]]){
+    const blocks=Math.ceil(total/sign.block), cost=charge(sign,total);
+    byId('total-'+key).textContent=money(cost);
+    const raw=blocks*sign.rate+sign.entry;
+    byId('math-'+key).textContent=blocks+(blocks===1?' block':' blocks')+' × '+money(sign.rate)+' + '+money(sign.entry)+' entry'+(raw>=sign.cap?' · capped at '+money(sign.cap):'');
+  }
+  const all=intervalRows(a,b,1440), following=all.find(row=>row.start>total);
+  byId('next').textContent=following ? 'At '+durationText(following.start)+', '+(following.result ? cheapest(following.result)+' becomes cheaper':'the prices tie')+'. A costs '+money(charge(a,following.start))+' and B costs '+money(charge(b,following.start))+'.' : (total===1440?'This is the end of the 24-hour comparison.':(win?cheapest(win)+' stays cheaper':'The charges stay tied')+' through 24 hours at these rates.');
+  const limit=Number(byId('horizon').value);
+  const visible=all.filter(row=>row.start<=limit);
+  byId('rows').innerHTML=visible.map(row=>'<tr><td>'+durationText(row.start)+(row.start===Math.min(limit,row.end)?'':' – '+durationText(Math.min(limit,row.end)))+'</td><td>'+cheapest(row.result)+'</td></tr>').join('');
+  draw(a,b,limit);
+}
+byId('rates').addEventListener('input',render);byId('rates').addEventListener('submit',event=>event.preventDefault());byId('horizon').addEventListener('change',render);render();
+</script></body></html>
