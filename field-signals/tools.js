@@ -181,7 +181,7 @@
       const fmt = x => Number(x.toFixed(2)).toString();
       const ingredient = get("ingredient");
       const portions = get("portions");
-      result("Scale the ingredients by " + fmt(factor) + "x.", [
+      result("Scale the ingredients by " + fmt(factor) + "\u00d7.", [
         "Pan 1 is " + Math.round(100 * pan1 / (pan1 + pan2)) + "% of the total area. Pan 2 takes the rest.",
         "Your " + fmt(ingredient) + " units become " + fmt(ingredient * pan1 / base) + " in pan 1 and " + fmt(ingredient * pan2 / base) + " in pan 2.",
         "Estimated portions at equal depth: " + fmt(portions * factor) + ".",
@@ -199,7 +199,7 @@
       const [h, m] = when.split(":");
       const t = (Number(h) % 12 || 12) + ":" + m + (Number(h) < 12 ? " a.m." : " p.m.");
       const mode = f.get("mode");
-      const message = mode === "send" ? "Tomorrow at " + t + ", ask about " + task + ".\nStart with: " + deed : "For tomorrow at " + t + " - " + task + "\nFirst action: " + deed;
+      const message = mode === "send" ? "Tomorrow at " + t + ", ask about " + task + ".\nStart with: " + deed : "For tomorrow at " + t + " \u2014 " + task + "\nFirst action: " + deed;
       result("The next action has a place.");
       personalNote(message);
     });
@@ -233,9 +233,9 @@
       return [state.pos === i ? "Gecko" : "", rocks.has(i) ? "Rock" : "", i === goal ? "Exit" : "", i === trap ? "Mud" : "", berries.has(i) && !state.eaten.has(i) ? "Berry" : ""].filter(Boolean).join(", ") || "Empty";
     }
     function draw() {
-      $("#trail-count").textContent = "Berries " + state.eaten.size + " of 3 � steps " + state.steps + " of " + cap;
+      $("#trail-count").textContent = "Berries " + state.eaten.size + " of 3 \u00b7 steps " + state.steps + " of " + cap;
       buttons.forEach((b, i) => {
-        const icons = state.pos === i ? "?" : rocks.has(i) ? "�" : i === goal ? "Exit" : i === trap ? "Mud" : berries.has(i) && !state.eaten.has(i) ? "?" : "�";
+        const icons = state.pos === i ? "\u25cf" : rocks.has(i) ? "\u25a0" : i === goal ? "Exit" : i === trap ? "Mud" : berries.has(i) && !state.eaten.has(i) ? "\u25c6" : "\u00b7";
         b.textContent = icons;
         b.dataset.player = String(state.pos === i);
         b.dataset.rock = String(rocks.has(i));
@@ -283,7 +283,7 @@
     function draw() {
       buttons.forEach((b, i) => {
         b.setAttribute("aria-pressed", String(values[i]));
-        b.textContent = (i+1) + " � " + (values[i] ? "Open" : "Shut");
+        b.textContent = (i+1) + " \u00b7 " + (values[i] ? "Open" : "Shut");
         b.disabled = moves >= 3 || values.every(Boolean);
       });
       $("#moves").textContent = moves + " of 3 pulls used";
@@ -343,10 +343,10 @@
 
   function emmaus() {
     const events = [
-      ["Two disciples set out from Jerusalem.", "Luke 24:13-14"],
-      ["Jesus walks with them, and they do not recognize him.", "Luke 24:15-16"],
-      ["They recognize him at the breaking of the bread.", "Luke 24:30-31"],
-      ["They return to Jerusalem and tell the others.", "Luke 24:33-35"],
+      ["Two disciples set out from Jerusalem.", "Luke 24:13\u201314"],
+      ["Jesus walks with them, and they do not recognize him.", "Luke 24:15\u201316"],
+      ["They recognize him at the breaking of the bread.", "Luke 24:30\u201331"],
+      ["They return to Jerusalem and tell the others.", "Luke 24:33\u201335"],
     ];
     const cards = [2, 0, 3, 1];
     const list = $("#order");
@@ -358,8 +358,8 @@
           if (chosen.has(index)) return;
           if (index !== chosen.size) return result("That happens later.", ["Look for which event begins the journey or follows the last event you chose."]);
           chosen.add(index); button.disabled = true;
-          node("li", events[index].join(" � "), list);
-          if (chosen.size === events.length) result("The journey is in order.", ["This sequence uses only events in Luke 24:13-35."]);
+          node("li", events[index].join(" \u00b7 "), list);
+          if (chosen.size === events.length) result("The journey is in order.", ["This sequence uses only events in Luke 24:13\u201335."]);
           else result("That fits next.", ["Now choose the following event."]);
         });
       }
@@ -396,7 +396,7 @@
       voice.rate = .93;
       voice.onerror = () => { $("#audio-status").textContent = "Device reading is unavailable. Open the transcript."; };
       speechSynthesis.speak(voice);
-      $("#audio-status").textContent = "Reading with this device's English voice.";
+      $("#audio-status").textContent = "Reading with this device\u2019s English voice.";
     });
     action("#next",()=>{current=(current+1)%calls.length;begin();});
     begin();
@@ -410,7 +410,7 @@
     ];
     let round, tokens, trust;
     function show() {
-      $("#score").textContent = "Repair tokens " + tokens + " � community trust " + trust;
+      $("#score").textContent = "Repair tokens " + tokens + " \u00b7 community trust " + trust;
       $("#replies").replaceChildren();
       if (round===scenes.length) return;
       const [question, choices] = scenes[round];
@@ -445,4 +445,3 @@
   }
   if (choice && tasks[choice]) tasks[choice]();
 })();
-
