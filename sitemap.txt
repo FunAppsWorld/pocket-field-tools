@@ -82,3 +82,5 @@ https://funappsworld.github.io/pocket-field-tools/app-fit/reflect.html
 https://funappsworld.github.io/pocket-field-tools/app-fit/routine.html
 https://funappsworld.github.io/pocket-field-tools/app-fit/small-group-discussion-time-planner.html
 https://funappsworld.github.io/pocket-field-tools/app-fit/three-city-family-call-overlap.html
+https://funappsworld.github.io/pocket-field-tools/parking-meter-return-by-calculator.html
+https://funappsworld.github.io/pocket-field-tools/cook-once-two-dinners-calculator.html

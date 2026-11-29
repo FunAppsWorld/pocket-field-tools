@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cook Once, Eat Twice | Two-Dinner Portion Planner | Honest Little Apps</title><meta name="description" content="Pick a shared ingredient and see how much to cook tonight, how much to set aside, and what to make tomorrow."><link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/cook-once-two-dinners-calculator.html"><meta property="og:title" content="Tonight’s dinner can do half of tomorrow’s work."><meta property="og:description" content="Pick a shared ingredient and see how much to cook tonight, how much to set aside, and what to make tomorrow."><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/cook-once-two-dinners-calculator.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Cook Once, Eat Twice | Two-Dinner Portion Planner","description":"Pick a shared ingredient and see how much to cook tonight, how much to set aside, and what to make tomorrow.","url":"https://funappsworld.github.io/pocket-field-tools/cook-once-two-dinners-calculator.html","publisher":{"@type":"Organization","name":"Honest Little Apps"}}</script><style>:root{color:#17201f;background:#f2e9df;font:1rem/1.55 system-ui,sans-serif;--accent:#e9aa8d}*{box-sizing:border-box}body{margin:0}header,main,footer{width:min(66rem,calc(100% - 2rem));margin-inline:auto}header{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;gap:1rem}header a{font-weight:740}a{color:inherit;text-underline-offset:.18em}p{max-width:67ch}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.02;letter-spacing:-.045em}h1{font-size:clamp(2.5rem,7.2vw,5.5rem);max-width:14ch;margin-bottom:.3em}h2{font-size:clamp(1.55rem,4vw,2.18rem)}.hero{background:#162120;color:#fff;display:grid;grid-template-columns:1fr minmax(100px,24%);gap:1.1rem;align-items:center;padding:clamp(1.3rem,5vw,3.25rem);border-radius:1rem}.hero p{font-size:1.08rem;color:#f4f5e8;margin-bottom:0}.hero div:last-child{border:2px solid var(--accent);background:repeating-linear-gradient(45deg,#d8e7df29 0 1px,transparent 1px 13px);height:135px;display:grid;place-items:center;border-radius:7px;color:var(--accent);font:800 clamp(.7rem,2.5vw,1.35rem) ui-monospace,monospace}.sheet,.notes,.app{margin-top:1.2rem;padding:clamp(1.05rem,4vw,2.25rem);background:#fffdfa;border:1px solid #25362642;border-radius:1rem}.app{background:var(--accent)}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}label{display:grid;gap:.25rem;font-weight:730}input,select,button,textarea{font:inherit}input,select,textarea{border:1px solid #65716a;border-radius:5px;min-height:44px;padding:.5rem .65rem;background:white;color:#17201f;width:100%;min-width:0}button,.cta{display:inline-flex;align-items:center;min-height:44px;background:#17201f;color:#fff;border:1px solid #17201f;border-radius:6px;padding:.5rem .8rem;font-weight:750;text-decoration:none;cursor:pointer}button:hover,.cta:hover{background:#314842}.app a+a{margin-left:1rem}a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #0b6763;outline-offset:3px}.fine{margin-top:.75rem;color:#455550}#result{margin-top:1rem;padding:1rem;background:#f2e9df;border-left:4px solid #17201f}#result p{margin:.35rem 0}#result button{margin-top:.65rem}footer{padding:1.25rem 0 2rem}@media(max-width:580px){.hero{grid-template-columns:1fr}.hero div:last-child{height:56px;width:min(100%,220px)}.fields{grid-template-columns:1fr}}</style></head>
+<body><header><a href="index.html">Pocket Field Tools</a><a href="apps.html#app-6826415429">DinnerHandy</a></header><main>
+<section class="hero"><div><h1>Tonight’s dinner can do half of tomorrow’s work.</h1><p>Pick a shared ingredient and see how much to cook tonight, how much to set aside, and what to make tomorrow.</p></div><div aria-hidden="true">TONIGHT + TOMORROW</div></section>
+<section class="sheet"><h2>Two-dinner portion planner</h2><form id="tool"><div class="fields"><label>Shared ingredient <select name="base"><option value="rice">Cooked rice</option><option value="chicken">Cooked chicken</option><option value="beans">Cooked beans</option><option value="pasta">Cooked pasta</option></select></label><label>Tonight’s servings <input name="first" min="1" max="20" type="number" value="3" required></label><label>Tomorrow’s servings <input name="next" min="1" max="20" type="number" value="2" required></label><label>Portion per person (grams, cooked) <input name="grams" min="10" max="750" type="number" value="140" required></label></div><p class="fine">The portion size is editable. Use what your household usually eats.</p><button>Plan both dinners</button></form><div id="result" hidden role="status"></div></section>
+<section class="app"><h2>DinnerHandy on iPhone</h2><p>Find more dinner ideas around the effort you have left and the ingredients already in the kitchen.</p><a class="cta" data-store href="https://apps.apple.com/us/app/apple-store/id6826415429?pt=129123876&amp;ct=fw-two-dinners-us&amp;mt=8">Get DinnerHandy</a> <a data-store href="https://apps.apple.com/ca/app/apple-store/id6826415429?pt=129123876&amp;ct=fw-two-dinners-ca&amp;mt=8">Canadian App Store</a></section>
+<article class="notes"><h2>How much extra should you cook?</h2><p>Multiply tomorrow’s servings by the cooked portion per person. If you need three servings tonight and two tomorrow at 140 grams each, cook <strong>700 grams</strong>. Use 420 grams tonight and set aside 280 grams before serving.</p><p>Change the meal by giving the same base a different shape. Rice can start under a tray of roasted vegetables and come back in a bowl with black beans and lime.</p></article></main><footer><a href="apps.html">Browse the 49-app catalog</a></footer><script>const form=document.querySelector('#tool'),result=document.querySelector('#result');
+function show(title,lines) {
+ const h=document.createElement('h3');h.textContent=title;result.replaceChildren(h);
+ for(const line of lines){const p=document.createElement('p');p.textContent=line;result.append(p);}
+ result.hidden=false;
+}
+function addCopy(label,value){
+ const button=document.createElement('button');button.textContent=label;
+ button.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(value);button.textContent='Copied';}
+  catch{const input=document.createElement('textarea');input.readOnly=true;input.setAttribute('aria-label','Select and copy the result');input.value=value;result.append(input);input.select();}
+ });
+ result.append(button);
+}
+const via=new URLSearchParams(location.search).get('via');
+if(['blog','directory','social','embed'].includes(via)){
+ document.querySelectorAll('[data-store]').forEach(a=>{const url=new URL(a.href);url.searchParams.set('ct',url.searchParams.get('ct')+'-'+via);a.href=url.href;});
+}
+const plans={
+ rice:['Rice with roasted vegetables and lemon','Black bean, lime and rice bowls','Cooked rice'],
+ chicken:['Lemon chicken with potatoes','Chicken and cabbage wraps','Cooked chicken'],
+ beans:['Tomato and bean skillet with bread','Bean and cheese quesadillas','Cooked beans'],
+ pasta:['Pasta with tomato and spinach','Pasta with peas and pesto','Cooked pasta']
+};
+form.addEventListener('submit',event=>{
+ event.preventDefault();
+ const d=new FormData(form);
+ const first=Number(d.get('first'))*Number(d.get('grams'));
+ const next=Number(d.get('next'))*Number(d.get('grams'));
+ const [today,tomorrow,ingredient]=plans[d.get('base')];
+ const headline='Cook '+(first+next).toLocaleString()+' g of '+ingredient.toLowerCase();
+ const lines=['Tonight · '+today+' · '+first.toLocaleString()+' g','Set aside · '+next.toLocaleString()+' g for '+tomorrow.toLowerCase()];
+ show(headline,lines);
+ addCopy('Copy both dinners',[headline,...lines].join('\n'));
+});</script></body></html>
