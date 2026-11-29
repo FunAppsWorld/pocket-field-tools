@@ -1,8 +1,10 @@
 (() => {
   "use strict";
   const query = new URLSearchParams(location.search);
-  const sources = { profile: "hc-profile", partner: "hc-partner", classroom: "hc-lesson", lesson: "hc-lesson", embed: "hc-embed" };
-  const source = document.body.dataset.lesson === "yes" ? "lesson" : query.get("via");
+  const sources = { profile: "hc-profile", partner: "hc-partner", classroom: "hc-lesson", lesson: "hc-lesson", embed: "hc-embed", slowden: "hc-arcade" };
+  let source = query.get("via");
+  if (source === "embed" && query.get("utm_source") === "slowden") source = "slowden";
+  if (document.body.dataset.lesson === "yes") source = "lesson";
   if (source && Object.hasOwn(sources, source)) {
     for (const link of document.querySelectorAll("a[data-internal]")) {
       const url = new URL(link.href);
@@ -58,7 +60,7 @@
   function showRole(role, focus = true) {
     activeRole = role;
     const label = role.toUpperCase();
-    $("card-heading").textContent = "Your clue · Card " + label;
+    $("card-heading").textContent = "Your clue � Card " + label;
     $("clue").textContent = info[role];
     $("role-paper").classList.toggle("b", role === "b");
     $("share-partner").textContent = "Send card " + (role === "a" ? "B" : "A");
@@ -88,7 +90,7 @@
   for (const b of document.querySelectorAll("[data-card]")) b.addEventListener("click", () => showRole(b.dataset.card));
   $("share-partner").addEventListener("click", () => {
     const other = activeRole === "a" ? "b" : "a";
-    share(tagged({ card:other, via:"partner" }),info.title + " · Card " + other.toUpperCase(),true);
+    share(tagged({ card:other, via:"partner" }),info.title + " � Card " + other.toUpperCase(),true);
   });
   $("pass-phone").addEventListener("click", () => {
     $("pass-heading").textContent = "Pass the phone to player " + (activeRole === "a" ? "B" : "A") + ".";
