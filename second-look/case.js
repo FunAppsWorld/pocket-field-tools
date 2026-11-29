@@ -4,6 +4,16 @@
   const supported = new Set(['web','share','embed','anki','moodle','quizlet','rss','pin','blog','social','community','partner','video','directory','newsletter','github','training']);
   const requested = (url.searchParams.get('via') || '').toLowerCase();
   const channel = supported.has(requested) ? requested : 'web';
+  if(channel!=='web'){
+    const base=new URL('./',location.href);
+    document.querySelectorAll('a[href]').forEach(a=>{
+      const next=new URL(a.href);
+      if(next.origin===base.origin&&next.pathname.startsWith(base.pathname)&&next.pathname.endsWith('.html')&&!next.searchParams.has('via')){
+        next.searchParams.set('via',channel);
+        a.href=next.href;
+      }
+    });
+  }
   document.querySelectorAll('a[data-store]').forEach(a => {const u=new URL(a.href);u.searchParams.set('ct','sl-'+(a.dataset.store==='related'?'related-':'')+channel);a.href=u.href;});
   const sitelink = (element,via) => {const u=new URL(location.href);u.search='';u.searchParams.set('via',via);u.hash=element.id;return u.href;};
   const emb = url.searchParams.get('embed');
