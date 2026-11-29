@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Four-bar melody notebook",
+    "text": "Opening notes: [notes or syllables]\nThe rest falls on [beat].\nOn the repeat, change [one note or rhythm].\nWorking title: [name]",
+    "keyword": ":note-loop"
+  },
+  {
+    "name": "Arcade route challenge",
+    "text": "Start at [landmark]. Collect [target] before crossing [boundary]. Finish when [condition]. My best clean run was [score].",
+    "keyword": ":note-gecko"
+  },
+  {
+    "name": "Gate-state puzzle log",
+    "text": "Start state: [open gates]. I moved [piece and direction]. This closed [gate] and opened [path]. Before repeating it, check [condition].",
+    "keyword": ":note-gate"
+  },
+  {
+    "name": "Turn-order replay note",
+    "text": "Run A: [first order]. Run B: [second order]. The first difference appears when [event]. Next I will swap [pair].",
+    "keyword": ":note-order"
+  },
+  {
+    "name": "Cause-and-effect story chain",
+    "text": "A character [small choice]. Because of that, [first consequence]. Trying to fix it, they [second action], which leaves [ending].",
+    "keyword": ":note-ripple"
+  },
+  {
+    "name": "Idle-game upgrade comparison",
+    "text": "Upgrade [name] costs [coins] and adds [extra income] per turn. Payback: [turns]. The runner-up [alternative] pays back in [other turns]. My pick: [choice].",
+    "keyword": ":note-upgrade"
+  },
+  {
+    "name": "Gravity runner practice log",
+    "text": "Section: [landmark]. I flipped when [visual cue] and landed [result]. Next run I will flip [new cue].",
+    "keyword": ":note-flip"
+  },
+  {
+    "name": "Sum puzzle elimination note",
+    "text": "Target [total] in [spaces] spaces. Allowed values: [allowed]. [candidate] cannot go with [partner] because [reason]. Test [next combination].",
+    "keyword": ":note-sum"
+  },
+  {
+    "name": "Creature habitat observation",
+    "text": "Habitat: [setting]. I changed [one feature] and kept [other feature] constant. Before: [before]. After: [after]. Next trial: [test].",
+    "keyword": ":note-grove"
+  },
+  {
+    "name": "Wind-drift prediction card",
+    "text": "Start: [cell]. Push: [direction and spaces]. Wind: [drift]. My prediction: [predicted cell]. Actual landing: [result]. Difference: [what changed].",
+    "keyword": ":note-drift"
+  },
+  {
+    "name": "Number-path checkpoint note",
+    "text": "From [anchor A] to [anchor B] there are [moves] moves. Available cells: [cells]. The path must pass [forced cell] because [reason].",
+    "keyword": ":note-path"
+  }
+]

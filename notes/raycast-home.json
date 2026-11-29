@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Use-it-first dinner note",
+    "text": "Use [ingredient] first. Tonight it goes into [meal]. Set aside [amount] before adding [finishing ingredient] so tomorrow can be [second meal].",
+    "keyword": ":note-dinner"
+  },
+  {
+    "name": "Second-date invitation text",
+    "text": "I liked [detail from last time]. Would you be up for [activity] at [place] on [day and time]? If [constraint], we could [simple alternative].",
+    "keyword": ":note-date"
+  },
+  {
+    "name": "Conversation restart text",
+    "text": "I have been thinking about [moment]. I heard you say [their point]. I would like to understand [question]. Would [time] work to talk without rushing?",
+    "keyword": ":note-repair"
+  },
+  {
+    "name": "Family meeting-place reminder",
+    "text": "Our first meeting spot is [precise landmark]. If that spot is unavailable, our backup is [second landmark]. The person updating the family group is [contact]. Last reviewed together on [date].",
+    "keyword": ":note-meet"
+  },
+  {
+    "name": "One-room walkthrough note",
+    "text": "Room: [room]. I found [issue] at [exact location]. [person] will handle [action]. We will check it on [day]. Finished looks like [visible result].",
+    "keyword": ":note-room"
+  }
+]

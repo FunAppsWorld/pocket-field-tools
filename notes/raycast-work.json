@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Change-order request text",
+    "text": "The original quote covers [included work]. You also asked for [new work]. That would add [amount] and change the finish to [date]. Please confirm the change in writing before I schedule it.",
+    "keyword": ":note-scope"
+  },
+  {
+    "name": "Client reschedule text",
+    "text": "Hi [name], I can move [service] to [date, time and zone]. I can hold that opening until [reply deadline]. Would you like me to confirm it?",
+    "keyword": ":note-slot"
+  },
+  {
+    "name": "Missed clock-out correction note",
+    "text": "For [shift date], the record shows [recorded entry]. My actual finish was [time], with [unpaid break]. [Supporting detail] can help verify it. Please let me know when the entry is updated.",
+    "keyword": ":note-shift"
+  },
+  {
+    "name": "Subscription cancellation follow-up",
+    "text": "I cancelled [service] on [date]. My confirmation is [reference]. The account still shows [status]. Please confirm the final access date and whether any further charge is scheduled.",
+    "keyword": ":note-renew"
+  },
+  {
+    "name": "Waitlist opening text",
+    "text": "A [service] spot has opened on [date and time]. It is available until [deadline]. Reply [reply word] if you would like it. I will send a separate confirmation once it is booked.",
+    "keyword": ":note-waitlist"
+  },
+  {
+    "name": "Makeup lesson confirmation",
+    "text": "We have moved the missed [original session] to [new session]. This uses [credit or arrangement]. Meet at [location]. Please reply if any detail is different from your record.",
+    "keyword": ":note-makeup"
+  },
+  {
+    "name": "Estimate allowance clarification",
+    "text": "The estimate allows [amount] for [item and quantity], based on [assumption]. Your selected option is [actual price]. The difference is [change]. Would you like the quote revised before ordering?",
+    "keyword": ":note-allowance"
+  },
+  {
+    "name": "Site visit preparation request",
+    "text": "Ahead of [visit time], could you send a photo of [view] and the [measurement]? On arrival I will need [access detail]. That will let me check [decision] on site.",
+    "keyword": ":note-sitevisit"
+  },
+  {
+    "name": "Shift swap confirmation",
+    "text": "I can cover [their shift] if you cover [my shift]. [Approver] needs to confirm before the schedule changes. Once approved, I will [handoff].",
+    "keyword": ":note-cover"
+  },
+  {
+    "name": "Unfinished job shift handoff",
+    "text": "At handoff, [completed work] is finished. [remaining item] is still open because [reason]. Start with [next action]. The supporting record is [location].",
+    "keyword": ":note-handoff"
+  },
+  {
+    "name": "Duplicate charge inquiry",
+    "text": "I see two entries for [service or order], dated [first date] and [second date], for [amounts]. I expected [expected charge]. Could you check whether both are final and identify the order behind each?",
+    "keyword": ":note-billing"
+  },
+  {
+    "name": "Small-job completion handoff",
+    "text": "Completed today: [finished work]. The open item is [item], assigned to [person]. We agreed to check it on [date]. The relevant photo or job reference is [reference].",
+    "keyword": ":note-closeout"
+  }
+]
