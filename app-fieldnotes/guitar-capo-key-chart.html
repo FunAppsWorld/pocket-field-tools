@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guitar capo key chart and chord transposer | Honest Little Apps</title>
+<meta name="description" content="Find the sounding key for guitar chord shapes, look up the capo fret for a singer’s key, and hear a four-chord progression before you rehearse. Includes a free capo chart.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/app-fieldnotes/guitar-capo-key-chart.html">
+<meta property="og:title" content="Guitar capo key chart and chord transposer"><meta property="og:description" content="The singer calls for B-flat. Keep your G shapes, find the fret, and hear the change."><meta property="og:type" content="website">
+<style>
+:root{color-scheme:dark;--ink:#f3f2e8;--mute:#b6bdba;--accent:#fcbd68;--line:#414742;--pane:#212822;--bg:#121713}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.04rem/1.55 "Instrument Sans",system-ui,sans-serif}main,nav,footer{width:min(100% - 2rem,62rem);margin:auto}nav,footer{padding:1.25rem 0;color:var(--mute)}a{color:var(--accent);text-underline-offset:.2em}nav a,footer a{font-size:.94rem}header{padding:clamp(2rem,5vw,4rem) 0 1.4rem}h1,h2,p{margin:0 0 .8rem}h1{font:600 clamp(2.65rem,7vw,5.7rem)/.96 Georgia,serif;max-width:14ch;letter-spacing:-.055em}h2{font:600 clamp(1.6rem,3vw,2.4rem)/1.1 Georgia,serif;letter-spacing:-.035em}header p{max-width:41rem;color:var(--mute);margin:1.1rem 0 0;font-size:1.12rem}.instrument{border:1px solid var(--line);border-radius:1rem;background:var(--pane);overflow:hidden;margin:1rem 0 2rem}.console{padding:clamp(1rem,4vw,2rem)}.modes,.actions{display:flex;gap:.5rem;flex-wrap:wrap}button,select,.app-link{font:inherit;color:var(--ink);background:#111813;border:1px solid #747d72;border-radius:.45rem;padding:.6rem .8rem;min-height:44px;cursor:pointer}button[aria-pressed=true],.app-link{background:var(--accent);border-color:var(--accent);color:#231909;font-weight:700}button:hover,select:hover{border-color:var(--accent)}button:focus-visible,select:focus-visible,a:focus-visible,.table:focus-visible{outline:3px solid #a8d9ff;outline-offset:3px}.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.3rem 0}.fields label{display:grid;gap:.3rem;color:var(--mute);font-size:.94rem}.fields [hidden]{display:none}select{width:100%}.readout{padding:1.5rem clamp(1rem,4vw,2rem);background:#0b1510;border-top:1px solid #424a40;display:grid;gap:.35rem}.readout strong{font:bold clamp(2rem,5vw,3.25rem)/1.05 Georgia,serif;color:var(--accent)}.readout p{margin:.35rem 0;color:var(--ink)}.actions{margin-top:.7rem}.small{font-size:.91rem;color:var(--mute)}.section{margin:2.7rem 0}.section p{max-width:50rem}.table{max-width:100%;overflow:auto;border:1px solid var(--line);border-radius:.65rem}table{min-width:34rem;width:100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}th,td{padding:.55rem .35rem;border-bottom:1px solid var(--line)}thead th{color:var(--mute);background:#1e2721;font-size:.9rem}tbody th{color:var(--accent);background:#20271f}tr:last-child>*{border-bottom:0}.note{margin-top:.7rem;color:var(--mute)}.app{display:flex;gap:1.1rem;align-items:flex-start;border-top:1px solid var(--line);padding:1.8rem 0}.app img{border-radius:19%;width:60px;height:60px}.app h2{font-size:1.65rem}.app-link{display:inline-block;text-decoration:none}footer{border-top:1px solid var(--line)}@media(max-width:570px){.fields{grid-template-columns:1fr 1fr;gap:.6rem}.fields .mode-field{grid-column:1/-1}.app{gap:.75rem}.app img{width:46px;height:46px}}
+</style></head><body>
+<nav aria-label="Site"><a href="index.html">Browse the app guide</a></nav><main>
+<header><h1>Guitar capo key chart</h1><p>The singer calls for B♭. You know the song in G. Keep your chord shapes, find the fret, and hear the change before the count-in.</p></header>
+<section class="instrument" aria-label="Interactive capo transposer"><div class="console"><div class="modes" aria-label="Calculation mode">
+<button id="forward" type="button" aria-pressed="true">Find the sounding key</button><button id="reverse" type="button" aria-pressed="false">Find the capo fret</button></div>
+<div class="fields"><label>Shape key<select id="shape"><option value="0">C</option><option value="1">D♭</option><option value="2">D</option><option value="3">E♭</option><option value="4">E</option><option value="5">F</option><option value="6">F♯</option><option value="7" selected>G</option><option value="8">A♭</option><option value="9">A</option><option value="10">B♭</option><option value="11">B</option></select></label><label>Key quality<select id="quality"><option value="major">Major</option><option value="minor">Minor</option></select></label>
+<label class="mode-field" id="fretField">Capo fret<select id="fret"><option value="0">Open (0)</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select></label><label class="mode-field" id="targetField" hidden>Target sounding key<select id="target"><option value="0">C</option><option value="1">D♭</option><option value="2">D</option><option value="3">E♭</option><option value="4">E</option><option value="5">F</option><option value="6">F♯</option><option value="7">G</option><option value="8">A♭</option><option value="9">A</option><option value="10" selected>B♭</option><option value="11">B</option></select></label></div></div>
+<div class="readout"><div role="status" aria-live="polite"><strong id="answer">A major</strong><p id="reason">G major shapes at fret 2 sound in A major.</p><p id="shapes">Play shapes: G · Em · C · D</p><p id="sounds">Band plays: A · F♯m · D · E</p></div><div class="actions"><button type="button" id="play">Hear band chords</button><button type="button" id="stop" hidden>Stop sound</button></div><span class="small" aria-live="polite" id="audioStatus">Four preview chords, played in sequence.</span></div></section>
+<section class="section"><h2>Capo chart for open guitar chords</h2><p>Start with the shape under your fingers. Read across to the fret where the capo sits. The cell gives the chord a pianist or bassist would call out.</p>
+<div class="table" tabindex="0" role="region" aria-label="Capo chart. Scroll sideways for higher frets."><table aria-label="Sounding chords by guitar shape and capo fret"><thead><tr><th scope="col">Shape</th><th scope="col">Open</th><th scope="col">Fret 1</th><th scope="col">Fret 2</th><th scope="col">Fret 3</th><th scope="col">Fret 4</th><th scope="col">Fret 5</th><th scope="col">Fret 6</th><th scope="col">Fret 7</th></tr></thead><tbody><tr><th scope="row">C</th><td>C</td><td>D♭</td><td>D</td><td>E♭</td><td>E</td><td>F</td><td>F♯</td><td>G</td></tr>
+<tr><th scope="row">A</th><td>A</td><td>B♭</td><td>B</td><td>C</td><td>D♭</td><td>D</td><td>E♭</td><td>E</td></tr>
+<tr><th scope="row">G</th><td>G</td><td>A♭</td><td>A</td><td>B♭</td><td>B</td><td>C</td><td>D♭</td><td>D</td></tr>
+<tr><th scope="row">E</th><td>E</td><td>F</td><td>F♯</td><td>G</td><td>A♭</td><td>A</td><td>B♭</td><td>B</td></tr>
+<tr><th scope="row">D</th><td>D</td><td>E♭</td><td>E</td><td>F</td><td>F♯</td><td>G</td><td>A♭</td><td>A</td></tr>
+<tr><th scope="row">Am</th><td>Am</td><td>B♭m</td><td>Bm</td><td>Cm</td><td>D♭m</td><td>Dm</td><td>E♭m</td><td>Em</td></tr>
+<tr><th scope="row">Em</th><td>Em</td><td>Fm</td><td>F♯m</td><td>Gm</td><td>A♭m</td><td>Am</td><td>B♭m</td><td>Bm</td></tr>
+<tr><th scope="row">Dm</th><td>Dm</td><td>E♭m</td><td>Em</td><td>Fm</td><td>F♯m</td><td>Gm</td><td>A♭m</td><td>Am</td></tr></tbody></table></div><p class="note small">Each fret raises the pitch by one semitone on a standard-tuned guitar with a full capo. Chord quality stays the same. D♭ and C♯ are two names for the same pitch.</p></section>
+<section class="section"><h2>Two rehearsal fixes</h2><p><b>A singer wants B♭ major.</b> Put the capo on fret 3 and play G, Em, C, D. The band hears B♭, Gm, E♭, F. Another option is A major shapes at fret 1.</p><p><b>A second guitar wants a different voicing.</b> For a tune in E minor, one guitarist can play Em, C, G, D with open strings. The other can capo at fret 7 and play Am, F, C, G. Both guitars follow the same chords.</p></section>
+<aside class="app"><img alt="" width="60" height="60" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/a3/bb/0ea3bbd9-b4d9-09ff-1af1-2e5b94f75058/Placeholder.mill/200x200Icon.ApSiOS01-75.webp"><div><h2>Hear where a chord wants to go</h2><p>GrimeBloom turns chord changes into island puzzles. Fit the next chord into the phrase, then build a melody of your own.</p><a class="app-link" href="https://apps.apple.com/app/id6832183767?pt=129123876&amp;ct=fn-capo-chart&amp;mt=8">Play GrimeBloom on iPhone</a></div></aside></main><footer><a href="index.html">Browse the app guide</a></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const keys = ['C','D♭','D','E♭','E','F','F♯','G','A♭','A','B♭','B'];
+// Store common note spellings within each key so B major has D-sharp and F-sharp.
+const majorRoots = [
+['C','Am','F','G'],['D♭','B♭m','G♭','A♭'],['D','Bm','G','A'],['E♭','Cm','A♭','B♭'],['E','C♯m','A','B'],['F','Dm','B♭','C'],
+['F♯','D♯m','B','C♯'],['G','Em','C','D'],['A♭','Fm','D♭','E♭'],['A','F♯m','D','E'],['B♭','Gm','E♭','F'],['B','G♯m','E','F♯']];
+const minorRoots = [
+['Cm','A♭','E♭','B♭'],['C♯m','A','E','B'],['Dm','B♭','F','C'],['E♭m','C♭','G♭','D♭'],['Em','C','G','D'],['Fm','D♭','A♭','E♭'],
+['F♯m','D','A','E'],['Gm','E♭','B♭','F'],['G♯m','E','B','F♯'],['Am','F','C','G'],['B♭m','G♭','D♭','A♭'],['Bm','G','D','A']];
+const minorKeys = minorRoots.map(row => row[0].slice(0,-1));
+let reverseMode = false, sounding = 9, minor = false, active = null, audioContext = null;
+function calc(shape, fret, target, reverse) {
+  const position = reverse ? (target - shape + 12) % 12 : fret;
+  return {position, sounding:(shape + position) % 12};
+}
+function stopAudio(){
+  if (active) { clearTimeout(active.timer); active.nodes.forEach(node=>{try{node.stop()}catch{}}); active=null; }
+  byId('stop').hidden=true; byId('audioStatus').textContent='Four preview chords, played in sequence.';
+}
+function render(){
+  stopAudio();
+  const shape=Number(byId('shape').value), quality=byId('quality').value;
+  minor=quality==='minor';
+  const names=minor?minorKeys:keys, prog=minor?minorRoots:majorRoots;
+  for(const selector of ['shape','target']) Array.from(byId(selector).options).forEach((option,i)=>{option.textContent=names[i]});
+  const data=calc(shape,Number(byId('fret').value),Number(byId('target').value),reverseMode);
+  sounding=data.sounding;
+  const placement=data.position===0?'without a capo':'at fret '+data.position;
+  byId('answer').textContent=reverseMode?(data.position===0?'Play open':'Capo at fret '+data.position):names[sounding]+' '+quality;
+  byId('reason').textContent=names[shape]+' '+quality+' shapes '+placement+' sound in '+names[sounding]+' '+quality+'.';
+  byId('shapes').textContent='Play shapes: '+prog[shape].join(' · '); byId('sounds').textContent='Band plays: '+prog[sounding].join(' · ');
+}
+function mode(value){reverseMode=value;byId('targetField').hidden=!value;byId('fretField').hidden=value;byId('forward').setAttribute('aria-pressed',String(!value));byId('reverse').setAttribute('aria-pressed',String(value)); render()}
+byId('forward').addEventListener('click',()=>mode(false)); byId('reverse').addEventListener('click',()=>mode(true));
+['shape','quality','fret','target'].forEach(id=>byId(id).addEventListener('change',render));
+byId('stop').addEventListener('click',stopAudio);
+byId('play').addEventListener('click',async()=>{
+  stopAudio(); const Audio=window.AudioContext||window.webkitAudioContext;
+  if(!Audio){byId('audioStatus').textContent='Audio preview is unavailable in this browser.';return}
+  const session={nodes:[],timer:0};active=session;
+  try{
+    audioContext ||= new Audio(); await audioContext.resume(); if(active!==session)return;
+    if(audioContext.state!=='running')throw Error('Audio unavailable');
+    const degrees=minor?[0,8,3,10]:[0,9,5,7], base=48+sounding, start=audioContext.currentTime+.04;
+    degrees.forEach((degree,i)=>{const root=48+(base+degree)%12;const isMinor=minor?i===0:i===1;[0,isMinor?3:4,7].forEach((interval,j)=>{
+      const osc=audioContext.createOscillator(),level=audioContext.createGain(),when=start+i*.8+j*.024;
+      osc.type='triangle';osc.frequency.value=440*2**((root+interval-69)/12);level.gain.setValueAtTime(0,when);level.gain.linearRampToValueAtTime(.075,when+.014);level.gain.exponentialRampToValueAtTime(.001,when+.69);osc.connect(level);level.connect(audioContext.destination);osc.start(when);osc.stop(when+.7);session.nodes.push(osc);
+    })});
+    byId('stop').hidden=false;byId('audioStatus').textContent='Playing the four sounding chords.';session.timer=setTimeout(stopAudio,3300);
+  }catch{stopAudio();byId('audioStatus').textContent='Audio preview could not start. The chord names are shown above.'}
+});
+render();
+</script></body></html>
