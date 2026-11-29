@@ -1,0 +1,59 @@
+// Number and logic puzzles with worked answers
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6819705249
+::A gate that turns once::In this paper maze the gate initially sends a piece east. Each press turns the gate clockwise one quarter-turn. The pen is immediately north. How many presses before releasing the piece? {
+~1
+=3
+~2
+####Clockwise from east runs through south, west and then north. A single press points away from the pen.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6826991814
+::The brass bridge order::Moth, Drum and Bell must cross one at a time. Moth crosses after Drum. Bell cannot cross first or last. Who crosses last? {
+~Bell
+=Moth
+~Drum
+####Bell takes the middle slot. Drum must go before Moth, so Drum goes first and Moth last.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6829238551
+::Fix both island totals::The left island totals 17 and the right totals 7. The targets are 14 and 10. You may move one numbered tile from left to right. Which tile works? {
+=3
+~6
+~7
+####Each island is three away from its target. Moving the 3 lowers one total by three while raising the other by three.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6829816144
+::Hit both path totals::Start on 2. Route A adds 3 then 4. Route B adds 4 then 3. Your running totals must hit 5 and then 9 in that order. Which route works? {
+=A only
+~B only
+~Either route
+####A reaches 5 on its first step and 9 on its second. B finishes at 9 but skips the first target.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6817125699
+::Make ten and carry the rest::You have 8 counters and receive 7 more. First finish a group of ten. How many of the new counters remain outside the group? {
+~2
+~7
+=5
+####Use two of the seven to turn eight into ten. The five left outside are the second part of 15.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6808798253
+::A pattern with two rules::The sequence is 3, 8, 4, 9, 5, 10. Odd positions rise by one, and even positions rise by one. What comes next? {
+=6
+~11
+~15
+####The next slot is odd. Its earlier entries were 3, 4 and 5. Following the odd-position rule gives 6.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=class#q-6788619891
+::Which total answers the question?::A class has 4 trays of 6 pencils. Three pencils go into the teacher’s drawer. How many pencils stay on the trays? {
+~27
+=21
+~9
+####The four trays begin with 24. Subtract the three moved away. The question asks only about the pencils still on the trays.
+}

@@ -1,0 +1,51 @@
+// Cause and effect game puzzles with answers
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=class#q-6832183767
+::Which note changed?::Two four-note phrases use these pitches. A goes C–E–G–E. B goes C–E–F–E. Which beat changed? {
+~Beat 2
+~Beat 4
+=Beat 3
+####The first, second and fourth pitches match. Beat three drops from G to F. Listen again and hum just that beat.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=class#q-6825758988
+::The gap after the gecko grows::In this paper level, a small gecko fits a two-square tunnel. After eating a berry it needs three squares. The only exit runs through the two-square tunnel. Which route works? {
+~Eat first, then enter the tunnel
+=Cross the tunnel before eating the berry
+~Either order works
+####The berry changes which spaces the gecko can enter. Getting through the narrow section first preserves the route.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=class#q-6823566932
+::The pet that changed its habit::On Monday you move a lamp and change a creature’s food. On Tuesday it sleeps by the door. Which replay would help test whether the lamp mattered? {
+~Change the lamp and food again together
+=Keep food the same in both trials and vary the lamp
+~Rename the creature as well as moving the lamp
+####Changing one thing across the two trials makes the lamp’s role easier to isolate. One observation alone leaves both changes in play.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=class#q-6823844166
+::Who heard the news firsthand?::In this town, Ada tells Bo about the party. Bo tells Cy. No one else speaks. Who can say they heard the news directly from Ada? {
+~Cy only
+~Bo and Cy
+=Bo only
+####Cy heard Bo’s retelling. Following the message one step at a time keeps the original speaker and the messenger distinct.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=class#q-6819697945
+::Choose the weather window::For this paper level, rain fills a ditch for two turns. Triggering it counts as the first turn. Your orb reaches the ditch on turn 4. Which activation covers the crossing? {
+=Turn 3
+~Turn 2
+~Turn 1
+####An activation on turn 3 covers turns 3 and 4. Turn 2 runs out after turn 3.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=class#q-6787641780
+::One flip, two obstacles::You run on the floor. Column 1 blocks only the ceiling, column 2 blocks only the floor. You can flip once between columns. Where do you flip? {
+~Before column 1
+=After passing column 1 and before column 2
+~After column 2
+####Stay low to clear the first barrier, then move to the ceiling for the second. An earlier or later flip hits a blocked lane.
+}

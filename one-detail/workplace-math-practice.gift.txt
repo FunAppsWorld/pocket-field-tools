@@ -1,0 +1,43 @@
+// Workplace math practice for shifts, quotes and bills
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/workplace-math-practice.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/workplace-math-practice.html?via=class#q-6798048163
+::The midnight shift::You clock in at 10\:10 p.m. and out at 2\:40 a.m. A 20-minute unpaid break falls inside the shift. How much paid time should your own log show? {
+~4 h 30 min
+=4 h 10 min
+~3 h 50 min
+####Midnight splits the shift into 1 h 50 min and 2 h 40 min. Together that is 4 h 30 min. Deduct the break once.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/workplace-math-practice.html?via=class#q-6800187784
+::A slot that really fits::A client needs 45 minutes plus 15 minutes of cleanup. Your next booking begins at 2\:10. What is the latest start that leaves the whole hour free? {
+~1\:25
+~1\:55
+=1\:10
+####Counting back only the appointment would push cleanup into the next booking. Count the full 60 minutes.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/workplace-math-practice.html?via=class#q-6796729890
+::The quote after materials::You quote $480. Materials cost $150 and you budget $210 for labor. What share of the quote remains after those two costs? {
+=25%
+~33⅓%
+~43.75%
+####There is $120 left. Divide by the $480 selling price to get 25%. Dividing by the $360 cost instead gives markup.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/workplace-math-practice.html?via=class#q-6787559121
+::The renewal that looks cheaper::One plan costs $12 each calendar month. Another costs $132 for a full year. You expect to use either for exactly a year. How much less is the annual plan? {
+=$12
+~$24
+~$0
+####Twelve monthly payments total $144. Compare both options across the same year before subtracting $132.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/workplace-math-practice.html?via=class#q-6787609925
+::When does the upgrade pay back?::In a clicker game, a machine costs 90 coins and adds 6 coins per minute. Your existing income keeps running either way. When has the extra income covered the price? {
+~After 6 minutes
+=After 15 minutes
+~After 90 minutes
+####Only the extra 6 coins per minute count toward paying back the upgrade. Fifteen minutes adds 90 coins.
+}

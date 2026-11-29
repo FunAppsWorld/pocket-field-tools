@@ -1,0 +1,51 @@
+// Small-group Bible study questions with passage references
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html?via=class#q-6826941663
+::Trace the return journey::Read Luke 24\:13, 28–33. Two travelers leave Jerusalem for Emmaus and later set out again. Which place belongs at the end of their return arrow? {
+=Jerusalem
+~Bethlehem
+~Nazareth
+####Luke 24\:33 places the travelers back in Jerusalem. A return arrow records the second leg, after their stop at Emmaus.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html?via=class#q-6821770165
+::Put the actions in order::Read Luke 19\:3–6. Which action comes before Jesus calls Zacchaeus down? {
+=Zacchaeus climbs a tree
+~Zacchaeus welcomes Jesus into his home
+~Zacchaeus comes down from the tree
+####In verse 4 he climbs for a view. The call comes in verse 5 and the descent follows in verse 6.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html?via=class#q-6820775927
+::Make room to hear the story::Read James 1\:19. A friend is halfway through explaining a disagreement when you think of a reply. Which response gives the friend room to finish? {
+~Begin your reply before you forget it
+~Decide what both people meant before asking
+=Ask what happened next, then listen
+####The verse puts listening first. Asking what happened next gives the speaker time to finish the part you have not heard.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html?via=class#q-6820304462
+::Observation or inference?::Read Mark 4\:38. Which sentence reports an observable detail from the scene before trying to explain it? {
+~Everyone in the boat has the same motive
+~The boat belongs to one particular disciple
+=Jesus is asleep on a cushion
+####The cushion appears in the verse. The other two claims would need evidence beyond that detail.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html?via=class#q-6820778195
+::Practice patience in a visible way::Read Galatians 5\:22–23. A group wants one concrete way to practice patience in its next conversation. Which plan can a partner actually observe? {
+~Be a better listener someday
+~Feel patient at all times
+=Let the other person finish before asking one question
+####A partner can observe the pause and the question. That gives the group something specific to reflect on afterward.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/small-group-bible-study-questions.html?via=class#q-6794772046
+::Take one action after the reading::Read James 1\:22. A men’s group ends with a plan to encourage a neighbor who asked for help moving boxes. Which commitment gives the group a clear follow-up? {
+=Offer a specific hour to help and check whether it works
+~Think more about service sometime
+~Agree that encouragement matters
+####A specific offer turns the reading into a next action while leaving the neighbor free to choose. The group can follow up on the offer.
+}

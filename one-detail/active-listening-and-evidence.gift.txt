@@ -1,0 +1,43 @@
+// Active listening and evidence exercises with answers
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=class#q-6824098747
+::Catch the correction::The message says, “I said Thursday earlier, but the room is booked. Let’s meet Tuesday instead, still at six.” Which two details belong in your reply? {
+~Thursday at six
+=Tuesday at six
+~Tuesday at seven
+####The speaker replaces the day and keeps the time. Repeating both lets the speaker correct any remaining mix-up.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=class#q-6818795908
+::Which record supports the claim?::A 1912 station timetable lists three Sunday departures. A modern postcard says the station was popular. Which item directly supports a claim about the scheduled Sunday service in 1912? {
+=The 1912 timetable
+~The modern postcard
+~Either item equally
+####The timetable gives the period and the schedule. It can support a claim about planned departures, though it cannot prove every train ran.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=class#q-6806461390
+::The invitation with a useful choice::Your first date said they liked quiet places and were free Sunday afternoon. Which invitation uses both details and leaves a choice? {
+~I booked a loud show for Friday night
+~What do you want to do ever?
+=Would you prefer the little bookshop or a quiet café on Sunday afternoon?
+####The first invitation uses the stated time and preference, then leaves the actual activity open.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=class#q-6794421070
+::A restart that can be answered::Two partners agreed to revisit yesterday’s argument after dinner. Which opener asks a question the other person can answer without guessing your conclusion? {
+=When I left the room, what did you think I meant?
+~Why do you always take it wrong?
+~You already know why I left, right?
+####The first question asks about one moment and makes room for a different interpretation. The other openers supply the verdict in advance.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=class#q-6792827344
+::Leave future-you a detail::You want a letter to bring you back to your first week in a new apartment. Which line contains a scene you could recognize a year later? {
+=We ate soup on the moving box because the table legs were still wrapped
+~Lots of stuff happened
+~Moving was an experience
+####A meal, a moving box and the wrapped table legs give the memory a particular scene. Future-you has something concrete to return to.
+}

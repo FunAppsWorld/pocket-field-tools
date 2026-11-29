@@ -43,3 +43,7 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 - [Mark 2 small-group discussion on friendship](https://funappsworld.github.io/pocket-field-tools/mark-2-friends-mens-bible-study-guide.html) — Set an 8-, 12- or 20-minute agenda around the friends who carried the mat.
 
 [Try a one-minute example for each of the 49 apps](https://funappsworld.github.io/pocket-field-tools/apps.html).
+
+## One Detail group practice
+
+[Play eight question sets](https://funappsworld.github.io/pocket-field-tools/one-detail/) or [download the offline and Moodle group kit](https://funappsworld.github.io/pocket-field-tools/one-detail/one-detail-group-kit.zip). Work through a midnight shift, a return journey in Luke, a logic gate and 46 other decisions. Each set can be shared one question at a time.
