@@ -43,6 +43,14 @@ jobs:
               discovered=lookup(dict(id="6787461080",country=market,entity="software",limit=200))
               if not discovered: raise RuntimeError("Apple returned no developer software for "+market)
               confirmed=lookup(dict(id=",".join(expected),country=market,limit=200))
+              if market in ("us", "ca"):
+                  rows = []
+                  for ident, app in sorted((discovered | confirmed).items()):
+                      rows.append([ident, app.get("trackName"), app.get("minimumOsVersion"), app.get("fileSizeBytes"), app.get("languageCodesISO2A"), app.get("price"), app.get("currency"), app.get("contentAdvisoryRating"), "iosUniversal" in app.get("features", [])])
+                  snapshot=json.dumps(rows, ensure_ascii=True, separators=(",",":"))
+                  print("APPFIT_"+market+"="+snapshot)
+                  with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:
+                      summary.write("<details><summary>"+market.upper()+" installation data</summary>\n\n```json\n"+snapshot+"\n```\n</details>\n\n")
               extra=discovered.keys()-expected.keys()
               missing=expected.keys()-(confirmed.keys()|discovered.keys())
               report.append(f"| {market.upper()} | {len(expected)-len(missing)}/{len(expected)} | {len(extra)} |")
