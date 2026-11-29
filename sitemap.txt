@@ -44,3 +44,8 @@ https://funappsworld.github.io/pocket-field-tools/es/guia-apps-iphone.html
 https://funappsworld.github.io/pocket-field-tools/fr/calcul-heures-travail-pause.html
 https://funappsworld.github.io/pocket-field-tools/fr/dictee-nombres-anglais.html
 https://funappsworld.github.io/pocket-field-tools/fr/guide-applis-iphone.html
+https://funappsworld.github.io/pocket-field-tools/decision-desk/
+https://funappsworld.github.io/pocket-field-tools/decision-desk/change-order-balance-calculator.html
+https://funappsworld.github.io/pocket-field-tools/decision-desk/appointment-running-late-schedule-calculator.html
+https://funappsworld.github.io/pocket-field-tools/decision-desk/pay-stub-decimal-hours-discrepancy-calculator.html
+https://funappsworld.github.io/pocket-field-tools/decision-desk/membership-vs-drop-in-break-even-calculator.html

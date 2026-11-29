@@ -51,3 +51,12 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 ## Français et español
 
 [Guide des applis et outils en français](https://funappsworld.github.io/pocket-field-tools/fr/guide-applis-iphone.html) · [Guía de apps y herramientas en español](https://funappsworld.github.io/pocket-field-tools/es/guia-apps-iphone.html). Each edition includes an overnight shift calculator, an English numbers listening exercise and an offline download.
+
+## Before You Reply
+
+[Open the four decision tools](https://funappsworld.github.io/pocket-field-tools/decision-desk/). Calculate the figures and copy an editable client or personal note.
+
+- [Change order calculator with credits and deposits](https://funappsworld.github.io/pocket-field-tools/decision-desk/change-order-balance-calculator.html?via=profile)
+- [Running late appointment schedule calculator for three clients](https://funappsworld.github.io/pocket-field-tools/decision-desk/appointment-running-late-schedule-calculator.html?via=profile)
+- [Pay stub decimal hours vs timesheet hours and minutes calculator](https://funappsworld.github.io/pocket-field-tools/decision-desk/pay-stub-decimal-hours-discrepancy-calculator.html?via=profile)
+- [Membership vs drop-in cost break-even calculator](https://funappsworld.github.io/pocket-field-tools/decision-desk/membership-vs-drop-in-break-even-calculator.html?via=profile)
