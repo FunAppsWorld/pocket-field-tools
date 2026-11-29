@@ -74,3 +74,7 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 ## Pocket Listening Room
 
 [Hear four endings for one melody](https://funappsworld.github.io/pocket-field-tools/listening-room/same-melody-four-cadences.html?via=hub) or [try different entrances in a two-voice canon](https://funappsworld.github.io/pocket-field-tools/listening-room/round-canon-entry-delay.html?via=hub). Each instrument offers playable sound, MIDI and MusicXML. [Subscribe to the listening exercises](https://funappsworld.github.io/pocket-field-tools/listening-room/feed.xml).
+
+## Through the Screen
+
+[Browse the visual iPhone guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/?from=github). Each of the 49 apps has three official screenshots, one first-use task, U.S. and Canadian upfront prices, and a compact preview for websites. Browse [client work and pay](https://funappsworld.github.io/pocket-field-tools/through-the-screen/work.html), [music and games](https://funappsworld.github.io/pocket-field-tools/through-the-screen/games.html), or [Bible study](https://funappsworld.github.io/pocket-field-tools/through-the-screen/faith.html).
