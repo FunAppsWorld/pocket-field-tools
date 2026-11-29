@@ -45,6 +45,10 @@ function setup(card){
  }else ask(r[4],r[5],r[6]);
  const address=new URL(location.pathname,location.origin);address.hash=card.id;
  const link=makeButton('Copy link',()=>copy(address.href,link));extra.append(link);
+ if(!embed){const share=document.createElement('details'),caption=document.createElement('summary');caption.textContent='Share this exercise';share.append(caption);share.className='publish';const box=document.createElement('div');box.className='jump';share.append(box);const linked=(label,href)=>{const a=document.createElement('a');a.textContent=label;a.href=href;a.target='_blank';a.rel='noopener';box.append(a);};const title=r[2],social=new URL(address),lesson=new URL(address);social.searchParams.set('from','social');lesson.searchParams.set('from','class');const enc=encodeURIComponent;
+ if([2,5,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,24,26,30,31,32,35,36,41,44,45,46].includes(r[0]))linked('Assign in Google Classroom','https://classroom.google.com/share?url='+enc(lesson.href));
+ linked('Share to Telegram','https://t.me/share/url?url='+enc(social.href)+'&text='+enc(title));linked('Email this exercise','mailto:?subject='+enc(title)+'&body='+enc(title+'\n'+social.href));
+ if(navigator.share){const native=makeButton('Share on device',async()=>{try{await navigator.share({title,url:social.href});}catch{}});box.append(native);}card.append(share);}
  if(!embed){let emb=new URL(address);emb.searchParams.set('embed','1');const title=card.querySelector('h2').textContent.replace(/[&<>"']/g,'');const markup='<iframe src="'+emb.href+'" title="'+title+'" width="100%" height="660" loading="lazy"></iframe>';const b=makeButton('Copy embed',()=>copy(markup,b));extra.append(b);}
 }
 document.querySelectorAll('article.case').forEach(setup);
