@@ -4,7 +4,7 @@
   const items = JSON.parse(document.getElementById("messages").textContent);
   const params = new URLSearchParams(location.search);
   const course = document.body.dataset.course === "yes";
-  const origin = ["game","blog","catalog","social","teacher","github","launchpad","ignlab"].includes(params.get("via")) ? params.get("via") : "web";
+  const origin = ["game","blog","catalog","social","teacher","github","launchpad","ignlab","podcast"].includes(params.get("via")) ? params.get("via") : "web";
   const storeLink = new URL("https://apps.apple.com/app/id6824098747");
   storeLink.search = new URLSearchParams({pt:"129123876",ct:"ec-change-"+(course?"course":origin),mt:"8"});
   document.querySelectorAll("[data-store]").forEach(a => { a.href=storeLink.href; });
