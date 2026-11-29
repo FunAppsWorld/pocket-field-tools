@@ -19,6 +19,8 @@ on:
       - 'before-offline/*.html'
       - 'listening-room/*.html'
       - 'app-fieldnotes/*.html'
+      - 'second-look/*.html'
+      - 'second-look/partners/index.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
   contents: read
@@ -52,8 +54,11 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if path in ("second-look/", "second-look/partners/", "second-look/index.html", "second-look/partners/index.html"): return True
+              if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path in ("second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
               return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []

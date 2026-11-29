@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Second Look case collections</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/second-look/</link>
+    <description>Five collections of worked decisions, puzzles and editable messages.</description>
+    <language>en</language>
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/second-look/partners/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Work, money and getting out the door</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/second-look/work.html?via=rss</link>
+      <guid isPermaLink="true">https://funappsworld.github.io/pocket-field-tools/second-look/work.html</guid>
+      <description>40 browser activities. Start with What should an estimate do with a $320 fixture allowance? / How many tile boxes do you need when the quote includes test cuts?.</description>
+      <category>Work, money and getting out the door</category>
+    </item>
+    <item>
+      <title>Language, music and study</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/second-look/learn.html?via=rss</link>
+      <guid isPermaLink="true">https://funappsworld.github.io/pocket-field-tools/second-look/learn.html</guid>
+      <description>40 browser activities. Start with Which note changes C major into C minor? / How many notes do G major and E minor share?.</description>
+      <category>Language, music and study</category>
+    </item>
+    <item>
+      <title>Puzzles and game strategy</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/second-look/play.html?via=rss</link>
+      <guid isPermaLink="true">https://funappsworld.github.io/pocket-field-tools/second-look/play.html</guid>
+      <description>40 browser activities. Start with Can the gecko still fit through the keyhole? / Build the shortest stepping-stone chain.</description>
+      <category>Puzzles and game strategy</category>
+    </item>
+    <item>
+      <title>Focus, reflection and relationships</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/second-look/focus.html?via=rss</link>
+      <guid isPermaLink="true">https://funappsworld.github.io/pocket-field-tools/second-look/focus.html</guid>
+      <description>40 browser activities. Start with A first-day letter to open after your first month / Which memory will still make sense next year?.</description>
+      <category>Focus, reflection and relationships</category>
+    </item>
+    <item>
+      <title>Cooking and everyday routines</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/second-look/routine.html?via=rss</link>
+      <guid isPermaLink="true">https://funappsworld.github.io/pocket-field-tools/second-look/routine.html</guid>
+      <description>40 browser activities. Start with What stays on a two-night grocery list when one dinner gets cancelled? / Three dinner votes and one veto. What gets cooked?.</description>
+      <category>Cooking and everyday routines</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,185 @@
+$CATEGORY: Second Look/Cooking and everyday routines
+
+::What stays on a two-night grocery list when one dinner gets cancelled?::[html]<p>Tacos use tortillas, beans and slaw. Wraps use tortillas, slaw and hummus. Wrap night is cancelled before shopping. Tortillas cost $3, beans $2, slaw $4 and hummus $5. How many dollars leave the original list?</p>{#5:0
+####<p>Only hummus was exclusive to the cancelled meal. Removing tortillas or slaw would also remove an ingredient the tacos need.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826415429.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Three dinner votes and one veto. What gets cooked?::[html]<p>Jo votes soup, Lee votes pizza, Pat votes pizza. Everyone has agreed on two rules\: one person can veto an ingredient they cannot eat, then majority vote among the remaining dishes wins. The pizza contains the vetoed ingredient. Soup and rice bowls are both acceptable. Which has a surviving vote?</p>{
+~Rice bowls
+=Soup
+~Pizza
+####<p>Cross pizza off before counting. Soup still has Jo’s vote; rice bowls have none. The shared rules resolve this round without another text chain.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826415429.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Can the dinner club swap hosts without moving the reservation?::[html]<p>The club has a dependency rule for a last-minute host change. The replacement kitchen must be confirmed before choosing a dish; guests need the dish name to claim sides; the shopping list comes after the replies. Put the handoff in order.</p><p>Match each step to its position in the sequence.</p>{
+=Write the remaining shopping list -> Step 4
+=Confirm the replacement kitchen -> Step 1
+=Ask guests to claim sides -> Step 3
+=Choose the main dish -> Step 2
+####<p>Each step supplies information the next person needs. Buying sides first can duplicate something a guest has already volunteered to bring.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826415429.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Which sound file will loop without a spoken interruption?::[html]<p>You want a repeating clip with no spoken words or silence at its joining point. File A is rain with a spoken introduction. File B is a continuous fan loop with matching endpoints. File C is surf followed by ten seconds of silence. Which file matches both conditions?</p>{
+~File C
+~File A
+=File B
+####<p>File B alone meets both requirements. A repeats its introduction, and C inserts the same silent interval on every pass.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6830896466.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Can you spell a whole market stall without repeating a first letter?::[html]<p>A quiet naming game allows one market-stall item per initial. Pear, mug and yarn are already on the stall. Which new pair adds two unused initials without a repeat?</p>{
+=Candle and soap
+~Peach and cup
+~Map and melon
+####<p>C and S have not appeared. Peach repeats the P in pear; map and melon both repeat the M in mug.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6830896466.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Distinguish the middle-of-the-night note from the morning reminder::[html]<p>A fictional journal records “set this aside” at 11\:52 p.m. and “write a morning note” at 12\:11 a.m. the following day. How many minutes separate the entries?</p>{#19:0
+####<p>There are 8 minutes from 11\:52 to midnight, then 11 minutes after midnight. These are note timestamps, so you cannot infer hours of sleep from them.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6830896466.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Where does a bite go after the oesophagus?::[html]<p>Follow a swallowed bite along the digestive tract. Arrange these four places in the order food reaches them.</p><p>Match each step to its position in the sequence.</p>{
+=Small intestine -> Step 4
+=Oesophagus -> Step 2
+=Mouth -> Step 1
+=Stomach -> Step 3
+####<p>Food travels from the mouth through the oesophagus to the stomach, then enters the small intestine. The order follows the digestive tract described in NIDDK’s Your Digestive System &amp; How It Works.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819135509.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Which body-map caption describes an organ’s job?::[html]<p>The exhibit asks for a caption in everyday words that links the organ to its job. Which caption meets both requirements?</p>{
+~Heart\: an interesting organ.
+=Heart\: a muscle that pumps blood around the body.
+~Heart\: see label 12.
+####<p>The second label names what the heart is and what it does. A visitor can understand it without another label or specialist vocabulary.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819135509.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::How many organ labels are new after two practice rounds?::[html]<p>Round one contains heart, lungs, liver and kidneys. Round two contains lungs, skin, liver and stomach. Across both rounds, how many distinct organ labels appear?</p>{#6:0
+####<p>Heart, lungs, liver, kidneys, skin and stomach appear. Lungs and liver each occurred in both rounds and count once.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819135509.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::A private trigger tally\: which setting came up twice?::[html]<p>Four fictional pocket notes say “bus stop before work,” “after lunch on the patio,” “bus stop after work” and “at my desk.” Which setting appears twice?</p>{
+~At my desk
+~On the patio
+=At the bus stop
+####<p>The words before and after work describe different times, but both notes name the same setting. This is a record of when someone wrote a note, not evidence that the setting caused anything.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787461078.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::How much did three skipped purchases actually leave in the envelope?::[html]<p>A fictional budget envelope starts with $20. On three days the owner decides against purchases of $4, $3 and $5. They later spend $2 from those avoided purchase amounts. How many dollars of those three decisions are still unspent?</p>{#10:0
+####<p>The avoided charges add to $12. After the $2 purchase, $10 of that amount remains. The starting envelope balance is unrelated to this narrower question.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787461078.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Put a personal progress update back in chronological order::[html]<p>A fictional diary has entries on Friday, Saturday and Sunday. Friday is when a setting was noticed, Saturday is when the person tried a different break spot, and Sunday is when they wrote what they noticed on the second day. Put the entries in time order.</p><p>Match each step to its position in the sequence.</p>{
+=Write down the second day’s observation -> Step 3
+=Notice the usual setting -> Step 1
+=Try a different break spot -> Step 2
+####<p>The three entries describe an observation, a later experiment and a later reflection. Preserving that order keeps the original observation distinct from hindsight.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787461078.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::What belongs in a family handoff when an entry is still unknown?::[html]<p>A shared record shows a reminder at 8\:00. No one has confirmed the event. Which wording reports only what the family actually knows?</p>{
+~Completed at 8\:00.
+=Reminder at 8\:00; completion still unconfirmed.
+~Skipped at 8\:00.
+####<p>Only the reminder time is known. Neither completion nor a missed event follows from a missing confirmation.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6796910918.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Read a handoff log without counting a correction twice::[html]<p>A mock log shows Record A at 8\:10, Record B at 8\:25, a correction to Record A at 8\:40, and Record C at 9\:05. How many distinct records are represented?</p>{#3:0
+####<p>A, B and C are the three records. The 8\:40 item changes A rather than describing a fourth event.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6796910918.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Spot a disagreement between reminder time and report time::[html]<p>An example record was entered at 10\:14 a.m. and refers to a reminder shown at 10\:00 a.m. Which statement can be supported from those two timestamps?</p>{
+=The record was entered 14 minutes after the reminder.
+~The event happened exactly at 10\:14 a.m.
+~The event happened exactly at 10\:00 a.m.
+####<p>The subtraction gives a 14-minute gap between reminder and entry. The timestamps alone say when the two records appeared.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6796910918.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::How much water was in the bottle when you handed it back?::[html]<p>A demonstration bottle is filled to the 700 mL mark. Someone pours 180 mL into a cup and 70 mL into a second cup. Nothing spills. How many millilitres remain in the bottle?</p>{#450:0
+####<p>Subtract the two separate pours from the starting mark\: 700 − 180 − 70 \= 450 mL. This measures bottle contents only.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6806471522.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::What does “two bottles” mean when the sizes differ?::[html]<p>A sign-out sheet uses three fields\: container size, count and total volume. One row says “500 mL × 2”; another says “750 mL × 2.” Which statement matches both rows?</p>{
+~They describe the same volume.
+=They have equal counts and different total volumes.
+~The first row describes more water.
+####<p>Two of each produces equal counts. The totals are 1,000 mL and 1,500 mL, a 500 mL difference.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6806471522.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Reconstruct a fill line after a refill and a pour::[html]<p>An empty jug must first receive 300 mL. The next pour removes 100 mL. Only after that pour is the jug topped back up to 300 mL. Put the three fill-line readings in sequence.</p><p>Match each step to its position in the sequence.</p>{
+=After the pour it reads 200 mL -> Step 2
+=First fill reads 300 mL -> Step 1
+=After the top-up it reads 300 mL -> Step 3
+####<p>The top-up adds 100 mL back to the 200 mL that remained. A refill is a change to the container, and by itself does not say who drank the water.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6806471522.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Which entry will still make sense at the next appointment?::[html]<p>Someone wants to bring a short dated observation to a meeting next month. Which note supplies a date, a situation and an observation they could describe again?</p>{
+~Everything was strange lately.
+~This always happens because of my commute.
+=Monday the 9th, after the late meeting\: I wrote down that I had lost my train of thought twice.
+####<p>The third entry preserves a dated account of what the writer noticed. The second adds an explanation the note does not establish.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6814637835.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::How many days have notes when two entries share a date?::[html]<p>A sample journal contains entries dated May 3, May 3, May 6, May 11, May 11 and May 12. How many distinct days contain at least one note?</p>{#4:0
+####<p>May 3, 6, 11 and 12 are the four dates. A blank date only shows that this sample has no entry for it.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6814637835.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Turn a week of scattered notes into a two-line recap::[html]<p>A writer wants a recap that preserves their original notes. Their rule is to pick relevant entries first, copy their exact dates next, then draft a summary and finally check it against the source. Arrange the steps.</p><p>Match each step to its position in the sequence.</p>{
+=Check the two lines against the original notes -> Step 4
+=Select the entries that answer the question -> Step 1
+=Draft two lines using the dated examples -> Step 3
+=Copy the dates from those entries -> Step 2
+####<p>Copying dates before writing helps anchor each example. The last pass catches details added from memory.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6814637835.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Which three jobs belong on tomorrow’s list?::[html]<p>Your list has one rule for tomorrow\: include jobs with a deadline tomorrow or a scheduled appointment tomorrow. Send the bid tomorrow, attend a 10 a.m. meeting tomorrow, return the keys tomorrow, and repaint the hallway next month. Which item stays off tomorrow’s list?</p>{
+~Return the keys
+=Repaint the hallway
+~Send the bid
+####<p>The repaint belongs on a later list under the stated rule. The other three items have a reason to appear tomorrow.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6796299594.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Count the evenings a routine fits around a rehearsal calendar::[html]<p>A player keeps a 9\:15 p.m. check-in on nights they are home by 9\:10. Monday and Thursday rehearsals finish at 9\:30; the player is already home by 9\:10 on the other five nights. How many evenings fit this particular check-in time?</p>{#5:0
+####<p>Two rehearsal nights miss the cutoff, leaving five of seven. This is a calendar fit rather than a sleep recommendation.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6796299594.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Queue three sound clips without the loud intro repeating::[html]<p>You have an introduction spoken once, a main rain recording and a final bell. The introduction must precede the rain, and the bell must be the last sound. Put the clips in playback order.</p><p>Match each step to its position in the sequence.</p>{
+=Final bell -> Step 3
+=Spoken introduction -> Step 1
+=Main rain recording -> Step 2
+####<p>The introduction plays once before the main recording; the final bell closes the queue. These are the rules of this sample playlist.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6796299594.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Can a planned gym visit fit between two calendar events?::[html]<p>A calendar gap lasts 55 minutes. Getting to the venue takes 12 minutes, changing takes 8 and getting back takes 12. How many minutes remain inside that window after those three commitments?</p>{#23:0
+####<p>Subtract 12 + 8 + 12 \= 32 from 55 to get 23 minutes. The result is available calendar time, not a suggested workout length.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6800233450.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::What makes two strength-log entries comparable?::[html]<p>Two entries say “machine 4, setting 3” and “machine 7, setting 3.” The numbers refer to the machines’ local selector positions. What can you conclude from the two entries?</p>{
+=The recorded selector number is the same; the machines differ.
+~The resistance was identical.
+~The second session was harder.
+####<p>The records tell you only what was written. The machines and the meaning of their selector numbers would need checking before comparing resistance.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6800233450.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Sort planned sessions from completed sessions in a weekly recap::[html]<p>Three slots were scheduled. The log says “Monday completed,” “Wednesday moved to next week,” and “Friday no entry.” How many completed sessions can the writer confirm from this record?</p>{
+~Three confirmed
+~Two confirmed
+=One confirmed
+####<p>Only Monday has a completion record. Wednesday was moved. Friday’s empty entry leaves its status open.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6800233450.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Find the shipping code that breaks the two-letter rule::[html]<p>The accepted pattern is exactly two uppercase letters, a dash, then three digits. Which label breaks that rule?</p>{
+~QX-407
+=Q7-407
+~XQ-047
+####<p>Q7 has a digit in its two-letter prefix. The leading zero in XQ-047 is still a digit, so the other two labels match.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6795311726.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Count the direction changes in a left-right sequence::[html]<p>Read the sequence L, L, R, R, L, R, L, L. Count only the times a letter switches from L to R or R to L. How many switches are there?</p>{#4:0
+####<p>The switches occur between positions 2–3, 4–5, 5–6 and 6–7. The first letter has no preceding letter, so it starts the count at zero.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6795311726.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Put four file versions in order without falling for v11::[html]<p>These filenames use whole-number versions. Sort their releases from earliest to latest by version number, ignoring ordinary alphabetical sorting.</p><p>Match each step to its position in the sequence.</p>{
+=cover-v9 -> Step 3
+=cover-v11 -> Step 4
+=cover-v2 -> Step 1
+=cover-v3 -> Step 2
+####<p>The version numbers are 2, 3, 9 and 11. Sorting these names as plain text may place v11 before v2.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6795311726.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
