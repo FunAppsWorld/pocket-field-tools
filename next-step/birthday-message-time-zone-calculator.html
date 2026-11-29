@@ -37,7 +37,7 @@ footer{padding:1rem 0 1.8rem;border-top:1px solid #cfdad3;color:#45544e;font-siz
       return;
     }
     const display=format(sender,{dateStyle:"full",timeStyle:"short"});
-    result.textContent="Send from your city on "+matches.map(instant=>display.format(instant)).join(" or ")+(matches.length>1?" (their local clocks repeat this time).":".");
+    result.textContent="Send from your city on "+matches.map(instant=>display.format(instant)).join(" or ")+(matches.length>1?" (their local clocks repeat this time).":"");
   }
   form.addEventListener("submit",event=>{event.preventDefault();calculate();});
   calculate();
