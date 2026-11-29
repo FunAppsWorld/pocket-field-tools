@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backstage lineup logic puzzles | Pocket Field Tools</title>
+<meta name="description" content="Solve five original ordering puzzles by arranging a backstage lineup. Each clue sheet has exactly one solution. Share a specific scene with a friend."><link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/workbench/backstage-lineup-ordering-logic-puzzles.html">
+<meta property="og:title" content="Backstage lineup logic puzzles"><meta property="og:description" content="Solve five original ordering puzzles by arranging a backstage lineup. Each clue sheet has exactly one solution. Share a specific scene with a friend."><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/workbench/backstage-lineup-ordering-logic-puzzles.html"><meta property="og:type" content="website">
+<style>:root{color-scheme:light;--ink:#172c32;--paper:#fafbf8;--line:#b9c5bf;--mark:#d2ef87}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Segoe UI",Arial,sans-serif}a{color:#174e51;text-underline-offset:.18em}header,footer,main{width:min(960px,calc(100% - 36px));margin:auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 0;border-bottom:1px solid var(--line)}header a{font-weight:650;text-decoration:none}.brand{font-family:Georgia,serif;font-size:1.3rem}main{padding-bottom:28px}.hero{padding:clamp(28px,6vw,66px) 0 24px}.hero p{max-width:65ch;margin:.85em 0 0}h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.07}h1{font-size:clamp(2.3rem,5.8vw,4.7rem);letter-spacing:-.045em;max-width:19ch;margin:.12em 0}h2{font-size:clamp(1.6rem,3vw,2.35rem);letter-spacing:-.025em;margin:.15em 0 .45em}h3{font-size:1.4rem;margin:.6em 0}.eyebrow{font-size:.87rem;letter-spacing:.065em;color:#3c5957;font-weight:700}.panel,.notes,.native{padding:clamp(18px,4vw,32px);border:1px solid var(--line);border-radius:16px;margin-bottom:16px;background:white}.panel{border-top:7px solid var(--mark)}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:16px;margin:16px 0}label{display:block;font-weight:650;font-size:.95rem}input,select,textarea,button{font:inherit;color:inherit}input,select,textarea{width:100%;border:1px solid #728984;padding:9px;border-radius:6px;margin-top:4px;background:#fff}button,.action{background:var(--ink);color:white;padding:11px 16px;border:1px solid var(--ink);border-radius:8px;font-weight:650;text-decoration:none;cursor:pointer;display:inline-block}button.alt{background:#fff;color:var(--ink)}button:disabled{opacity:.55;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #278a89;outline-offset:3px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}.out{border-radius:10px;padding:18px;background:color-mix(in srgb,var(--mark) 38%,white);margin:16px 0 6px}.out strong{display:block;font:500 clamp(1.65rem,3.2vw,2.5rem)/1.13 Georgia,serif}.out p{margin:.55rem 0}.quiet{color:#435854}.native p,.notes p{max-width:75ch}.native p:last-child,.notes p:last-child{margin-bottom:0}.native small{display:block;font-size:.93rem;margin:12px 0}.mini{padding:8px 0}.mini a{margin-right:12px}footer{border-top:1px solid var(--line);border-bottom:0;flex-wrap:wrap}details{margin:12px 0;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;font-weight:650}table{border-collapse:collapse;margin:12px 0;width:100%;text-align:left}th,td{border-bottom:1px solid var(--line);padding:7px}ol,ul{padding-left:1.45em}li{padding:3px 0}.line{background:var(--ink);height:4px;position:relative;margin:24px 6px 10px}.line:before,.line:after,.pin{content:"";position:absolute;top:-6px;width:3px;height:16px;background:var(--ink)}.line:after{right:0}.pin{background:#a64628;width:10px;height:16px;border-radius:8px;transform:translateX(-50%)}.ends{display:flex;justify-content:space-between}.display{font:500 clamp(1.7rem,5vw,3.1rem)/1.2 Georgia,serif;letter-spacing:-.03em}.notice{font-size:.95rem}button[aria-pressed=true]{background:var(--mark);color:var(--ink)}[hidden]{display:none!important}@media(max-width:520px){header,footer,main{width:calc(100% - 26px)}.panel,.notes,.native{padding:17px}header{font-size:.91rem}.fields{grid-template-columns:1fr 1fr;gap:10px}.row button{margin:0}.hero{padding-top:26px}.native .action{margin-bottom:4px}}body{--mark:#f5b6c5}</style></head>
+<body><header><a class="brand" href="../">Pocket Field Tools</a><a href="../apps.html">Find an iPhone app</a></header><main><div class="hero"><span class="eyebrow">Logic game</span><h1>Backstage lineup logic puzzles</h1><p>Four performers. One curtain call. Use the stage manager’s notes to work out who bows first.</p></div>
+<section class="panel"><label for="scene">Scene</label><select id="scene"><option value="0">1. Opening night</option><option value="1">2. Matinee</option><option value="2">3. The understudy</option><option value="3">4. Lantern rehearsal</option><option value="4">5. Encore</option></select><h2 style="margin-top:1em">The stage manager’s notes</h2><ul id="clues"><li>Opal bows immediately before Fern.</li><li>Reed bows fourth.</li><li>Ash bows before Opal.</li></ul><p>Tap each name in bow order, starting with the first performer.</p><div class="row" id="names"></div><div class="out" aria-live="polite"><strong id="lineup">Your lineup is empty.</strong><p id="verdict"></p></div><div class="row"><button class="alt" id="undo">Undo last name</button><button id="advance" hidden>Next scene</button></div></section>
+<section class="notes"><h2>Try it with two players</h2><p>One person reads the clues aloud. The other arranges the performers. Swap jobs for the next scene. “Immediately before” means nobody can stand between the two names. “One performer between” leaves the direction open.</p><p>Each of the five scenes has one valid order among the 24 possible lineups. If an order fails, the stage manager points to the first clue it breaks.</p></section>
+<section class="native"><h2>Try an order puzzle in Moteparade</h2><p>Wind-up characters cross bridges that turn after each crossing. Their walking order decides which tune the music box plays.</p>
+<div class="row"><a class="action" data-campaign="fw-lineup" href="https://apps.apple.com/us/app/moteparade/id6826991814?pt=129123876&amp;ct=fw-lineup&amp;mt=8">Moteparade · US App Store</a><a data-campaign="fw-lineup" href="https://apps.apple.com/ca/app/moteparade/id6826991814?pt=129123876&amp;ct=fw-lineup&amp;mt=8">Canadian App Store</a></div>
+
+</section><div class="mini"><button class="alt" id="share">Copy scene link</button> <span role="status" id="copy-status"></span><textarea id="copy-manual" aria-label="Text to copy" hidden readonly></textarea></div>
+</main><footer><a href="../">All browser tools</a><span>Honest Little Apps</span></footer>
+<script>const $ = (id) => document.getElementById(id);
+const query = new URLSearchParams(location.search);
+const source = query.get('via');
+if (['friend','catalog','studio','patreon','social','teacher','guide'].includes(source)) {
+  for (const link of document.querySelectorAll('a[data-campaign]')) {
+    const url = new URL(link.href);
+    url.searchParams.set('ct', link.dataset.campaign + '-' + source);
+    link.href = url.href;
+  }
+}
+async function copyText(value, button) {
+  try {
+    await navigator.clipboard.writeText(value);
+    $('copy-status').textContent = 'Copied.';
+  } catch {
+    const field = $('copy-manual');
+    field.hidden = false;
+    field.value = value;
+    field.focus();
+    field.select();
+    $('copy-status').textContent = 'Select and copy the text below.';
+  }
+}
+$('share').addEventListener('click', () => {
+  const url = new URL(location.href);
+  url.searchParams.set('via', 'friend');
+  copyText(url.href, $('share'));
+});
+
+const scenes=[{"title":"Opening night","order":["Ash","Opal","Fern","Reed"],"clues":[["next",1,2],["at",3,3],["before",0,1]]},{"title":"Matinee","order":["Fern","Reed","Ash","Opal"],"clues":[["gap",0,2],["next",2,3],["before",0,1],["before",1,2]]},{"title":"The understudy","order":["Reed","Fern","Opal","Ash"],"clues":[["next",1,2],["before",0,1],["gap",1,3],["before",0,3]]},{"title":"Lantern rehearsal","order":["Opal","Ash","Reed","Fern"],"clues":[["gap",0,2],["before",2,3],["next",1,2],["before",0,1]]},{"title":"Encore","order":["Ash","Reed","Fern","Opal"],"clues":[["gap",1,3],["before",0,2],["next",2,3],["before",1,3]]}];
+let selected=[];
+const names=['Ash','Fern','Opal','Reed'];
+function current(){return scenes[Number($('scene').value)];}
+function clueText([type,i,j]){
+  const order=current().order, a=order[i], b=order[j];
+  if(type==='at')return a+' bows '+['first','second','third','fourth'][j]+'.';
+  if(type==='gap')return 'Exactly one performer bows between '+a+' and '+b+'.';
+  return a+' bows '+(type==='next'?'immediately before ':'before ')+b+'.';
+}
+function holds([type,i,j]){
+  const order=current().order,a=selected.indexOf(order[i]),b=selected.indexOf(order[j]);
+  if(type==='at')return a===j;
+  if(type==='gap')return Math.abs(a-b)===2;
+  return type==='next'?b===a+1:a<b;
+}
+function renderLineup(){
+  $('clues').replaceChildren(...current().clues.map(c=>{const li=document.createElement('li');li.textContent=clueText(c);return li;}));
+  $('names').replaceChildren(...names.map(n=>{const b=document.createElement('button'); b.textContent=n;b.disabled=selected.includes(n);b.onclick=()=>{selected.push(n);renderLineup();};return b;}));
+  $('undo').disabled=!selected.length; $('advance').hidden=true;
+  $('lineup').textContent=selected.length?selected.join(' · '):'Your lineup is empty.';
+  $('verdict').textContent='';
+  if(selected.length===4){
+    const broken=current().clues.find(c=>!holds(c));
+    $('verdict').textContent=broken?'Check this clue: '+clueText(broken):'Curtain up. All clues fit.';
+    $('advance').hidden=!!broken;
+    $('advance').textContent=Number($('scene').value)===scenes.length-1?'Play from the beginning':'Next scene';
+  }
+}
+function switchScene(){
+  selected=[];const url=new URL(location.href);url.searchParams.set('scene',String(1+Number($('scene').value)));history.replaceState(null,'',url);renderLineup();
+}
+const fromLink=Number(query.get('scene'));if(Number.isInteger(fromLink)&&fromLink>=1&&fromLink<=scenes.length)$('scene').value=String(fromLink-1);
+$('scene').onchange=switchScene;
+$('undo').onclick=()=>{selected.pop();renderLineup();};
+$('advance').onclick=()=>{$('scene').value=String((Number($('scene').value)+1)%scenes.length);switchScene();};
+renderLineup();</script></body></html>

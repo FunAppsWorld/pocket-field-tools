@@ -23,3 +23,12 @@ Free browser projects by Honest Little Apps. Each tool can also run as a standal
 - [Rotisserie Chicken Dinner Idea Picker](https://funappsworld.github.io/pocket-field-tools/rotisserie-chicken-dinner-idea-picker.html) — Choose a staple and how much time you have. Get an actual dinner idea that starts with cooked chicken.
 
 [Try and share any of the 49 apps](https://funappsworld.github.io/pocket-field-tools/apps.html).
+
+## At the workbench
+
+- [Discount and gross profit calculator](https://funappsworld.github.io/pocket-field-tools/workbench/discount-gross-profit-calculator.html) — A client asks for 10% off. How many more jobs would it take to earn back the difference?
+- [Group class vs. private lesson calculator](https://funappsworld.github.io/pocket-field-tools/workbench/group-class-vs-private-lesson-calculator.html) — Should the Thursday private slot become a small class? Count the paid seats it takes, including the minutes you spend setting up.
+- [Find a fraction between two fractions](https://funappsworld.github.io/pocket-field-tools/workbench/find-a-fraction-between-two-fractions.html) — Put 3/5 and 5/8 on the board. Can you squeeze a fraction between them without reaching for a calculator?
+- [Train station announcements in English](https://funappsworld.github.io/pocket-field-tools/workbench/train-station-announcements-english-listening.html) — You heard platform four. Then the speaker corrected herself. Which platform do you walk to?
+- [James 1:19–27 small-group questions](https://funappsworld.github.io/pocket-field-tools/workbench/james-1-19-27-small-group-questions.html) — Someone rushes through your story to give advice. What would James ask them to do first?
+- [Backstage lineup logic puzzles](https://funappsworld.github.io/pocket-field-tools/workbench/backstage-lineup-ordering-logic-puzzles.html) — Four performers. One curtain call. Use the stage manager’s notes to work out who bows first.
