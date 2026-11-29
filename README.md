@@ -1,13 +1,25 @@
 # Pocket Field Tools
 
-Four free browser projects by Honest Little Apps. Each tool can also run as a standalone HTML file. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
+Free browser projects by Honest Little Apps. Each tool can also run as a standalone HTML file. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
 
 - [Melodic contour ear training](https://funappsworld.github.io/pocket-field-tools/melodic-contour-ear-training.html) — Four notes. Three possible shapes. Listen, then trace the tune from memory.
 - [Music box punch strip maker](https://funappsworld.github.io/pocket-field-tools/music-box-punch-strip-maker.html) — Write eight beats on a paper strip, turn the crank, then send someone your tune.
 - [Rotating family call time planner](https://funappsworld.github.io/pocket-field-tools/rotating-family-call-planner.html) — Plan four weekly calls between two cities. Take turns getting the time you prefer.
 - [Parking meter vs. flat rate calculator](https://funappsworld.github.io/pocket-field-tools/parking-meter-vs-flat-rate-calculator.html) — A cheap first hour can become an expensive afternoon. Compare your stay and find the first minute the flat rate wins.
 
-[All four tools](https://funappsworld.github.io/pocket-field-tools/) · [App directory](https://funappsworld.github.io/pocket-field-tools/apps.html) · [Studio](https://github.com/FunAppsWorld)
+[All browser tools](https://funappsworld.github.io/pocket-field-tools/) · [App directory](https://funappsworld.github.io/pocket-field-tools/apps.html) · [Studio](https://github.com/FunAppsWorld)
 
 
 [Alternate browser edition](https://headless-vewgdsetogj-simpletonfacts-140e.wix-site-host.com/) · [Download the offline release](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/v1.0.0) · [Toronto and Manila call schedule](https://beforeyougohla.blogspot.com/2026/11/toronto-to-manila-family-calls-four.html)
+
+## More free tools
+
+- [Appointment Buffer Time Calculator](https://funappsworld.github.io/pocket-field-tools/appointment-buffer-time-calculator.html) — Put cleanup time and a real break on the schedule. Get the start times you can actually offer.
+- [Minimum Service Call Price Calculator](https://funappsworld.github.io/pocket-field-tools/minimum-service-call-price-calculator.html) — Put travel, setup and a payment fee into your quote. See what the job needs to charge to hit your own margin.
+- [Water Bottle Refills Left Calculator](https://funappsworld.github.io/pocket-field-tools/water-bottle-refills-left-calculator.html) — Enter your own target, what you’ve logged and what’s already in your bottle. Find the full and partial refills left.
+- [Bible Reading Plan Catch-Up Calendar](https://funappsworld.github.io/pocket-field-tools/bible-reading-plan-catch-up-calendar.html) — Spread the chapters you missed across the days you’ll actually read, with room for your normal reading.
+- [Sunset Photo Leave-By Calculator](https://funappsworld.github.io/pocket-field-tools/sunset-photo-leave-by-calculator.html) — Start from the local sunset time you looked up. Work backward through the walk, drive and tripod setup.
+- [4×4 Number Path Puzzle](https://funappsworld.github.io/pocket-field-tools/number-path-4x4-puzzle.html) — Connect every square from 1 to 16. One easy-looking turn can strand a number three moves later.
+- [Rotisserie Chicken Dinner Idea Picker](https://funappsworld.github.io/pocket-field-tools/rotisserie-chicken-dinner-idea-picker.html) — Choose a staple and how much time you have. Get an actual dinner idea that starts with cooked chicken.
+
+[Try and share any of the 49 apps](https://funappsworld.github.io/pocket-field-tools/apps.html).
