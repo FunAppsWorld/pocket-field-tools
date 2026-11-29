@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Appointment Double-Booking Checker With Reset Buffers | Honest Little Apps</title>
+<meta name="description" content="Find overlapping appointments before sending a reply. Check service times and cleanup buffers separately, all in your browser.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/appointment-double-booking-checker.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Appointment Double-Booking Checker With Reset Buffers"><meta property="og:description" content="Find overlapping appointments before sending a reply. Check service times and cleanup buffers separately, all in your browser."><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/appointment-double-booking-checker.html">
+<meta name="apple-itunes-app" content="app-id=6800187784">
+<style>:root{color-scheme:light;--ink:#1b2e3b;--muted:#455969;--paper:#f4f7f7;--white:#fff;--line:#c5d4db;--night:#173039;--accent:#075e52;--lime:#caf58b;--pale:#e7f5eb;--pop:#f1bd8a}*,*::before,*::after{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 system-ui,"Segoe UI",sans-serif}.wrap{max-width:1110px;padding-inline:clamp(1rem,4vw,3rem);margin:auto}header{background:var(--night);color:#fff}.nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem 1rem;border-bottom:1px solid #ffffff3b;padding-block:1rem}.nav a{color:#f5fff7;text-underline-offset:.2em}.nav a:first-child{font-weight:750;text-decoration:none}.hero{padding-block:clamp(2.3rem,6vw,4.8rem);display:grid;gap:clamp(1rem,4vw,3.5rem);grid-template-columns:1fr minmax(170px,30%);align-items:end}.hero h1{line-height:1.02;letter-spacing:-.056em;max-width:18ch;font-size:clamp(2.45rem,6.8vw,4.6rem);margin:0 0 .75rem;text-wrap:balance}.hero p{color:#dcebf0;font-size:clamp(1.02rem,2.2vw,1.23rem);max-width:58ch;margin:0}.tiles{display:grid;gap:.55rem;background:#284652;border:1px solid #ffffff38;padding:1.05rem;border-radius:1rem;transform:rotate(-4deg);box-shadow:0 9px 0 #0b1d24}.tiles b{display:block;height:1.1rem;border-radius:.25rem;background:#87a9aa;width:74%}.tiles b:nth-child(2){width:90%;background:var(--lime)}.tiles b:nth-child(3){width:51%;background:var(--pop)}.tiles b:nth-child(4){width:81%}main{padding-block:1.8rem 3rem}.panel{padding:clamp(1rem,2.6vw,1.75rem);background:white;border:1px solid var(--line);border-radius:.9rem;margin-bottom:1rem}.panel h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .45rem;line-height:1.14;letter-spacing:-.028em}p{margin:.45rem 0 .8rem}a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #0b876b;outline-offset:3px}fieldset{border:1px solid var(--line);border-radius:.6rem;padding:.7rem .85rem .85rem;margin:0 0 .7rem;min-width:0}legend{font-weight:710;padding-inline:.3rem}.grid{display:grid;gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}label{display:grid;gap:.27rem;font-weight:660;font-size:.94rem}input,select,textarea,button{font:inherit}input,select,textarea{padding:.55rem;width:100%;min-width:0;background:#fff;color:var(--ink);border:1px solid #8195a1;border-radius:.45rem}textarea{resize:vertical;line-height:1.6}input,select,button{min-height:44px}.btn{display:inline-flex;min-height:44px;justify-content:center;align-items:center;padding:.57rem .82rem;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:.48rem;text-decoration:none;font-weight:700;cursor:pointer}.btn:hover{background:#163e3c}.btn.light{color:var(--accent);background:#fff}.btn.light:hover{background:var(--pale)}.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.8rem 0}.out{background:var(--pale);border-radius:.6rem;padding:.8rem 1rem;border:1px solid #adcbbe;margin:.8rem 0}.out h3{margin:.2rem 0 .4rem;font-size:1.3rem;line-height:1.15}.out p:last-child{margin-bottom:.25rem}.money{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.7rem;margin:.8rem 0}.money div{background:#fff;border-radius:.5rem;padding:.65rem .75rem;border:1px solid #abc4bf}.money span,.money strong{display:block}.money strong{font-size:1.45rem;font-variant-numeric:tabular-nums;line-height:1.25}.muted{color:var(--muted);font-size:.92rem}.items{margin:.45rem 0;padding-left:1.2rem}.items li{margin:.3rem 0}.table{overflow:auto}table{width:100%;min-width:29rem;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.43rem .5rem;text-align:left;border-bottom:1px solid var(--line)}.issue{color:#702714;font-weight:700}.quiet{color:var(--muted);font-size:.92rem}footer{padding-bottom:1.85rem;color:var(--muted);font-size:.92rem}.bars{padding:.65rem 0;max-width:620px}.bar{border-radius:.2rem;height:.5rem;background:#c9dbdd;margin:.25rem 0 .62rem;overflow:hidden}.bar span{height:100%;display:block;background:var(--accent);transition:width .2s}[hidden]{display:none!important}@media(max-width:650px){.hero{grid-template-columns:1fr}.tiles{display:none}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="./">Pocket Field Tools</a><a href="./apps.html">Browse the iPhone apps</a></div><div class="wrap hero"><div><h1>Did you book two clients in the same slot?</h1><p>Find overlapping appointments before sending a reply. Check service times and cleanup buffers separately, all in your browser.</p></div><div class="tiles" aria-hidden="true"><b></b><b></b><b></b><b></b></div></div></header>
+<main class="wrap">
+<section class="panel" aria-label="Appointment Double-Booking Checker With Reset Buffers"><h2>Enter the appointments for one day</h2><p>Use fictional labels to try it. Enter a 24-hour start, service minutes and reset minutes separated by vertical bars.</p>
+ <form id="calendar"><label>Appointment blocks<textarea id="blocks" maxlength="1000" rows="5" required aria-describedby="format">First cut | 13:00 | 60 | 15
+Quick trim | 14:00 | 45 | 10
+Consult | 14:55 | 20 | 5</textarea></label><p class="muted" id="format">Up to 20 appointments. Format is Label | HH:MM | Service minutes | Reset minutes.</p><button class="btn" type="submit">Check for overlaps</button></form>
+ <div class="out" id="result" aria-live="polite"><h3>One cleanup buffer overlaps</h3><p>The first appointment occupies the station through 2:15 p.m. A 2 p.m. trim lands in its 15-minute reset window.</p></div><div id="schedule" class="table" hidden><table><thead><tr><th scope="col">Appointment</th><th scope="col">Starts</th><th scope="col">Service ends</th><th scope="col">Ready again</th></tr></thead><tbody></tbody></table></div>
+<div class="actions"><a class="btn" data-store href="https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;ct=fw-appointment-overlap-us&amp;mt=8">Check a client request in BookingSolved</a><a class="btn light" data-store href="https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;ct=fw-appointment-overlap-ca&amp;mt=8">Canadian App Store</a></div><p class="muted">BookingSolved checks pasted requests against Apple Calendar and prepares replies you review and send yourself.</p>
+</section>
+<section class="panel"><h2>Which appointments overlap?</h2><p>Blocks occupy the time from their start through service and required reset. One appointment ending at exactly the next start does not overlap. Check the real calendar before sending a new time to a client.</p><p>The sample checks a single room or operator. Keep separate runs for different people or resources. A result marked next day crosses midnight.</p><div class="actions"><a href="appointment-buffer-time-calculator.html">Plan valid start times for one service length</a><a href="recurring-cleaning-visit-price-calculator.html">Price a repeat cleaning visit</a></div></section>
+</main><footer class="wrap">Honest Little Apps. This tool runs in your browser.</footer>
+<script>(function(){
+  const form=document.querySelector('#calendar'),input=document.querySelector('#blocks'),out=document.querySelector('#result'),wrap=document.querySelector('#schedule'),rows=wrap.querySelector('tbody');
+  const time=m=>{const a=m%1440,h=Math.floor(a/60),s=String(a%60).padStart(2,'0');return (h%12||12)+':'+s+(h<12?' a.m.':' p.m.')+(m>=1440?' next day':'');};
+  function add(tag,text,parent){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e;}
+  function render(){
+   const lines=input.value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+   out.replaceChildren();rows.replaceChildren();wrap.hidden=true;
+   if(!lines.length||lines.length>20){add('h3','Enter between 1 and 20 appointments.',out);return;}
+   const events=[];
+   for(const [i,line] of lines.entries()){
+    const parts=line.split('|').map(s=>s.trim());
+    const [label,start,service,reset]=parts;
+    const valid=parts.length===4&&label&&label.length<=60&&/^([01]\d|2[0-3]):[0-5]\d$/.test(start)&&/^\d{1,3}$/.test(service)&&/^\d{1,3}$/.test(reset)&&+service>=1&&+service<=720&&+reset<=240;
+    if(!valid){add('h3','Check line '+(i+1)+'.',out);add('p','Use a label, a 24-hour start, 1–720 service minutes and 0–240 reset minutes.',out);return;}
+    const [h,m]=start.split(':').map(Number),a=h*60+m,b=a+Number(service);
+    events.push({label,a,b,c:b+Number(reset)});
+   }
+   events.sort((a,b)=>a.a-b.a);
+   const problems=[];
+   for(let i=0;i<events.length;i++){
+    const a=events[i];
+    for(const b of events.slice(i+1)){
+     if(b.a>=a.c)break;
+     const minutes=Math.min(a.c,b.c)-b.a,service=b.a<a.b?'Service overlap':'Reset overlap';
+     problems.push(service+': '+a.label+' and '+b.label+' share '+minutes+' min. The first block is clear at '+time(a.c)+'.');
+    }
+    const row=document.createElement('tr');[a.label,time(a.a),time(a.b),time(a.c)].forEach(t=>add('td',t,row));rows.append(row);
+   }
+   add('h3',problems.length?problems.length+' '+(problems.length===1?'conflict':'conflicts')+' to review.':'No overlapping appointments in these blocks.',out);
+   if(problems.length){const u=add('ul','',out);u.className='items';problems.forEach(x=>add('li',x,u));}
+   wrap.hidden=false;
+  }
+  form.addEventListener('submit',e=>{e.preventDefault();render();});
+  render();
+ })();</script>
+</body>
+</html>
