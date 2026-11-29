@@ -66,3 +66,7 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 ## Before you install
 
 [Compare Apple’s listed size, minimum OS, languages and upfront U.S. and Canadian prices for all 49 apps](https://funappsworld.github.io/pocket-field-tools/app-fit/?via=github). Try the [material order calculator](https://funappsworld.github.io/pocket-field-tools/app-fit/pack-or-loose-materials-calculator.html?via=github), [small-group time planner](https://funappsworld.github.io/pocket-field-tools/app-fit/small-group-discussion-time-planner.html?via=github), [exact-change coin drawer](https://funappsworld.github.io/pocket-field-tools/app-fit/exact-change-coin-drawer.html?via=github) or [three-city call planner](https://funappsworld.github.io/pocket-field-tools/app-fit/three-city-family-call-overlap.html?via=github).
+
+## Half the Clues
+
+[Play 49 two-player rounds](https://funappsworld.github.io/pocket-field-tools/half-the-clues/?via=profile). Each partner gets different information. Combine the details to catch a train, solve a number puzzle or reconcile a timecard. [Teaching guide and eight SCORM 1.2 sets](https://funappsworld.github.io/pocket-field-tools/half-the-clues/teaching-guide.html?via=profile).
