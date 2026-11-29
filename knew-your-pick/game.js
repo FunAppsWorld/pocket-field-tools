@@ -98,6 +98,20 @@
     const link = new URL("https://apps.apple.com/app/id"+c.id);
     link.search = new URLSearchParams({pt:"129123876",ct:"kyp-"+via,mt:"8"}).toString();
     panel.append(el("p",c.brief),ref("Explore "+c.name.split(":")[0]+" on the App Store",link.href,"store"));
+    const practice = {
+      "6796729890":["Try your own job price","fixed-price-job-hourly-rate-calculator.html"],
+      "6800187784":["Work out what a missed appointment cost","appointment-no-show-recovery-calculator.html"],
+      "6798048163":["Compare two shifts with your actual hours","two-shift-differential-pay-calculator.html"],
+      "6787559121":["Compare a monthly and annual subscription","seasonal-annual-vs-monthly-subscription-calculator.html"],
+      "6794772046":["Build a short Mark 2 group discussion","mark-2-friends-mens-bible-study-guide.html"],
+      "6819697945":["Race two marbles on different tracks","which-marble-wins-track-race.html"],
+      "6824098747":["Hear eight real-life changes of plan","changed-message/"]
+    }[c.id];
+    if (practice) {
+      const row = el("p");
+      row.append(ref(practice[0],"https://funappsworld.github.io/pocket-field-tools/"+practice[1]+"?via=game"));
+      panel.append(row);
+    }
     stage.append(panel);
     const actions = el("div",undefined,"actions");
     if (mode === "local" && turn+1 < rounds.length) {
