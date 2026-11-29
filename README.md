@@ -2,6 +2,7 @@
 
 Free browser projects by Honest Little Apps. The original four tools can also run as standalone HTML files. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
 
+- [Everyday Rehearsals](https://funappsworld.github.io/pocket-field-tools/rehearsals/) — Search 200 practical activities. [Teacher imports](https://funappsworld.github.io/pocket-field-tools/rehearsals/teaching.html) include Anki, Quizlet and Canvas QTI files.
 - [Before You Go Offline](https://funappsworld.github.io/pocket-field-tools/before-offline/) — Plan an iPhone download list by size, time, and documented app features. Try [eighth-note rhythm dictation](https://funappsworld.github.io/pocket-field-tools/before-offline/eighth-note-rhythm-dictation.html) or [voicemail number practice](https://funappsworld.github.io/pocket-field-tools/before-offline/voicemail-phone-number-listening-practice.html).
 - [Melodic contour ear training](https://funappsworld.github.io/pocket-field-tools/melodic-contour-ear-training.html) — Four notes. Three possible shapes. Listen, then trace the tune from memory.
 - [Music box punch strip maker](https://funappsworld.github.io/pocket-field-tools/music-box-punch-strip-maker.html) — Write eight beats on a paper strip, turn the crank, then send someone your tune.
