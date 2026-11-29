@@ -13,6 +13,7 @@ on:
       - 'through-the-screen/*.html'
       - 'through-the-screen/image-sitemap.xml'
       - 'half-the-clues/*.html'
+      - 'repeat-visit/*.html'
       - 'task-bookmarks/index.html'
       - 'release-desk/index.html'
       - 'before-offline/*.html'
@@ -51,9 +52,9 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
-              return path in ("through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
+              return path in ("repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
-              return base + (path[:-10] if path in ("through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
+              return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []
           if previous and set(previous) != {"0"}:
