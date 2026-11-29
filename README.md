@@ -85,3 +85,7 @@ Play [Knew Your Pick](https://funappsworld.github.io/pocket-field-tools/knew-you
 ## Keep the tools you use
 
 [Build a bookmark folder](https://funappsworld.github.io/pocket-field-tools/task-bookmarks/) from solo calculators and two-player activities, or [download the eight ready-made bookmark files](https://funappsworld.github.io/pocket-field-tools/task-bookmarks/pocket-field-tools-bookmarks.zip). [Browse the release desk](https://funappsworld.github.io/pocket-field-tools/release-desk/) to follow a single app or topic in an RSS reader.
+
+## Find the next step
+
+Six browser tools with worked examples, from a birthday message time-zone calculator to a 3/4 versus 6/8 listening quiz. [Open the tools](https://funappsworld.github.io/pocket-field-tools/next-step/).
