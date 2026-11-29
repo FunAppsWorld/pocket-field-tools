@@ -1,0 +1,794 @@
+[
+  {
+    "app": "AheadSignal",
+    "title": "Which parking receipt expires first?",
+    "prompt": "At noon, three parked cars have separate receipts. Cedar started at 10:50 for 90 minutes, Birch at 11:25 for 45 minutes, and Elm at 11:10 for 75 minutes. Put the cars in expiry order.",
+    "items": [
+      "Birch",
+      "Cedar",
+      "Elm"
+    ],
+    "why": "Birch ends at 12:10, Cedar at 12:20 and Elm at 12:25. The last car to arrive has the first deadline."
+  },
+  {
+    "app": "AheadSignal",
+    "title": "Read a parking garage exit trail backward",
+    "prompt": "A driver walked from the car under a blue pipe, passed a striped pillar, crossed a glass bridge and entered the mall. On the same route back from the mall, which landmarks will the driver meet in order?",
+    "items": [
+      "Glass bridge",
+      "Striped pillar",
+      "Blue pipe"
+    ],
+    "why": "The walk back reverses the outward landmarks. Looking for the pipe first skips both the bridge and the pillar."
+  },
+  {
+    "app": "AheadSignal",
+    "title": "Which parking space costs least for 70 minutes?",
+    "prompt": "A 70-minute visit has three options. Clay charges $2 per started half-hour, Reed charges $1 per started 15 minutes, and Moss charges a flat $7. Rank the total charges from low to high.",
+    "items": [
+      "Reed",
+      "Clay",
+      "Moss"
+    ],
+    "why": "Reed charges for five quarters, or $5. Clay charges for three half-hours, or $6. Moss stays at $7."
+  },
+  {
+    "app": "AheadSignal",
+    "title": "Which passenger needs to leave the market first?",
+    "prompt": "Each person wants to reach their car exactly at expiry. Pia's pass ends at 2:15 and her walk is 8 minutes. Max has until 2:19 with a 14-minute walk. Jo has until 2:11 with a 3-minute walk. Order their departures.",
+    "items": [
+      "Max",
+      "Pia",
+      "Jo"
+    ],
+    "why": "Subtract each walk from its own expiry. The departure times are 2:05 for Max, 2:07 for Pia and 2:08 for Jo."
+  },
+  {
+    "app": "AheadSignal",
+    "title": "Match a garage level to the order of stops",
+    "prompt": "An elevator starts at P4, four floors underground, and goes straight up to the lobby. The red bicycle is on P1, the ticket kiosk is on P3, and your friend's car is on P2. Order the stops you pass.",
+    "items": [
+      "Ticket kiosk",
+      "Friend's car",
+      "Red bicycle"
+    ],
+    "why": "Going upward from P4 crosses P3, P2 and P1 in that order. Smaller parking-level numbers are closer to the lobby here."
+  },
+  {
+    "app": "AheadSignal",
+    "title": "Parking meter extension puzzle",
+    "prompt": "One ticket starts at 4:37 p.m. The first purchase covers 25 minutes. Before it expires, two purchases add 18 and then 12 minutes to its end time. Order the three expiry stamps.",
+    "items": [
+      "5:02 p.m.",
+      "5:20 p.m.",
+      "5:32 p.m."
+    ],
+    "why": "4:37 plus 25 minutes is 5:02. The later purchases extend that end time by 18 minutes and then another 12."
+  },
+  {
+    "app": "Blip",
+    "title": "Put three family voicemails on one clock",
+    "prompt": "For this puzzle, London is five hours ahead of Toronto and nine hours behind Tokyo. The family leaves messages on the same named Friday at 7:35 p.m. Tokyo, 11:10 a.m. London and 5:50 a.m. Toronto. Put them in real-time order.",
+    "items": [
+      "Tokyo message",
+      "Toronto message",
+      "London message"
+    ],
+    "why": "On London's clock the messages arrive at 10:35, 10:50 and 11:10 a.m. The earliest clock face in the original list isn't the earliest instant."
+  },
+  {
+    "app": "Blip",
+    "title": "Which New Year greeting arrives first?",
+    "prompt": "Three cousins each send a greeting at their own midnight starting January 1. Their UTC offsets for the event are Delhi +5:30, Honolulu −10 and Paris +1. Which greetings arrive in order?",
+    "items": [
+      "Delhi",
+      "Paris",
+      "Honolulu"
+    ],
+    "why": "In UTC the greetings arrive at 18:30 on December 31, 23:00 on December 31 and 10:00 on January 1."
+  },
+  {
+    "app": "Blip",
+    "title": "Find the actual order of lunch calls",
+    "prompt": "All calls happen on the same date. Vancouver is three hours behind Toronto. Order a Vancouver call at 9:20 a.m., a Toronto call at 12:10 p.m. and a Toronto call at 12:30 p.m.",
+    "items": [
+      "Toronto at 12:10",
+      "Vancouver at 9:20",
+      "Toronto at 12:30"
+    ],
+    "why": "The Vancouver call becomes 12:20 p.m. in Toronto, right between the other two calls."
+  },
+  {
+    "app": "Blip",
+    "title": "Put Sunday-night texts in sequence across midnight",
+    "prompt": "Use these fixed offsets for this exchange. Milan is six hours ahead of New York. A text leaves Milan at 12:05 Monday morning. Two New York texts leave at 5:50 and 6:20 Sunday evening. Sort by send time.",
+    "items": [
+      "New York at 5:50",
+      "Milan at 12:05",
+      "New York at 6:20"
+    ],
+    "why": "Milan's 12:05 a.m. Monday is 6:05 p.m. Sunday in New York. A different date on the phone can still sit between two local messages."
+  },
+  {
+    "app": "Blip",
+    "title": "Compare quarter-hour time zones",
+    "prompt": "Use the stated offsets. Kathmandu is UTC+5:45, Delhi is UTC+5:30 and Karachi is UTC+5. All three calls start at 4 p.m. locally on the same day. Put the calls in order.",
+    "items": [
+      "Kathmandu",
+      "Delhi",
+      "Karachi"
+    ],
+    "why": "The three UTC starts are 10:15, 10:30 and 11:00. Keeping the 45-minute offset is what separates the first two calls."
+  },
+  {
+    "app": "Blip",
+    "title": "Which family call window closes first?",
+    "prompt": "Work in the organizer's time zone. Omar can talk for 35 minutes from 7:40, Mei for 15 minutes from 8:05 and Liv for 45 minutes from 7:25. Which window closes first, second and last?",
+    "items": [
+      "Liv",
+      "Omar",
+      "Mei"
+    ],
+    "why": "Liv's window closes at 8:10, Omar's at 8:15 and Mei's at 8:20. The shortest conversation slot actually closes last."
+  },
+  {
+    "app": "GrimeBloom",
+    "title": "Arrange three chord voicings by bass note",
+    "prompt": "Three C-major voicings on a keyboard have their bass notes named first. Those bass notes all fall in the same octave, C D E F G A B. Order the voicings from lowest bass note to highest.",
+    "items": [
+      "C–E–G",
+      "E–G–C",
+      "G–C–E"
+    ],
+    "why": "All three contain the same pitch classes. The lowest notes are C, E and G, so the inversion changes the order without changing the chord family."
+  },
+  {
+    "app": "GrimeBloom",
+    "title": "Which chorus loop comes back first?",
+    "prompt": "Three loops begin together on beat zero. Drift repeats every six beats, Grove every four and Tide every nine. Rank their first returns to the start.",
+    "items": [
+      "Grove",
+      "Drift",
+      "Tide"
+    ],
+    "why": "Their first repeat points are beats 4, 6 and 9. A shared starting beat does not make the loop lengths equal."
+  },
+  {
+    "app": "GrimeBloom",
+    "title": "Put a triad back together from intervals",
+    "prompt": "A puzzle melody starts on D and uses the D-major notes D E F♯ G A B C♯. The second tone is two scale steps above the first, and the third is two steps above the second. Build the rising three-note figure.",
+    "items": [
+      "D",
+      "F♯",
+      "A"
+    ],
+    "why": "Count D to E to F♯, then F♯ to G to A. The skipped scale tones leave the three notes of a D-major triad."
+  },
+  {
+    "app": "GrimeBloom",
+    "title": "Compare three melodic leaps on a keyboard",
+    "prompt": "For this round, C to E is four semitones, C to G is seven, and C to D is two. Rank the three two-note calls by the distance the melody travels.",
+    "items": [
+      "C to D",
+      "C to E",
+      "C to G"
+    ],
+    "why": "The calls travel 2, 4 and 7 semitones. Comparing the gap gives a different task from naming either endpoint."
+  },
+  {
+    "app": "GrimeBloom",
+    "title": "Rebuild a delayed three-part entrance",
+    "prompt": "A bell, a reed and a drum enter one four-beat bar. The reed plays on beat four. The bell sounds two beats before the reed, and the drum enters one beat before the bell. Sort the entrances.",
+    "items": [
+      "Drum",
+      "Bell",
+      "Reed"
+    ],
+    "why": "The fixed reed on beat four puts the bell on two and the drum on one. Beat three stays empty."
+  },
+  {
+    "app": "GrimeBloom",
+    "title": "Which chord change moves one voice the least?",
+    "prompt": "Start on the E above middle C. In the same register, a change to F travels one semitone, a change to G travels three and a change to B travels seven. Order the possible moves by distance.",
+    "items": [
+      "E to F",
+      "E to G",
+      "E to B"
+    ],
+    "why": "One, three and seven semitones make the F move the smallest. The exercise follows one moving voice rather than the whole chord."
+  },
+  {
+    "app": "DinnerHandy",
+    "title": "Time three dinner components for a 6:30 finish",
+    "prompt": "Use the times printed on these fictional recipe cards. Rice needs 22 minutes, a pan of peas needs 6 and flatbreads need 11. Each has its own burner or appliance. What starts first?",
+    "items": [
+      "Rice",
+      "Flatbreads",
+      "Peas"
+    ],
+    "why": "For a 6:30 finish the starts are 6:08, 6:19 and 6:24. Separate equipment lets the three countdowns overlap."
+  },
+  {
+    "app": "DinnerHandy",
+    "title": "Compare pantry dinners by cost per serving",
+    "prompt": "The pantry board lists $6 for four lentil bowls, $5 for two noodle bowls and $7 for four potato plates. Rank the stated ingredient costs per serving.",
+    "items": [
+      "Lentil bowl",
+      "Potato plate",
+      "Noodle bowl"
+    ],
+    "why": "The per-serving costs are $1.50, $1.75 and $2.50. The cheapest total bill yields the most expensive serving here."
+  },
+  {
+    "app": "DinnerHandy",
+    "title": "Which grocery bag makes the most wraps?",
+    "prompt": "Each wrap uses one tortilla and two scoops of filling. Birch has eight tortillas and ten scoops, Cedar has six and eight, and Maple has seven and fourteen. Rank the bags from fewest complete wraps to most.",
+    "items": [
+      "Cedar",
+      "Birch",
+      "Maple"
+    ],
+    "why": "Cedar's filling caps it at four wraps. Birch has filling for five. Maple has exactly enough of both parts for seven."
+  },
+  {
+    "app": "DinnerHandy",
+    "title": "Scale three potluck recipes to six portions",
+    "prompt": "Soup serves two per batch, noodles serve three and salad serves six. You need exactly six servings of each. Order the dishes by the number of full batches you must make, smallest first.",
+    "items": [
+      "Salad",
+      "Noodles",
+      "Soup"
+    ],
+    "why": "One salad batch, two noodle batches and three soup batches each produce six servings."
+  },
+  {
+    "app": "DinnerHandy",
+    "title": "Which dinner leaves the fewest unused buns?",
+    "prompt": "The sliders feed exactly nine people with one bun each. One shop sells packs of four, another packs of six and another packs of ten. Buy the smallest number of packs sufficient at each shop. Break a tie by fewer packs purchased. Rank the three offers.",
+    "items": [
+      "Ten-pack",
+      "Six-pack",
+      "Four-pack"
+    ],
+    "why": "One ten-pack leaves one bun. Two six-packs and three four-packs each leave three. The stated tie-break puts the six-pack second."
+  },
+  {
+    "app": "DinnerHandy",
+    "title": "Order the jobs for a one-bowl dressing",
+    "prompt": "The dressing card asks for one spoon of mustard mixed into vinegar, followed by oil whisked into that mixture. The bowl holds dry salad greens until they are moved to a serving plate. What order lets you use just that bowl?",
+    "items": [
+      "Move the greens to the plate",
+      "Mix the mustard and vinegar",
+      "Whisk in the oil"
+    ],
+    "why": "The plate frees the bowl for the mustard mixture. That mixture has to exist before the oil can be whisked into it."
+  },
+  {
+    "app": "DozeFold",
+    "title": "Sort tomorrow's notes without reopening them tonight",
+    "prompt": "Three notebook slips each name the earliest moment they can be acted on tomorrow. The library opens at 10, the baker accepts orders from 8:30, and the studio opens at 9:15. Put the slips in the order their windows open.",
+    "items": [
+      "Order the loaf",
+      "Ring the studio",
+      "Ask the librarian"
+    ],
+    "why": "The opening times give the notes a home at 8:30, 9:15 and 10. No decision about any of them needs to be made to sort them."
+  },
+  {
+    "app": "DozeFold",
+    "title": "Rebuild a three-line worry-journal entry",
+    "prompt": "A night journal has three boxes. The first names something that actually happened. The second labels a question about it. The final box saves one daytime action that could answer the question. Match the lines to those boxes.",
+    "items": [
+      "The envelope came back",
+      "Was the address incomplete?",
+      "Read the address label after breakfast"
+    ],
+    "why": "The returned envelope is the observation. The address is an open question. Reading the label is a concrete next action."
+  },
+  {
+    "app": "DozeFold",
+    "title": "Which parked thought has the shortest next step?",
+    "prompt": "Tomorrow's notebook says that checking a stamp takes 40 seconds, labeling a folder takes 2 minutes, and listening to a whole voicemail takes 95 seconds. Sort the saved actions by duration.",
+    "items": [
+      "Check the stamp",
+      "Play the voicemail",
+      "Label the folder"
+    ],
+    "why": "The estimates become 40, 95 and 120 seconds. A consistent unit is enough to sort the list for morning."
+  },
+  {
+    "app": "DozeFold",
+    "title": "Read a journal timeline across midnight",
+    "prompt": "A paper dated Tuesday has one line from 11:58 p.m. Another page marked Wednesday has lines from 12:17 a.m. and 12:04 a.m. Put the three lines back in writing order.",
+    "items": [
+      "Tuesday at 11:58 p.m.",
+      "Wednesday at 12:04 a.m.",
+      "Wednesday at 12:17 a.m."
+    ],
+    "why": "Midnight changes the calendar date between the first two lines. The gaps are six minutes and then thirteen."
+  },
+  {
+    "app": "DozeFold",
+    "title": "Return a thought to the right weekday",
+    "prompt": "A Saturday-night note says the florist calls the day after tomorrow. The library reminder is the day before that call, and the parcel arrives the day after it. Arrange the three appointments.",
+    "items": [
+      "Library reminder",
+      "Florist call",
+      "Parcel arrival"
+    ],
+    "why": "From Saturday, the day after tomorrow is Monday. That places the other two reminders on Sunday and Tuesday."
+  },
+  {
+    "app": "DozeFold",
+    "title": "Sort bedside notes by what they describe",
+    "prompt": "A journal prompt opens with a sound, adds the writer's interpretation, and ends with a question for daylight. Put these three scraps in the printed order.",
+    "items": [
+      "A tap against the window",
+      "I wondered if a branch moved",
+      "Which tree reaches this window?"
+    ],
+    "why": "The tap can be heard directly. The branch is a proposed explanation. The last scrap is a question the writer has chosen to revisit."
+  },
+  {
+    "app": "Gecko Gulp",
+    "title": "Find the only edible bug order in a gecko puzzle",
+    "prompt": "Use this round's rules. The gecko starts at size 2, can eat a bug no bigger than its current size, and grows one size per bug. The three bugs have sizes 2, 3 and 4. Clear the board.",
+    "items": [
+      "Size-2 moth",
+      "Size-3 beetle",
+      "Size-4 cricket"
+    ],
+    "why": "Only the moth fits at size 2. Each meal increases the limit by one, so each remaining bug becomes reachable in turn."
+  },
+  {
+    "app": "Gecko Gulp",
+    "title": "Which gecko reaches the leaf first?",
+    "prompt": "Three puzzle geckos start together and move one square per hop. Mint needs four hops at two seconds each, Clay needs three at three seconds each and Fern needs six at one second each. Rank their arrivals.",
+    "items": [
+      "Fern",
+      "Mint",
+      "Clay"
+    ],
+    "why": "The routes take 6, 8 and 9 seconds. More hops can still produce the earliest arrival."
+  },
+  {
+    "app": "Gecko Gulp",
+    "title": "Unlock a gecko's three color scales",
+    "prompt": "A toy gecko starts green. A violet scale attaches only to blue, a blue scale only to amber, and an amber scale only to green. Use all three scales once. Which goes on first?",
+    "items": [
+      "Amber scale",
+      "Blue scale",
+      "Violet scale"
+    ],
+    "why": "Trace the required previous color. Green accepts amber, amber accepts blue, and blue is the only base that accepts violet."
+  },
+  {
+    "app": "Gecko Gulp",
+    "title": "Rank snack patches by growth per hop",
+    "prompt": "A gecko can take one route. The twig gives six growth points for three hops, the stone gives nine for three, and the leaf gives five for five. Rank routes from lowest to highest points per hop.",
+    "items": [
+      "Leaf",
+      "Twig",
+      "Stone"
+    ],
+    "why": "The leaf gives one point per hop, the twig two and the stone three. Total snack points alone do not measure the effort."
+  },
+  {
+    "app": "Gecko Gulp",
+    "title": "Cross the lily pads with a growing gecko",
+    "prompt": "In a paper puzzle, the gecko must land on all three pads once. Reed accepts a weight of exactly 3, Star accepts 5 and Cup accepts 4. The gecko weighs 3 and gains 1 after each landing. Pick the route.",
+    "items": [
+      "Reed pad",
+      "Cup pad",
+      "Star pad"
+    ],
+    "why": "The three landing weights are 3, 4 and 5. Each pad accepts exactly one of those values."
+  },
+  {
+    "app": "Gecko Gulp",
+    "title": "Find three gecko tracks along a branch",
+    "prompt": "A gecko moves only toward the tip of a marked branch. The fork is at the 11-centimeter mark. A blue fleck is 6 centimeters closer to the trunk than the fork, and the shed scale lies 4 centimeters beyond the fork. Which does it pass first?",
+    "items": [
+      "Blue fleck",
+      "Fork",
+      "Shed scale"
+    ],
+    "why": "Measured from the trunk, the marks sit at 5, 11 and 15 centimeters. Direction gives the tracks their order."
+  },
+  {
+    "app": "Leaveword",
+    "title": "Put a fictional trail log in mileage order",
+    "prompt": "A route card starts at mile zero. The old kiln is at mile 2.8. The footbridge lies 0.9 miles before the kiln, and the red bench is 0.4 miles after the bridge but before the kiln. Put the landmarks in outward order.",
+    "items": [
+      "Footbridge",
+      "Red bench",
+      "Old kiln"
+    ],
+    "why": "The bridge is at mile 1.9 and the bench at 2.3. Both come before the kiln at 2.8."
+  },
+  {
+    "app": "Leaveword",
+    "title": "Restore the dates on three hike photographs",
+    "prompt": "A trip has one photograph late on Friday and two on Saturday. The gate photo is stamped Saturday 8:10 a.m., the map photo Friday 7:50 p.m., and the sign photo Saturday 7:55 a.m. Arrange the album.",
+    "items": [
+      "Map photo",
+      "Sign photo",
+      "Gate photo"
+    ],
+    "why": "The map belongs to the previous evening. On Saturday the sign photo precedes the gate by 15 minutes."
+  },
+  {
+    "app": "Leaveword",
+    "title": "Match trailhead coordinates on a printed grid",
+    "prompt": "On this fictional map, the eastward path stays on row 4 and column numbers rise as you travel east. The birch marker is in column 8, the pump is in column 3, and the gate is in column 5. An editor files the landmarks from west to east.",
+    "items": [
+      "Pump",
+      "Gate",
+      "Birch marker"
+    ],
+    "why": "Column numbers grow to the east on this map. Reading columns 3, 5 and 8 orders the three captions."
+  },
+  {
+    "app": "Leaveword",
+    "title": "Which hiking note is the latest revision?",
+    "prompt": "A trip note has three versions. The note labeled Cedar copies the Bench version and changes the meeting spot. The Bench version copies the Stream version and adds a landmark. Stack the versions oldest to newest.",
+    "items": [
+      "Stream version",
+      "Bench version",
+      "Cedar version"
+    ],
+    "why": "Bench cannot exist before the version it copies. Cedar depends on Bench, so it must be the latest note."
+  },
+  {
+    "app": "Leaveword",
+    "title": "Read a trail itinerary drawn at map scale",
+    "prompt": "In a map exercise, one centimeter on paper represents 400 meters on the route. The tower is 6 cm from the start, the pool is 3.5 cm and the barn is 5 cm. File the stops by route distance.",
+    "items": [
+      "Pool",
+      "Barn",
+      "Tower"
+    ],
+    "why": "The distances are 1,400 m, 2,000 m and 2,400 m. The scale converts every measurement by the same factor."
+  },
+  {
+    "app": "Leaveword",
+    "title": "Put the return-trip waypoints back in order",
+    "prompt": "A fictional out-and-back log records an arch after a quarry and a gate before that quarry on the outward leg. The return retraces the same path. Which landmarks appear first on the return?",
+    "items": [
+      "Arch",
+      "Quarry",
+      "Gate"
+    ],
+    "why": "The outward leg must be gate, quarry, arch. Retracing the route reverses all three landmarks."
+  },
+  {
+    "app": "MazeFang",
+    "title": "Solve a three-key gate dependency",
+    "prompt": "In this maze the glass key starts in your pocket. The glass gate hides the copper key, the copper gate hides the chalk key, and no gate can be opened without its matching key. Open all three gates.",
+    "items": [
+      "Glass gate",
+      "Copper gate",
+      "Chalk gate"
+    ],
+    "why": "Only the glass gate is available initially. Each opened gate supplies exactly the key needed for the next move."
+  },
+  {
+    "app": "MazeFang",
+    "title": "Which pressure plates open the last door?",
+    "prompt": "The final lamp needs a charged coil. Charging the coil needs a raised bridge, and raising the bridge needs only a footstep on its own plate. Each plate can be used once. Order the three steps.",
+    "items": [
+      "Raise the bridge",
+      "Charge the coil",
+      "Light the lamp"
+    ],
+    "why": "The coil depends on the bridge and the lamp depends on the coil. Building backward from the lamp fixes the entire chain."
+  },
+  {
+    "app": "MazeFang",
+    "title": "Trace a one-way maze from painted arrows",
+    "prompt": "You stand west of the three chambers. The entrance points only to Lime. From Moss an arrow exits the maze, and the only unused chamber between Lime and Moss is Ash. Visit each chamber once and leave from Moss.",
+    "items": [
+      "Lime",
+      "Ash",
+      "Moss"
+    ],
+    "why": "Lime is forced by the entrance and Moss by the exit. That leaves exactly one middle chamber, Ash."
+  },
+  {
+    "app": "MazeFang",
+    "title": "Rank three gate routes by move cost",
+    "prompt": "In this paper maze, a step costs 1 move and opening a gate costs 2 extra moves. Pine takes 4 steps and 2 gates, Ink takes 6 steps and no gates, and Rust takes 5 steps and 2 gates. Rank total move counts.",
+    "items": [
+      "Ink",
+      "Pine",
+      "Rust"
+    ],
+    "why": "Ink costs 6 moves, Pine 8 and Rust 9. A shorter path can cost more when it includes gates."
+  },
+  {
+    "app": "MazeFang",
+    "title": "Read a mirror maze code from the exit side",
+    "prompt": "The code at the entrance is formed by three symbols. The sun is to the left of the leaf, and the key lies between them. The exit reads the code in the opposite direction. Enter the exit code.",
+    "items": [
+      "Leaf",
+      "Key",
+      "Sun"
+    ],
+    "why": "From the entrance, the only arrangement is sun, key, leaf. The exit reads the sequence from right to left."
+  },
+  {
+    "app": "MazeFang",
+    "title": "Open three gates with an alternating token",
+    "prompt": "A counter starts at zero and increases by one after every gate. Copper opens only when the counter equals 2, Violet only at 0 and Pearl only at 1. Use every gate exactly once.",
+    "items": [
+      "Violet",
+      "Pearl",
+      "Copper"
+    ],
+    "why": "The counter is checked before it rises. The successive check values are 0, 1 and 2."
+  },
+  {
+    "app": "Moteparade",
+    "title": "Read a music-box strip from its starting edge",
+    "prompt": "A paper strip moves past a comb from the arrow at 0 cm. The kite hole is at 4.5 cm, the star hole is at 2 cm and the moon hole is at 7 cm. Which picture sounds in each position?",
+    "items": [
+      "Star",
+      "Kite",
+      "Moon"
+    ],
+    "why": "The comb meets increasing distances from the arrow. The hole closest to zero sounds before the other two."
+  },
+  {
+    "app": "Moteparade",
+    "title": "Sort three music-box cranks by tempo",
+    "prompt": "Three boxes play the same 12-note tune with no pauses. One plays it in 8 seconds, one in 12 and one in 6. Rank the tempos from slowest to fastest.",
+    "items": [
+      "Twelve-second take",
+      "Eight-second take",
+      "Six-second take"
+    ],
+    "why": "The rates are 1, 1.5 and 2 notes per second. With the note count fixed, the longest take has the slowest tempo."
+  },
+  {
+    "app": "Moteparade",
+    "title": "Which music-box note follows the silent beat?",
+    "prompt": "A five-beat strip has a rest on beats 2 and 4. G sounds on the final beat, and C sounds one occupied slot before E. Reconstruct the three audible notes.",
+    "items": [
+      "C",
+      "E",
+      "G"
+    ],
+    "why": "The occupied slots are beats 1, 3 and 5. Fixing G on beat 5 and putting C before E determines the other two."
+  },
+  {
+    "app": "Moteparade",
+    "title": "Restore a melody played backward",
+    "prompt": "A three-note music-box phrase sounds A, F, D when the strip is fed through backward. Each note hole sounds once. What was the order with the strip facing forward?",
+    "items": [
+      "D",
+      "F",
+      "A"
+    ],
+    "why": "Reversing the physical strip reverses the note order. The middle F stays in place."
+  },
+  {
+    "app": "Moteparade",
+    "title": "Which paper-strip gap is the longest?",
+    "prompt": "The punch positions along a spare strip read 1 cm, 3 cm, 8 cm and 11 cm. Compare adjacent holes. Order their gaps from shortest to longest.",
+    "items": [
+      "First to second hole",
+      "Third to fourth hole",
+      "Second to third hole"
+    ],
+    "why": "The three gaps in playing order are 2, 5 and 3 cm. Sorting the distances gives 2, 3, 5."
+  },
+  {
+    "app": "Moteparade",
+    "title": "Rebuild a three-bar music-box ending",
+    "prompt": "A pencil score marks the bar with two taps immediately before the bar with one long note. The bar of four taps starts the piece. Sort the three bar cards for the performer.",
+    "items": [
+      "Four taps",
+      "Two taps",
+      "One long note"
+    ],
+    "why": "The first bar is fixed. The remaining pair must stay adjacent in the given direction, so the long note closes the piece."
+  },
+  {
+    "app": "VerseInView",
+    "title": "Map the Emmaus journey in Luke 24",
+    "prompt": "In Luke 24:13–35 two travelers tell the gathered disciples what happened at Emmaus. Their conversation with a stranger was still on the road, and the recognition they later describe happened at the meal. Order the three scenes.",
+    "items": [
+      "Conversation on the road",
+      "Recognition at the meal",
+      "Report in Jerusalem"
+    ],
+    "why": "The return to Jerusalem is a retelling. The account has already moved from the road to the table before the travelers set out to report it."
+  },
+  {
+    "app": "VerseInView",
+    "title": "Follow Ruth's barley from field to town",
+    "prompt": "In Ruth 2:17–18 Naomi sees what Ruth brings back. The account identifies a field task between gathering the stalks and carrying the barley home. Follow the grain through these three scenes.",
+    "items": [
+      "Glean in the field",
+      "Beat out the gathered grain",
+      "Carry the barley into town"
+    ],
+    "why": "Ruth first has stalks to work with, then separates the grain. What she carries into town is the result of that day's fieldwork."
+  },
+  {
+    "app": "VerseInView",
+    "title": "Order the servants' actions at Cana",
+    "prompt": "John 2:6–9 follows water drawn from stone jars at a wedding. The headwaiter can taste a sample only after someone brings it, and the sample must come from the jars the servants filled. Order the scenes.",
+    "items": [
+      "Fill the stone jars",
+      "Take a sample to the headwaiter",
+      "The headwaiter tastes it"
+    ],
+    "why": "Following the sample through the passage separates what the servants do from what the headwaiter discovers."
+  },
+  {
+    "app": "VerseInView",
+    "title": "Read the stages of grain in Mark 4",
+    "prompt": "In Mark 4:26–29 the seed-growing parable turns attention to the crop. The head of grain develops on a plant that has already appeared. The grain ripens inside that head. Put those three pictures in order.",
+    "items": [
+      "A shoot appears",
+      "The head forms",
+      "Grain fills the head"
+    ],
+    "why": "The sequence in verse 28 moves from the first visible growth to the head and then to the grain it carries. Harvest follows these stages."
+  },
+  {
+    "app": "VerseInView",
+    "title": "Build the Philippi prison timeline in Acts 16",
+    "prompt": "In Acts 16:25–29 the jailer asks for a light after discovering open doors. The other prisoners had been listening to Paul and Silas before the disturbance. Put the three scenes on a timeline.",
+    "items": [
+      "Prisoners hear the hymns",
+      "An earthquake shakes the jail",
+      "The jailer asks for a light"
+    ],
+    "why": "The singing establishes the midnight scene. The earthquake changes what the jailer sees, and the request for light follows his exchange with Paul."
+  },
+  {
+    "app": "VerseInView",
+    "title": "Follow Samuel's first response in 1 Samuel 3",
+    "prompt": "In 1 Samuel 3:4–5 Samuel thinks Eli has summoned him. Eli's denial answers Samuel in person, and Samuel's trip to Eli is prompted by a call. Put this first exchange in order.",
+    "items": [
+      "Samuel hears a call",
+      "Samuel goes to Eli",
+      "Eli sends Samuel back"
+    ],
+    "why": "These verses describe the first approach to Eli. The later instructions for answering the call belong to a different point in the chapter."
+  },
+  {
+    "app": "EchoMallow",
+    "title": "Understand 'push it back' in a meeting message",
+    "prompt": "A message reads, “The review was at ten. Push it back half an hour. The debrief stays fifteen minutes after the review starts.” Order the original slot, revised start and revised debrief.",
+    "items": [
+      "Original review slot",
+      "Revised review start",
+      "Revised debrief"
+    ],
+    "why": "In this message, pushing the review back moves it later to 10:30. The debrief therefore begins at 10:45."
+  },
+  {
+    "app": "EchoMallow",
+    "title": "Follow 'by the time' in a train announcement",
+    "prompt": "Read the announcement. “By the time we reached Mill Street, the rain had started. It cleared just after we passed Mill Street station.” Put the three events in order.",
+    "items": [
+      "The rain starts",
+      "The train reaches Mill Street",
+      "The rain clears"
+    ],
+    "why": "The past perfect places the start of the rain before arrival. “Just after” puts the clearing on the other side of the stop."
+  },
+  {
+    "app": "EchoMallow",
+    "title": "What does 'the one before last' mean?",
+    "prompt": "A listener hears, “The parcel shop is the last stop. The florist is the one before last. Hop off two stops before the parcel shop for the gallery.” List the stops in travel order.",
+    "items": [
+      "Gallery",
+      "Florist",
+      "Parcel shop"
+    ],
+    "why": "Counting back from the final stop puts the florist one stop earlier and the gallery two stops earlier."
+  },
+  {
+    "app": "EchoMallow",
+    "title": "Recover the order of a corrected café order",
+    "prompt": "A cashier asks which drink was ordered first. The recording says, “The tea was after the cocoa. The coffee came last. Sorry, I mean the coffee came between the cocoa and the tea.” Use the correction to reconstruct the order.",
+    "items": [
+      "Cocoa",
+      "Coffee",
+      "Tea"
+    ],
+    "why": "The speaker replaces the claim about coffee being last. The correction keeps cocoa before tea and inserts coffee between the two."
+  },
+  {
+    "app": "EchoMallow",
+    "title": "Read 'not until' in a voicemail",
+    "prompt": "Sam says, “I didn't call the repair shop until I found my ticket. I only found it after Mira sent the photo.” Put the three actions in time order.",
+    "items": [
+      "Mira sends the photo",
+      "Sam finds the ticket",
+      "Sam calls the shop"
+    ],
+    "why": "The photo precedes finding the ticket. “Didn't call until” makes finding the ticket the condition for placing the call."
+  },
+  {
+    "app": "EchoMallow",
+    "title": "Decode a three-stop platform announcement",
+    "prompt": "An announcer says, “After Fern, we run straight to Quay. Before Fern, we'll make our usual stop at Bell.” List the stations as the passengers will hear them called.",
+    "items": [
+      "Bell",
+      "Fern",
+      "Quay"
+    ],
+    "why": "Both phrases are anchored to Fern. “Before” places Bell on the approach and “after” puts Quay on the far side."
+  },
+  {
+    "app": "Oopsville",
+    "title": "Trace a domino chain behind a crooked sign",
+    "prompt": "In a tiny theater, a sign leaned only after its string slipped. The string slipped when the curtain caught it, and the curtain moved when a stagehand tested the pulley. Rebuild the three causes before the sign leaned.",
+    "items": [
+      "Pulley test",
+      "Curtain catches the string",
+      "String slips"
+    ],
+    "why": "The sign is the visible result. Working backward through the string and curtain identifies the pulley test as the initial action."
+  },
+  {
+    "app": "Oopsville",
+    "title": "Solve the museum label swap",
+    "prompt": "An editor's note reads, “We can't photograph the corrected wall until the labels are in place.” Both labels were printed from the revised file. Which order makes that photo possible?",
+    "items": [
+      "Revise the label file",
+      "Print and hang the labels",
+      "Photograph the corrected wall"
+    ],
+    "why": "The wall photograph depends on the new labels, and those labels depend on the revision. Reprinting an older file would preserve the mistake."
+  },
+  {
+    "app": "Oopsville",
+    "title": "Fix the three-step confetti machine",
+    "prompt": "A pretend confetti machine has three interlocks. The lid can latch only with the cartridge inside. The handle can turn only after the lid latches. Sort the operator's three cards.",
+    "items": [
+      "Insert the cartridge",
+      "Latch the lid",
+      "Turn the handle"
+    ],
+    "why": "Each lock makes the previous action a requirement. Reversing the final two steps leaves the handle locked."
+  },
+  {
+    "app": "Oopsville",
+    "title": "Put the theater cue mix-up in report order",
+    "prompt": "A stage report says the blue light flashed five seconds after the bell. The painted moon fell two seconds before the light. Place the cues from earliest to latest.",
+    "items": [
+      "Bell",
+      "Painted moon",
+      "Blue light"
+    ],
+    "why": "If the bell is second zero, the light flashes at second five. Two seconds before the light puts the moon at second three."
+  },
+  {
+    "app": "Oopsville",
+    "title": "Find who passed the misprinted invitation first",
+    "prompt": "Three helpers deliver the same invitation. Bea hands the card to the person who visits the postbox. Cal is the one who posts it. Ada hands it to Bea. Reconstruct the card's route.",
+    "items": [
+      "Ada",
+      "Bea",
+      "Cal"
+    ],
+    "why": "Ada's handoff puts Bea second. Cal must receive the card from Bea because he is the one who reaches the postbox."
+  },
+  {
+    "app": "Oopsville",
+    "title": "Track a comic-strip prop across three panels",
+    "prompt": "A red hat can move only to the next hook on a rack labeled A, B, C, D. It starts on A and moves once in each panel. Put the three after-move snapshots in panel order.",
+    "items": [
+      "Hat on B",
+      "Hat on C",
+      "Hat on D"
+    ],
+    "why": "One move advances the hat by exactly one hook. The original position on A is outside the three after-move snapshots."
+  }
+]

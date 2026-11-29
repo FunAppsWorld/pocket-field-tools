@@ -1,0 +1,314 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Music and game logic | Put It in Order</title><style>
+:root{color-scheme:light;--ink:#192821;--paper:#f7f5e9;--green:#10492f;--accent:#d2ff6d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);
+font:1.05rem/1.55 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:2px solid var(--ink);margin-bottom:1.8rem;padding-bottom:1.1rem}
+header p{margin:.5rem 0}.mark,.tag{font-size:.88rem;letter-spacing:.08em;font-weight:750}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13;overflow-wrap:anywhere}
+h1{font-size:clamp(2.25rem,7vw,3.9rem);margin:.35rem 0}h2{font-size:clamp(1.65rem,4vw,2.65rem);margin:.6rem 0}
+a{color:var(--green);text-underline-offset:.2em}button,select{font:inherit;color:inherit}
+.picker{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}.picker label{font-weight:650}
+select{max-width:100%;padding:.5rem;border:1px solid var(--ink);background:white}
+article{background:white;border:1px solid #a6b3a5;border-top:.45rem solid var(--green);margin:1rem 0;padding:clamp(1rem,4vw,2rem)}
+.tag{color:#526453}.prompt{margin:1rem 0 1.35rem}.choices,.picked,.controls{display:flex;gap:.5rem;flex-wrap:wrap}
+.choices{flex-direction:column}.choices button,.controls button{border:1px solid var(--ink);background:#edf2e7;
+padding:.62rem .85rem;text-align:left;border-radius:.35rem;cursor:pointer;min-height:2.8rem}
+button:disabled{opacity:.58;cursor:default}.controls{margin-top:1rem}.controls .primary{background:var(--green);color:white}
+.picked{list-style:decimal inside;display:block;padding:0}.picked li{padding:.3rem .6rem;border-left:3px solid var(--green);margin:.3rem 0}
+.feedback{font-weight:650;color:var(--green)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a5410d;outline-offset:3px}
+details{margin:1rem 0;padding:.65rem .8rem;background:#f3f5ec}summary{cursor:pointer}footer{margin-top:1.4rem;border-top:1px solid #c9cfc1;padding-top:.8rem}
+button[data-next]{background:var(--accent)}[hidden]{display:none!important}.small{font-size:.92rem}
+</style></head><body><main>
+<header><p class="mark">HONEST LITTLE APPS</p><h1>Music and game logic</h1>
+<p>Read the clues, then choose the three tiles from first to last. Open the solution to compare your reasoning.</p></header>
+<div id="picker" class="picker" hidden><label for="puzzle">Choose a puzzle</label><select id="puzzle"><option>1. Arrange three chord voicings by bass note</option><option>2. Which chorus loop comes back first?</option><option>3. Put a triad back together from intervals</option><option>4. Compare three melodic leaps on a keyboard</option><option>5. Rebuild a delayed three-part entrance</option><option>6. Which chord change moves one voice the least?</option><option>7. Find the only edible bug order in a gecko puzzle</option><option>8. Which gecko reaches the leaf first?</option><option>9. Unlock a gecko&#x27;s three color scales</option><option>10. Rank snack patches by growth per hop</option><option>11. Cross the lily pads with a growing gecko</option><option>12. Find three gecko tracks along a branch</option><option>13. Read a music-box strip from its starting edge</option><option>14. Sort three music-box cranks by tempo</option><option>15. Which music-box note follows the silent beat?</option><option>16. Restore a melody played backward</option><option>17. Which paper-strip gap is the longest?</option><option>18. Rebuild a three-bar music-box ending</option><option>19. Which factory upgrade earns back its price first?</option><option>20. Find the bottleneck in a three-station workshop</option><option>21. Compare three fictional shops after the same eight sales</option><option>22. When can the workshop fill its first order?</option><option>23. Find a gravity runner&#x27;s gates from the flip tape</option><option>24. Order the landings from a runner&#x27;s speed changes</option><option>25. Which one-way tunnel exit opens first?</option><option>26. Rebuild an alternating floor-ceiling route</option><option>27. Identify which grove visitor arrived first</option><option>28. Which lantern pod will open before the others?</option><option>29. Find the order of three creatures on a branch</option><option>30. Follow a grove visitor by the berries it leaves</option><option>31. Which marble reaches its flag first after a head start?</option><option>32. Put the delayed marble signals in arrival order</option><option>33. Sort a switchback race by distance actually rolled</option><option>34. Rebuild a finish order from a torn race ticket</option></select></div>
+<p id="progress" class="small" aria-live="polite" hidden>0 of 34 solved</p>
+<article data-puzzle><div class="tag">Puzzle 1 of 34</div>
+<h2 tabindex="-1">Arrange three chord voicings by bass note</h2><p class="prompt">Three C-major voicings on a keyboard have their bass notes named first. Those bass notes all fall in the same octave, C D E F G A B. Order the voicings from lowest bass note to highest.</p>
+<ul class="fallback"><li>E–G–C</li><li>G–C–E</li><li>C–E–G</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">E–G–C</button><button type="button" data-pos="2">G–C–E</button><button type="button" data-pos="0">C–E–G</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>C–E–G</li><li>E–G–C</li><li>G–C–E</li></ol><p>All three contain the same pitch classes. The lowest notes are C, E and G, so the inversion changes the order without changing the chord family.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/arrange-three-chord-voicings-by-bass-note.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 2 of 34</div>
+<h2 tabindex="-1">Which chorus loop comes back first?</h2><p class="prompt">Three loops begin together on beat zero. Drift repeats every six beats, Grove every four and Tide every nine. Rank their first returns to the start.</p>
+<ul class="fallback"><li>Drift</li><li>Grove</li><li>Tide</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Drift</button><button type="button" data-pos="0">Grove</button><button type="button" data-pos="2">Tide</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Grove</li><li>Drift</li><li>Tide</li></ol><p>Their first repeat points are beats 4, 6 and 9. A shared starting beat does not make the loop lengths equal.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-chorus-loop-comes-back-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 3 of 34</div>
+<h2 tabindex="-1">Put a triad back together from intervals</h2><p class="prompt">A puzzle melody starts on D and uses the D-major notes D E F♯ G A B C♯. The second tone is two scale steps above the first, and the third is two steps above the second. Build the rising three-note figure.</p>
+<ul class="fallback"><li>A</li><li>F♯</li><li>D</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">A</button><button type="button" data-pos="1">F♯</button><button type="button" data-pos="0">D</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>D</li><li>F♯</li><li>A</li></ol><p>Count D to E to F♯, then F♯ to G to A. The skipped scale tones leave the three notes of a D-major triad.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-a-triad-back-together-from-intervals.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 4 of 34</div>
+<h2 tabindex="-1">Compare three melodic leaps on a keyboard</h2><p class="prompt">For this round, C to E is four semitones, C to G is seven, and C to D is two. Rank the three two-note calls by the distance the melody travels.</p>
+<ul class="fallback"><li>C to G</li><li>C to E</li><li>C to D</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">C to G</button><button type="button" data-pos="1">C to E</button><button type="button" data-pos="0">C to D</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>C to D</li><li>C to E</li><li>C to G</li></ol><p>The calls travel 2, 4 and 7 semitones. Comparing the gap gives a different task from naming either endpoint.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/compare-three-melodic-leaps-on-a-keyboard.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 5 of 34</div>
+<h2 tabindex="-1">Rebuild a delayed three-part entrance</h2><p class="prompt">A bell, a reed and a drum enter one four-beat bar. The reed plays on beat four. The bell sounds two beats before the reed, and the drum enters one beat before the bell. Sort the entrances.</p>
+<ul class="fallback"><li>Drum</li><li>Reed</li><li>Bell</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Drum</button><button type="button" data-pos="2">Reed</button><button type="button" data-pos="1">Bell</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Drum</li><li>Bell</li><li>Reed</li></ol><p>The fixed reed on beat four puts the bell on two and the drum on one. Beat three stays empty.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-delayed-three-part-entrance.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 6 of 34</div>
+<h2 tabindex="-1">Which chord change moves one voice the least?</h2><p class="prompt">Start on the E above middle C. In the same register, a change to F travels one semitone, a change to G travels three and a change to B travels seven. Order the possible moves by distance.</p>
+<ul class="fallback"><li>E to G</li><li>E to F</li><li>E to B</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">E to G</button><button type="button" data-pos="0">E to F</button><button type="button" data-pos="2">E to B</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>E to F</li><li>E to G</li><li>E to B</li></ol><p>One, three and seven semitones make the F move the smallest. The exercise follows one moving voice rather than the whole chord.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-chord-change-moves-one-voice-the-least.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 7 of 34</div>
+<h2 tabindex="-1">Find the only edible bug order in a gecko puzzle</h2><p class="prompt">Use this round&#x27;s rules. The gecko starts at size 2, can eat a bug no bigger than its current size, and grows one size per bug. The three bugs have sizes 2, 3 and 4. Clear the board.</p>
+<ul class="fallback"><li>Size-4 cricket</li><li>Size-3 beetle</li><li>Size-2 moth</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Size-4 cricket</button><button type="button" data-pos="1">Size-3 beetle</button><button type="button" data-pos="0">Size-2 moth</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Size-2 moth</li><li>Size-3 beetle</li><li>Size-4 cricket</li></ol><p>Only the moth fits at size 2. Each meal increases the limit by one, so each remaining bug becomes reachable in turn.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-only-edible-bug-order-in-a-gecko-puzzle.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 8 of 34</div>
+<h2 tabindex="-1">Which gecko reaches the leaf first?</h2><p class="prompt">Three puzzle geckos start together and move one square per hop. Mint needs four hops at two seconds each, Clay needs three at three seconds each and Fern needs six at one second each. Rank their arrivals.</p>
+<ul class="fallback"><li>Clay</li><li>Mint</li><li>Fern</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Clay</button><button type="button" data-pos="1">Mint</button><button type="button" data-pos="0">Fern</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Fern</li><li>Mint</li><li>Clay</li></ol><p>The routes take 6, 8 and 9 seconds. More hops can still produce the earliest arrival.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-gecko-reaches-the-leaf-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 9 of 34</div>
+<h2 tabindex="-1">Unlock a gecko&#x27;s three color scales</h2><p class="prompt">A toy gecko starts green. A violet scale attaches only to blue, a blue scale only to amber, and an amber scale only to green. Use all three scales once. Which goes on first?</p>
+<ul class="fallback"><li>Violet scale</li><li>Amber scale</li><li>Blue scale</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Violet scale</button><button type="button" data-pos="0">Amber scale</button><button type="button" data-pos="1">Blue scale</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Amber scale</li><li>Blue scale</li><li>Violet scale</li></ol><p>Trace the required previous color. Green accepts amber, amber accepts blue, and blue is the only base that accepts violet.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/unlock-a-gecko-s-three-color-scales.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 10 of 34</div>
+<h2 tabindex="-1">Rank snack patches by growth per hop</h2><p class="prompt">A gecko can take one route. The twig gives six growth points for three hops, the stone gives nine for three, and the leaf gives five for five. Rank routes from lowest to highest points per hop.</p>
+<ul class="fallback"><li>Stone</li><li>Twig</li><li>Leaf</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Stone</button><button type="button" data-pos="1">Twig</button><button type="button" data-pos="0">Leaf</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Leaf</li><li>Twig</li><li>Stone</li></ol><p>The leaf gives one point per hop, the twig two and the stone three. Total snack points alone do not measure the effort.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rank-snack-patches-by-growth-per-hop.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 11 of 34</div>
+<h2 tabindex="-1">Cross the lily pads with a growing gecko</h2><p class="prompt">In a paper puzzle, the gecko must land on all three pads once. Reed accepts a weight of exactly 3, Star accepts 5 and Cup accepts 4. The gecko weighs 3 and gains 1 after each landing. Pick the route.</p>
+<ul class="fallback"><li>Star pad</li><li>Reed pad</li><li>Cup pad</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Star pad</button><button type="button" data-pos="0">Reed pad</button><button type="button" data-pos="1">Cup pad</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Reed pad</li><li>Cup pad</li><li>Star pad</li></ol><p>The three landing weights are 3, 4 and 5. Each pad accepts exactly one of those values.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/cross-the-lily-pads-with-a-growing-gecko.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 12 of 34</div>
+<h2 tabindex="-1">Find three gecko tracks along a branch</h2><p class="prompt">A gecko moves only toward the tip of a marked branch. The fork is at the 11-centimeter mark. A blue fleck is 6 centimeters closer to the trunk than the fork, and the shed scale lies 4 centimeters beyond the fork. Which does it pass first?</p>
+<ul class="fallback"><li>Shed scale</li><li>Fork</li><li>Blue fleck</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Shed scale</button><button type="button" data-pos="1">Fork</button><button type="button" data-pos="0">Blue fleck</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Blue fleck</li><li>Fork</li><li>Shed scale</li></ol><p>Measured from the trunk, the marks sit at 5, 11 and 15 centimeters. Direction gives the tracks their order.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-three-gecko-tracks-along-a-branch.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 13 of 34</div>
+<h2 tabindex="-1">Read a music-box strip from its starting edge</h2><p class="prompt">A paper strip moves past a comb from the arrow at 0 cm. The kite hole is at 4.5 cm, the star hole is at 2 cm and the moon hole is at 7 cm. Which picture sounds in each position?</p>
+<ul class="fallback"><li>Star</li><li>Moon</li><li>Kite</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Star</button><button type="button" data-pos="2">Moon</button><button type="button" data-pos="1">Kite</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Star</li><li>Kite</li><li>Moon</li></ol><p>The comb meets increasing distances from the arrow. The hole closest to zero sounds before the other two.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-a-music-box-strip-from-its-starting-edge.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 14 of 34</div>
+<h2 tabindex="-1">Sort three music-box cranks by tempo</h2><p class="prompt">Three boxes play the same 12-note tune with no pauses. One plays it in 8 seconds, one in 12 and one in 6. Rank the tempos from slowest to fastest.</p>
+<ul class="fallback"><li>Eight-second take</li><li>Six-second take</li><li>Twelve-second take</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Eight-second take</button><button type="button" data-pos="2">Six-second take</button><button type="button" data-pos="0">Twelve-second take</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Twelve-second take</li><li>Eight-second take</li><li>Six-second take</li></ol><p>The rates are 1, 1.5 and 2 notes per second. With the note count fixed, the longest take has the slowest tempo.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-three-music-box-cranks-by-tempo.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 15 of 34</div>
+<h2 tabindex="-1">Which music-box note follows the silent beat?</h2><p class="prompt">A five-beat strip has a rest on beats 2 and 4. G sounds on the final beat, and C sounds one occupied slot before E. Reconstruct the three audible notes.</p>
+<ul class="fallback"><li>E</li><li>C</li><li>G</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">E</button><button type="button" data-pos="0">C</button><button type="button" data-pos="2">G</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>C</li><li>E</li><li>G</li></ol><p>The occupied slots are beats 1, 3 and 5. Fixing G on beat 5 and putting C before E determines the other two.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-music-box-note-follows-the-silent-beat.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 16 of 34</div>
+<h2 tabindex="-1">Restore a melody played backward</h2><p class="prompt">A three-note music-box phrase sounds A, F, D when the strip is fed through backward. Each note hole sounds once. What was the order with the strip facing forward?</p>
+<ul class="fallback"><li>A</li><li>F</li><li>D</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">A</button><button type="button" data-pos="1">F</button><button type="button" data-pos="0">D</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>D</li><li>F</li><li>A</li></ol><p>Reversing the physical strip reverses the note order. The middle F stays in place.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/restore-a-melody-played-backward.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 17 of 34</div>
+<h2 tabindex="-1">Which paper-strip gap is the longest?</h2><p class="prompt">The punch positions along a spare strip read 1 cm, 3 cm, 8 cm and 11 cm. Compare adjacent holes. Order their gaps from shortest to longest.</p>
+<ul class="fallback"><li>First to second hole</li><li>Second to third hole</li><li>Third to fourth hole</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">First to second hole</button><button type="button" data-pos="2">Second to third hole</button><button type="button" data-pos="1">Third to fourth hole</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>First to second hole</li><li>Third to fourth hole</li><li>Second to third hole</li></ol><p>The three gaps in playing order are 2, 5 and 3 cm. Sorting the distances gives 2, 3, 5.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-paper-strip-gap-is-the-longest.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 18 of 34</div>
+<h2 tabindex="-1">Rebuild a three-bar music-box ending</h2><p class="prompt">A pencil score marks the bar with two taps immediately before the bar with one long note. The bar of four taps starts the piece. Sort the three bar cards for the performer.</p>
+<ul class="fallback"><li>Four taps</li><li>One long note</li><li>Two taps</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Four taps</button><button type="button" data-pos="2">One long note</button><button type="button" data-pos="1">Two taps</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Four taps</li><li>Two taps</li><li>One long note</li></ol><p>The first bar is fixed. The remaining pair must stay adjacent in the given direction, so the long note closes the piece.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-three-bar-music-box-ending.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 19 of 34</div>
+<h2 tabindex="-1">Which factory upgrade earns back its price first?</h2><p class="prompt">These fictional machines run every minute, with no downtime. Compare only the extra coins each machine earns. Order them by shortest to longest payback time.</p>
+<ul class="fallback"><li>Crane — 72 coins, adds 8 per minute</li><li>Belt — 60 coins, adds 15 per minute</li><li>Press — 90 coins, adds 15 per minute</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Crane — 72 coins, adds 8 per minute</button><button type="button" data-pos="0">Belt — 60 coins, adds 15 per minute</button><button type="button" data-pos="1">Press — 90 coins, adds 15 per minute</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Belt — 60 coins, adds 15 per minute</li><li>Press — 90 coins, adds 15 per minute</li><li>Crane — 72 coins, adds 8 per minute</li></ol><p>Cost divided by extra income gives 4 minutes for the belt, 6 for the press and 9 for the crane. A lower sticker price alone does not guarantee faster payback.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-factory-upgrade-earns-back-its-price-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 20 of 34</div>
+<h2 tabindex="-1">Find the bottleneck in a three-station workshop</h2><p class="prompt">One packer finishes 6 crates a minute. Two stampers each finish 4 a minute. Three loaders each finish 5 a minute. Order whole stations by total capacity, slowest first.</p>
+<ul class="fallback"><li>Loading</li><li>Packing</li><li>Stamping</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Loading</button><button type="button" data-pos="0">Packing</button><button type="button" data-pos="1">Stamping</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Packing</li><li>Stamping</li><li>Loading</li></ol><p>The station capacities are 6, 8 and 15 crates per minute. Without extra stock between stations, packing limits the whole line to 6.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-bottleneck-in-a-three-station-workshop.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 21 of 34</div>
+<h2 tabindex="-1">Compare three fictional shops after the same eight sales</h2><p class="prompt">Each shop sells eight items. Subtract the stated fixed opening fee from eight times the margin per item. Rank the shops from least net profit to most.</p>
+<ul class="fallback"><li>Coil shop — 4 coins per item, 18 to open</li><li>Gear shop — 5 coins per item, 12 to open</li><li>Lamp shop — 3 coins per item, 4 to open</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Coil shop — 4 coins per item, 18 to open</button><button type="button" data-pos="2">Gear shop — 5 coins per item, 12 to open</button><button type="button" data-pos="1">Lamp shop — 3 coins per item, 4 to open</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Coil shop — 4 coins per item, 18 to open</li><li>Lamp shop — 3 coins per item, 4 to open</li><li>Gear shop — 5 coins per item, 12 to open</li></ol><p>Coils earn 32 − 18 = 14 coins. Lamps earn 24 − 4 = 20. Gears earn 40 − 12 = 28. All three get the same eight sales.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/compare-three-fictional-shops-after-the-same-eight-sales.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 22 of 34</div>
+<h2 tabindex="-1">When can the workshop fill its first order?</h2><p class="prompt">Each workshop needs 24 finished parts. Count whole minutes until it can fill its order, including the starting stock. Rank the workshops from earliest to latest.</p>
+<ul class="fallback"><li>Silver — starts with 12, makes 4 per minute</li><li>Blue — starts with 6, makes 3 per minute</li><li>Amber — starts with 4, makes 5 per minute</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Silver — starts with 12, makes 4 per minute</button><button type="button" data-pos="2">Blue — starts with 6, makes 3 per minute</button><button type="button" data-pos="1">Amber — starts with 4, makes 5 per minute</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Silver — starts with 12, makes 4 per minute</li><li>Amber — starts with 4, makes 5 per minute</li><li>Blue — starts with 6, makes 3 per minute</li></ol><p>Silver needs 12 more parts, which takes 3 minutes. Amber needs 20 more, or 4 minutes. Blue needs 18 more, which takes 6.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/when-can-the-workshop-fill-its-first-order.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 23 of 34</div>
+<h2 tabindex="-1">Find a gravity runner&#x27;s gates from the flip tape</h2><p class="prompt">A runner starts on the floor. Each flip swaps floor and ceiling. Between Start and the first gate it flips twice, between the first and second gates once, and between the second and third twice. The two ceiling gates are numbered in travel order. Arrange the gates.</p>
+<ul class="fallback"><li>Ceiling gate II</li><li>The lone floor gate</li><li>Ceiling gate I</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Ceiling gate II</button><button type="button" data-pos="0">The lone floor gate</button><button type="button" data-pos="1">Ceiling gate I</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>The lone floor gate</li><li>Ceiling gate I</li><li>Ceiling gate II</li></ol><p>After two flips the runner returns to the floor. One more flip puts it on the ceiling. Two more leave it on the ceiling again, so the numbered ceiling gates follow the floor gate.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-a-gravity-runner-s-gates-from-the-flip-tape.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 24 of 34</div>
+<h2 tabindex="-1">Order the landings from a runner&#x27;s speed changes</h2><p class="prompt">A runner starts at zero metres. On three successive beats it moves 2 metres, then twice the previous distance, then half the previous distance. Arrange its landing markers.</p>
+<ul class="fallback"><li>8-metre marker</li><li>6-metre marker</li><li>2-metre marker</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">8-metre marker</button><button type="button" data-pos="1">6-metre marker</button><button type="button" data-pos="0">2-metre marker</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>2-metre marker</li><li>6-metre marker</li><li>8-metre marker</li></ol><p>The steps cover 2, 4 and 2 metres. Add the steps to get positions of 2, 6 and 8 metres along the track.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/order-the-landings-from-a-runner-s-speed-changes.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 25 of 34</div>
+<h2 tabindex="-1">Which one-way tunnel exit opens first?</h2><p class="prompt">All three runners enter together and keep a constant speed. Sort the exit signals from earliest to latest.</p>
+<ul class="fallback"><li>Brick — 20 m at 5 m per second</li><li>Glass — 18 m at 6 m per second</li><li>Slate — 15 m at 3 m per second</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Brick — 20 m at 5 m per second</button><button type="button" data-pos="0">Glass — 18 m at 6 m per second</button><button type="button" data-pos="2">Slate — 15 m at 3 m per second</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Glass — 18 m at 6 m per second</li><li>Brick — 20 m at 5 m per second</li><li>Slate — 15 m at 3 m per second</li></ol><p>Each arrival time is distance divided by speed. Glass takes 3 seconds, brick takes 4 and slate takes 5. The shortest tunnel still produces the last signal.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-one-way-tunnel-exit-opens-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 26 of 34</div>
+<h2 tabindex="-1">Rebuild an alternating floor-ceiling route</h2><p class="prompt">A courier must visit all three named pads once. Consecutive pads must be on different surfaces. Copper must be visited before Pearl. Arrange the pads.</p>
+<ul class="fallback"><li>Copper floor pad</li><li>Pearl floor pad</li><li>Blue ceiling pad</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Copper floor pad</button><button type="button" data-pos="2">Pearl floor pad</button><button type="button" data-pos="1">Blue ceiling pad</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Copper floor pad</li><li>Blue ceiling pad</li><li>Pearl floor pad</li></ol><p>With two floor pads and one ceiling pad, the ceiling pad has to separate them. The Copper-before-Pearl clue then fixes both end positions.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-an-alternating-floor-ceiling-route.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 27 of 34</div>
+<h2 tabindex="-1">Identify which grove visitor arrived first</h2><p class="prompt">Three imaginary visitors left overlapping tracks. A round print sits over a split print, and a star print sits over the round print. The ground remained undisturbed. Sort the visitors from earliest to latest.</p>
+<ul class="fallback"><li>Star-foot visitor</li><li>Round-foot visitor</li><li>Split-foot visitor</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Star-foot visitor</button><button type="button" data-pos="1">Round-foot visitor</button><button type="button" data-pos="0">Split-foot visitor</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Split-foot visitor</li><li>Round-foot visitor</li><li>Star-foot visitor</li></ol><p>A print can cover only a mark that is already there. The round track covers the split one, and the star track covers the round one.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/identify-which-grove-visitor-arrived-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 28 of 34</div>
+<h2 tabindex="-1">Which lantern pod will open before the others?</h2><p class="prompt">Three imaginary pods start at different times. Add each growth period to its start time and arrange the pods in the order their lanterns open.</p>
+<ul class="fallback"><li>Amber planted at noon, opens after 75 minutes</li><li>Mint planted at 12:20, opens after 40 minutes</li><li>Violet planted at 12:50, opens after 35 minutes</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Amber planted at noon, opens after 75 minutes</button><button type="button" data-pos="0">Mint planted at 12:20, opens after 40 minutes</button><button type="button" data-pos="2">Violet planted at 12:50, opens after 35 minutes</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Mint planted at 12:20, opens after 40 minutes</li><li>Amber planted at noon, opens after 75 minutes</li><li>Violet planted at 12:50, opens after 35 minutes</li></ol><p>Mint opens at 1:00, amber at 1:15 and violet at 1:25. Violet grows fastest but starts too late to beat the others.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-lantern-pod-will-open-before-the-others.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 29 of 34</div>
+<h2 tabindex="-1">Find the order of three creatures on a branch</h2><p class="prompt">Three fictional creatures perch in a row. Moss has no neighbour on its left. Reed sits beside Moss. Fern refuses the centre. Arrange the creatures from left to right.</p>
+<ul class="fallback"><li>Reed</li><li>Moss</li><li>Fern</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Reed</button><button type="button" data-pos="0">Moss</button><button type="button" data-pos="2">Fern</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Moss</li><li>Reed</li><li>Fern</li></ol><p>Moss occupies the left end. Its only neighbour is the centre perch, so Reed takes that seat. Fern gets the right end.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-order-of-three-creatures-on-a-branch.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 30 of 34</div>
+<h2 tabindex="-1">Follow a grove visitor by the berries it leaves</h2><p class="prompt">A fictional visitor begins with an empty satchel. At each clearing it gathers every berry shown, taking away none. Its running totals were 2, 7 and 10. Order the clearings.</p>
+<ul class="fallback"><li>Quiet stump — 3 berries</li><li>Fern hollow — 2 berries</li><li>Moss arch — 5 berries</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Quiet stump — 3 berries</button><button type="button" data-pos="0">Fern hollow — 2 berries</button><button type="button" data-pos="1">Moss arch — 5 berries</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Fern hollow — 2 berries</li><li>Moss arch — 5 berries</li><li>Quiet stump — 3 berries</li></ol><p>The first clearing supplies 2. The rise from 2 to 7 needs 5 more, and the rise from 7 to 10 needs 3.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/follow-a-grove-visitor-by-the-berries-it-leaves.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 31 of 34</div>
+<h2 tabindex="-1">Which marble reaches its flag first after a head start?</h2><p class="prompt">The flag is at 30 metres. Each marble starts immediately from the position shown and rolls at a constant speed. Order the finishers.</p>
+<ul class="fallback"><li>Lime — at 18 m, moving 6 m per second</li><li>Indigo — at 10 m, moving 4 m per second</li><li>Coral — at 9 m, moving 7 m per second</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Lime — at 18 m, moving 6 m per second</button><button type="button" data-pos="2">Indigo — at 10 m, moving 4 m per second</button><button type="button" data-pos="1">Coral — at 9 m, moving 7 m per second</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Lime — at 18 m, moving 6 m per second</li><li>Coral — at 9 m, moving 7 m per second</li><li>Indigo — at 10 m, moving 4 m per second</li></ol><p>Lime covers the remaining 12 metres in 2 seconds, coral covers 21 in 3, and indigo covers 20 in 5.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-marble-reaches-its-flag-first-after-a-head-start.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 32 of 34</div>
+<h2 tabindex="-1">Put the delayed marble signals in arrival order</h2><p class="prompt">Three lane sensors send a light signal only after their own delay. Add each delay to its crossing time and sort the lights from earliest to latest.</p>
+<ul class="fallback"><li>Ridge — crosses at 5 s, delay 3 s</li><li>Loop — crosses at 2 s, delay 4 s</li><li>Arc — crosses at 3 s, delay 1 s</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Ridge — crosses at 5 s, delay 3 s</button><button type="button" data-pos="1">Loop — crosses at 2 s, delay 4 s</button><button type="button" data-pos="0">Arc — crosses at 3 s, delay 1 s</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Arc — crosses at 3 s, delay 1 s</li><li>Loop — crosses at 2 s, delay 4 s</li><li>Ridge — crosses at 5 s, delay 3 s</li></ol><p>The lights appear at 4, 6 and 8 seconds. Loop&#x27;s marble crosses before Arc&#x27;s, but its longer sensor delay reverses those two signals.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-the-delayed-marble-signals-in-arrival-order.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 33 of 34</div>
+<h2 tabindex="-1">Sort a switchback race by distance actually rolled</h2><p class="prompt">Each marble rolls out and then partway back. Sort the paths by total distance travelled, shortest first. Count both legs of every path.</p>
+<ul class="fallback"><li>Copper — 9 m out, 5 m back</li><li>Birch — 7 m out, 3 m back</li><li>Quartz — 8 m out, 4 m back</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Copper — 9 m out, 5 m back</button><button type="button" data-pos="0">Birch — 7 m out, 3 m back</button><button type="button" data-pos="1">Quartz — 8 m out, 4 m back</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Birch — 7 m out, 3 m back</li><li>Quartz — 8 m out, 4 m back</li><li>Copper — 9 m out, 5 m back</li></ol><p>The totals are 10, 12 and 14 metres. Each marble ends 4 metres from its start, so comparing finishing positions would miss the difference.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-a-switchback-race-by-distance-actually-rolled.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 34 of 34</div>
+<h2 tabindex="-1">Rebuild a finish order from a torn race ticket</h2><p class="prompt">Only three marbles finished. Teal was immediately behind Gold. Gold did not win. Arrange the names from first place to third.</p>
+<ul class="fallback"><li>Gold</li><li>Teal</li><li>Plum</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Gold</button><button type="button" data-pos="2">Teal</button><button type="button" data-pos="0">Plum</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Plum</li><li>Gold</li><li>Teal</li></ol><p>Gold and Teal must occupy adjacent places in that order. Gold cannot be first, so the pair takes second and third. That leaves Plum first.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-finish-order-from-a-torn-race-ticket.html?via=offline">Open this puzzle online</a></footer></article></main><script>
+(() => {
+  const cards = [...document.querySelectorAll('article[data-puzzle]')];
+  if (!cards.length) return;
+  const picker = document.querySelector('#picker'), select = picker.querySelector('select');
+  const solved = new Set(), total = document.querySelector('#progress');
+  function show(index, focus) {
+    cards.forEach((card, i) => {card.hidden = i !== index;});
+    select.selectedIndex = index;
+    if (focus) cards[index].querySelector('h2').focus();
+  }
+  cards.forEach((card, index) => {
+    const controls = card.querySelector('.controls'), picked = card.querySelector('.picked');
+    const choices = [...card.querySelectorAll('.choices button')], order = [];
+    const feedback = card.querySelector('.feedback'), answer = card.querySelector('details');
+    const undo = controls.querySelector('[data-undo]'), check = controls.querySelector('[data-check]');
+    function draw() {
+      picked.replaceChildren(...order.map(button => {
+        const item = document.createElement('li');item.textContent = button.textContent;return item;
+      }));
+      choices.forEach(b => {b.disabled = order.includes(b);});
+      undo.disabled = order.length === 0;
+      check.disabled = order.length !== choices.length;
+    }
+    choices.forEach(button => button.addEventListener('click', () => {
+      order.push(button);feedback.textContent = '';draw();
+      (choices.find(b => !b.disabled) || check).focus();
+    }));
+    undo.addEventListener('click', () => {
+      const previous = order.pop();feedback.textContent = '';draw();
+      if(previous) previous.focus();
+    });
+    check.addEventListener('click', () => {
+      if (order.every((b,i) => Number(b.dataset.pos) === i)) {
+        solved.add(index);total.textContent = solved.size + ' of ' + cards.length + ' solved';
+        feedback.textContent = 'In order. Read the reasoning below.';answer.open = true;
+      } else {
+        feedback.textContent = 'That order does not fit all the clues. Use Undo to change it, or open the solution.';
+      }
+    });
+    const next = controls.querySelector('[data-next]');
+    if (next) next.addEventListener('click', () => show(index + 1, true));
+    card.querySelector('.interactive').hidden = false;
+    card.querySelector('.fallback').hidden = true;
+    draw();
+  });
+  select.addEventListener('change', () => show(select.selectedIndex, true));
+  picker.hidden = false;total.hidden = false;show(0,false);
+})();
+</script></body></html>

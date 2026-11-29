@@ -1,0 +1,530 @@
+[
+  {
+    "app": "FORGED",
+    "title": "Who made room at the crowded house?",
+    "prompt": "In Mark 2:3–5 the friends reach a packed house carrying a man. The opening above lets them bring him within reach of Jesus. Put the three scenes in story order.",
+    "items": [
+      "Friends carry the man to the house",
+      "An opening is made in the roof",
+      "The mat comes down through the opening"
+    ],
+    "why": "The crowd is already blocking the entrance when the friends arrive. The mat can come down only after the opening exists."
+  },
+  {
+    "app": "FORGED",
+    "title": "The work party with three promises",
+    "prompt": "A small group offers to fix a neighbor’s fence. Eli can buy boards only after Sam measures the gap. Jo will paint when Eli’s boards arrive. Arrange the three commitments.",
+    "items": [
+      "Sam measures the gap",
+      "Eli buys the boards",
+      "Jo paints the boards"
+    ],
+    "why": "The measurement determines what Eli buys. Jo is waiting for that purchase, so her job comes last."
+  },
+  {
+    "app": "FORGED",
+    "title": "When do the three reading partners meet?",
+    "prompt": "The chapter discussion starts at 8:10 p.m. The pair check-in starts 25 minutes earlier. The leader calls a newcomer 10 minutes after the check-in starts. Sort the three start times.",
+    "items": [
+      "Pair check-in",
+      "Call to the newcomer",
+      "Chapter discussion"
+    ],
+    "why": "The pair starts at 7:45. Ten minutes later is 7:55, leaving another 15 minutes before the 8:10 discussion."
+  },
+  {
+    "app": "Lampstep",
+    "title": "The Samaritan’s two days at the inn",
+    "prompt": "In Luke 10:33–35 the Samaritan encounters the traveler on the road and takes him to an inn. The payment to the innkeeper comes the following day. Reassemble the scenes.",
+    "items": [
+      "Meet the traveler on the road",
+      "Bring the traveler to the inn",
+      "Pay the innkeeper"
+    ],
+    "why": "The roadside encounter leads to the stay. The mention of the next day separates the payment from their arrival."
+  },
+  {
+    "app": "Lampstep",
+    "title": "What happened to the mirror image in James?",
+    "prompt": "James 1:23–24 compares a hearer to someone at a mirror. The forgetting occurs after the person leaves. Place the three parts of the comparison in order.",
+    "items": [
+      "Look at the reflection",
+      "Walk away from the mirror",
+      "Forget the appearance"
+    ],
+    "why": "Seeing comes first. Walking away separates the moment of looking from the moment of forgetting."
+  },
+  {
+    "app": "Lampstep",
+    "title": "A thank-you that reaches the right person",
+    "prompt": "Rin wants to thank the volunteer who returned a lost music folder. The return slip has only a desk number. The desk can supply the volunteer’s name, and the note must be addressed by name. Put the handoff in order.",
+    "items": [
+      "Read the desk number on the slip",
+      "Ask the desk who returned the folder",
+      "Address the note to the volunteer"
+    ],
+    "why": "The slip identifies the desk. The desk identifies the person, which supplies the missing information for the note."
+  },
+  {
+    "app": "Ninefruit",
+    "title": "Which kindness note was written first?",
+    "prompt": "A group ends at 6:40. One note was written at the halfway point of the 40-minute meeting. The tea note was written 5 minutes after the halfway note. The ride note was written 3 minutes before the end. Put the notes in time order.",
+    "items": [
+      "Set out a spare chair",
+      "Carry the tea tray",
+      "Offer someone a ride"
+    ],
+    "why": "The spare-chair note is the remaining halfway note at 6:20. The tea note follows at 6:25, then the ride note at 6:37."
+  },
+  {
+    "app": "Ninefruit",
+    "title": "Rank three acts of patience by waiting time",
+    "prompt": "The blue group waited from 9:07 to 9:19. Gold waited a quarter of an hour. Green waited two minutes longer than blue. Arrange the groups from shortest to longest wait.",
+    "items": [
+      "Blue group",
+      "Green group",
+      "Gold group"
+    ],
+    "why": "Blue waited 12 minutes. Green waited 14. A quarter of an hour is 15 minutes, which puts gold last."
+  },
+  {
+    "app": "Ninefruit",
+    "title": "A kindness chain at the community supper",
+    "prompt": "An empty table can be set only after an extra tablecloth arrives. The host seats the last family only after a place is set. Arrange three notes from the supper in the order their actions became possible.",
+    "items": [
+      "Deliver the extra tablecloth",
+      "Set the extra place",
+      "Seat the last family"
+    ],
+    "why": "The cloth makes the place setting possible. That completed setting is what the host needs before seating the family."
+  },
+  {
+    "app": "Scrollway",
+    "title": "Find the first verse on three bookmarks",
+    "prompt": "The reader is moving straight through Mark. Chapter numbers take priority over verse numbers. Sort the bookmarks by the first verse on each tab.",
+    "items": [
+      "Mark 2:12",
+      "Mark 3:1",
+      "Mark 3:13"
+    ],
+    "why": "Chapter 2 ends up first even though its verse number exceeds 1. Within chapter 3, verse 1 precedes verse 13."
+  },
+  {
+    "app": "Scrollway",
+    "title": "Bible reading ranges that cross a chapter",
+    "prompt": "A reader finishes Luke 9:62 and keeps going. Three tabs begin at Luke 10:1, 10:25 and 11:1. Arrange the tab labels in the order the reader will encounter their first verses.",
+    "items": [
+      "Sending out the seventy-two · 10:1",
+      "Question from a scholar · 10:25",
+      "Request about prayer · 11:1"
+    ],
+    "why": "Both chapter 10 tabs come before chapter 11. In chapter 10, verse 1 is earlier than verse 25."
+  },
+  {
+    "app": "Scrollway",
+    "title": "Which Bible passage is the shortest to copy?",
+    "prompt": "Count both endpoints when working out passage lengths. Order these selections from fewest numbered verses to most.",
+    "items": [
+      "James 1:23–24",
+      "Mark 2:3–5",
+      "Luke 10:33–37"
+    ],
+    "why": "The inclusive counts are 2, 3 and 5. Subtracting the endpoint numbers gives the gaps, so add one to include the first verse."
+  },
+  {
+    "app": "Wayfold",
+    "title": "Which observation supports the final reading note?",
+    "prompt": "A reader’s note on Mark 2 uses a three-link argument. The quotation location supplies evidence for the observation. The observation supplies the reason for the interpretation. Rebuild the argument from its evidence upward.",
+    "items": [
+      "Locate the crowded entrance in Mark 2:4",
+      "Notice the friends chose a different entrance",
+      "Suggest that the obstacle changed their plan"
+    ],
+    "why": "Verse 4 locates the obstacle. The friends’ action can then be described before drawing a conclusion about the change in plan."
+  },
+  {
+    "app": "Wayfold",
+    "title": "Follow the speaker changes in Luke 10",
+    "prompt": "In Luke 10:25–28 a scholar opens a conversation. Jesus replies with a question about the law, and the scholar answers that question. Restore the speaking turns.",
+    "items": [
+      "The scholar asks about eternal life",
+      "Jesus asks what is written in the law",
+      "The scholar answers with the commands to love"
+    ],
+    "why": "The scholar’s opening question prompts Jesus’ question. The answer about love responds to that second question."
+  },
+  {
+    "app": "Wayfold",
+    "title": "Build an outline from three nesting levels",
+    "prompt": "In one reading notebook, a scene sits inside a passage and a single observation sits inside the scene. Arrange the labels from the broadest entry to the narrowest.",
+    "items": [
+      "Luke 10:25–37 · the whole passage",
+      "Luke 10:30–35 · the story within it",
+      "Luke 10:35 · the next day’s payment"
+    ],
+    "why": "Verses 30–35 fall inside 25–37. Verse 35 is one specific moment inside that smaller range."
+  },
+  {
+    "app": "Dear You",
+    "title": "Which future-self letter opens first?",
+    "prompt": "Three letters are sealed on November 30. One opens the next day, a second exactly seven days after sealing, and a third on the last day of December. Sort the envelopes by opening date.",
+    "items": [
+      "Tomorrow’s envelope",
+      "One-week envelope",
+      "Month-end envelope"
+    ],
+    "why": "Starting from November 30 gives December 1, December 7 and December 31. The sealing date counts as day zero."
+  },
+  {
+    "app": "Dear You",
+    "title": "Restore a family letter with three missing pages",
+    "prompt": "One page asks who still has the old blue recipe tin. Another says the aunt who kept it has just sent a photo. The last describes a recipe copied from that photo. Put the pages back in story order.",
+    "items": [
+      "Ask who has the blue tin",
+      "Receive the aunt’s photograph",
+      "Copy the recipe from the photograph"
+    ],
+    "why": "The question starts the search. The photograph answers it and supplies the recipe that the writer copies."
+  },
+  {
+    "app": "Dear You",
+    "title": "Date three undated postcards",
+    "prompt": "The station postcard says the train leaves tomorrow. The café postcard was written on the day of that journey, after arrival. The gallery postcard says yesterday’s café receipt is still in the writer’s pocket. Order the cards by day.",
+    "items": [
+      "The station postcard",
+      "The café postcard",
+      "The gallery postcard"
+    ],
+    "why": "The train ride puts the café a day after the station. Calling the café receipt yesterday’s places the gallery on the following day."
+  },
+  {
+    "app": "Asterfold",
+    "title": "Which sunset photo spot needs the earliest departure?",
+    "prompt": "All three photographers want to arrive at 5:35 p.m. The pier takes 28 minutes to reach, the steps take 17 and the lawn takes nine. Sort the spots by departure time, earliest first.",
+    "items": [
+      "Pier",
+      "Steps",
+      "Lawn"
+    ],
+    "why": "Subtract each journey from 5:35. The departure times are 5:07 for the pier, 5:18 for the steps and 5:26 for the lawn."
+  },
+  {
+    "app": "Asterfold",
+    "title": "Put three golden-hour camera alarms on the clock",
+    "prompt": "Use the forecast sunset of 7:42 p.m. The wide shot alarm is set for 21 minutes before sunset. The silhouette alarm is six minutes before it. The street-light alarm is 11 minutes after it. Which alarm sounds first, second and third?",
+    "items": [
+      "Wide shot",
+      "Silhouette",
+      "Street lights"
+    ],
+    "why": "The alarms fall at 7:21, 7:36 and 7:53. Only the street-light alarm falls after the predicted sunset."
+  },
+  {
+    "app": "Asterfold",
+    "title": "Which photo was taken earliest after sunset?",
+    "prompt": "On three different evenings, the pier photo was taken at 8:06 after a 7:58 sunset, the bridge photo at 7:52 after a 7:50 sunset, and the lane photo at 8:20 after an 8:05 sunset. Rank the photos by minutes after sunset, fewest first.",
+    "items": [
+      "Bridge photo",
+      "Pier photo",
+      "Lane photo"
+    ],
+    "why": "The bridge was two minutes after its sunset, the pier eight and the lane fifteen. Clock times alone cannot compare the evenings."
+  },
+  {
+    "app": "RoomMend",
+    "title": "Which furniture floor plan leaves the widest gap?",
+    "prompt": "One stretch of wall measures 240 cm. A bench uses 138 cm, a console uses 160 cm and a shelf uses 94 cm. Each plan uses only one piece. Order the plans from most leftover wall space to least.",
+    "items": [
+      "Shelf plan",
+      "Bench plan",
+      "Console plan"
+    ],
+    "why": "Subtract from 240 cm. The shelf leaves 146 cm, the bench leaves 102 cm and the console leaves 80 cm."
+  },
+  {
+    "app": "RoomMend",
+    "title": "Match room photos to a furniture move",
+    "prompt": "The room has one green chair. It starts by the window, then moves into the hall while a rug is replaced. The final photo shows it on the new rug. Put these photo labels in order.",
+    "items": [
+      "Green chair by the window",
+      "Green chair in the hall",
+      "Green chair on the new rug"
+    ],
+    "why": "The hall is a temporary stop during the rug change. A photo showing the new rug must come after that stop."
+  },
+  {
+    "app": "RoomMend",
+    "title": "Which room change fits the shortest work block?",
+    "prompt": "Labeling a drawer takes 11 minutes. Making a shelf inventory takes 5 minutes more than labeling. Sketching the room takes twice as long as labeling. Rank the tasks by estimated duration, shortest first.",
+    "items": [
+      "Label a drawer",
+      "Inventory a shelf",
+      "Sketch the room"
+    ],
+    "why": "Labeling takes 11 minutes, the shelf takes 16 and the sketch takes 22. Twice 11 is longer than 11 plus 5."
+  },
+  {
+    "app": "SecondYes",
+    "title": "Which date plan has the earliest booking cutoff?",
+    "prompt": "A café table is held until 6:40. The cinema releases unclaimed seats 15 minutes before the 7:00 showing. A gallery tour closes check-in 10 minutes before its 6:45 start. Arrange the three check-in cutoffs, earliest first.",
+    "items": [
+      "Gallery tour",
+      "Café table",
+      "Cinema seats"
+    ],
+    "why": "The gallery cutoff is 6:35, the café’s is 6:40 and the cinema’s is 6:45. Each cutoff is distinct from the activity’s start."
+  },
+  {
+    "app": "SecondYes",
+    "title": "Date-night budget puzzle for two",
+    "prompt": "Compare totals for two people. The museum costs $12 each. A coffee stop costs $8 each plus one shared $5 pastry. The cinema costs $10 each plus a single $6 booking fee. Sort the plans from lowest total to highest.",
+    "items": [
+      "Coffee and a shared pastry",
+      "Museum visit",
+      "Cinema with booking fee"
+    ],
+    "why": "Coffee is $16 plus $5, or $21. The museum is $24. The cinema is $20 plus $6, or $26."
+  },
+  {
+    "app": "SecondYes",
+    "title": "Find the three messages that settled the second date",
+    "prompt": "One message offers either Tuesday or Friday. Another rules out Friday and asks about a time. The last reserves the Tuesday table. Rebuild the conversation.",
+    "items": [
+      "Offer two evenings",
+      "Rule out Friday and ask for a time",
+      "Reserve the Tuesday table"
+    ],
+    "why": "The first message creates the two options. The reply removes Friday, so the reservation can use the remaining day."
+  },
+  {
+    "app": "UnFight",
+    "title": "Sort the three agreed check-in times",
+    "prompt": "The conversation pauses at 7:18. Both people agree to a text after 12 minutes, a call ten minutes after the text, and a recap a quarter-hour after the call. Arrange the notes by time.",
+    "items": [
+      "Send the agreed text",
+      "Start the agreed call",
+      "Write the recap together"
+    ],
+    "why": "The text is due at 7:30, the call at 7:40 and the recap at 7:55. Each interval starts at the preceding event."
+  },
+  {
+    "app": "UnFight",
+    "title": "Who was replying to which dinner message?",
+    "prompt": "The opening message asks whether dinner can move. The reply asks which day the speaker has in mind. The final message names Sunday. Restore the thread.",
+    "items": [
+      "Could we move dinner?",
+      "Which day were you thinking?",
+      "Sunday would work for me."
+    ],
+    "why": "The opening request leaves the date unspecified. The second message asks for that missing detail, and Sunday supplies it."
+  },
+  {
+    "app": "UnFight",
+    "title": "Separate a correction from the first account",
+    "prompt": "Three notes describe one mix-up. The first records a 5:00 pickup. The second points to the original invite and corrects the time. The last confirms both people changed their calendars. Order the notes by what could be known when.",
+    "items": [
+      "Write down 5:00",
+      "Check the invite and correct it to 5:30",
+      "Confirm both calendars now show 5:30"
+    ],
+    "why": "The correction refers to the first note. The final confirmation presupposes the corrected time has been shared and entered."
+  },
+  {
+    "app": "Sleepward",
+    "title": "Work backward from a 10:05 bedtime routine",
+    "prompt": "The bedroom lamp goes off at 10:05 p.m. Reading starts 20 minutes earlier. A kitchen timer goes off eight minutes before reading starts. Sort the evening markers by clock time.",
+    "items": [
+      "Kitchen timer rings",
+      "Reading starts",
+      "Bedroom lamp goes off"
+    ],
+    "why": "The lamp time is 10:05. Reading starts at 9:45 and the kitchen timer rings at 9:37."
+  },
+  {
+    "app": "Sleepward",
+    "title": "Which evening routine crossed midnight first?",
+    "prompt": "A Saturday routine starts at 11:48 p.m. The reading log closes six minutes later, the lamp timer finishes 17 minutes after the start, and the last note is saved eight minutes after the lamp timer. Restore the event order.",
+    "items": [
+      "Reading log closes",
+      "Lamp timer finishes",
+      "Last note is saved"
+    ],
+    "why": "The reading log closes Saturday at 11:54. The lamp finishes Sunday at 12:05 a.m., followed by the note at 12:13."
+  },
+  {
+    "app": "Sleepward",
+    "title": "Rank three audiobook sleep timers by finish time",
+    "prompt": "On three identical clocks, Night A starts its 25-minute timer at 9:38, Night B starts a 12-minute timer at 9:55, and Night C starts a 30-minute timer at 9:30. Sort by finish time, earliest first.",
+    "items": [
+      "Night C",
+      "Night A",
+      "Night B"
+    ],
+    "why": "C finishes at 10:00. A finishes at 10:03. B starts latest and finishes at 10:07 despite its shorter timer."
+  },
+  {
+    "app": "Sturdy",
+    "title": "Recover the order of three training-log drafts",
+    "prompt": "The first draft has a blank location. The next adds the community center. The final draft keeps the location and fixes the session label from Tuesday to Wednesday. Put the saved versions in edit order.",
+    "items": [
+      "Blank location, Tuesday label",
+      "Community center, Tuesday label",
+      "Community center, Wednesday label"
+    ],
+    "why": "The location edit distinguishes the first two versions. The weekday correction is the last change."
+  },
+  {
+    "app": "Sturdy",
+    "title": "Which gym visit had the shortest logged duration?",
+    "prompt": "A personal log shows Monday 6:14–6:37, Wednesday 7:05–7:24, and Friday 5:58–6:25. Rank the recorded visits by elapsed minutes, shortest first.",
+    "items": [
+      "Wednesday visit",
+      "Monday visit",
+      "Friday visit"
+    ],
+    "why": "Wednesday spans 19 minutes. Monday spans 23 and Friday spans 27, including two minutes before 6:00."
+  },
+  {
+    "app": "Sturdy",
+    "title": "Place three equipment notes on the training calendar",
+    "prompt": "All entries are in the same month. A bench note is dated the 12th. The cable note says it was recorded two days before the bench note. The mat note says three days after the cable note. Sort by date.",
+    "items": [
+      "Cable note",
+      "Bench note",
+      "Mat note"
+    ],
+    "why": "The cable note is dated the 10th, the bench note the 12th and the mat note the 13th. The mat’s reference point is the cable entry."
+  },
+  {
+    "app": "Dropkin",
+    "title": "Which bottle has the most space left?",
+    "prompt": "Compare empty capacity, greatest first. A 750 mL bottle holds 400 mL, a 600 mL bottle holds 210 mL, and a 1 L bottle holds 720 mL. Sort by how much more water each could hold.",
+    "items": [
+      "600 mL bottle",
+      "750 mL bottle",
+      "1 L bottle"
+    ],
+    "why": "The three remaining capacities are 390 mL, 350 mL and 280 mL. Converting one litre to 1,000 mL makes the comparison possible."
+  },
+  {
+    "app": "Dropkin",
+    "title": "Merge three out-of-order water log entries",
+    "prompt": "A train leaves at 8:20. A kitchen entry was logged 15 minutes before departure. A platform entry was logged four minutes before departure. A desk entry was logged 45 minutes after departure. Arrange entries by time.",
+    "items": [
+      "Kitchen entry",
+      "Platform entry",
+      "Desk entry"
+    ],
+    "why": "The entries occurred at 8:05, 8:16 and 9:05. The train time acts as the shared reference."
+  },
+  {
+    "app": "Dropkin",
+    "title": "Which measuring cup represents the smallest pour?",
+    "prompt": "One cup holds 0.24 L. Another holds half of 500 mL. The third holds three 90 mL measures. Sort these pour sizes from smallest to largest.",
+    "items": [
+      "0.24 L cup",
+      "Half of 500 mL",
+      "Three 90 mL measures"
+    ],
+    "why": "Convert everything to millilitres. The amounts are 240 mL, 250 mL and 270 mL."
+  },
+  {
+    "app": "DoseBeacon",
+    "title": "Put a reminder-label edit history back together",
+    "prompt": "An organizer creates a reminder labeled Blue folder. A later edit renames it Travel folder. The final change adds the word Archive to that new label. Sort the three snapshots by edit order.",
+    "items": [
+      "Blue folder",
+      "Travel folder",
+      "Travel folder archive"
+    ],
+    "why": "The rename replaces the original label. The archive change explicitly applies to the renamed version."
+  },
+  {
+    "app": "DoseBeacon",
+    "title": "Which reminder export has the latest correction?",
+    "prompt": "Export A was made at 8:03 a.m. on May 9. Export B was made 18 minutes before A. Export C was made the evening of May 8. Put the exports in chronological order, earliest first.",
+    "items": [
+      "Export C",
+      "Export B",
+      "Export A"
+    ],
+    "why": "C belongs to the previous date. On May 9, B was made at 7:45 a.m. and A at 8:03."
+  },
+  {
+    "app": "DoseBeacon",
+    "title": "Merge reminder records from three time zones",
+    "prompt": "Three reminder records were saved on the same date. The desk export says 13:35 UTC. The laptop says 08:40 at UTC minus five hours. The phone says 15:55 at UTC plus two hours. Sort the records by their actual save times, earliest first.",
+    "items": [
+      "Desk export",
+      "Laptop export",
+      "Phone export"
+    ],
+    "why": "In UTC the desk reads 13:35, the laptop 13:40 and the phone 13:55. Add five hours to the laptop time and subtract two from the phone time."
+  },
+  {
+    "app": "My Midlife Story",
+    "title": "A journal timeline with a late entry",
+    "prompt": "Three journal entries were typed on the same Sunday. The concert entry recalls Friday night. The lunch entry recalls the following Saturday. The platform entry recalls the morning before that Friday concert. Order the memories by when they happened.",
+    "items": [
+      "Platform morning",
+      "Friday concert",
+      "Saturday lunch"
+    ],
+    "why": "The platform memory precedes Friday evening. Saturday’s lunch comes after the concert even though all three entries share one typing date."
+  },
+  {
+    "app": "My Midlife Story",
+    "title": "Sort the journal tags by entries per week",
+    "prompt": "In a four-week diary, the garden tag appears 12 times. The work tag appears ten times in five weeks. The music tag appears six times in four weeks. Sort the tags by average entries per week, lowest first.",
+    "items": [
+      "Music",
+      "Work",
+      "Garden"
+    ],
+    "why": "Music averages 1.5 entries per week, work averages 2 and garden averages 3. Equal totals would not account for the different recording windows."
+  },
+  {
+    "app": "Body Unpacked",
+    "title": "Find the earliest annotation in an atlas session",
+    "prompt": "A reader closes an atlas session at 4:30. A label was bookmarked 19 minutes before closing. A diagram note was saved six minutes after that bookmark. A glossary entry was opened four minutes before closing. Arrange the annotations and lookup by time.",
+    "items": [
+      "Bookmark a label",
+      "Save the diagram note",
+      "Open the glossary entry"
+    ],
+    "why": "The bookmark is at 4:11, the note at 4:17 and the glossary lookup at 4:26."
+  },
+  {
+    "app": "Body Unpacked",
+    "title": "Which anatomy study page was revisited most often?",
+    "prompt": "In a practice notebook, count return visits after the first visit. The ear page was opened five times, the elbow page three times, and the hand page four times. Rank by return visits, greatest first.",
+    "items": [
+      "Ear page",
+      "Hand page",
+      "Elbow page"
+    ],
+    "why": "Subtract the original visit from each count. The ear has four returns, the hand three and the elbow two."
+  },
+  {
+    "app": "CraveBreaker",
+    "title": "Rebuild a quick-note timeline around a bus ride",
+    "prompt": "A bus departs at 3:40 p.m. A notebook entry at the stop was saved seven minutes before departure. A seat note was saved five minutes after departure. A gate note was saved six minutes after the seat note. Sort these personal log entries by time.",
+    "items": [
+      "Stop note",
+      "Seat note",
+      "Gate note"
+    ],
+    "why": "The stop note is at 3:33, the seat note at 3:45 and the gate note at 3:51. The final six minutes start at the seat note."
+  },
+  {
+    "app": "CraveBreaker",
+    "title": "Which check-in log has the longest gap?",
+    "prompt": "Compare the elapsed time between entries in three sample logs. Tuesday runs 12:48–1:11 p.m. (starting at 12:48 p.m.), Thursday 11:12–11:42 a.m., and Saturday 4:07–4:25 p.m. Arrange the days from longest gap to shortest.",
+    "items": [
+      "Thursday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "why": "The gaps are 30 minutes on Thursday, 23 on Tuesday and 18 on Saturday. Tuesday crosses the hour, so add its 12 minutes before 1:00 to the 11 minutes after."
+  }
+]

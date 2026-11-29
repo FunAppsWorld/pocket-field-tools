@@ -1,0 +1,223 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily records | Put It in Order</title><style>
+:root{color-scheme:light;--ink:#192821;--paper:#f7f5e9;--green:#10492f;--accent:#d2ff6d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);
+font:1.05rem/1.55 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:2px solid var(--ink);margin-bottom:1.8rem;padding-bottom:1.1rem}
+header p{margin:.5rem 0}.mark,.tag{font-size:.88rem;letter-spacing:.08em;font-weight:750}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13;overflow-wrap:anywhere}
+h1{font-size:clamp(2.25rem,7vw,3.9rem);margin:.35rem 0}h2{font-size:clamp(1.65rem,4vw,2.65rem);margin:.6rem 0}
+a{color:var(--green);text-underline-offset:.2em}button,select{font:inherit;color:inherit}
+.picker{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}.picker label{font-weight:650}
+select{max-width:100%;padding:.5rem;border:1px solid var(--ink);background:white}
+article{background:white;border:1px solid #a6b3a5;border-top:.45rem solid var(--green);margin:1rem 0;padding:clamp(1rem,4vw,2rem)}
+.tag{color:#526453}.prompt{margin:1rem 0 1.35rem}.choices,.picked,.controls{display:flex;gap:.5rem;flex-wrap:wrap}
+.choices{flex-direction:column}.choices button,.controls button{border:1px solid var(--ink);background:#edf2e7;
+padding:.62rem .85rem;text-align:left;border-radius:.35rem;cursor:pointer;min-height:2.8rem}
+button:disabled{opacity:.58;cursor:default}.controls{margin-top:1rem}.controls .primary{background:var(--green);color:white}
+.picked{list-style:decimal inside;display:block;padding:0}.picked li{padding:.3rem .6rem;border-left:3px solid var(--green);margin:.3rem 0}
+.feedback{font-weight:650;color:var(--green)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a5410d;outline-offset:3px}
+details{margin:1rem 0;padding:.65rem .8rem;background:#f3f5ec}summary{cursor:pointer}footer{margin-top:1.4rem;border-top:1px solid #c9cfc1;padding-top:.8rem}
+button[data-next]{background:var(--accent)}[hidden]{display:none!important}.small{font-size:.92rem}
+</style></head><body><main>
+<header><p class="mark">HONEST LITTLE APPS</p><h1>Daily records</h1>
+<p>Read the clues, then choose the three tiles from first to last. Open the solution to compare your reasoning.</p></header>
+<div id="picker" class="picker" hidden><label for="puzzle">Choose a puzzle</label><select id="puzzle"><option>1. Sort tomorrow&#x27;s notes without reopening them tonight</option><option>2. Rebuild a three-line worry-journal entry</option><option>3. Which parked thought has the shortest next step?</option><option>4. Read a journal timeline across midnight</option><option>5. Return a thought to the right weekday</option><option>6. Sort bedside notes by what they describe</option><option>7. Recover the order of three training-log drafts</option><option>8. Which gym visit had the shortest logged duration?</option><option>9. Place three equipment notes on the training calendar</option><option>10. Which bottle has the most space left?</option><option>11. Merge three out-of-order water log entries</option><option>12. Which measuring cup represents the smallest pour?</option><option>13. Put a reminder-label edit history back together</option><option>14. Which reminder export has the latest correction?</option><option>15. Merge reminder records from three time zones</option><option>16. A journal timeline with a late entry</option><option>17. Sort the journal tags by entries per week</option><option>18. Find the earliest annotation in an atlas session</option><option>19. Which anatomy study page was revisited most often?</option><option>20. Rebuild a quick-note timeline around a bus ride</option><option>21. Which check-in log has the longest gap?</option></select></div>
+<p id="progress" class="small" aria-live="polite" hidden>0 of 21 solved</p>
+<article data-puzzle><div class="tag">Puzzle 1 of 21</div>
+<h2 tabindex="-1">Sort tomorrow&#x27;s notes without reopening them tonight</h2><p class="prompt">Three notebook slips each name the earliest moment they can be acted on tomorrow. The library opens at 10, the baker accepts orders from 8:30, and the studio opens at 9:15. Put the slips in the order their windows open.</p>
+<ul class="fallback"><li>Ring the studio</li><li>Ask the librarian</li><li>Order the loaf</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Ring the studio</button><button type="button" data-pos="2">Ask the librarian</button><button type="button" data-pos="0">Order the loaf</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Order the loaf</li><li>Ring the studio</li><li>Ask the librarian</li></ol><p>The opening times give the notes a home at 8:30, 9:15 and 10. No decision about any of them needs to be made to sort them.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-tomorrow-s-notes-without-reopening-them-tonight.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 2 of 21</div>
+<h2 tabindex="-1">Rebuild a three-line worry-journal entry</h2><p class="prompt">A night journal has three boxes. The first names something that actually happened. The second labels a question about it. The final box saves one daytime action that could answer the question. Match the lines to those boxes.</p>
+<ul class="fallback"><li>Was the address incomplete?</li><li>Read the address label after breakfast</li><li>The envelope came back</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Was the address incomplete?</button><button type="button" data-pos="2">Read the address label after breakfast</button><button type="button" data-pos="0">The envelope came back</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>The envelope came back</li><li>Was the address incomplete?</li><li>Read the address label after breakfast</li></ol><p>The returned envelope is the observation. The address is an open question. Reading the label is a concrete next action.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-three-line-worry-journal-entry.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 3 of 21</div>
+<h2 tabindex="-1">Which parked thought has the shortest next step?</h2><p class="prompt">Tomorrow&#x27;s notebook says that checking a stamp takes 40 seconds, labeling a folder takes 2 minutes, and listening to a whole voicemail takes 95 seconds. Sort the saved actions by duration.</p>
+<ul class="fallback"><li>Label the folder</li><li>Check the stamp</li><li>Play the voicemail</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Label the folder</button><button type="button" data-pos="0">Check the stamp</button><button type="button" data-pos="1">Play the voicemail</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Check the stamp</li><li>Play the voicemail</li><li>Label the folder</li></ol><p>The estimates become 40, 95 and 120 seconds. A consistent unit is enough to sort the list for morning.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-parked-thought-has-the-shortest-next-step.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 4 of 21</div>
+<h2 tabindex="-1">Read a journal timeline across midnight</h2><p class="prompt">A paper dated Tuesday has one line from 11:58 p.m. Another page marked Wednesday has lines from 12:17 a.m. and 12:04 a.m. Put the three lines back in writing order.</p>
+<ul class="fallback"><li>Wednesday at 12:17 a.m.</li><li>Wednesday at 12:04 a.m.</li><li>Tuesday at 11:58 p.m.</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Wednesday at 12:17 a.m.</button><button type="button" data-pos="1">Wednesday at 12:04 a.m.</button><button type="button" data-pos="0">Tuesday at 11:58 p.m.</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Tuesday at 11:58 p.m.</li><li>Wednesday at 12:04 a.m.</li><li>Wednesday at 12:17 a.m.</li></ol><p>Midnight changes the calendar date between the first two lines. The gaps are six minutes and then thirteen.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-a-journal-timeline-across-midnight.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 5 of 21</div>
+<h2 tabindex="-1">Return a thought to the right weekday</h2><p class="prompt">A Saturday-night note says the florist calls the day after tomorrow. The library reminder is the day before that call, and the parcel arrives the day after it. Arrange the three appointments.</p>
+<ul class="fallback"><li>Parcel arrival</li><li>Florist call</li><li>Library reminder</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Parcel arrival</button><button type="button" data-pos="1">Florist call</button><button type="button" data-pos="0">Library reminder</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Library reminder</li><li>Florist call</li><li>Parcel arrival</li></ol><p>From Saturday, the day after tomorrow is Monday. That places the other two reminders on Sunday and Tuesday.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/return-a-thought-to-the-right-weekday.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 6 of 21</div>
+<h2 tabindex="-1">Sort bedside notes by what they describe</h2><p class="prompt">A journal prompt opens with a sound, adds the writer&#x27;s interpretation, and ends with a question for daylight. Put these three scraps in the printed order.</p>
+<ul class="fallback"><li>I wondered if a branch moved</li><li>A tap against the window</li><li>Which tree reaches this window?</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">I wondered if a branch moved</button><button type="button" data-pos="0">A tap against the window</button><button type="button" data-pos="2">Which tree reaches this window?</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>A tap against the window</li><li>I wondered if a branch moved</li><li>Which tree reaches this window?</li></ol><p>The tap can be heard directly. The branch is a proposed explanation. The last scrap is a question the writer has chosen to revisit.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-bedside-notes-by-what-they-describe.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 7 of 21</div>
+<h2 tabindex="-1">Recover the order of three training-log drafts</h2><p class="prompt">The first draft has a blank location. The next adds the community center. The final draft keeps the location and fixes the session label from Tuesday to Wednesday. Put the saved versions in edit order.</p>
+<ul class="fallback"><li>Blank location, Tuesday label</li><li>Community center, Wednesday label</li><li>Community center, Tuesday label</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Blank location, Tuesday label</button><button type="button" data-pos="2">Community center, Wednesday label</button><button type="button" data-pos="1">Community center, Tuesday label</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Blank location, Tuesday label</li><li>Community center, Tuesday label</li><li>Community center, Wednesday label</li></ol><p>The location edit distinguishes the first two versions. The weekday correction is the last change.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/recover-the-order-of-three-training-log-drafts.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 8 of 21</div>
+<h2 tabindex="-1">Which gym visit had the shortest logged duration?</h2><p class="prompt">A personal log shows Monday 6:14–6:37, Wednesday 7:05–7:24, and Friday 5:58–6:25. Rank the recorded visits by elapsed minutes, shortest first.</p>
+<ul class="fallback"><li>Friday visit</li><li>Monday visit</li><li>Wednesday visit</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Friday visit</button><button type="button" data-pos="1">Monday visit</button><button type="button" data-pos="0">Wednesday visit</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Wednesday visit</li><li>Monday visit</li><li>Friday visit</li></ol><p>Wednesday spans 19 minutes. Monday spans 23 and Friday spans 27, including two minutes before 6:00.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-gym-visit-had-the-shortest-logged-duration.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 9 of 21</div>
+<h2 tabindex="-1">Place three equipment notes on the training calendar</h2><p class="prompt">All entries are in the same month. A bench note is dated the 12th. The cable note says it was recorded two days before the bench note. The mat note says three days after the cable note. Sort by date.</p>
+<ul class="fallback"><li>Bench note</li><li>Mat note</li><li>Cable note</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Bench note</button><button type="button" data-pos="2">Mat note</button><button type="button" data-pos="0">Cable note</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Cable note</li><li>Bench note</li><li>Mat note</li></ol><p>The cable note is dated the 10th, the bench note the 12th and the mat note the 13th. The mat’s reference point is the cable entry.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/place-three-equipment-notes-on-the-training-calendar.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 10 of 21</div>
+<h2 tabindex="-1">Which bottle has the most space left?</h2><p class="prompt">Compare empty capacity, greatest first. A 750 mL bottle holds 400 mL, a 600 mL bottle holds 210 mL, and a 1 L bottle holds 720 mL. Sort by how much more water each could hold.</p>
+<ul class="fallback"><li>750 mL bottle</li><li>1 L bottle</li><li>600 mL bottle</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">750 mL bottle</button><button type="button" data-pos="2">1 L bottle</button><button type="button" data-pos="0">600 mL bottle</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>600 mL bottle</li><li>750 mL bottle</li><li>1 L bottle</li></ol><p>The three remaining capacities are 390 mL, 350 mL and 280 mL. Converting one litre to 1,000 mL makes the comparison possible.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-bottle-has-the-most-space-left.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 11 of 21</div>
+<h2 tabindex="-1">Merge three out-of-order water log entries</h2><p class="prompt">A train leaves at 8:20. A kitchen entry was logged 15 minutes before departure. A platform entry was logged four minutes before departure. A desk entry was logged 45 minutes after departure. Arrange entries by time.</p>
+<ul class="fallback"><li>Platform entry</li><li>Kitchen entry</li><li>Desk entry</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Platform entry</button><button type="button" data-pos="0">Kitchen entry</button><button type="button" data-pos="2">Desk entry</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Kitchen entry</li><li>Platform entry</li><li>Desk entry</li></ol><p>The entries occurred at 8:05, 8:16 and 9:05. The train time acts as the shared reference.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/merge-three-out-of-order-water-log-entries.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 12 of 21</div>
+<h2 tabindex="-1">Which measuring cup represents the smallest pour?</h2><p class="prompt">One cup holds 0.24 L. Another holds half of 500 mL. The third holds three 90 mL measures. Sort these pour sizes from smallest to largest.</p>
+<ul class="fallback"><li>Three 90 mL measures</li><li>0.24 L cup</li><li>Half of 500 mL</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Three 90 mL measures</button><button type="button" data-pos="0">0.24 L cup</button><button type="button" data-pos="1">Half of 500 mL</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>0.24 L cup</li><li>Half of 500 mL</li><li>Three 90 mL measures</li></ol><p>Convert everything to millilitres. The amounts are 240 mL, 250 mL and 270 mL.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-measuring-cup-represents-the-smallest-pour.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 13 of 21</div>
+<h2 tabindex="-1">Put a reminder-label edit history back together</h2><p class="prompt">An organizer creates a reminder labeled Blue folder. A later edit renames it Travel folder. The final change adds the word Archive to that new label. Sort the three snapshots by edit order.</p>
+<ul class="fallback"><li>Blue folder</li><li>Travel folder archive</li><li>Travel folder</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Blue folder</button><button type="button" data-pos="2">Travel folder archive</button><button type="button" data-pos="1">Travel folder</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Blue folder</li><li>Travel folder</li><li>Travel folder archive</li></ol><p>The rename replaces the original label. The archive change explicitly applies to the renamed version.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-a-reminder-label-edit-history-back-together.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 14 of 21</div>
+<h2 tabindex="-1">Which reminder export has the latest correction?</h2><p class="prompt">Export A was made at 8:03 a.m. on May 9. Export B was made 18 minutes before A. Export C was made the evening of May 8. Put the exports in chronological order, earliest first.</p>
+<ul class="fallback"><li>Export B</li><li>Export C</li><li>Export A</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Export B</button><button type="button" data-pos="0">Export C</button><button type="button" data-pos="2">Export A</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Export C</li><li>Export B</li><li>Export A</li></ol><p>C belongs to the previous date. On May 9, B was made at 7:45 a.m. and A at 8:03.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-reminder-export-has-the-latest-correction.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 15 of 21</div>
+<h2 tabindex="-1">Merge reminder records from three time zones</h2><p class="prompt">Three reminder records were saved on the same date. The desk export says 13:35 UTC. The laptop says 08:40 at UTC minus five hours. The phone says 15:55 at UTC plus two hours. Sort the records by their actual save times, earliest first.</p>
+<ul class="fallback"><li>Laptop export</li><li>Phone export</li><li>Desk export</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Laptop export</button><button type="button" data-pos="2">Phone export</button><button type="button" data-pos="0">Desk export</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Desk export</li><li>Laptop export</li><li>Phone export</li></ol><p>In UTC the desk reads 13:35, the laptop 13:40 and the phone 13:55. Add five hours to the laptop time and subtract two from the phone time.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/merge-reminder-records-from-three-time-zones.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 16 of 21</div>
+<h2 tabindex="-1">A journal timeline with a late entry</h2><p class="prompt">Three journal entries were typed on the same Sunday. The concert entry recalls Friday night. The lunch entry recalls the following Saturday. The platform entry recalls the morning before that Friday concert. Order the memories by when they happened.</p>
+<ul class="fallback"><li>Saturday lunch</li><li>Friday concert</li><li>Platform morning</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Saturday lunch</button><button type="button" data-pos="1">Friday concert</button><button type="button" data-pos="0">Platform morning</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Platform morning</li><li>Friday concert</li><li>Saturday lunch</li></ol><p>The platform memory precedes Friday evening. Saturday’s lunch comes after the concert even though all three entries share one typing date.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/a-journal-timeline-with-a-late-entry.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 17 of 21</div>
+<h2 tabindex="-1">Sort the journal tags by entries per week</h2><p class="prompt">In a four-week diary, the garden tag appears 12 times. The work tag appears ten times in five weeks. The music tag appears six times in four weeks. Sort the tags by average entries per week, lowest first.</p>
+<ul class="fallback"><li>Garden</li><li>Music</li><li>Work</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Garden</button><button type="button" data-pos="0">Music</button><button type="button" data-pos="1">Work</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Music</li><li>Work</li><li>Garden</li></ol><p>Music averages 1.5 entries per week, work averages 2 and garden averages 3. Equal totals would not account for the different recording windows.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-the-journal-tags-by-entries-per-week.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 18 of 21</div>
+<h2 tabindex="-1">Find the earliest annotation in an atlas session</h2><p class="prompt">A reader closes an atlas session at 4:30. A label was bookmarked 19 minutes before closing. A diagram note was saved six minutes after that bookmark. A glossary entry was opened four minutes before closing. Arrange the annotations and lookup by time.</p>
+<ul class="fallback"><li>Save the diagram note</li><li>Open the glossary entry</li><li>Bookmark a label</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Save the diagram note</button><button type="button" data-pos="2">Open the glossary entry</button><button type="button" data-pos="0">Bookmark a label</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Bookmark a label</li><li>Save the diagram note</li><li>Open the glossary entry</li></ol><p>The bookmark is at 4:11, the note at 4:17 and the glossary lookup at 4:26.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-earliest-annotation-in-an-atlas-session.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 19 of 21</div>
+<h2 tabindex="-1">Which anatomy study page was revisited most often?</h2><p class="prompt">In a practice notebook, count return visits after the first visit. The ear page was opened five times, the elbow page three times, and the hand page four times. Rank by return visits, greatest first.</p>
+<ul class="fallback"><li>Elbow page</li><li>Ear page</li><li>Hand page</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Elbow page</button><button type="button" data-pos="0">Ear page</button><button type="button" data-pos="1">Hand page</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Ear page</li><li>Hand page</li><li>Elbow page</li></ol><p>Subtract the original visit from each count. The ear has four returns, the hand three and the elbow two.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-anatomy-study-page-was-revisited-most-often.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 20 of 21</div>
+<h2 tabindex="-1">Rebuild a quick-note timeline around a bus ride</h2><p class="prompt">A bus departs at 3:40 p.m. A notebook entry at the stop was saved seven minutes before departure. A seat note was saved five minutes after departure. A gate note was saved six minutes after the seat note. Sort these personal log entries by time.</p>
+<ul class="fallback"><li>Seat note</li><li>Stop note</li><li>Gate note</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Seat note</button><button type="button" data-pos="0">Stop note</button><button type="button" data-pos="2">Gate note</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Stop note</li><li>Seat note</li><li>Gate note</li></ol><p>The stop note is at 3:33, the seat note at 3:45 and the gate note at 3:51. The final six minutes start at the seat note.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-quick-note-timeline-around-a-bus-ride.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 21 of 21</div>
+<h2 tabindex="-1">Which check-in log has the longest gap?</h2><p class="prompt">Compare the elapsed time between entries in three sample logs. Tuesday runs 12:48–1:11 p.m. (starting at 12:48 p.m.), Thursday 11:12–11:42 a.m., and Saturday 4:07–4:25 p.m. Arrange the days from longest gap to shortest.</p>
+<ul class="fallback"><li>Saturday</li><li>Thursday</li><li>Tuesday</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Saturday</button><button type="button" data-pos="0">Thursday</button><button type="button" data-pos="1">Tuesday</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Thursday</li><li>Tuesday</li><li>Saturday</li></ol><p>The gaps are 30 minutes on Thursday, 23 on Tuesday and 18 on Saturday. Tuesday crosses the hour, so add its 12 minutes before 1:00 to the 11 minutes after.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-check-in-log-has-the-longest-gap.html?via=offline">Open this puzzle online</a></footer></article></main><script>
+(() => {
+  const cards = [...document.querySelectorAll('article[data-puzzle]')];
+  if (!cards.length) return;
+  const picker = document.querySelector('#picker'), select = picker.querySelector('select');
+  const solved = new Set(), total = document.querySelector('#progress');
+  function show(index, focus) {
+    cards.forEach((card, i) => {card.hidden = i !== index;});
+    select.selectedIndex = index;
+    if (focus) cards[index].querySelector('h2').focus();
+  }
+  cards.forEach((card, index) => {
+    const controls = card.querySelector('.controls'), picked = card.querySelector('.picked');
+    const choices = [...card.querySelectorAll('.choices button')], order = [];
+    const feedback = card.querySelector('.feedback'), answer = card.querySelector('details');
+    const undo = controls.querySelector('[data-undo]'), check = controls.querySelector('[data-check]');
+    function draw() {
+      picked.replaceChildren(...order.map(button => {
+        const item = document.createElement('li');item.textContent = button.textContent;return item;
+      }));
+      choices.forEach(b => {b.disabled = order.includes(b);});
+      undo.disabled = order.length === 0;
+      check.disabled = order.length !== choices.length;
+    }
+    choices.forEach(button => button.addEventListener('click', () => {
+      order.push(button);feedback.textContent = '';draw();
+      (choices.find(b => !b.disabled) || check).focus();
+    }));
+    undo.addEventListener('click', () => {
+      const previous = order.pop();feedback.textContent = '';draw();
+      if(previous) previous.focus();
+    });
+    check.addEventListener('click', () => {
+      if (order.every((b,i) => Number(b.dataset.pos) === i)) {
+        solved.add(index);total.textContent = solved.size + ' of ' + cards.length + ' solved';
+        feedback.textContent = 'In order. Read the reasoning below.';answer.open = true;
+      } else {
+        feedback.textContent = 'That order does not fit all the clues. Use Undo to change it, or open the solution.';
+      }
+    });
+    const next = controls.querySelector('[data-next]');
+    if (next) next.addEventListener('click', () => show(index + 1, true));
+    card.querySelector('.interactive').hidden = false;
+    card.querySelector('.fallback').hidden = true;
+    draw();
+  });
+  select.addEventListener('change', () => show(select.selectedIndex, true));
+  picker.hidden = false;total.hidden = false;show(0,false);
+})();
+</script></body></html>

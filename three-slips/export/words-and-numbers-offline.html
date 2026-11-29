@@ -1,0 +1,300 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Words and numbers | Put It in Order</title><style>
+:root{color-scheme:light;--ink:#192821;--paper:#f7f5e9;--green:#10492f;--accent:#d2ff6d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);
+font:1.05rem/1.55 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:2px solid var(--ink);margin-bottom:1.8rem;padding-bottom:1.1rem}
+header p{margin:.5rem 0}.mark,.tag{font-size:.88rem;letter-spacing:.08em;font-weight:750}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13;overflow-wrap:anywhere}
+h1{font-size:clamp(2.25rem,7vw,3.9rem);margin:.35rem 0}h2{font-size:clamp(1.65rem,4vw,2.65rem);margin:.6rem 0}
+a{color:var(--green);text-underline-offset:.2em}button,select{font:inherit;color:inherit}
+.picker{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}.picker label{font-weight:650}
+select{max-width:100%;padding:.5rem;border:1px solid var(--ink);background:white}
+article{background:white;border:1px solid #a6b3a5;border-top:.45rem solid var(--green);margin:1rem 0;padding:clamp(1rem,4vw,2rem)}
+.tag{color:#526453}.prompt{margin:1rem 0 1.35rem}.choices,.picked,.controls{display:flex;gap:.5rem;flex-wrap:wrap}
+.choices{flex-direction:column}.choices button,.controls button{border:1px solid var(--ink);background:#edf2e7;
+padding:.62rem .85rem;text-align:left;border-radius:.35rem;cursor:pointer;min-height:2.8rem}
+button:disabled{opacity:.58;cursor:default}.controls{margin-top:1rem}.controls .primary{background:var(--green);color:white}
+.picked{list-style:decimal inside;display:block;padding:0}.picked li{padding:.3rem .6rem;border-left:3px solid var(--green);margin:.3rem 0}
+.feedback{font-weight:650;color:var(--green)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a5410d;outline-offset:3px}
+details{margin:1rem 0;padding:.65rem .8rem;background:#f3f5ec}summary{cursor:pointer}footer{margin-top:1.4rem;border-top:1px solid #c9cfc1;padding-top:.8rem}
+button[data-next]{background:var(--accent)}[hidden]{display:none!important}.small{font-size:.92rem}
+</style></head><body><main>
+<header><p class="mark">HONEST LITTLE APPS</p><h1>Words and numbers</h1>
+<p>Read the clues, then choose the three tiles from first to last. Open the solution to compare your reasoning.</p></header>
+<div id="picker" class="picker" hidden><label for="puzzle">Choose a puzzle</label><select id="puzzle"><option>1. Solve a three-key gate dependency</option><option>2. Which pressure plates open the last door?</option><option>3. Trace a one-way maze from painted arrows</option><option>4. Rank three gate routes by move cost</option><option>5. Read a mirror maze code from the exit side</option><option>6. Open three gates with an alternating token</option><option>7. Understand &#x27;push it back&#x27; in a meeting message</option><option>8. Follow &#x27;by the time&#x27; in a train announcement</option><option>9. What does &#x27;the one before last&#x27; mean?</option><option>10. Recover the order of a corrected café order</option><option>11. Read &#x27;not until&#x27; in a voicemail</option><option>12. Decode a three-stop platform announcement</option><option>13. Which pocket has the most change?</option><option>14. Sort the ribbons without a ruler</option><option>15. Read the library slip before arranging the scene</option><option>16. Which snack box costs least per apple?</option><option>17. Order the number bonds by their missing half</option><option>18. Which split of 16 is most even?</option><option>19. Make 30 by moving one counter at a time</option><option>20. Build the next ten from leftover counters</option><option>21. Date three undated notices from a fictional ferry archive</option><option>22. Reconstruct a fictional newspaper correction</option><option>23. Which station photograph came first?</option><option>24. Reconstruct an archive stamp from its overlapping ink</option><option>25. Rank the hidden digits in three sum clues</option><option>26. Sort two-digit numbers using their digit sums</option><option>27. Find the missing tile in a shuffled magic square</option><option>28. Which clue leaves the fewest possible numbers?</option><option>29. Recover a number path from adjacent pair sums</option><option>30. Trace a grid route from three coordinates</option><option>31. Rebuild a route from its running totals</option><option>32. Recover a broken path from matching endpoints</option></select></div>
+<p id="progress" class="small" aria-live="polite" hidden>0 of 32 solved</p>
+<article data-puzzle><div class="tag">Puzzle 1 of 32</div>
+<h2 tabindex="-1">Solve a three-key gate dependency</h2><p class="prompt">In this maze the glass key starts in your pocket. The glass gate hides the copper key, the copper gate hides the chalk key, and no gate can be opened without its matching key. Open all three gates.</p>
+<ul class="fallback"><li>Chalk gate</li><li>Glass gate</li><li>Copper gate</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Chalk gate</button><button type="button" data-pos="0">Glass gate</button><button type="button" data-pos="1">Copper gate</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Glass gate</li><li>Copper gate</li><li>Chalk gate</li></ol><p>Only the glass gate is available initially. Each opened gate supplies exactly the key needed for the next move.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/solve-a-three-key-gate-dependency.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 2 of 32</div>
+<h2 tabindex="-1">Which pressure plates open the last door?</h2><p class="prompt">The final lamp needs a charged coil. Charging the coil needs a raised bridge, and raising the bridge needs only a footstep on its own plate. Each plate can be used once. Order the three steps.</p>
+<ul class="fallback"><li>Light the lamp</li><li>Raise the bridge</li><li>Charge the coil</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Light the lamp</button><button type="button" data-pos="0">Raise the bridge</button><button type="button" data-pos="1">Charge the coil</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Raise the bridge</li><li>Charge the coil</li><li>Light the lamp</li></ol><p>The coil depends on the bridge and the lamp depends on the coil. Building backward from the lamp fixes the entire chain.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-pressure-plates-open-the-last-door.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 3 of 32</div>
+<h2 tabindex="-1">Trace a one-way maze from painted arrows</h2><p class="prompt">You stand west of the three chambers. The entrance points only to Lime. From Moss an arrow exits the maze, and the only unused chamber between Lime and Moss is Ash. Visit each chamber once and leave from Moss.</p>
+<ul class="fallback"><li>Moss</li><li>Lime</li><li>Ash</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Moss</button><button type="button" data-pos="0">Lime</button><button type="button" data-pos="1">Ash</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Lime</li><li>Ash</li><li>Moss</li></ol><p>Lime is forced by the entrance and Moss by the exit. That leaves exactly one middle chamber, Ash.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/trace-a-one-way-maze-from-painted-arrows.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 4 of 32</div>
+<h2 tabindex="-1">Rank three gate routes by move cost</h2><p class="prompt">In this paper maze, a step costs 1 move and opening a gate costs 2 extra moves. Pine takes 4 steps and 2 gates, Ink takes 6 steps and no gates, and Rust takes 5 steps and 2 gates. Rank total move counts.</p>
+<ul class="fallback"><li>Rust</li><li>Pine</li><li>Ink</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Rust</button><button type="button" data-pos="1">Pine</button><button type="button" data-pos="0">Ink</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Ink</li><li>Pine</li><li>Rust</li></ol><p>Ink costs 6 moves, Pine 8 and Rust 9. A shorter path can cost more when it includes gates.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rank-three-gate-routes-by-move-cost.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 5 of 32</div>
+<h2 tabindex="-1">Read a mirror maze code from the exit side</h2><p class="prompt">The code at the entrance is formed by three symbols. The sun is to the left of the leaf, and the key lies between them. The exit reads the code in the opposite direction. Enter the exit code.</p>
+<ul class="fallback"><li>Key</li><li>Leaf</li><li>Sun</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Key</button><button type="button" data-pos="0">Leaf</button><button type="button" data-pos="2">Sun</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Leaf</li><li>Key</li><li>Sun</li></ol><p>From the entrance, the only arrangement is sun, key, leaf. The exit reads the sequence from right to left.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-a-mirror-maze-code-from-the-exit-side.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 6 of 32</div>
+<h2 tabindex="-1">Open three gates with an alternating token</h2><p class="prompt">A counter starts at zero and increases by one after every gate. Copper opens only when the counter equals 2, Violet only at 0 and Pearl only at 1. Use every gate exactly once.</p>
+<ul class="fallback"><li>Violet</li><li>Copper</li><li>Pearl</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Violet</button><button type="button" data-pos="2">Copper</button><button type="button" data-pos="1">Pearl</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Violet</li><li>Pearl</li><li>Copper</li></ol><p>The counter is checked before it rises. The successive check values are 0, 1 and 2.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/open-three-gates-with-an-alternating-token.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 7 of 32</div>
+<h2 tabindex="-1">Understand &#x27;push it back&#x27; in a meeting message</h2><p class="prompt">A message reads, “The review was at ten. Push it back half an hour. The debrief stays fifteen minutes after the review starts.” Order the original slot, revised start and revised debrief.</p>
+<ul class="fallback"><li>Original review slot</li><li>Revised debrief</li><li>Revised review start</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Original review slot</button><button type="button" data-pos="2">Revised debrief</button><button type="button" data-pos="1">Revised review start</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Original review slot</li><li>Revised review start</li><li>Revised debrief</li></ol><p>In this message, pushing the review back moves it later to 10:30. The debrief therefore begins at 10:45.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/understand-push-it-back-in-a-meeting-message.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 8 of 32</div>
+<h2 tabindex="-1">Follow &#x27;by the time&#x27; in a train announcement</h2><p class="prompt">Read the announcement. “By the time we reached Mill Street, the rain had started. It cleared just after we passed Mill Street station.” Put the three events in order.</p>
+<ul class="fallback"><li>The rain starts</li><li>The rain clears</li><li>The train reaches Mill Street</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">The rain starts</button><button type="button" data-pos="2">The rain clears</button><button type="button" data-pos="1">The train reaches Mill Street</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>The rain starts</li><li>The train reaches Mill Street</li><li>The rain clears</li></ol><p>The past perfect places the start of the rain before arrival. “Just after” puts the clearing on the other side of the stop.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/follow-by-the-time-in-a-train-announcement.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 9 of 32</div>
+<h2 tabindex="-1">What does &#x27;the one before last&#x27; mean?</h2><p class="prompt">A listener hears, “The parcel shop is the last stop. The florist is the one before last. Hop off two stops before the parcel shop for the gallery.” List the stops in travel order.</p>
+<ul class="fallback"><li>Florist</li><li>Gallery</li><li>Parcel shop</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Florist</button><button type="button" data-pos="0">Gallery</button><button type="button" data-pos="2">Parcel shop</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Gallery</li><li>Florist</li><li>Parcel shop</li></ol><p>Counting back from the final stop puts the florist one stop earlier and the gallery two stops earlier.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/what-does-the-one-before-last-mean.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 10 of 32</div>
+<h2 tabindex="-1">Recover the order of a corrected café order</h2><p class="prompt">A cashier asks which drink was ordered first. The recording says, “The tea was after the cocoa. The coffee came last. Sorry, I mean the coffee came between the cocoa and the tea.” Use the correction to reconstruct the order.</p>
+<ul class="fallback"><li>Tea</li><li>Coffee</li><li>Cocoa</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Tea</button><button type="button" data-pos="1">Coffee</button><button type="button" data-pos="0">Cocoa</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Cocoa</li><li>Coffee</li><li>Tea</li></ol><p>The speaker replaces the claim about coffee being last. The correction keeps cocoa before tea and inserts coffee between the two.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/recover-the-order-of-a-corrected-cafe-order.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 11 of 32</div>
+<h2 tabindex="-1">Read &#x27;not until&#x27; in a voicemail</h2><p class="prompt">Sam says, “I didn&#x27;t call the repair shop until I found my ticket. I only found it after Mira sent the photo.” Put the three actions in time order.</p>
+<ul class="fallback"><li>Sam calls the shop</li><li>Sam finds the ticket</li><li>Mira sends the photo</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Sam calls the shop</button><button type="button" data-pos="1">Sam finds the ticket</button><button type="button" data-pos="0">Mira sends the photo</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Mira sends the photo</li><li>Sam finds the ticket</li><li>Sam calls the shop</li></ol><p>The photo precedes finding the ticket. “Didn&#x27;t call until” makes finding the ticket the condition for placing the call.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-not-until-in-a-voicemail.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 12 of 32</div>
+<h2 tabindex="-1">Decode a three-stop platform announcement</h2><p class="prompt">An announcer says, “After Fern, we run straight to Quay. Before Fern, we&#x27;ll make our usual stop at Bell.” List the stations as the passengers will hear them called.</p>
+<ul class="fallback"><li>Fern</li><li>Bell</li><li>Quay</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Fern</button><button type="button" data-pos="0">Bell</button><button type="button" data-pos="2">Quay</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Bell</li><li>Fern</li><li>Quay</li></ol><p>Both phrases are anchored to Fern. “Before” places Bell on the approach and “after” puts Quay on the far side.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/decode-a-three-stop-platform-announcement.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 13 of 32</div>
+<h2 tabindex="-1">Which pocket has the most change?</h2><p class="prompt">Count each pocket and put the amounts in order from least to greatest. A nickel is 5 cents, a dime is 10, and a quarter is 25.</p>
+<ul class="fallback"><li>A quarter and three nickels</li><li>Two quarters</li><li>Three dimes and a nickel</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">A quarter and three nickels</button><button type="button" data-pos="2">Two quarters</button><button type="button" data-pos="0">Three dimes and a nickel</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Three dimes and a nickel</li><li>A quarter and three nickels</li><li>Two quarters</li></ol><p>The pockets hold 35, 40 and 50 cents. The middle pocket has more coins than the last one, but less money.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-pocket-has-the-most-change.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 14 of 32</div>
+<h2 tabindex="-1">Sort the ribbons without a ruler</h2><p class="prompt">At the craft table, Green is 5 cm longer than Red. Blue is 3 cm shorter than Green. Sort the ribbons from shortest to longest.</p>
+<ul class="fallback"><li>Blue ribbon</li><li>Green ribbon</li><li>Red ribbon</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Blue ribbon</button><button type="button" data-pos="2">Green ribbon</button><button type="button" data-pos="0">Red ribbon</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Red ribbon</li><li>Blue ribbon</li><li>Green ribbon</li></ol><p>Imagine Red is 10 cm. Green would be 15 cm and Blue 12 cm. The order stays the same whatever length Red actually has.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-the-ribbons-without-a-ruler.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 15 of 32</div>
+<h2 tabindex="-1">Read the library slip before arranging the scene</h2><p class="prompt">A story reads, ‘By the time June returned the atlas, she had already copied the map. Only after the return did she board the tram.’ Put June&#x27;s actions in time order.</p>
+<ul class="fallback"><li>Copy the map</li><li>Board the tram</li><li>Return the atlas</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Copy the map</button><button type="button" data-pos="2">Board the tram</button><button type="button" data-pos="1">Return the atlas</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Copy the map</li><li>Return the atlas</li><li>Board the tram</li></ol><p>‘Already’ puts the copying before the return. ‘Only after’ places the tram ride last. The first action mentioned in a sentence need not happen first.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-the-library-slip-before-arranging-the-scene.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 16 of 32</div>
+<h2 tabindex="-1">Which snack box costs least per apple?</h2><p class="prompt">Three stalls sell apples in boxes. Rank the deals from the lowest to the highest price per apple. Use the full box price on each tile.</p>
+<ul class="fallback"><li>Five apples for $2.00</li><li>Three apples for $1.50</li><li>Four apples for $1.80</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Five apples for $2.00</button><button type="button" data-pos="2">Three apples for $1.50</button><button type="button" data-pos="1">Four apples for $1.80</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Five apples for $2.00</li><li>Four apples for $1.80</li><li>Three apples for $1.50</li></ol><p>Dividing the box price by the number of apples gives 40, 45 and 50 cents each. The cheapest whole box has the highest price per apple.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-snack-box-costs-least-per-apple.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 17 of 32</div>
+<h2 tabindex="-1">Order the number bonds by their missing half</h2><p class="prompt">Each pair must add to 18. Sort the tiles by the size of the missing number, smallest first.</p>
+<ul class="fallback"><li>14 + □</li><li>5 + □</li><li>9 + □</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">14 + □</button><button type="button" data-pos="2">5 + □</button><button type="button" data-pos="1">9 + □</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>14 + □</li><li>9 + □</li><li>5 + □</li></ol><p>Subtract each visible number from 18. The three partners are 4, 9 and 13. The largest visible number leaves the smallest gap.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/order-the-number-bonds-by-their-missing-half.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 18 of 32</div>
+<h2 tabindex="-1">Which split of 16 is most even?</h2><p class="prompt">All three pairs total 16. Order them by the distance between the two numbers, from the smallest gap to the largest.</p>
+<ul class="fallback"><li>5 and 11</li><li>2 and 14</li><li>7 and 9</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">5 and 11</button><button type="button" data-pos="2">2 and 14</button><button type="button" data-pos="0">7 and 9</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>7 and 9</li><li>5 and 11</li><li>2 and 14</li></ol><p>The differences are 2, 6 and 12. Equal totals can hide very different-sized gaps between the parts.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-split-of-16-is-most-even.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 19 of 32</div>
+<h2 tabindex="-1">Make 30 by moving one counter at a time</h2><p class="prompt">Two bowls start with 12 and 18 counters. At each bell move exactly one counter from the larger bowl to the smaller bowl. Arrange the snapshots after bells one, two and three.</p>
+<ul class="fallback"><li>14 and 16</li><li>13 and 17</li><li>15 and 15</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">14 and 16</button><button type="button" data-pos="0">13 and 17</button><button type="button" data-pos="2">15 and 15</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>13 and 17</li><li>14 and 16</li><li>15 and 15</li></ol><p>Each move raises the smaller number by one and lowers the larger by one. The total stays 30 and the gap shrinks by two each time.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/make-30-by-moving-one-counter-at-a-time.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 20 of 32</div>
+<h2 tabindex="-1">Build the next ten from leftover counters</h2><p class="prompt">Each tile gives the number of counters in a tray. Order the trays by how many MORE counters they need to reach the next multiple of ten, fewest first.</p>
+<ul class="fallback"><li>Tray with 62</li><li>Tray with 28</li><li>Tray with 45</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Tray with 62</button><button type="button" data-pos="0">Tray with 28</button><button type="button" data-pos="1">Tray with 45</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Tray with 28</li><li>Tray with 45</li><li>Tray with 62</li></ol><p>28 needs 2 to reach 30, 45 needs 5 to reach 50, and 62 needs 8 to reach 70. Only the ones digit matters here.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/build-the-next-ten-from-leftover-counters.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 21 of 32</div>
+<h2 tabindex="-1">Date three undated notices from a fictional ferry archive</h2><p class="prompt">An island archive holds three undated notices. A fare experiment was approved before its first tickets could be sold. A later audit counts only tickets issued during that experiment. Order the records.</p>
+<ul class="fallback"><li>Auditor totals the trial tickets</li><li>Boat clerk issues trial ticket 001</li><li>Council approves the trial fare</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Auditor totals the trial tickets</button><button type="button" data-pos="1">Boat clerk issues trial ticket 001</button><button type="button" data-pos="0">Council approves the trial fare</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Council approves the trial fare</li><li>Boat clerk issues trial ticket 001</li><li>Auditor totals the trial tickets</li></ol><p>Approval makes the trial possible. Issuing the first ticket creates an item the auditor can later count. The number 001 belongs to the trial series, not the archive.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/date-three-undated-notices-from-a-fictional-ferry-archive.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 22 of 32</div>
+<h2 tabindex="-1">Reconstruct a fictional newspaper correction</h2><p class="prompt">A printer kept three scraps from one issue. The corrected plate existed only after a reader pointed out the wrong tide time. The reader wrote after buying the issue. Arrange the scraps by when each was made.</p>
+<ul class="fallback"><li>Reader&#x27;s note reporting the misprint</li><li>New plate engraved with ‘low tide 7:40’</li><li>Issue printed with ‘low tide 7:10’</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Reader&#x27;s note reporting the misprint</button><button type="button" data-pos="2">New plate engraved with ‘low tide 7:40’</button><button type="button" data-pos="0">Issue printed with ‘low tide 7:10’</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Issue printed with ‘low tide 7:10’</li><li>Reader&#x27;s note reporting the misprint</li><li>New plate engraved with ‘low tide 7:40’</li></ol><p>A bought copy had to exist before the reader could flag the printed time. The corrected plate comes after that note. These scraps date the correction without establishing the real tide.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/reconstruct-a-fictional-newspaper-correction.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 23 of 32</div>
+<h2 tabindex="-1">Which station photograph came first?</h2><p class="prompt">In a fictional town, a clock was fitted to the original depot. The depot then kept its clock while its plank platform was replaced with brick. Order three photographs from earliest to latest.</p>
+<ul class="fallback"><li>Plank platform, bare clock bracket</li><li>Brick platform, clock on the bracket</li><li>Plank platform, clock on the bracket</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Plank platform, bare clock bracket</button><button type="button" data-pos="2">Brick platform, clock on the bracket</button><button type="button" data-pos="1">Plank platform, clock on the bracket</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Plank platform, bare clock bracket</li><li>Plank platform, clock on the bracket</li><li>Brick platform, clock on the bracket</li></ol><p>The first two photographs share the plank platform, so the presence of the clock separates them. Brick appears only after the photograph showing both planks and clock.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-station-photograph-came-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 24 of 32</div>
+<h2 tabindex="-1">Reconstruct an archive stamp from its overlapping ink</h2><p class="prompt">Under a magnifier, green ink crosses over dry violet ink. Black ink crosses over dry green ink. In this fictional archive all three marks were applied once. Arrange them from earliest to latest.</p>
+<ul class="fallback"><li>Black shelf number</li><li>Green catalog mark</li><li>Violet receiving stamp</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Black shelf number</button><button type="button" data-pos="1">Green catalog mark</button><button type="button" data-pos="0">Violet receiving stamp</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Violet receiving stamp</li><li>Green catalog mark</li><li>Black shelf number</li></ol><p>A dry lower layer had to be present when the next mark crossed it. Green sits above violet, and black sits above green. The printed dates on the stamps are unnecessary.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/reconstruct-an-archive-stamp-from-its-overlapping-ink.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 25 of 32</div>
+<h2 tabindex="-1">Rank the hidden digits in three sum clues</h2><p class="prompt">Each box stands for one digit. Work out the digit in each tile, then sort the tiles by digit from smallest to largest.</p>
+<ul class="fallback"><li>2 × □ = 10</li><li>17 − □ = 9</li><li>□ + 8 = 11</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">2 × □ = 10</button><button type="button" data-pos="2">17 − □ = 9</button><button type="button" data-pos="0">□ + 8 = 11</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>□ + 8 = 11</li><li>2 × □ = 10</li><li>17 − □ = 9</li></ol><p>The clues give 3, 5 and 8. In the last clue, subtracting 9 from 17 finds the hidden number that was taken away.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rank-the-hidden-digits-in-three-sum-clues.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 26 of 32</div>
+<h2 tabindex="-1">Sort two-digit numbers using their digit sums</h2><p class="prompt">Use only the numbers 31, 42 and 53. Match each to its clue and put the clues in increasing order of the matched number.</p>
+<ul class="fallback"><li>Its digits total 8</li><li>Its digits total 4</li><li>Its digits total 6</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Its digits total 8</button><button type="button" data-pos="0">Its digits total 4</button><button type="button" data-pos="1">Its digits total 6</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Its digits total 4</li><li>Its digits total 6</li><li>Its digits total 8</li></ol><p>3 + 1 is 4, 4 + 2 is 6 and 5 + 3 is 8. Those clues identify 31, 42 and 53 in that order.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-two-digit-numbers-using-their-digit-sums.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 27 of 32</div>
+<h2 tabindex="-1">Find the missing tile in a shuffled magic square</h2><p class="prompt">Three rows must each add to 15. Rank the rows by their missing entry, smallest first.</p>
+<ul class="fallback"><li>3, □, 7</li><li>4, □, 2</li><li>8, □, 6</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">3, □, 7</button><button type="button" data-pos="2">4, □, 2</button><button type="button" data-pos="0">8, □, 6</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>8, □, 6</li><li>3, □, 7</li><li>4, □, 2</li></ol><p>The visible entries total 14, 10 and 6. Their complements to 15 are 1, 5 and 9.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-missing-tile-in-a-shuffled-magic-square.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 28 of 32</div>
+<h2 tabindex="-1">Which clue leaves the fewest possible numbers?</h2><p class="prompt">The possible numbers are the integers 1 through 12. Apply each clue separately. Sort the clues from the fewest surviving numbers to the most.</p>
+<ul class="fallback"><li>An even number</li><li>A multiple of five</li><li>A multiple of three</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">An even number</button><button type="button" data-pos="0">A multiple of five</button><button type="button" data-pos="1">A multiple of three</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>A multiple of five</li><li>A multiple of three</li><li>An even number</li></ol><p>Multiples of five leave 5 and 10. Multiples of three leave 3, 6, 9 and 12. Six even numbers remain after the last clue.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-clue-leaves-the-fewest-possible-numbers.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 29 of 32</div>
+<h2 tabindex="-1">Recover a number path from adjacent pair sums</h2><p class="prompt">A path visits 3, 4 and 9 exactly once. The first two cells sum to 13. The last two sum to 7. Arrange the cells from first to last.</p>
+<ul class="fallback"><li>Cell 9</li><li>Cell 3</li><li>Cell 4</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Cell 9</button><button type="button" data-pos="2">Cell 3</button><button type="button" data-pos="1">Cell 4</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Cell 9</li><li>Cell 4</li><li>Cell 3</li></ol><p>Only 9 and 4 make 13. Only 4 and 3 make 7. The shared number, 4, must sit in the middle, which fixes both ends.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/recover-a-number-path-from-adjacent-pair-sums.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 30 of 32</div>
+<h2 tabindex="-1">Trace a grid route from three coordinates</h2><p class="prompt">Columns run A to C from left to right. Rows run 1 to 3 from top to bottom. From A1 move down twice, then right once. Arrange the three landing cells.</p>
+<ul class="fallback"><li>B3</li><li>A3</li><li>A2</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">B3</button><button type="button" data-pos="1">A3</button><button type="button" data-pos="0">A2</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>A2</li><li>A3</li><li>B3</li></ol><p>A downward step changes the row number. After two such steps you are at A3. The rightward step changes only the column, ending at B3.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/trace-a-grid-route-from-three-coordinates.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 31 of 32</div>
+<h2 tabindex="-1">Rebuild a route from its running totals</h2><p class="prompt">A path starts at zero and visits each of the three tiles once. Its totals after each stop were 4, 11 and 13. Arrange the tiles by the order visited.</p>
+<ul class="fallback"><li>Add 4</li><li>Add 2</li><li>Add 7</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Add 4</button><button type="button" data-pos="2">Add 2</button><button type="button" data-pos="1">Add 7</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Add 4</li><li>Add 7</li><li>Add 2</li></ol><p>The first step adds 4. The jump from 4 to 11 adds 7, and the last jump from 11 to 13 adds 2.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-route-from-its-running-totals.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 32 of 32</div>
+<h2 tabindex="-1">Recover a broken path from matching endpoints</h2><p class="prompt">Start at node 2 and finish at node 8. Each arrow is one-way. Join the three path pieces so the end of each piece matches the start of the next.</p>
+<ul class="fallback"><li>1 → 8</li><li>2 → 5</li><li>5 → 1</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">1 → 8</button><button type="button" data-pos="0">2 → 5</button><button type="button" data-pos="1">5 → 1</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>2 → 5</li><li>5 → 1</li><li>1 → 8</li></ol><p>Only the 2 → 5 piece begins at the start. It hands off at 5, which fixes the middle piece. That leaves the connection from 1 to 8.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/recover-a-broken-path-from-matching-endpoints.html?via=offline">Open this puzzle online</a></footer></article></main><script>
+(() => {
+  const cards = [...document.querySelectorAll('article[data-puzzle]')];
+  if (!cards.length) return;
+  const picker = document.querySelector('#picker'), select = picker.querySelector('select');
+  const solved = new Set(), total = document.querySelector('#progress');
+  function show(index, focus) {
+    cards.forEach((card, i) => {card.hidden = i !== index;});
+    select.selectedIndex = index;
+    if (focus) cards[index].querySelector('h2').focus();
+  }
+  cards.forEach((card, index) => {
+    const controls = card.querySelector('.controls'), picked = card.querySelector('.picked');
+    const choices = [...card.querySelectorAll('.choices button')], order = [];
+    const feedback = card.querySelector('.feedback'), answer = card.querySelector('details');
+    const undo = controls.querySelector('[data-undo]'), check = controls.querySelector('[data-check]');
+    function draw() {
+      picked.replaceChildren(...order.map(button => {
+        const item = document.createElement('li');item.textContent = button.textContent;return item;
+      }));
+      choices.forEach(b => {b.disabled = order.includes(b);});
+      undo.disabled = order.length === 0;
+      check.disabled = order.length !== choices.length;
+    }
+    choices.forEach(button => button.addEventListener('click', () => {
+      order.push(button);feedback.textContent = '';draw();
+      (choices.find(b => !b.disabled) || check).focus();
+    }));
+    undo.addEventListener('click', () => {
+      const previous = order.pop();feedback.textContent = '';draw();
+      if(previous) previous.focus();
+    });
+    check.addEventListener('click', () => {
+      if (order.every((b,i) => Number(b.dataset.pos) === i)) {
+        solved.add(index);total.textContent = solved.size + ' of ' + cards.length + ' solved';
+        feedback.textContent = 'In order. Read the reasoning below.';answer.open = true;
+      } else {
+        feedback.textContent = 'That order does not fit all the clues. Use Undo to change it, or open the solution.';
+      }
+    });
+    const next = controls.querySelector('[data-next]');
+    if (next) next.addEventListener('click', () => show(index + 1, true));
+    card.querySelector('.interactive').hidden = false;
+    card.querySelector('.fallback').hidden = true;
+    draw();
+  });
+  select.addEventListener('change', () => show(select.selectedIndex, true));
+  picker.hidden = false;total.hidden = false;show(0,false);
+})();
+</script></body></html>
