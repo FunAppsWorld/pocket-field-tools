@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One-Burner Dinner Order Calculator | Honest Little Apps</title><meta name="description" content="Compare what happens when you cook either pan first and see which dish has to wait."><link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/pick-a-case/one-burner-dinner-order-calculator.html"><meta property="og:type" content="website"><meta property="og:title" content="One-Burner Dinner Order Calculator"><meta property="og:description" content="Compare what happens when you cook either pan first and see which dish has to wait."><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/pick-a-case/one-burner-dinner-order-calculator.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"One-Burner Dinner Order Calculator","description":"Compare what happens when you cook either pan first and see which dish has to wait.","url":"https://funappsworld.github.io/pocket-field-tools/pick-a-case/one-burner-dinner-order-calculator.html","publisher":{"@type":"Organization","name":"Honest Little Apps"}}</script><style>:root{--tone:#e7b391}
+*{box-sizing:border-box}html{color:#20251f;background:#eeeee5;font:100%/1.55 system-ui,sans-serif}body{margin:0}header nav,main,footer{width:min(72rem,calc(100% - 2rem));margin-inline:auto}
+header{background:#222a22;color:#faf8ed;border-bottom:1px solid #49594b}header nav{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0}
+header a,footer a{color:inherit;font-weight:750}a{color:inherit;text-underline-offset:.19em}
+main{margin-bottom:1.4rem}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;letter-spacing:-.046em;line-height:1.04}h1{font-size:clamp(2.4rem,7vw,5.55rem);max-width:15ch;margin-bottom:.42em}h2{font-size:clamp(1.63rem,3.6vw,2.54rem)}
+p{max-width:67ch}.hero{display:grid;grid-template-columns:1fr minmax(7rem,24%);gap:1.4rem;align-items:center;padding:clamp(1.35rem,4.8vw,3.9rem);background:#222a22;color:#fff9f2;border-radius:1.1rem;margin:1.3rem 0}
+.hero p{font-size:1.1rem;color:#dfe7dc;max-width:42ch;margin:0}.graphic{height:10rem;display:grid;place-items:center;background:var(--tone);color:#202820;border:1px solid #fff4;border-radius:.45rem;font:900 clamp(.78rem,2.25vw,1.15rem) ui-monospace,monospace;text-align:center;background-image:repeating-linear-gradient(130deg,#fff3 0 1px,transparent 1px 12px);animation:lift .36s ease-out both}
+.label{font:790 .85rem ui-monospace,monospace;display:block;color:var(--tone);margin-bottom:1.1rem}.panel,.detail,.app,.pack{border:1px solid #4657414d;background:#fffdf5;border-radius:.78rem;padding:clamp(1.06rem,3vw,2.15rem);margin:1rem 0}.app{background:var(--tone)}.app p{margin-bottom:.7rem}.app a+a{display:inline-block;margin-left:.75rem}
+button,input,textarea,select,.button{font:inherit;border:1px solid #4a6150;border-radius:.45rem;min-height:44px;padding:.48rem .7rem}button,.button{background:#222a22;color:white;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;justify-content:center;align-items:center}button:hover,.button:hover{background:#374a36}button[disabled]{opacity:.55;cursor:default}
+button.alt{background:#fffdfa;color:#1d2e22}button.alt:hover{background:#eef5eb}input,select,textarea{width:100%;min-width:0;background:white;color:#1b211b}.controls,.choices,.picker{display:flex;align-items:end;flex-wrap:wrap;gap:.55rem}.picker{margin:0 0 1rem;align-items:end}.picker label{flex:1 1 18rem}
+:focus-visible{outline:3px solid #17785b;outline-offset:3px}form{margin:0}.entry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.62rem;margin-bottom:.9rem}label{font-weight:740;display:grid;gap:.24rem}.hint{color:#405448}
+#result{margin-top:1.1rem;padding:.85rem 1rem;border-left:4px solid #405544;background:#f3f4e9;border-radius:0 .4rem .4rem 0}#result h3{margin:0 0 .5rem}#result p{margin:.25rem 0}#result a{display:inline-block;margin-top:.45rem}
+#result button,#result textarea{margin-top:.6rem}.quiz-line{font-size:1.15rem;font-weight:730;margin:.55rem 0}.choices{margin-bottom:.65rem}
+details{margin-top:.8rem}summary{font-weight:780;cursor:pointer}.beat-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.35rem;max-width:36rem}.beat-grid button{min-width:0;padding-inline:.35rem}
+.board{display:grid;grid-template-columns:repeat(6,1fr);gap:.2rem;width:min(22rem,100%);margin:.7rem 0;padding:.25rem;border:1px solid #55694c;background:#f0f4df;border-radius:.35rem}.board span{aspect-ratio:1.23;display:grid;place-items:center;border:1px solid #7c8d75;border-radius:.2rem;color:#263a28;font-size:1.35rem;line-height:1}.board .wall{background:#33452e}.board .gecko{background:#bbdf63}.board .bug{background:#ffd782}.board .exit{background:#a3dad0}
+.pack ul{columns:2;gap:2rem;padding-left:1.2rem}.pack li{padding-bottom:.3rem;break-inside:avoid}.pack .count{color:#426047}.detail ul{padding-inline-start:1.1rem}footer{border-top:1px solid #52655048;padding:1rem 0 2rem;font-size:.9rem}
+@keyframes lift{from{opacity:.65;transform:translateY(5px)}}@media(max-width:40rem){.hero{grid-template-columns:1fr}.graphic{height:3.9rem;width:min(100%,12rem)}.entry{grid-template-columns:1fr}.pack ul{columns:1}.beat-grid{grid-template-columns:repeat(4,1fr)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head>
+<body><header><nav aria-label="Site"><a href="index.html">Pick a Case</a><a href="../apps.html">Browse all 49 apps</a></nav></header><main><section class="hero"><div><span class="label">ONE BURNER</span><h1>Two pans. One burst of heat.</h1><p>Compare what happens when you cook either pan first and see which dish has to wait.</p></div><div class="graphic" aria-hidden="true">PAN 1  /  PAN 2</div></section><section class="panel" aria-labelledby="use"><h2 id="use">Try the exercise</h2><div id="share-area"><div class="picker"><label>Starting case<select id="case"><option value="0">Rice and soft vegetables · 18 and 7 minutes</option><option value="1">Rice and soft vegetables · 20 and 8 minutes</option><option value="2">Rice and soft vegetables · 12 and 9 minutes</option><option value="3">Rice and soft vegetables · 16 and 10 minutes</option><option value="4">Rice and soft vegetables · 23 and 6 minutes</option><option value="5">Lentils and skillet toast · 18 and 7 minutes</option><option value="6">Lentils and skillet toast · 20 and 8 minutes</option><option value="7">Lentils and skillet toast · 12 and 9 minutes</option><option value="8">Lentils and skillet toast · 16 and 10 minutes</option><option value="9">Lentils and skillet toast · 23 and 6 minutes</option><option value="10">Pasta and a warm tomato sauce · 18 and 7 minutes</option><option value="11">Pasta and a warm tomato sauce · 20 and 8 minutes</option><option value="12">Pasta and a warm tomato sauce · 12 and 9 minutes</option><option value="13">Pasta and a warm tomato sauce · 16 and 10 minutes</option><option value="14">Pasta and a warm tomato sauce · 23 and 6 minutes</option><option value="15">Oatmeal and sautéed apples · 18 and 7 minutes</option><option value="16">Oatmeal and sautéed apples · 20 and 8 minutes</option><option value="17">Oatmeal and sautéed apples · 12 and 9 minutes</option><option value="18">Oatmeal and sautéed apples · 16 and 10 minutes</option><option value="19">Oatmeal and sautéed apples · 23 and 6 minutes</option><option value="20">Warm beans and wilted greens · 18 and 7 minutes</option><option value="21">Warm beans and wilted greens · 20 and 8 minutes</option><option value="22">Warm beans and wilted greens · 12 and 9 minutes</option><option value="23">Warm beans and wilted greens · 16 and 10 minutes</option><option value="24">Warm beans and wilted greens · 23 and 6 minutes</option></select></label><button type="button" class="alt" id="share">Copy this case link</button></div></div><form id="entry"><div class="entry"><label>First dish<input id="nameA" type="text" maxlength="140" value="" required></label><label>Second dish<input id="nameB" type="text" maxlength="140" value="" required></label><label>First dish on the burner (minutes)<input id="timeA" type="number" min="0" max="100000" step="0.01" value="" required></label><label>Second dish on the burner (minutes)<input id="timeB" type="number" min="0" max="100000" step="0.01" value="" required></label><label>Preferred maximum wait for first dish (minutes)<input id="holdA" type="number" min="0" max="100000" step="0.01" value="" required></label><label>Preferred maximum wait for second dish (minutes)<input id="holdB" type="number" min="0" max="100000" step="0.01" value="" required></label></div><button>Compare both cooking orders</button></form><div id="result" hidden role="status" aria-live="polite"></div><noscript><p>Enable JavaScript for the exercises. The worked example below is always visible.</p></noscript></section><section class="app"><h2>DinnerHandy on iPhone</h2><p>Find more dinner ideas in DinnerHandy.</p><a class="button" data-store href="https://apps.apple.com/us/app/apple-store/id6826415429?pt=129123876&amp;ct=fw-case-dinner-us&amp;mt=8">Open DinnerHandy</a><a data-store href="https://apps.apple.com/ca/app/apple-store/id6826415429?pt=129123876&amp;ct=fw-case-dinner-ca&amp;mt=8">Canadian App Store</a></section><article class="detail"><h2>How this works</h2><p>If rice uses the burner for 18 minutes and vegetables for seven, the stove takes 25 minutes. Cooking rice first makes it wait seven minutes. Cooking vegetables first makes them wait 18. Enter your own cooking and preferred waiting times.</p><p><a href="index.html#dinner">See all 25 starting cases</a></p></article></main><footer>Made by <a href="https://github.com/FunAppsWorld">Honest Little Apps</a> · <a href="../index.html">Pocket Field Tools</a></footer><script>const rows=[["Rice and soft vegetables · 18 and 7 minutes","Rice","Vegetables",18,7,14,3],["Rice and soft vegetables · 20 and 8 minutes","Rice","Vegetables",20,8,14,3],["Rice and soft vegetables · 12 and 9 minutes","Rice","Vegetables",12,9,14,3],["Rice and soft vegetables · 16 and 10 minutes","Rice","Vegetables",16,10,14,3],["Rice and soft vegetables · 23 and 6 minutes","Rice","Vegetables",23,6,14,3],["Lentils and skillet toast · 18 and 7 minutes","Lentils","Toast",18,7,15,2],["Lentils and skillet toast · 20 and 8 minutes","Lentils","Toast",20,8,15,2],["Lentils and skillet toast · 12 and 9 minutes","Lentils","Toast",12,9,15,2],["Lentils and skillet toast · 16 and 10 minutes","Lentils","Toast",16,10,15,2],["Lentils and skillet toast · 23 and 6 minutes","Lentils","Toast",23,6,15,2],["Pasta and a warm tomato sauce · 18 and 7 minutes","Pasta","Tomato sauce",18,7,3,10],["Pasta and a warm tomato sauce · 20 and 8 minutes","Pasta","Tomato sauce",20,8,3,10],["Pasta and a warm tomato sauce · 12 and 9 minutes","Pasta","Tomato sauce",12,9,3,10],["Pasta and a warm tomato sauce · 16 and 10 minutes","Pasta","Tomato sauce",16,10,3,10],["Pasta and a warm tomato sauce · 23 and 6 minutes","Pasta","Tomato sauce",23,6,3,10],["Oatmeal and sautéed apples · 18 and 7 minutes","Oatmeal","Apples",18,7,7,10],["Oatmeal and sautéed apples · 20 and 8 minutes","Oatmeal","Apples",20,8,7,10],["Oatmeal and sautéed apples · 12 and 9 minutes","Oatmeal","Apples",12,9,7,10],["Oatmeal and sautéed apples · 16 and 10 minutes","Oatmeal","Apples",16,10,7,10],["Oatmeal and sautéed apples · 23 and 6 minutes","Oatmeal","Apples",23,6,7,10],["Warm beans and wilted greens · 18 and 7 minutes","Beans","Greens",18,7,10,2],["Warm beans and wilted greens · 20 and 8 minutes","Beans","Greens",20,8,10,2],["Warm beans and wilted greens · 12 and 9 minutes","Beans","Greens",12,9,10,2],["Warm beans and wilted greens · 16 and 10 minutes","Beans","Greens",16,10,10,2],["Warm beans and wilted greens · 23 and 6 minutes","Beans","Greens",23,6,10,2]];
+
+const get=id=>document.getElementById(id), p=text=>{const n=document.createElement('p');n.textContent=text;return n;};
+function button(label,act){
+ const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',act);return b;
+}
+function show(title,lines){
+ const result=get('result'),h=document.createElement('h3');h.textContent=title;
+ result.replaceChildren(h,...lines.map(p));result.hidden=false;
+}
+function setFields(names,values){names.forEach((name,i)=>{get(name).value=values[i];});}
+function copyText(value,control,parent){
+ return (async()=>{
+  try{await navigator.clipboard.writeText(value);control.textContent='Copied';}
+  catch{const area=document.createElement('textarea');area.readOnly=true;area.value=value;area.setAttribute('aria-label','Copy this text');parent.append(area);area.focus();area.select();}
+ })();
+}
+function addCopy(label,value,parent){const b=button(label,()=>copyText(value,b,parent));parent.append(b);}
+const select=get('case');
+let index=0;
+function caseHash(i){return 'case-'+String(i+1).padStart(2,'0');}
+function selectCase(i,changeUrl){
+ index=i;select.value=String(i);get('result').hidden=true;get('share').textContent='Copy this case link';
+ if(changeUrl)history.replaceState(null,'','#'+caseHash(i));
+ load(rows[i]);
+}
+function hashToIndex(){
+ const match=location.hash.match(/^#case-(\d{2})$/);
+ const n=match?Number(match[1])-1:0;
+ return n>=0&&n<rows.length?n:0;
+}
+select.addEventListener('change',()=>selectCase(Number(select.value),true));
+window.addEventListener('hashchange',()=>selectCase(hashToIndex(),false));
+get('share').addEventListener('click',()=>{
+ const link=new URL(location.href);link.hash=caseHash(index);link.searchParams.set('via','share');
+ copyText(link.href,get('share'),get('share-area'));
+});
+const via=new URL(location.href).searchParams.get('via');
+if(['blog','directory','portal','share','partner'].includes(via)){
+ document.querySelectorAll('[data-store]').forEach(a=>{
+  const url=new URL(a.href);url.searchParams.set('ct',url.searchParams.get('ct')+'-'+via);a.href=url.href;
+ });
+}
+
+
+function load(row){setFields(['nameA','nameB','timeA','timeB','holdA','holdB'],row.slice(1));}
+get('entry').addEventListener('submit',event=>{
+ event.preventDefault();
+ const names=['nameA','nameB'].map(k=>get(k).value.trim());
+ if(names.some(x=>!x)){show('Give both dishes a name.',[]);return;}
+ const [a,b,limitA,limitB]=['timeA','timeB','holdA','holdB'].map(k=>Number(get(k).value));
+ if(a<=0||b<=0){show('Give each dish a positive time on the burner.',[]);return;}
+ const overA=Math.max(0,b-limitA),overB=Math.max(0,a-limitB);
+ const title=overA===overB?(overA?'Both dishes would wait longer than you prefer.':'Either order fits your preferred wait.'):(names[overA<overB?0:1]+' first gives the closer finish.');
+ show(title,[
+  'Total burner time · '+(a+b)+' minutes.',
+  names[0]+' first → '+names[0]+' waits '+b+' minutes'+(overA?' ('+overA+' over your preference)':'')+'.',
+  names[1]+' first → '+names[1]+' waits '+a+' minutes'+(overB?' ('+overB+' over your preference)':'')+'.'
+ ]);
+});
+selectCase(hashToIndex(),false);</script></body></html>
