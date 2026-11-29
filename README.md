@@ -1,6 +1,6 @@
 # Pocket Field Tools
 
-Free browser projects by Honest Little Apps. Each tool can also run as a standalone HTML file. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
+Free browser projects by Honest Little Apps. The original four tools can also run as standalone HTML files. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
 
 - [Melodic contour ear training](https://funappsworld.github.io/pocket-field-tools/melodic-contour-ear-training.html) — Four notes. Three possible shapes. Listen, then trace the tune from memory.
 - [Music box punch strip maker](https://funappsworld.github.io/pocket-field-tools/music-box-punch-strip-maker.html) — Write eight beats on a paper strip, turn the crank, then send someone your tune.
@@ -32,3 +32,14 @@ Free browser projects by Honest Little Apps. Each tool can also run as a standal
 - [Train station announcements in English](https://funappsworld.github.io/pocket-field-tools/workbench/train-station-announcements-english-listening.html) — You heard platform four. Then the speaker corrected herself. Which platform do you walk to?
 - [James 1:19–27 small-group questions](https://funappsworld.github.io/pocket-field-tools/workbench/james-1-19-27-small-group-questions.html) — Someone rushes through your story to give advice. What would James ask them to do first?
 - [Backstage lineup logic puzzles](https://funappsworld.github.io/pocket-field-tools/workbench/backstage-lineup-ordering-logic-puzzles.html) — Four performers. One curtain call. Use the stage manager’s notes to work out who bows first.
+
+## Compare a job, race two marbles or lead a discussion
+
+- [Fixed-price job hourly rate calculator](https://funappsworld.github.io/pocket-field-tools/fixed-price-job-hourly-rate-calculator.html) — What did that job pay per hour?
+- [Appointment no-show and recovered revenue calculator](https://funappsworld.github.io/pocket-field-tools/appointment-no-show-recovery-calculator.html) — How many empty slots stayed empty?
+- [Shift differential pay calculator for two shifts](https://funappsworld.github.io/pocket-field-tools/two-shift-differential-pay-calculator.html) — Which shift pays more before tax?
+- [Annual vs monthly subscription calculator for seasonal use](https://funappsworld.github.io/pocket-field-tools/seasonal-annual-vs-monthly-subscription-calculator.html) — Would you still buy the annual plan?
+- [Which marble wins?](https://funappsworld.github.io/pocket-field-tools/which-marble-wins-track-race.html) — Pick a lane, release the marbles and change the shape of the scoop.
+- [Mark 2 small-group discussion on friendship](https://funappsworld.github.io/pocket-field-tools/mark-2-friends-mens-bible-study-guide.html) — Set an 8-, 12- or 20-minute agenda around the friends who carried the mat.
+
+[Try a one-minute example for each of the 49 apps](https://funappsworld.github.io/pocket-field-tools/apps.html).
