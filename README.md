@@ -90,3 +90,8 @@ Play [Knew Your Pick](https://funappsworld.github.io/pocket-field-tools/knew-you
 ## Find the next step
 
 Six browser tools with worked examples, from a birthday message time-zone calculator to a 3/4 versus 6/8 listening quiz. [Open the tools](https://funappsworld.github.io/pocket-field-tools/next-step/).
+
+
+## Field Arithmetic
+
+[Browse 200 calculators](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/?via=github), [open the editable Excel workbook](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/field-arithmetic.xlsx) or [find a worked example to share](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/publish-a-calculation.html). Ten collections cover commercial decisions, household planning, games, group learning and personal routines.

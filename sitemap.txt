@@ -173,3 +173,10 @@ https://funappsworld.github.io/pocket-field-tools/repeat-check/quote-admin-time-
 https://funappsworld.github.io/pocket-field-tools/repeat-check/missed-appointment-recovery-calculator.html
 https://funappsworld.github.io/pocket-field-tools/repeat-check/annual-vs-monthly-subscription-break-even.html
 https://funappsworld.github.io/pocket-field-tools/repeat-check/gross-pay-difference-calculator.html
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/day.html
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/play.html
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/study.html
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/attention.html
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/personal.html
+https://funappsworld.github.io/pocket-field-tools/field-arithmetic/publish-a-calculation.html

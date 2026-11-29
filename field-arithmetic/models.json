@@ -1,0 +1,6248 @@
+[
+  {
+    "slug": "second-truck-delivery-surcharge",
+    "title": "Second truck delivery surcharge",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Extra round trip km",
+        "value": 46,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cost per km",
+        "value": 0.7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Driver minutes",
+        "value": 55,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Hourly labour",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c*d/60",
+    "unit": "trip cost",
+    "explain": "One additional round trip, including the return leg.",
+    "expected": 54.2,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "weekend-hire-crossover",
+    "title": "Weekend hire crossover",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Day rate",
+        "value": 48,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Weekend cap",
+        "value": 125,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(b/a)",
+    "unit": "whole rental days",
+    "explain": "First whole day count whose day charges reach the cap.",
+    "expected": 3,
+    "app": null,
+    "rules": [
+      "a>0"
+    ]
+  },
+  {
+    "slug": "replacement-reserve-per-hire",
+    "title": "Replacement reserve per hire",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Replacement cost",
+        "value": 840,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Expected resale",
+        "value": 120,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Planned hires",
+        "value": 90,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)/c",
+    "unit": "reserve per hire",
+    "explain": "Spread net replacement cost evenly across the planned hires.",
+    "expected": 8,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "stacked-chair-van-capacity",
+    "title": "Stacked chair van capacity",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Clear height cm",
+        "value": 170,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First chair height cm",
+        "value": 78,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra stack rise cm",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Stacks on floor",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "max(0,1+floor((a-b)/c))*d",
+    "unit": "chairs by height",
+    "explain": "Use measured stack dimensions and a separately verified floor layout. Weight and restraint limits are separate.",
+    "expected": 56,
+    "app": null,
+    "rules": [
+      "c>0",
+      "b>0"
+    ]
+  },
+  {
+    "slug": "last-crate-handling-charge",
+    "title": "Last crate handling charge",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Loose units",
+        "value": 27,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Units per crate",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Handling cost per crate",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)*c",
+    "unit": "handling cost",
+    "explain": "A partial crate takes a full handling slot.",
+    "expected": 12,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "two-yard-pickup-consolidation",
+    "title": "Two-yard pickup consolidation",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Separate route km",
+        "value": 128,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Combined route km",
+        "value": 87,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cost per km",
+        "value": 0.82,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)*c",
+    "unit": "distance cost saved",
+    "explain": "Both routes serve the same stops. A negative result is additional cost.",
+    "expected": 33.62,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "unreturned-accessory-exposure",
+    "title": "Unreturned accessory exposure",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Kits out",
+        "value": 18,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Accessories per kit",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Accessories back",
+        "value": 49,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Cost per accessory",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a*b-c)*d",
+    "unit": "replacement exposure",
+    "explain": "Value missing pieces at replacement cost before deciding whether to charge.",
+    "expected": 40,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "dock-booking-slots",
+    "title": "Dock booking slots",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Dock window minutes",
+        "value": 210,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Load minutes",
+        "value": 22,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Reset minutes",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a+c)/(b+c))",
+    "unit": "complete loads",
+    "explain": "Allow a reset between loads only.",
+    "expected": 7,
+    "app": null,
+    "rules": [
+      "b>0",
+      "a>=0"
+    ]
+  },
+  {
+    "slug": "batch-test-labour-per-unit",
+    "title": "Batch test labour per unit",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Setup minutes",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Units tested",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Test minutes per unit",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Hourly rate",
+        "value": 30,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a+b*c)*d/60/b",
+    "unit": "labour per unit",
+    "explain": "Allocate setup across this batch only.",
+    "expected": 2.75,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "multi-week-hire-discount-room",
+    "title": "Multi-week hire discount room",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Quoted weeks",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rack rate per week",
+        "value": 240,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minimum total revenue",
+        "value": 840,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*(a*b-c)/(a*b)",
+    "unit": "discount room %",
+    "explain": "Discount that reaches your stated revenue floor. A negative result means a price increase is needed.",
+    "expected": 12.5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "overlapping-hold-release",
+    "title": "Overlapping hold release",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Available units",
+        "value": 80,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Firm reservations",
+        "value": 46,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Tentative holds",
+        "value": 39,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,b+c-a)",
+    "unit": "held units to release",
+    "explain": "Assume every hold converts and all reservations overlap.",
+    "expected": 5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "pallet-deposit-outstanding",
+    "title": "Pallet deposit outstanding",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Pallets delivered",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Pallets returned",
+        "value": 9,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Deposit per pallet",
+        "value": 35,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a-b)*c",
+    "unit": "deposit outstanding",
+    "explain": "Apply a uniform deposit. Enter counts for the same booking.",
+    "expected": 105,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "equipment-wash-queue",
+    "title": "Equipment wash queue",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Units awaiting wash",
+        "value": 31,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Minutes per unit",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Parallel wash stations",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/c)*b",
+    "unit": "minutes to finish",
+    "explain": "Whole, equal-length wash cycles start together.",
+    "expected": 88,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "subhire-collection-allowance",
+    "title": "Subhire collection allowance",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Supplier quote",
+        "value": 180,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Client allowance",
+        "value": 225,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Other handling cost",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "b-a-c",
+    "unit": "collection budget",
+    "explain": "Remaining amount for collecting the subhire before the allowance is spent.",
+    "expected": 33,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "partial-week-rate-recovery",
+    "title": "Partial-week rate recovery",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Invoice amount",
+        "value": 390,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Delivery charged",
+        "value": 45,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Collection charged",
+        "value": 45,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Equipment days",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b-c)/d",
+    "unit": "hire revenue per day",
+    "explain": "Strip separately billed transport out of equipment revenue.",
+    "expected": 60,
+    "app": null,
+    "rules": [
+      "d>0"
+    ]
+  },
+  {
+    "slug": "rental-bin-label-count",
+    "title": "Rental bin label count",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Identical kits",
+        "value": 24,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Bins per kit",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Spare labels",
+        "value": 10,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a*b+c",
+    "unit": "labels to prepare",
+    "explain": "One label per bin plus a fixed number of spares.",
+    "expected": 82,
+    "app": null,
+    "rules": [
+      "a>0"
+    ]
+  },
+  {
+    "slug": "return-inspection-threshold",
+    "title": "Return inspection threshold",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Bench check cost",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Avoidable loss per defect",
+        "value": 300,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*a/b",
+    "unit": "break-even defect rate %",
+    "explain": "Assume a check catches every such defect. Compare with your observed rate.",
+    "expected": 6,
+    "app": null,
+    "rules": [
+      "b>0"
+    ]
+  },
+  {
+    "slug": "floor-display-opportunity-cost",
+    "title": "Floor display opportunity cost",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Demo units held",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Foregone booked days each",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Net contribution per day",
+        "value": 52,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c",
+    "unit": "contribution forgone",
+    "explain": "Use booked days the demo allocation actually displaces.",
+    "expected": 312,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "changeover-spare-inventory",
+    "title": "Changeover spare inventory",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Daily issues",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Return lag days",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Buffer units",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a*b+c",
+    "unit": "circulating units needed",
+    "explain": "Constant daily issues and a fixed return lag.",
+    "expected": 37,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "weighted-fleet-utilization",
+    "title": "Weighted fleet utilization",
+    "group": "rental",
+    "fields": [
+      {
+        "label": "Small fleet units",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Small fleet use %",
+        "value": 75,
+        "percent": true,
+        "whole": false
+      },
+      {
+        "label": "Large fleet units",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Large fleet use %",
+        "value": 50,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "(a*b+c*d)/(a+c)",
+    "unit": "fleet utilization %",
+    "explain": "Weight each group by unit count across the same reporting period.",
+    "expected": 65,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "mixed-carton-invoice-value",
+    "title": "Mixed carton invoice value",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Type A units",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Type A wholesale price",
+        "value": 7.5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Type B units",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Type B wholesale price",
+        "value": 11,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c*d",
+    "unit": "carton value",
+    "explain": "Use the quantities actually packed in one mixed carton.",
+    "expected": 104,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "wholesale-launch-allowance",
+    "title": "Wholesale launch allowance",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Order before allowance",
+        "value": 1600,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Agreed allowance %",
+        "value": 7,
+        "percent": true,
+        "whole": false
+      },
+      {
+        "label": "Fixed display credit",
+        "value": 35,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*(1-b/100)-c",
+    "unit": "net merchandise invoice",
+    "explain": "Apply the percentage first and the fixed credit second.",
+    "expected": 1453,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "case-pack-overage",
+    "title": "Case pack overage",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Order units",
+        "value": 73,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Units per sealed case",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a/b)*b-a",
+    "unit": "extra units in full cases",
+    "explain": "Use only when the buyer accepts sealed full cases.",
+    "expected": 11,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "sample-programme-recovery",
+    "title": "Sample programme recovery",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Total samples cost",
+        "value": 225,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Net contribution per converted order",
+        "value": 55,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)",
+    "unit": "orders to recover samples",
+    "explain": "Round up to full orders after allowing for their variable costs.",
+    "expected": 5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "freight-share-by-weight",
+    "title": "Freight share by weight",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Order freight",
+        "value": 160,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "This SKU kg",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Total shipment kg",
+        "value": 80,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b/c",
+    "unit": "allocated freight",
+    "explain": "Allocate the shipment charge by weight, excluding separately billed surcharges.",
+    "expected": 24,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "display-stand-payback",
+    "title": "Display stand payback",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Display cost",
+        "value": 180,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Contribution per unit",
+        "value": 4.5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Weekly units sold",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a/(b*c)",
+    "unit": "weeks to recover display",
+    "explain": "Assume stable weekly sell-through and no return freight.",
+    "expected": 5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "stockist-sell-through",
+    "title": "Stockist sell-through",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Opening stock",
+        "value": 80,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Receipts",
+        "value": 40,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Closing stock",
+        "value": 30,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*(a+b-c)/(a+b)",
+    "unit": "sell-through %",
+    "explain": "Assume no stock transfers, returns or shrink in the period.",
+    "expected": 75,
+    "app": null,
+    "rules": [
+      "c<=a+b"
+    ]
+  },
+  {
+    "slug": "damaged-shipment-credit",
+    "title": "Damaged shipment credit",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Crushed cases",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Units per case",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Unit price",
+        "value": 6.25,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Salvage credit",
+        "value": 15,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a*b*c-d)",
+    "unit": "net credit",
+    "explain": "Subtract the agreed salvage value once.",
+    "expected": 135,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "split-shipment-premium",
+    "title": "Split shipment premium",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "First shipment freight",
+        "value": 85,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second shipment freight",
+        "value": 62,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Single shipment freight",
+        "value": 108,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a+b-c",
+    "unit": "extra freight cost",
+    "explain": "Compare the same order and delivery service level.",
+    "expected": 39,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "retailer-margin-at-shelf-price",
+    "title": "Retailer margin at shelf price",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Shelf price",
+        "value": 32,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Wholesale unit cost",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*(a-b)/a",
+    "unit": "retailer gross margin %",
+    "explain": "Use both prices before sales tax. Gross margin uses shelf price as the denominator.",
+    "expected": 43.75,
+    "app": null,
+    "rules": [
+      "a>0"
+    ]
+  },
+  {
+    "slug": "packaging-rolls-required",
+    "title": "Packaging rolls required",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Units planned",
+        "value": 840,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Labels per unit",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Labels per roll",
+        "value": 500,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a*b/c)",
+    "unit": "whole rolls",
+    "explain": "Assume no unusable labels within a roll.",
+    "expected": 4,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "wholesale-commission-after-returns",
+    "title": "Wholesale commission after returns",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Gross sales",
+        "value": 2400,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Approved returns",
+        "value": 160,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Commission %",
+        "value": 8,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)*c/100",
+    "unit": "sales commission",
+    "explain": "Use an agreement that calculates commission after credited returns.",
+    "expected": 179.2,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "short-ship-fill-rate",
+    "title": "Short ship fill rate",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Units ordered",
+        "value": 240,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Units shipped today",
+        "value": 198,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*b/a",
+    "unit": "first shipment fill %",
+    "explain": "Count units, across the same order and ship date.",
+    "expected": 82.5,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "lead-time-demand-buffer",
+    "title": "Lead time demand buffer",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Weekly demand units",
+        "value": 35,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Supplier lead weeks",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra cover weeks",
+        "value": 1.5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a*(b+c))",
+    "unit": "units of cover",
+    "explain": "Assume steady unit demand over lead time and buffer.",
+    "expected": 158,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "production-tray-bottleneck",
+    "title": "Production tray bottleneck",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Trays available",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Units per tray",
+        "value": 14,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Whole cycles today",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c",
+    "unit": "maximum units today",
+    "explain": "Ignore yield losses. Each tray completes every cycle.",
+    "expected": 252,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "inner-carton-void-space",
+    "title": "Inner carton void space",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Carton volume litres",
+        "value": 25,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Packed units",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Volume per item litres",
+        "value": 2.5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b*c",
+    "unit": "unused litres",
+    "explain": "This volume check does not establish that the shapes fit.",
+    "expected": 5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "deposit-balance-on-dispatch",
+    "title": "Deposit balance on dispatch",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Order total",
+        "value": 2350,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Deposit collected",
+        "value": 700,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Credit already issued",
+        "value": 150,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "balance on dispatch",
+    "explain": "A negative balance is a customer credit.",
+    "expected": 1500,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "pallet-layer-remainder",
+    "title": "Pallet layer remainder",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Cartons ready",
+        "value": 89,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Cartons per layer",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "mod(a,b)",
+    "unit": "cartons on partial layer",
+    "explain": "The remainder is zero when all layers are complete.",
+    "expected": 5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "trade-fair-cost-per-lead",
+    "title": "Trade fair cost per lead",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Booth fee",
+        "value": 420,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Travel",
+        "value": 180,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Qualified buyer leads",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a+b)/c",
+    "unit": "cost per qualified lead",
+    "explain": "Use leads meeting the same buying criteria.",
+    "expected": 25,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "promo-unit-price-after-free-goods",
+    "title": "Promo unit price after free goods",
+    "group": "wholesale",
+    "fields": [
+      {
+        "label": "Paid units",
+        "value": 20,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Free units",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Wholesale unit price",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*c/(a+b)",
+    "unit": "effective price per delivered unit",
+    "explain": "Free goods are the same SKU and size as the paid units.",
+    "expected": 7.5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "trial-conversion-seats",
+    "title": "Trial conversion seats",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Trial students",
+        "value": 18,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Expected conversion %",
+        "value": 50,
+        "percent": true,
+        "whole": false
+      },
+      {
+        "label": "Paid places free",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,ceil(a*b/100)-c)",
+    "unit": "additional places to find",
+    "explain": "Capacity planning estimate. Conversion is your assumption.",
+    "expected": 3,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "sibling-discount-invoice",
+    "title": "Sibling discount invoice",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Full-price child fee",
+        "value": 170,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Additional siblings",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Sibling discount %",
+        "value": 15,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "a+b*a*(1-c/100)",
+    "unit": "family invoice",
+    "explain": "Only additional siblings receive the discount.",
+    "expected": 459,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "recital-running-time",
+    "title": "Recital running time",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Performers",
+        "value": 18,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Minutes per piece",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Changeover minutes",
+        "value": 1,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Welcome minutes",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+max(0,a-1)*c+d",
+    "unit": "programme minutes",
+    "explain": "No changeover after the last performer.",
+    "expected": 77,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "term-teacher-cover-cost",
+    "title": "Term teacher cover cost",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Classes needing cover",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Teaching hours per class",
+        "value": 1.5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cover rate per hour",
+        "value": 40,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Admin cost",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c+d",
+    "unit": "total cover cost",
+    "explain": "Enter a single admin charge for the whole series.",
+    "expected": 252,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "materials-fee-per-enrolled-student",
+    "title": "Materials fee per enrolled student",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Shared kit cost",
+        "value": 72,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Learners enrolled",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Individual consumables",
+        "value": 3.5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/b+c",
+    "unit": "materials per learner",
+    "explain": "Spread reusable kit cost over this group only.",
+    "expected": 9.5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "room-upgrade-seat-hurdle",
+    "title": "Room upgrade seat hurdle",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Larger room premium",
+        "value": 75,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Fee per extra seat",
+        "value": 26,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra seat materials",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/(b-c))",
+    "unit": "new paid seats needed",
+    "explain": "The larger room pays for itself only when fee exceeds variable cost.",
+    "expected": 4,
+    "app": null,
+    "rules": [
+      "b>c"
+    ]
+  },
+  {
+    "slug": "one-on-one-timetable-capacity",
+    "title": "One-on-one timetable capacity",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Teaching window minutes",
+        "value": 190,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Lesson minutes",
+        "value": 35,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Changeover minutes",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a+c)/(b+c))",
+    "unit": "complete lessons",
+    "explain": "Leave changeover time between lessons.",
+    "expected": 4,
+    "app": null,
+    "rules": [
+      "b>0"
+    ]
+  },
+  {
+    "slug": "class-credit-liability",
+    "title": "Class credit liability",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Unused credits",
+        "value": 23,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Value per credit",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Already refunded",
+        "value": 48,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b-c",
+    "unit": "remaining credit value",
+    "explain": "Use outstanding credits before the listed refunds.",
+    "expected": 320,
+    "app": null,
+    "rules": [
+      "c<=a*b"
+    ]
+  },
+  {
+    "slug": "attendance-adjusted-cost-per-visit",
+    "title": "Attendance-adjusted cost per visit",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Package price",
+        "value": 180,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Booked sessions",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Missed sessions",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/(b-c)",
+    "unit": "cost per attended session",
+    "explain": "Assume missed sessions cannot be recovered.",
+    "expected": 20,
+    "app": null,
+    "rules": [
+      "c<b",
+      "a>=0"
+    ]
+  },
+  {
+    "slug": "make-up-week-room-hours",
+    "title": "Make-up week room hours",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Students owed a place",
+        "value": 19,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Make-up group size",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Session minutes",
+        "value": 45,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)*c/60",
+    "unit": "room hours to book",
+    "explain": "Allow a whole session for the last partial group.",
+    "expected": 3,
+    "app": null,
+    "rules": [
+      "b>0"
+    ]
+  },
+  {
+    "slug": "assistant-staffing-bands",
+    "title": "Assistant staffing bands",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Children registered",
+        "value": 23,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Studio maximum per adult",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Adults already scheduled",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,ceil(a/b)-c)",
+    "unit": "additional adults under your policy",
+    "explain": "Use your studio’s own approved supervision policy.",
+    "expected": 1,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "workshop-payout-split",
+    "title": "Workshop payout split",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Ticket receipts",
+        "value": 720,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Approved costs",
+        "value": 160,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Instructor share %",
+        "value": 60,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)*c/100",
+    "unit": "instructor payout",
+    "explain": "Apply the agreed split after the approved costs.",
+    "expected": 336,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "multi-week-room-block-discount",
+    "title": "Multi-week room block discount",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Weeks",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Casual room rate",
+        "value": 65,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Block quote total",
+        "value": 455,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b-c",
+    "unit": "room booking savings",
+    "explain": "Compare identical weeks and room hours.",
+    "expected": 65,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "waitlist-offer-rounds",
+    "title": "Waitlist offer rounds",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Places open",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Expected acceptance %",
+        "value": 60,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/(b/100))",
+    "unit": "invitations to plan",
+    "explain": "An estimate for sequential offers. Confirm actual vacancies before offering places.",
+    "expected": 15,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "practice-room-slot-yield",
+    "title": "Practice room slot yield",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Rentable hours",
+        "value": 25,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Booked hours",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rate per booked hour",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "b*c/a",
+    "unit": "revenue per available hour",
+    "explain": "Include empty hours in the denominator.",
+    "expected": 14.4,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "recital-ticket-reserve",
+    "title": "Recital ticket reserve",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Venue seats",
+        "value": 140,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Performers seated",
+        "value": 28,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Staff seats",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Guest holds",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a-b-c-d)",
+    "unit": "tickets available",
+    "explain": "All reserved seats are distinct and occupy the same room.",
+    "expected": 94,
+    "app": null,
+    "rules": [
+      "b+c+d<=a"
+    ]
+  },
+  {
+    "slug": "tuition-instalment-remainder",
+    "title": "Tuition instalment remainder",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Term fee",
+        "value": 520,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First instalment",
+        "value": 155,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Remaining payments",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "(a-b)/c",
+    "unit": "remaining average instalment",
+    "explain": "Adjust the final payment when currency rounding leaves a cent.",
+    "expected": 121.6667,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "new-cohort-email-response-rate",
+    "title": "New cohort email response rate",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Replies from invited families",
+        "value": 21,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Invitations delivered",
+        "value": 84,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*a/b",
+    "unit": "response %",
+    "explain": "Use delivered invitations, counting each family once.",
+    "expected": 25,
+    "app": null,
+    "rules": [
+      "a<=b"
+    ]
+  },
+  {
+    "slug": "teaching-prep-share",
+    "title": "Teaching prep share",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Weekly preparation hours",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Teaching hours",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*a/(a+b)",
+    "unit": "share of working time %",
+    "explain": "Include only these two categories.",
+    "expected": 20,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "instrument-rotation-time",
+    "title": "Instrument rotation time",
+    "group": "classes",
+    "fields": [
+      {
+        "label": "Class minutes",
+        "value": 55,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Opening and closing minutes",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Stations",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)/c",
+    "unit": "minutes per station",
+    "explain": "Station transitions must fit within each block.",
+    "expected": 12,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "staggered-check-in-desk-time",
+    "title": "Staggered check-in desk time",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Arrivals",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Desk minutes per arrival",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Parallel desks",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a/c)*b",
+    "unit": "minutes to finish arrivals",
+    "explain": "Assume equal-length arrivals and no gaps.",
+    "expected": 48,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "laundry-machine-waves",
+    "title": "Laundry machine waves",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Loads waiting",
+        "value": 11,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Working machines",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cycle minutes",
+        "value": 40,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)*c",
+    "unit": "wash minutes",
+    "explain": "Drying and folding are separate stages.",
+    "expected": 160,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "single-occupancy-room-premium",
+    "title": "Single-occupancy room premium",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Required total per night",
+        "value": 86,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Base single-dog rate",
+        "value": 62,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b",
+    "unit": "nightly premium needed",
+    "explain": "This is the difference from your stated revenue target.",
+    "expected": 24,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "stay-extension-increment",
+    "title": "Stay extension increment",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Original nights",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "New nights",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Nightly rate",
+        "value": 54,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(b-a)*c",
+    "unit": "change in boarding charges",
+    "explain": "For one dog with the same rate throughout the stay.",
+    "expected": 162,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "holiday-night-supplement",
+    "title": "Holiday night supplement",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Holiday nights",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Runs billed",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Supplement per run",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c",
+    "unit": "supplement revenue",
+    "explain": "Only marked nights receive the supplement.",
+    "expected": 180,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "weekly-empty-run-credits",
+    "title": "Weekly empty-run credits",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Runs in service",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Open nights",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Occupied run-nights",
+        "value": 89,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b-c",
+    "unit": "unused run-nights",
+    "explain": "Count physical runs occupied, including approved shared stays as one run.",
+    "expected": 23,
+    "app": null,
+    "rules": [
+      "c<=a*b"
+    ]
+  },
+  {
+    "slug": "late-collection-desk-labour",
+    "title": "Late collection desk labour",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Late collections",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra desk minutes",
+        "value": 15,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Hourly desk pay",
+        "value": 22,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c/60",
+    "unit": "additional desk labour",
+    "explain": "Use staffed time added outside the regular shift.",
+    "expected": 33,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "bedding-set-circulation",
+    "title": "Bedding set circulation",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Runs in use",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Sets per run",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Clean spare sets",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c",
+    "unit": "sets to have available",
+    "explain": "Exclude sets awaiting repair.",
+    "expected": 36,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "guest-label-rolls",
+    "title": "Guest label rolls",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Arrivals",
+        "value": 38,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Labels per guest",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Usable labels per roll",
+        "value": 100,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a*b/c)",
+    "unit": "rolls to prepare",
+    "explain": "Round up after multiplying by the guest count.",
+    "expected": 2,
+    "app": null,
+    "rules": [
+      "c>0"
+    ]
+  },
+  {
+    "slug": "peak-night-sharing-release",
+    "title": "Peak-night sharing release",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Approved pairs sharing",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Staff-held backup runs",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a-b)",
+    "unit": "net additional runs available",
+    "explain": "Count only preapproved pairs that would otherwise occupy two runs.",
+    "expected": 3,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "boarding-deposit-share",
+    "title": "Boarding deposit share",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Booking total",
+        "value": 390,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Deposit received",
+        "value": 117,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*b/a",
+    "unit": "booking covered %",
+    "explain": "Use the total and deposit for the same reservation.",
+    "expected": 30,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "pickup-wave-desk-gap",
+    "title": "Pickup wave desk gap",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Pickups in wave",
+        "value": 14,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Minutes per handoff",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Desk minutes available",
+        "value": 55,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a*b-c)",
+    "unit": "uncovered desk minutes",
+    "explain": "Calculate aggregate desk time for one wave.",
+    "expected": 29,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "transfer-between-kennel-buildings",
+    "title": "Transfer between kennel buildings",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Guests moving",
+        "value": 11,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Guests per transfer",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Round trip minutes",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)*c",
+    "unit": "transfer minutes",
+    "explain": "All transfer rounds use the same staffing and travel time.",
+    "expected": 32,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "lost-night-after-early-departure",
+    "title": "Lost night after early departure",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Unused nights",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Nightly rate",
+        "value": 68,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rebooked revenue",
+        "value": 72,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,a*b-c)",
+    "unit": "unrecovered revenue",
+    "explain": "Assume the guest receives credit for all unused nights.",
+    "expected": 132,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "weekend-desk-overlap",
+    "title": "Weekend desk overlap",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Two-person overlap minutes",
+        "value": 90,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Overlapping days",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra staff hourly rate",
+        "value": 21,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c/60",
+    "unit": "overlap labour cost",
+    "explain": "Count just the additional staff member.",
+    "expected": 63,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "boarding-bag-storage-spaces",
+    "title": "Boarding bag storage spaces",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Current guest bags",
+        "value": 21,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "New arrival bags",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Bags leaving first",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a+b-c",
+    "unit": "spaces after turnover",
+    "explain": "Departing bags leave before new bags arrive.",
+    "expected": 24,
+    "app": null,
+    "rules": [
+      "c<=a+b"
+    ]
+  },
+  {
+    "slug": "return-visit-booking-rate",
+    "title": "Return visit booking rate",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Eligible departing guests",
+        "value": 50,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Next stays booked",
+        "value": 13,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*b/a",
+    "unit": "rebooking rate %",
+    "explain": "Measure the same departure cohort and follow-up window.",
+    "expected": 26,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "multi-pet-nightly-total",
+    "title": "Multi-pet nightly total",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "First pet rate",
+        "value": 65,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Additional pets",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra pet rate",
+        "value": 42,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Nights",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a+b*c)*d",
+    "unit": "stay total",
+    "explain": "Enter the quoted rate for each additional pet.",
+    "expected": 596,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "shuttle-mileage-per-guest",
+    "title": "Shuttle mileage per guest",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Total route km",
+        "value": 78,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Guests on board",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a/b",
+    "unit": "km allocated per guest",
+    "explain": "An equal allocation for this route, independent of pickup order.",
+    "expected": 13,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "kennel-occupancy-point-swing",
+    "title": "Kennel occupancy point swing",
+    "group": "boarding",
+    "fields": [
+      {
+        "label": "Runs open",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Last night occupied",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Tonight occupied",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*(c-b)/a",
+    "unit": "percentage point change",
+    "explain": "Use the same available capacity both nights.",
+    "expected": 20,
+    "app": null,
+    "rules": [
+      "b<=a",
+      "c<=a"
+    ]
+  },
+  {
+    "slug": "stairwell-labour-allowance",
+    "title": "Stairwell labour allowance",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Flights per visit",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Minutes per flight",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Visits monthly",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Hourly labour",
+        "value": 23,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c*d/60",
+    "unit": "monthly labour allowance",
+    "explain": "Use observed time per flight, including landings if counted.",
+    "expected": 147.2,
+    "app": null,
+    "rules": [
+      "d>=0"
+    ]
+  },
+  {
+    "slug": "touchpoint-rounds-per-shift",
+    "title": "Touchpoint rounds per shift",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Shift minutes",
+        "value": 240,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Fixed setup minutes",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Round minutes",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a-b)/c)",
+    "unit": "complete rounds",
+    "explain": "Round down to completed rounds within the shift.",
+    "expected": 12,
+    "app": null,
+    "rules": [
+      "a>=b"
+    ]
+  },
+  {
+    "slug": "restroom-restock-cartons",
+    "title": "Restroom restock cartons",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Fixtures served",
+        "value": 24,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Refills per fixture",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Refills per carton",
+        "value": 18,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a*b/c)",
+    "unit": "cartons required",
+    "explain": "Assume each fixture uses the same refill unit.",
+    "expected": 3,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "machine-rental-vs-hand-labour",
+    "title": "Machine rental vs hand labour",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Hand labour hours",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Machine labour hours",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Hourly cost",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Machine hire",
+        "value": 85,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)*c-d",
+    "unit": "net machine savings",
+    "explain": "Positive indicates a lower total cost with the machine.",
+    "expected": 35,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "paid-access-delay",
+    "title": "Paid access delay",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Delay minutes per visit",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Crew members",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Visits",
+        "value": 16,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Hourly cost",
+        "value": 25,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c*d/60",
+    "unit": "paid delay cost",
+    "explain": "Include only paid waiting time.",
+    "expected": 240,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "linen-folding-pace",
+    "title": "Linen folding pace",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Items folded",
+        "value": 96,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Team members",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Elapsed minutes",
+        "value": 40,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/(b*c/60)",
+    "unit": "items per labour hour",
+    "explain": "Separate team labour hours from elapsed clock time.",
+    "expected": 72,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "strip-and-refinish-area",
+    "title": "Strip and refinish area",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Open floor area m²",
+        "value": 460,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Fixed cabinets m²",
+        "value": 32,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Excluded room m²",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "serviceable m²",
+    "explain": "Deduct only non-overlapping exclusions.",
+    "expected": 410,
+    "app": null,
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "day-porter-break-cover",
+    "title": "Day porter break cover",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Covered desks",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Break minutes each",
+        "value": 30,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Days covered",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c/60",
+    "unit": "weekly coverage hours",
+    "explain": "Assume each break needs one person covering it.",
+    "expected": 7.5,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "periodic-task-accrual",
+    "title": "Periodic task accrual",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Quarterly service cost",
+        "value": 540,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Visits per year",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a*b/12",
+    "unit": "monthly cost allocation",
+    "explain": "Spread the annual workload evenly for quoting.",
+    "expected": 180,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "consumable-shrink",
+    "title": "Consumable shrink",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Opening stock",
+        "value": 120,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Received",
+        "value": 48,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Issued",
+        "value": 105,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Counted stock",
+        "value": 56,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a+b-c-d",
+    "unit": "unexplained units",
+    "explain": "Positive means fewer units were counted than the issue log predicts.",
+    "expected": 7,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "crew-handover-buffer",
+    "title": "Crew handover buffer",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Teams per night",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes per handover",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Nights monthly",
+        "value": 22,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-1)*b*c/60",
+    "unit": "monthly handover hours",
+    "explain": "One sequential handover between adjacent teams.",
+    "expected": 7.7,
+    "app": null,
+    "rules": [
+      "a>=1",
+      "b>=0"
+    ]
+  },
+  {
+    "slug": "inspection-sample-size",
+    "title": "Inspection sample size",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Rooms cleaned",
+        "value": 73,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Target sample %",
+        "value": 20,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a*b/100)",
+    "unit": "rooms to inspect",
+    "explain": "Round up to meet the chosen coverage target.",
+    "expected": 15,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "missed-visit-invoice-credit",
+    "title": "Missed visit invoice credit",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Monthly contract price",
+        "value": 1920,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Contracted equal visits",
+        "value": 16,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Missed visits",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a*c/b",
+    "unit": "proportional credit",
+    "explain": "Use only for a contract that credits equal-value visits pro rata.",
+    "expected": 240,
+    "app": null,
+    "rules": [
+      "c<=b"
+    ]
+  },
+  {
+    "slug": "bin-liner-ordering",
+    "title": "Bin liner ordering",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Bins changed per visit",
+        "value": 36,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Visits",
+        "value": 9,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Liners per case",
+        "value": 200,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cases on hand",
+        "value": 1,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "max(0,ceil(a*b/c)-d)",
+    "unit": "new full cases",
+    "explain": "Use unopened usable cases on hand.",
+    "expected": 1,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "window-sides-service-count",
+    "title": "Window sides service count",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Panes",
+        "value": 38,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Both-sided panes",
+        "value": 22,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a+b",
+    "unit": "pane sides",
+    "explain": "Every pane has one serviced side. Both-sided panes add one more.",
+    "expected": 60,
+    "app": null,
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "zone-productivity-comparison",
+    "title": "Zone productivity comparison",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Zone A m²",
+        "value": 480,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Zone A hours",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Zone B m²",
+        "value": 420,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Zone B hours",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/b-c/d",
+    "unit": "m² per hour difference",
+    "explain": "Positive means the measured pace was faster in zone A.",
+    "expected": 20,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "supply-stop-detour",
+    "title": "Supply stop detour",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Extra km",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Vehicle cost per km",
+        "value": 0.65,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes paid",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Hourly pay",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c*d/60",
+    "unit": "cost per supply stop",
+    "explain": "Add the incremental vehicle and staff costs.",
+    "expected": 17.1,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "quality-recheck-reserve",
+    "title": "Quality recheck reserve",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Visits per month",
+        "value": 80,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Recheck rate %",
+        "value": 10,
+        "percent": true,
+        "whole": false
+      },
+      {
+        "label": "Minutes per recheck",
+        "value": 25,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Hourly labour",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b/100*c*d/60",
+    "unit": "monthly recheck reserve",
+    "explain": "Estimate from your own observed recheck rate.",
+    "expected": 80,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "extra-keyholder-coverage",
+    "title": "Extra keyholder coverage",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Extra buildings",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Unlock and relock minutes each",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Nights",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c/60",
+    "unit": "monthly access hours",
+    "explain": "Include both unlock and relock in each building’s minutes.",
+    "expected": 10.8,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "consumables-price-escalation",
+    "title": "Consumables price escalation",
+    "group": "cleaning",
+    "fields": [
+      {
+        "label": "Old case price",
+        "value": 44,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "New case price",
+        "value": 50,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cases per month",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "(b-a)*c",
+    "unit": "monthly increase",
+    "explain": "Hold the number and size of cases constant.",
+    "expected": 48,
+    "app": null,
+    "rules": []
+  },
+  {
+    "slug": "parking-meter-return-window",
+    "title": "Parking meter return window",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Paid minutes",
+        "value": 90,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes already parked",
+        "value": 32,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Walk back minutes",
+        "value": 13,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "minutes before leaving",
+    "explain": "Negative means your chosen walk-back buffer has already started.",
+    "expected": 45,
+    "app": "6830919010",
+    "rules": []
+  },
+  {
+    "slug": "parking-top-up-value",
+    "title": "Parking top-up value",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Extra cost",
+        "value": 2.4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra minutes",
+        "value": 36,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "60*a/b",
+    "unit": "effective hourly rate",
+    "explain": "Compare the marginal top-up price only.",
+    "expected": 4,
+    "app": "6830919010",
+    "rules": []
+  },
+  {
+    "slug": "family-call-overlap-length",
+    "title": "Family call overlap length",
+    "group": "day",
+    "fields": [
+      {
+        "label": "First household open from hour",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First household open until hour",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second open from hour",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second open until hour",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,min(b,d)-max(a,c))*60",
+    "unit": "overlap minutes",
+    "explain": "Enter both windows on the same day in the same time zone, using 24-hour time.",
+    "expected": 120,
+    "app": "6830901901",
+    "rules": [
+      "b>=a",
+      "d>=c",
+      "a<=24",
+      "b<=24",
+      "c<=24",
+      "d<=24"
+    ]
+  },
+  {
+    "slug": "alternating-call-favour",
+    "title": "Alternating call favour",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Early slots given to household A",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Early slots given to household B",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "abs(a-b)",
+    "unit": "early slots to rebalance",
+    "explain": "Give the next early slots to the household with fewer so far.",
+    "expected": 4,
+    "app": "6830901901",
+    "rules": []
+  },
+  {
+    "slug": "dinner-batch-portion-count",
+    "title": "Dinner batch portion count",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Cooked batch grams",
+        "value": 1350,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Grams per serving",
+        "value": 260,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor(a/b)",
+    "unit": "full portions",
+    "explain": "Weigh the cooked batch and use your own serving size.",
+    "expected": 5,
+    "app": "6826415429",
+    "rules": []
+  },
+  {
+    "slug": "two-dish-oven-stagger",
+    "title": "Two-dish oven stagger",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Longer cook minutes",
+        "value": 48,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Shorter cook minutes",
+        "value": 23,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b",
+    "unit": "minutes before adding second dish",
+    "explain": "For dishes already suited to the same oven setting. Enter the longer time first.",
+    "expected": 25,
+    "app": "6826415429",
+    "rules": [
+      "a>=b"
+    ]
+  },
+  {
+    "slug": "leftover-container-space",
+    "title": "Leftover container space",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Leftovers litres",
+        "value": 2.7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Usable container litres",
+        "value": 0.65,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)",
+    "unit": "containers needed",
+    "explain": "Use usable fill volume for the same type of container.",
+    "expected": 5,
+    "app": "6826415429",
+    "rules": []
+  },
+  {
+    "slug": "trail-meeting-transport-seats",
+    "title": "Trail meeting transport seats",
+    "group": "day",
+    "fields": [
+      {
+        "label": "People attending",
+        "value": 13,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "People arriving separately",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Passenger seats per vehicle",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil((a-b)/c)",
+    "unit": "vehicles for passengers",
+    "explain": "Passenger seats exclude drivers. Count only people needing rides.",
+    "expected": 3,
+    "app": "6819138224",
+    "rules": [
+      "b<=a",
+      "c>0"
+    ]
+  },
+  {
+    "slug": "trailhead-message-timing",
+    "title": "Trailhead message timing",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Planned check-in minutes after start",
+        "value": 180,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Message prep minutes",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes elapsed",
+        "value": 128,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "minutes to begin check-in prep",
+    "explain": "Use the check-in interval you already agreed with your contact.",
+    "expected": 42,
+    "app": "6819138224",
+    "rules": []
+  },
+  {
+    "slug": "sunset-photo-setup-buffer",
+    "title": "Sunset photo setup buffer",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Minutes until planned photo",
+        "value": 72,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Transit minutes",
+        "value": 43,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Setup minutes",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "spare minutes",
+    "explain": "Use a current local sunset or call-sheet time and your own travel estimate.",
+    "expected": 15,
+    "app": "6806044403",
+    "rules": []
+  },
+  {
+    "slug": "panorama-shot-count",
+    "title": "Panorama shot count",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Sweep degrees",
+        "value": 120,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Frame width degrees",
+        "value": 40,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Overlap %",
+        "value": 25,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "1+ceil(max(0,a-b)/(b*(1-c/100)))",
+    "unit": "frames to cover sweep",
+    "explain": "Assume fixed horizontal field of view and equal overlap.",
+    "expected": 4,
+    "app": "6806044403",
+    "rules": [
+      "c<100",
+      "a>0",
+      "b>0",
+      "a<=360"
+    ]
+  },
+  {
+    "slug": "household-contact-review-turns",
+    "title": "Household contact review turns",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Contacts to review",
+        "value": 17,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Contacts per check-in",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a/b)",
+    "unit": "check-ins to finish",
+    "explain": "Count each contact once and use a whole final session.",
+    "expected": 5,
+    "app": "6792019825",
+    "rules": []
+  },
+  {
+    "slug": "family-card-copy-count",
+    "title": "Family card copy count",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Households",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Copies per household",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Spare copies",
+        "value": 1,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c",
+    "unit": "copies to distribute",
+    "explain": "Count only recipients you intend to share the card with.",
+    "expected": 7,
+    "app": "6792019825",
+    "rules": []
+  },
+  {
+    "slug": "room-fix-time-budget",
+    "title": "Room fix time budget",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Available minutes",
+        "value": 95,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First fix minutes",
+        "value": 35,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second fix minutes",
+        "value": 25,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cleanup minutes",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c-d",
+    "unit": "minutes left",
+    "explain": "Use estimates for nontechnical household tasks.",
+    "expected": 23,
+    "app": "6820106548",
+    "rules": []
+  },
+  {
+    "slug": "shelf-box-layout",
+    "title": "Shelf box layout",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Shelf width cm",
+        "value": 92,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Box width cm",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Gap between boxes cm",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a+c)/(b+c))",
+    "unit": "boxes across",
+    "explain": "One straight row with no end gaps, subject to depth and load limits.",
+    "expected": 4,
+    "app": "6820106548",
+    "rules": [
+      "b>0"
+    ]
+  },
+  {
+    "slug": "refill-station-tally",
+    "title": "Refill station tally",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Water to log mL",
+        "value": 1750,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Full bottle mL",
+        "value": 600,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor(a/b)",
+    "unit": "whole bottle equivalents",
+    "explain": "A conversion of a user-entered amount, with any partial bottle excluded.",
+    "expected": 2,
+    "app": "6806471522",
+    "rules": []
+  },
+  {
+    "slug": "bottle-top-up-amount",
+    "title": "Bottle top-up amount",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Bottle capacity mL",
+        "value": 750,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Currently filled %",
+        "value": 40,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "a*(1-b/100)",
+    "unit": "mL to fill the bottle",
+    "explain": "Enter your own container size and current fill, without a daily intake target.",
+    "expected": 450,
+    "app": "6806471522",
+    "rules": []
+  },
+  {
+    "slug": "date-night-travel-split",
+    "title": "Date-night travel split",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Shared travel budget",
+        "value": 54,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First leg cost",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Return estimate",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "travel budget remaining",
+    "explain": "Include transport only, with identical currency throughout.",
+    "expected": 16,
+    "app": "6806461390",
+    "rules": []
+  },
+  {
+    "slug": "home-note-handoff-length",
+    "title": "Home note handoff length",
+    "group": "day",
+    "fields": [
+      {
+        "label": "People contributing",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Minutes per update",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Shared recap minutes",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c",
+    "unit": "handoff minutes",
+    "explain": "Each person gets one turn before the recap.",
+    "expected": 17,
+    "app": "6792019825",
+    "rules": []
+  },
+  {
+    "slug": "dinner-shopping-pack-remainder",
+    "title": "Dinner shopping pack remainder",
+    "group": "day",
+    "fields": [
+      {
+        "label": "Portions",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Ingredient grams per portion",
+        "value": 90,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Pack grams",
+        "value": 200,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a*b/c)*c-a*b",
+    "unit": "extra grams after shopping",
+    "explain": "Round the shop to sealed packs of a single ingredient.",
+    "expected": 150,
+    "app": "6826415429",
+    "rules": []
+  },
+  {
+    "slug": "melody-loop-duration",
+    "title": "Melody loop duration",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Beats per bar",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Bars",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Tempo beats per minute",
+        "value": 96,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "60*a*b/c",
+    "unit": "seconds per loop",
+    "explain": "The tempo counts the same beat as the time signature.",
+    "expected": 20,
+    "app": "6832183767",
+    "rules": []
+  },
+  {
+    "slug": "two-beat-pattern-reunion",
+    "title": "Two-beat pattern reunion",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Pattern A beats",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Pattern B beats",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "lcm(a,b)",
+    "unit": "beats until both restart",
+    "explain": "Both patterns begin on the same beat and repeat without drift.",
+    "expected": 12,
+    "app": "6826991814",
+    "rules": [
+      "a>0",
+      "b>0",
+      "a>=1",
+      "b>=1"
+    ]
+  },
+  {
+    "slug": "gate-orientation-after-turns",
+    "title": "Gate orientation after turns",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Starting angle degrees",
+        "value": 90,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Quarter-turns clockwise",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "mod(a+90*b,360)",
+    "unit": "ending orientation degrees",
+    "explain": "Measure clockwise from the same zero direction.",
+    "expected": 180,
+    "app": "6819705249",
+    "rules": []
+  },
+  {
+    "slug": "gecko-growth-round-threshold",
+    "title": "Gecko growth round threshold",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Current points",
+        "value": 34,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Target points",
+        "value": 82,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Points per pickup",
+        "value": 7,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(max(0,b-a)/c)",
+    "unit": "pickups to reach target",
+    "explain": "Use values from a practice rule set or observed round.",
+    "expected": 7,
+    "app": "6825758988",
+    "rules": []
+  },
+  {
+    "slug": "runner-reaction-distance",
+    "title": "Runner reaction distance",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Movement units per second",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Time to respond seconds",
+        "value": 0.4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Animation delay seconds",
+        "value": 0.15,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*(b+c)",
+    "unit": "movement units before response",
+    "explain": "A constant-speed model for comparing practice runs.",
+    "expected": 4.4,
+    "app": "6787641780",
+    "rules": []
+  },
+  {
+    "slug": "changing-course-average-pace",
+    "title": "Changing course average pace",
+    "group": "play",
+    "fields": [
+      {
+        "label": "First section units",
+        "value": 120,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "First seconds",
+        "value": 15,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second section units",
+        "value": 90,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Second seconds",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a+c)/(b+d)",
+    "unit": "units per second",
+    "explain": "Use total distance divided by total time.",
+    "expected": 6.3636,
+    "app": "6819697945",
+    "rules": []
+  },
+  {
+    "slug": "idle-upgrade-payback",
+    "title": "Idle upgrade payback",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Upgrade cost in game coins",
+        "value": 240,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Old coins per minute",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "New coins per minute",
+        "value": 32,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/(c-b)",
+    "unit": "minutes to earn the difference",
+    "explain": "Compare incremental production. Enter a higher new rate.",
+    "expected": 20,
+    "app": "6787609925",
+    "rules": [
+      "c>b"
+    ]
+  },
+  {
+    "slug": "game-economy-next-reset",
+    "title": "Game economy next reset",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Current game coins",
+        "value": 310,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Reset threshold",
+        "value": 500,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Coins per round",
+        "value": 45,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(max(0,b-a)/c)",
+    "unit": "rounds to threshold",
+    "explain": "Assume no spending between rounds.",
+    "expected": 5,
+    "app": "6787609925",
+    "rules": []
+  },
+  {
+    "slug": "number-bond-carry",
+    "title": "Number bond carry",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Starting number",
+        "value": 17,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Target bond",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b",
+    "unit": "leftover after one bond",
+    "explain": "Use a starting number at least as large as the target.",
+    "expected": 7,
+    "app": "6817125699",
+    "rules": [
+      "a>=b"
+    ]
+  },
+  {
+    "slug": "island-balance-transfer",
+    "title": "Island balance transfer",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Left island total",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Right island total",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)/2",
+    "unit": "points to move left to right",
+    "explain": "A negative answer sends points the other way. An odd difference needs a fractional move.",
+    "expected": 6,
+    "app": "6829238551",
+    "rules": []
+  },
+  {
+    "slug": "path-target-remainder",
+    "title": "Path target remainder",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Target sum",
+        "value": 30,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First tile",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second tile",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Third tile",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c-d",
+    "unit": "sum still needed",
+    "explain": "Use a connected path under the puzzle’s actual rules.",
+    "expected": 9,
+    "app": "6829816144",
+    "rules": []
+  },
+  {
+    "slug": "wind-up-bridge-arrival-gap",
+    "title": "Wind-up bridge arrival gap",
+    "group": "play",
+    "fields": [
+      {
+        "label": "First starts at beat",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First travel beats",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second starts at beat",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second travel beats",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(c+d)-(a+b)",
+    "unit": "beats between arrivals",
+    "explain": "Positive means the second creature arrives later.",
+    "expected": 2,
+    "app": "6826991814",
+    "rules": []
+  },
+  {
+    "slug": "town-consequence-branches",
+    "title": "Town consequence branches",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Options at first decision",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Options at second",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Options at third",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a*b*c",
+    "unit": "possible three-choice sequences",
+    "explain": "Count distinct sequences when each decision offers every listed option.",
+    "expected": 24,
+    "app": "6823844166",
+    "rules": []
+  },
+  {
+    "slug": "creature-habit-observation-share",
+    "title": "Creature habit observation share",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Observed habit A",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Observed habit B",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Other observations",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*a/(a+b+c)",
+    "unit": "habit A share %",
+    "explain": "Describe this log only. An observed share does not prove a cause.",
+    "expected": 50,
+    "app": "6823566932",
+    "rules": []
+  },
+  {
+    "slug": "history-exhibit-date-gap",
+    "title": "History exhibit date gap",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Earlier year CE",
+        "value": 1453,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Later year CE",
+        "value": 1492,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "b-a",
+    "unit": "years between dates",
+    "explain": "Enter whole years in the same era, ignoring month and day.",
+    "expected": 39,
+    "app": "6818795908",
+    "rules": [
+      "b>=a"
+    ]
+  },
+  {
+    "slug": "arcade-best-of-series",
+    "title": "Arcade best-of series",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Wins needed",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Current wins",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Current losses",
+        "value": 1,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "2*a-1-b-c",
+    "unit": "maximum rounds remaining",
+    "explain": "Both sides start from zero in a first-to-wins series; use an unfinished series.",
+    "expected": 4,
+    "app": "6795713307",
+    "rules": [
+      "a>=1",
+      "b<a",
+      "c<a"
+    ]
+  },
+  {
+    "slug": "pattern-grid-coverage",
+    "title": "Pattern grid coverage",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Grid columns",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Grid rows",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Distinct cells visited",
+        "value": 18,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*c/(a*b)",
+    "unit": "board visited %",
+    "explain": "Revisiting a cell adds no coverage.",
+    "expected": 60,
+    "app": "6819705249",
+    "rules": [
+      "c<=a*b"
+    ]
+  },
+  {
+    "slug": "number-path-checkpoint-pace",
+    "title": "Number-path checkpoint pace",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Total puzzle seconds",
+        "value": 108,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Checkpoints reached",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a/b",
+    "unit": "seconds per checkpoint",
+    "explain": "Use the same checkpoint definition across runs.",
+    "expected": 18,
+    "app": "6829816144",
+    "rules": []
+  },
+  {
+    "slug": "music-phrase-repeat-count",
+    "title": "Music phrase repeat count",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Practice window seconds",
+        "value": 90,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Phrase seconds",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rest seconds",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a+c)/(b+c))",
+    "unit": "complete phrases",
+    "explain": "There is a rest between phrases only.",
+    "expected": 6,
+    "app": "6832183767",
+    "rules": [
+      "b>0",
+      "a>=0"
+    ]
+  },
+  {
+    "slug": "rotation-lap-offset",
+    "title": "Rotation lap offset",
+    "group": "play",
+    "fields": [
+      {
+        "label": "Track length tiles",
+        "value": 18,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Start tile zero-based",
+        "value": 7,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Forward steps",
+        "value": 47,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "mod(b+c,a)",
+    "unit": "ending tile index",
+    "explain": "Number the first tile zero and wrap after the final tile.",
+    "expected": 0,
+    "app": "6819697945",
+    "rules": [
+      "b<a"
+    ]
+  },
+  {
+    "slug": "shared-reading-turns",
+    "title": "Shared reading turns",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Passage lines",
+        "value": 31,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Readers",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a/b)",
+    "unit": "largest turn in lines",
+    "explain": "Split whole lines as evenly as possible.",
+    "expected": 6,
+    "app": "6820304462",
+    "rules": []
+  },
+  {
+    "slug": "study-question-minute-cap",
+    "title": "Study question minute cap",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Meeting minutes",
+        "value": 45,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Reading minutes",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Closing minutes",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Questions",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "(a-b-c)/d",
+    "unit": "minutes per question",
+    "explain": "Use equal question blocks, with opening reading and closing already reserved.",
+    "expected": 6,
+    "app": "6820304462",
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "map-journey-scale",
+    "title": "Map journey scale",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Map distance cm",
+        "value": 6.2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Reference km per cm",
+        "value": 12.5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b",
+    "unit": "illustrated km",
+    "explain": "Use a scale printed on the same map. This is a straight-line map estimate.",
+    "expected": 77.5,
+    "app": "6826941663",
+    "rules": []
+  },
+  {
+    "slug": "timeline-placement",
+    "title": "Timeline placement",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Start year CE",
+        "value": 100,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "End year CE",
+        "value": 200,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Event year CE",
+        "value": 140,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*(c-a)/(b-a)",
+    "unit": "position along timeline %",
+    "explain": "Use years in the same era and place the event within the chosen endpoints.",
+    "expected": 40,
+    "app": "6818795908",
+    "rules": [
+      "b>a",
+      "c>=a",
+      "c<=b"
+    ]
+  },
+  {
+    "slug": "listening-replay-time",
+    "title": "Listening replay time",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Clip seconds",
+        "value": 38,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Plays",
+        "value": 3,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Pause between plays seconds",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+max(0,b-1)*c",
+    "unit": "listening drill seconds",
+    "explain": "A pause follows each play except the last.",
+    "expected": 134,
+    "app": "6824098747",
+    "rules": []
+  },
+  {
+    "slug": "missed-word-rate",
+    "title": "Missed word rate",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Target words",
+        "value": 48,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Words missed",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*b/a",
+    "unit": "missed words %",
+    "explain": "Use the same transcript and scoring rules for each attempt.",
+    "expected": 12.5,
+    "app": "6824098747",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "reading-quest-rotation",
+    "title": "Reading quest rotation",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Reading minutes",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Math minutes",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Phonics minutes",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rounds",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "(a+b+c)*d",
+    "unit": "minutes across all rounds",
+    "explain": "Each round visits all three activities.",
+    "expected": 54,
+    "app": "6788619891",
+    "rules": []
+  },
+  {
+    "slug": "number-bond-set-coverage",
+    "title": "Number bond set coverage",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Target number",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Unordered pairs already found",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor(a/2)+1-b",
+    "unit": "pairs left to find",
+    "explain": "Count nonnegative whole-number pairs, allowing zero, with order ignored.",
+    "expected": 2,
+    "app": "6817125699",
+    "rules": [
+      "b<=floor(a/2)+1"
+    ]
+  },
+  {
+    "slug": "recall-attempts-remaining",
+    "title": "Recall attempts remaining",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Items in deck",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Already recalled cleanly",
+        "value": 11,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra reviews per missed item",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)*c",
+    "unit": "extra review attempts",
+    "explain": "This is a chosen practice rule, with mastered items excluded.",
+    "expected": 14,
+    "app": "6808798253",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "anatomy-atlas-review-rotation",
+    "title": "Anatomy atlas review rotation",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Systems selected",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cards per system",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Review cards per day",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a*b/c)",
+    "unit": "review days",
+    "explain": "Assume each selected card is reviewed once.",
+    "expected": 4,
+    "app": "6819135509",
+    "rules": []
+  },
+  {
+    "slug": "devotional-reading-pace",
+    "title": "Devotional reading pace",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Passage words",
+        "value": 420,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Available reading minutes",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/b",
+    "unit": "words per minute required",
+    "explain": "Use your own reading time. Reserve extra time for reflection separately.",
+    "expected": 105,
+    "app": "6794772046",
+    "rules": []
+  },
+  {
+    "slug": "small-group-action-check-in",
+    "title": "Small-group action check-in",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Group members",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Seconds per check-in",
+        "value": 45,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Facilitator opening seconds",
+        "value": 90,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a*b+c)/60",
+    "unit": "minutes for the round",
+    "explain": "One equal turn per person.",
+    "expected": 8.25,
+    "app": "6794772046",
+    "rules": []
+  },
+  {
+    "slug": "scenario-discussion-pairs",
+    "title": "Scenario discussion pairs",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Attendees",
+        "value": 13,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Facilitators sitting out",
+        "value": 1,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a-b)/2)",
+    "unit": "simultaneous pairs",
+    "explain": "If an odd person remains, make one group of three.",
+    "expected": 6,
+    "app": "6820775927",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "fruit-of-the-spirit-rotation",
+    "title": "Fruit-of-the-Spirit rotation",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Practice days available",
+        "value": 28,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Themes in rotation",
+        "value": 9,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "floor(a/b)",
+    "unit": "complete theme rotations",
+    "explain": "One theme per practice day.",
+    "expected": 3,
+    "app": "6820778195",
+    "rules": []
+  },
+  {
+    "slug": "quiz-recovery-target",
+    "title": "Quiz recovery target",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Questions answered",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Correct so far",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Total questions",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Target correct %",
+        "value": 75,
+        "percent": true,
+        "whole": false
+      }
+    ],
+    "expr": "max(0,ceil(c*d/100)-b)",
+    "unit": "more correct answers required",
+    "explain": "Compare the result with unanswered questions to see whether the target is attainable.",
+    "expected": 4,
+    "app": "6821770165",
+    "rules": [
+      "d<=100",
+      "a<=c",
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "memory-deck-spacing",
+    "title": "Memory deck spacing",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Time budget minutes",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Cards to review",
+        "value": 32,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "60*a/b",
+    "unit": "seconds available per card",
+    "explain": "Includes recall and checking time.",
+    "expected": 45,
+    "app": "6808798253",
+    "rules": []
+  },
+  {
+    "slug": "bible-atlas-map-stops",
+    "title": "Bible atlas map stops",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Journey stops",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes at each stop",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes between stops",
+        "value": 1,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+max(0,a-1)*c",
+    "unit": "minutes for the map session",
+    "explain": "A study agenda using map stops, independent of real travel times.",
+    "expected": 27,
+    "app": "6826941663",
+    "rules": []
+  },
+  {
+    "slug": "one-page-study-handout-space",
+    "title": "One-page study handout space",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Page line budget",
+        "value": 32,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Heading lines",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Passage lines",
+        "value": 11,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Prompts",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b-c)/d",
+    "unit": "lines available per response",
+    "explain": "Keep headings and passage fixed, then divide remaining lines evenly.",
+    "expected": 6,
+    "app": "6820304462",
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "column-puzzle-target",
+    "title": "Column puzzle target",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Grand total",
+        "value": 54,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Known column one",
+        "value": 15,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Known column two",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "required final column sum",
+    "explain": "All columns contribute once to the grand total.",
+    "expected": 21,
+    "app": "6829238551",
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "history-case-reading-split",
+    "title": "History case reading split",
+    "group": "study",
+    "fields": [
+      {
+        "label": "Case text words",
+        "value": 960,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Readers",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Reading speed words per minute",
+        "value": 120,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a/(b*c)",
+    "unit": "minutes per equal reader portion",
+    "explain": "If reading aloud in sequence, total time is the sum of all portions.",
+    "expected": 2,
+    "app": "6818795908",
+    "rules": []
+  },
+  {
+    "slug": "focus-pass-reserve",
+    "title": "Focus pass reserve",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Pass minutes available",
+        "value": 35,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First planned use minutes",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second use minutes",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "pass minutes remaining",
+    "explain": "Plan against the balance you enter. Negative means over budget.",
+    "expected": 15,
+    "app": "6795610975",
+    "rules": []
+  },
+  {
+    "slug": "screen-extension-repayment",
+    "title": "Screen extension repayment",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Extension minutes",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes reclaimed per future day",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "ceil(a/b)",
+    "unit": "days to reclaim time",
+    "explain": "A personal planning target using a constant daily reduction.",
+    "expected": 5,
+    "app": "6792393696",
+    "rules": []
+  },
+  {
+    "slug": "two-minute-task-chain",
+    "title": "Two-minute task chain",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Actions",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Minutes per action",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Switch seconds",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+max(0,a-1)*c/60",
+    "unit": "minutes for the chain",
+    "explain": "Allow one switch between actions.",
+    "expected": 11.3333,
+    "app": "6794488304",
+    "rules": []
+  },
+  {
+    "slug": "focus-test-change",
+    "title": "Focus test change",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Baseline correct",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "New correct",
+        "value": 19,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Questions each time",
+        "value": 24,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*(b-a)/c",
+    "unit": "percentage point improvement",
+    "explain": "Compare equivalent challenges of the same length.",
+    "expected": 12.5,
+    "app": "6795311726",
+    "rules": []
+  },
+  {
+    "slug": "skipped-cue-count",
+    "title": "Skipped cue count",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Expected reminders",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Acknowledged",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Intentionally dismissed",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "unaccounted reminders",
+    "explain": "Count each reminder in one category only. Use this for log review.",
+    "expected": 2,
+    "app": "6796910918",
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "evening-wind-down-block",
+    "title": "Evening wind-down block",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Minutes available",
+        "value": 52,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Wash-up minutes",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Prep tomorrow minutes",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Reading minutes",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c-d",
+    "unit": "unallocated evening minutes",
+    "explain": "Time budget for your own routine.",
+    "expected": 8,
+    "app": "6796299594",
+    "rules": []
+  },
+  {
+    "slug": "night-note-review-budget",
+    "title": "Night note review budget",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Saved thoughts",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Seconds per note",
+        "value": 50,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b/60",
+    "unit": "minutes for a morning review",
+    "explain": "Use brief morning notes as a planning estimate.",
+    "expected": 6.6667,
+    "app": "6830896466",
+    "rules": []
+  },
+  {
+    "slug": "craving-log-time-patterns",
+    "title": "Craving log time patterns",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Morning entries",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Afternoon entries",
+        "value": 9,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Evening entries",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*b/(a+b+c)",
+    "unit": "logged afternoon share %",
+    "explain": "This describes recorded entries only, without predicting cravings.",
+    "expected": 50,
+    "app": "6787461078",
+    "rules": []
+  },
+  {
+    "slug": "habit-check-in-coverage",
+    "title": "Habit check-in coverage",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Days in observation window",
+        "value": 28,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Days with entries",
+        "value": 19,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "100*b/a",
+    "unit": "days with an entry %",
+    "explain": "Unlogged days have no observations; they do not imply symptoms or their absence.",
+    "expected": 67.8571,
+    "app": "6814637835",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "strength-log-comparison",
+    "title": "Strength log comparison",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Past sessions logged",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Past weeks",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Current sessions logged",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Current weeks",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "c/d-a/b",
+    "unit": "change in logged sessions per week",
+    "explain": "A summary of entries for your own records, without a prescribed target.",
+    "expected": 0.5,
+    "app": "6800233450",
+    "rules": [
+      "b>0",
+      "d>0"
+    ]
+  },
+  {
+    "slug": "pause-between-practice-rounds",
+    "title": "Pause between practice rounds",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Session seconds",
+        "value": 360,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rounds",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Active seconds per round",
+        "value": 52,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b*c)/(b-1)",
+    "unit": "seconds between rounds",
+    "explain": "For at least two rounds. The last round has no following pause.",
+    "expected": 25,
+    "app": "6795713307",
+    "rules": [
+      "b>=2",
+      "b*c<=a"
+    ]
+  },
+  {
+    "slug": "water-log-unit-conversion",
+    "title": "Water log unit conversion",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Logged US fluid ounces",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*29.5735295625",
+    "unit": "mL logged",
+    "explain": "Uses the U.S. fluid ounce. This converts a recorded amount only.",
+    "expected": 591.4706,
+    "app": "6806471522",
+    "rules": []
+  },
+  {
+    "slug": "task-restart-overhead",
+    "title": "Task restart overhead",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Interruptions",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Average restart minutes",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Workdays",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b*c/60",
+    "unit": "hours across the workweek",
+    "explain": "Use your own observed restart time per interruption.",
+    "expected": 1.75,
+    "app": "6794488304",
+    "rules": []
+  },
+  {
+    "slug": "focus-block-completion-share",
+    "title": "Focus block completion share",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Blocks planned",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Completed full blocks",
+        "value": 8,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Completed half blocks",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*(b+c/2)/a",
+    "unit": "equivalent blocks completed %",
+    "explain": "Count full and half blocks as mutually exclusive.",
+    "expected": 75,
+    "app": "6795610975",
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "daily-scroll-average-shift",
+    "title": "Daily scroll average shift",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Week one minutes",
+        "value": 455,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Week two minutes",
+        "value": 350,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(b-a)/7",
+    "unit": "daily minutes change",
+    "explain": "Compare two complete seven-day periods. A negative number indicates a decrease.",
+    "expected": -15,
+    "app": "6792393696",
+    "rules": []
+  },
+  {
+    "slug": "personal-attention-median-of-three",
+    "title": "Personal attention median of three",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Attempt one",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Attempt two",
+        "value": 19,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Attempt three",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a+b+c-min(a,b,c)-max(a,b,c)",
+    "unit": "middle score",
+    "explain": "Use three scores on the same scale.",
+    "expected": 14,
+    "app": "6795311726",
+    "rules": []
+  },
+  {
+    "slug": "question-list-appointment-budget",
+    "title": "Question list appointment budget",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Minutes reserved for questions",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Questions on your list",
+        "value": 5,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "60*a/b",
+    "unit": "seconds per question on average",
+    "explain": "Use to prioritize a discussion, with room for follow-up.",
+    "expected": 144,
+    "app": "6814637835",
+    "rules": []
+  },
+  {
+    "slug": "weekly-exercise-journal-pages",
+    "title": "Weekly exercise journal pages",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Sessions in your log",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Exercises logged per session",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Rows per journal page",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "ceil(a*b/c)",
+    "unit": "journal pages used",
+    "explain": "One row for each recorded exercise, independent of sets or intensity.",
+    "expected": 2,
+    "app": "6800233450",
+    "rules": [
+      "c>0"
+    ]
+  },
+  {
+    "slug": "reminder-history-distinct-days",
+    "title": "Reminder history distinct days",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Days reviewed",
+        "value": 14,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Days marked complete",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Days marked uncertain",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "other days in the review",
+    "explain": "Use mutually exclusive day labels. This calculation makes no dosing decision.",
+    "expected": 2,
+    "app": "6796910918",
+    "rules": [
+      "b+c<=a"
+    ]
+  },
+  {
+    "slug": "nightstand-audio-timer",
+    "title": "Nightstand audio timer",
+    "group": "attention",
+    "fields": [
+      {
+        "label": "Track seconds",
+        "value": 75,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Repeats",
+        "value": 4,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Fade-out seconds after sequence",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a*b+c)/60",
+    "unit": "playback minutes",
+    "explain": "The fade is an additional interval following the repeated track.",
+    "expected": 5.3333,
+    "app": "6830896466",
+    "rules": []
+  },
+  {
+    "slug": "shift-handoff-decimal-hours",
+    "title": "Shift handoff decimal hours",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Whole paid hours",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Extra paid minutes",
+        "value": 42,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a+b/60",
+    "unit": "decimal paid hours",
+    "explain": "Enter extra minutes below 60 after excluding unpaid time.",
+    "expected": 7.7,
+    "app": "6798048163",
+    "rules": [
+      "b<60"
+    ]
+  },
+  {
+    "slug": "two-client-slots-with-reset",
+    "title": "Two client slots with reset",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Time available minutes",
+        "value": 135,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "First appointment minutes",
+        "value": 55,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Reset minutes",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "minutes for second appointment",
+    "explain": "Reserve the full reset before the second booking.",
+    "expected": 70,
+    "app": "6800187784",
+    "rules": []
+  },
+  {
+    "slug": "estimate-material-allowance",
+    "title": "Estimate material allowance",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Material line cost",
+        "value": 640,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Waste allowance %",
+        "value": 8,
+        "percent": true,
+        "whole": false
+      },
+      {
+        "label": "Delivery",
+        "value": 42,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*(1+b/100)+c",
+    "unit": "allowance to quote",
+    "explain": "Apply waste to material cost before adding the delivery charge.",
+    "expected": 733.2,
+    "app": "6796729890",
+    "rules": []
+  },
+  {
+    "slug": "annual-renewal-sinking-fund",
+    "title": "Annual renewal sinking fund",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Renewal amount",
+        "value": 144,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Already saved",
+        "value": 36,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Months remaining",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)/c",
+    "unit": "monthly amount to set aside",
+    "explain": "A simple allocation to a user-entered renewal, excluding interest and fees.",
+    "expected": 18,
+    "app": "6787559121",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "future-letter-word-budget",
+    "title": "Future letter word budget",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Writing window minutes",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Your words per minute",
+        "value": 22,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Editing minutes",
+        "value": 2,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-c)*b",
+    "unit": "draft words to aim for",
+    "explain": "Use the pace that feels comfortable to you.",
+    "expected": 110,
+    "app": "6792827344",
+    "rules": [
+      "c<=a"
+    ]
+  },
+  {
+    "slug": "couples-conversation-turn-timer",
+    "title": "Couples conversation turn timer",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Conversation minutes",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Joint recap minutes",
+        "value": 4,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Turns per person",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "(a-b)/(2*c)",
+    "unit": "minutes per turn",
+    "explain": "Both people get the same number of speaking turns.",
+    "expected": 4,
+    "app": "6794421070",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "three-date-ideas-budget",
+    "title": "Three date ideas budget",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Total budget",
+        "value": 96,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Fixed travel cost",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "People sharing",
+        "value": 2,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "(a-b)/c",
+    "unit": "activity budget per person",
+    "explain": "Use for each candidate plan before deciding what to invite someone to.",
+    "expected": 39,
+    "app": "6806461390",
+    "rules": []
+  },
+  {
+    "slug": "change-request-invoice-balance",
+    "title": "Change request invoice balance",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Approved change",
+        "value": 240,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Credit for removed work",
+        "value": 65,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Deposit allocated",
+        "value": 50,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "remaining change balance",
+    "explain": "Enter only amounts relating to this change.",
+    "expected": 125,
+    "app": "6796729890",
+    "rules": []
+  },
+  {
+    "slug": "booking-cancellation-refill-rate",
+    "title": "Booking cancellation refill rate",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Vacated slots",
+        "value": 16,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Refilled by other clients",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*b/a",
+    "unit": "vacated slots recovered %",
+    "explain": "Count a replacement only if the slot was actually filled.",
+    "expected": 62.5,
+    "app": "6800187784",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "shift-premium-hours-share",
+    "title": "Shift premium hours share",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Base hours",
+        "value": 28,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Premium hours",
+        "value": 7,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "100*b/(a+b)",
+    "unit": "premium-hour share %",
+    "explain": "Use disjoint hours and the same pay period.",
+    "expected": 20,
+    "app": "6798048163",
+    "rules": []
+  },
+  {
+    "slug": "subscription-overlap-cost",
+    "title": "Subscription overlap cost",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "First plan monthly",
+        "value": 12,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Second plan monthly",
+        "value": 18,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Overlap days",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Billing month days",
+        "value": 30,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a+b)*c/d",
+    "unit": "proportional overlap cost",
+    "explain": "Compares days of overlapping access. Actual billed charges can differ.",
+    "expected": 10,
+    "app": "6787559121",
+    "rules": []
+  },
+  {
+    "slug": "letter-collection-reading-time",
+    "title": "Letter collection reading time",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Letters to open",
+        "value": 6,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Average words each",
+        "value": 140,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Reading speed words per minute",
+        "value": 160,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b/c",
+    "unit": "minutes to read the collection",
+    "explain": "Use your own pace and average letter length.",
+    "expected": 5.25,
+    "app": "6792827344",
+    "rules": []
+  },
+  {
+    "slug": "discussion-pause-and-return",
+    "title": "Discussion pause and return",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Minutes until you must leave",
+        "value": 75,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Planned pause minutes",
+        "value": 20,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Closing buffer minutes",
+        "value": 10,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "minutes for the resumed conversation",
+    "explain": "Use an agreed pause and a practical end time.",
+    "expected": 45,
+    "app": "6794421070",
+    "rules": []
+  },
+  {
+    "slug": "prayer-circle-speaking-time",
+    "title": "Prayer circle speaking time",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "People in circle",
+        "value": 8,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Seconds per person",
+        "value": 35,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Shared silence seconds",
+        "value": 60,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a*b+c)/60",
+    "unit": "minutes in the circle",
+    "explain": "Use the group’s chosen timing, with no expectation that each person speaks.",
+    "expected": 5.6667,
+    "app": "6820778195",
+    "rules": []
+  },
+  {
+    "slug": "bible-lesson-replay-capacity",
+    "title": "Bible lesson replay capacity",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Session minutes",
+        "value": 32,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Opening minutes",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Quiz cycle minutes",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "floor((a-b)/c)",
+    "unit": "complete quiz cycles",
+    "explain": "Include the answer discussion within each cycle.",
+    "expected": 4,
+    "app": "6821770165",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "scenario-journal-writing-space",
+    "title": "Scenario journal writing space",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Characters available",
+        "value": 480,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Context characters",
+        "value": 135,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Reflection characters",
+        "value": 165,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "a-b-c",
+    "unit": "characters for a next action",
+    "explain": "Budget one brief response after your context and reflection.",
+    "expected": 180,
+    "app": "6820775927",
+    "rules": []
+  },
+  {
+    "slug": "coping-activity-log-coverage",
+    "title": "Coping activity log coverage",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Distinct recorded triggers",
+        "value": 9,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Triggers paired with a chosen activity",
+        "value": 5,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a-b",
+    "unit": "triggers with no activity noted",
+    "explain": "A recordkeeping check for your own notes.",
+    "expected": 4,
+    "app": "6787461078",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "folder-review-pace",
+    "title": "Folder review pace",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Atlas entries to revisit",
+        "value": 21,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Minutes per entry",
+        "value": 2.5,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Break minutes",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "a*b+c",
+    "unit": "minutes for the review",
+    "explain": "Include one fixed break in the total.",
+    "expected": 58.5,
+    "app": "6819135509",
+    "rules": [
+      "a>=0"
+    ]
+  },
+  {
+    "slug": "evening-priority-capacity",
+    "title": "Evening priority capacity",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Preparation minutes",
+        "value": 24,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Fixed tidy-up minutes",
+        "value": 6,
+        "percent": false,
+        "whole": false
+      },
+      {
+        "label": "Priorities to prepare",
+        "value": 3,
+        "percent": false,
+        "whole": false
+      }
+    ],
+    "expr": "(a-b)/c",
+    "unit": "minutes available per priority",
+    "explain": "Split the preparation block evenly.",
+    "expected": 6,
+    "app": "6796299594",
+    "rules": [
+      "b<=a"
+    ]
+  },
+  {
+    "slug": "daily-reward-cycle-remainder",
+    "title": "Daily reward cycle remainder",
+    "group": "personal",
+    "fields": [
+      {
+        "label": "Points saved",
+        "value": 38,
+        "percent": false,
+        "whole": true
+      },
+      {
+        "label": "Points per chosen reward",
+        "value": 12,
+        "percent": false,
+        "whole": true
+      }
+    ],
+    "expr": "mod(a,b)",
+    "unit": "points left after full rewards",
+    "explain": "Use a self-chosen points rule for a learning game.",
+    "expected": 2,
+    "app": "6788619891",
+    "rules": []
+  }
+]
