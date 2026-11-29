@@ -6,6 +6,13 @@
   const anchor = new URLSearchParams(page.hash.slice(1));
   const allowed = ["catalog","github","slowden","stillonline","share","reply","embed","blog","social","teacher"];
   const via = allowed.includes(page.searchParams.get("via")) ? page.searchParams.get("via") : "web";
+  if (via !== "web") {
+    document.querySelectorAll(".shelves a, .guide li a, header .brand").forEach(link => {
+      const url = new URL(link.href);
+      url.searchParams.set("via",via);
+      link.href = url.href;
+    });
+  }
   const first = deck.find(card => card.id === page.searchParams.get("card")) || deck[0];
   const shuffled = deck.filter(card => card !== first);
   for (let i = shuffled.length - 1; i > 0; i--) {
