@@ -4,6 +4,7 @@ const embed = params.get('embed') === '1';
 const src = embed ? 'embed' : (['deck','class','social','guide'].includes(params.get('from')) ? params.get('from') : 'web');
 document.querySelectorAll('[data-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct','casebook-'+src);a.href=u.href;});
 const num = new Intl.NumberFormat('en',{maximumFractionDigits:3});
+const money = new Intl.NumberFormat('en',{minimumFractionDigits:2,maximumFractionDigits:2});
 function calculate(op,a,b){
  if(![a,b].every(Number.isFinite)||a<0||b<0)throw Error('Enter two numbers of zero or more.');
  if(['ceildiv','floordiv','div','frames','sessions'].includes(op)&&!b)throw Error('The second number must be greater than zero.');
@@ -30,7 +31,7 @@ function setup(card){
  const ask=(a,b,why)=>shuf([a,b]).forEach(option=>ui.append(makeButton(option,()=>{respond(option===a?'That’s it.':'Take another look.',(option===a?'':a+'. ')+why); })));
  if(type==='C'||type==='W'){
   const fields=[4,6].map((idx)=>{const lab=document.createElement('label');lab.append(r[idx]);const input=document.createElement('input');input.type=type==='C'?'number':'text';if(type==='C'){input.min='0';input.step='any'}else{input.maxLength=300}input.value=r[idx+1];lab.append(input);ui.append(lab);return input;});
-  const b=makeButton(type==='C'?'Calculate':'Make my note',()=>{try{const vals=fields.map(f=>f.value.trim());if(vals.some(x=>!x))throw Error('Fill in both fields first.');if(type==='C')respond(num.format(calculate(r[8],Number(vals[0]),Number(vals[1])))+' '+r[9],r[10]);else{const v=r[8].replace(/\{[ab]\}/g,k=>vals[k==='{a}'?0:1]);respond(v,r[9]);const cp=makeButton('Copy my note',()=>copy(v,cp));result.append(cp);}status.textContent='';}catch(e){status.textContent=e.message;result.hidden=true;actions.hidden=true;}});
+  const b=makeButton(type==='C'?'Calculate':'Make my note',()=>{try{const vals=fields.map(f=>f.value.trim());if(vals.some(x=>!x))throw Error('Fill in both fields first.');if(type==='C'){const formatter=/currency|gross extra pay|monthly equivalent|per month|difference to check/i.test(r[9])?money:num;respond(formatter.format(calculate(r[8],Number(vals[0]),Number(vals[1])))+' '+r[9],r[10]);}else{const v=r[8].replace(/\{[ab]\}/g,k=>vals[k==='{a}'?0:1]);respond(v,r[9]);const cp=makeButton('Copy my note',()=>copy(v,cp));result.append(cp);}status.textContent='';}catch(e){status.textContent=e.message;result.hidden=true;actions.hidden=true;}});
   ui.append(b);fields.forEach(f=>{f.addEventListener('keydown',e=>{if(e.key==='Enter')b.click()});f.addEventListener('input',()=>{result.hidden=true;actions.hidden=true;status.textContent='';});});
  }else if(type==='S'){
   const sequence=r[4].split('~');let seq=shuf(sequence);if(seq.every((x,i)=>x===sequence[i]))seq.push(seq.shift());let selected=[];
