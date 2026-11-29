@@ -1,0 +1,646 @@
+{
+  "checked": "2026-11-29",
+  "storefront": "us",
+  "source": "Public Apple App Store Information section. Size is the displayed decimal MB. An absent iPad or Watch requirement means the listing did not name that device.",
+  "apps": [
+    {
+      "id": "6830919010",
+      "title": "AheadSignal: Parking Timer",
+      "us": "https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010",
+      "ca": "https://apps.apple.com/ca/app/aheadsignal-parking-timer/id6830919010",
+      "sizeMB": 5,
+      "minIOS": "18.0",
+      "minIPadOS": null,
+      "minWatchOS": null,
+      "languages": [
+        "English",
+        "French",
+        "Spanish"
+      ]
+    },
+    {
+      "id": "6830901901",
+      "title": "Blip: Family Time Zone Clock",
+      "us": "https://apps.apple.com/us/app/blip-family-time-zone-clock/id6830901901",
+      "ca": "https://apps.apple.com/ca/app/blip-family-time-zone-clock/id6830901901",
+      "sizeMB": 3.9,
+      "minIOS": "18.0",
+      "minIPadOS": null,
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6832183767",
+      "title": "GrimeBloom: Island Songs",
+      "us": "https://apps.apple.com/us/app/grimebloom-island-songs/id6832183767",
+      "ca": "https://apps.apple.com/ca/app/grimebloom-island-songs/id6832183767",
+      "sizeMB": 14.3,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6826415429",
+      "title": "DinnerHandy: Easy Dinner Ideas",
+      "us": "https://apps.apple.com/us/app/dinnerhandy-easy-dinner-ideas/id6826415429",
+      "ca": "https://apps.apple.com/ca/app/dinnerhandy-easy-dinner-ideas/id6826415429",
+      "sizeMB": 3.9,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6830896466",
+      "title": "DozeFold: Fall Back Asleep",
+      "us": "https://apps.apple.com/us/app/dozefold-fall-back-asleep/id6830896466",
+      "ca": "https://apps.apple.com/ca/app/dozefold-fall-back-asleep/id6830896466",
+      "sizeMB": 4.8,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6825758988",
+      "title": "Gecko Gulp: Eat & Grow",
+      "us": "https://apps.apple.com/us/app/gecko-gulp-eat-grow/id6825758988",
+      "ca": "https://apps.apple.com/ca/app/gecko-gulp-eat-grow/id6825758988",
+      "sizeMB": 16.2,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6819138224",
+      "title": "Leaveword: Hiking Trip Planner",
+      "us": "https://apps.apple.com/us/app/leaveword-hiking-trip-planner/id6819138224",
+      "ca": "https://apps.apple.com/ca/app/leaveword-hiking-trip-planner/id6819138224",
+      "sizeMB": 1.7,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6819705249",
+      "title": "MazeFang: Gate Logic Puzzle",
+      "us": "https://apps.apple.com/us/app/mazefang-gate-logic-puzzle/id6819705249",
+      "ca": "https://apps.apple.com/ca/app/mazefang-gate-logic-puzzle/id6819705249",
+      "sizeMB": 13.3,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6826991814",
+      "title": "Moteparade",
+      "us": "https://apps.apple.com/us/app/moteparade/id6826991814",
+      "ca": "https://apps.apple.com/ca/app/moteparade/id6826991814",
+      "sizeMB": 15.8,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6826941663",
+      "title": "VerseInView: Bible Atlas",
+      "us": "https://apps.apple.com/us/app/verseinview-bible-atlas/id6826941663",
+      "ca": "https://apps.apple.com/ca/app/verseinview-bible-atlas/id6826941663",
+      "sizeMB": 8.2,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6824098747",
+      "title": "EchoMallow: English Listening",
+      "us": "https://apps.apple.com/us/app/echomallow-english-listening/id6824098747",
+      "ca": "https://apps.apple.com/ca/app/echomallow-english-listening/id6824098747",
+      "sizeMB": 329.6,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6823844166",
+      "title": "Oopsville: Big Consequences",
+      "us": "https://apps.apple.com/us/app/oopsville-big-consequences/id6823844166",
+      "ca": "https://apps.apple.com/ca/app/oopsville-big-consequences/id6823844166",
+      "sizeMB": 9.6,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6787609925",
+      "title": "Cash Empire Clicker",
+      "us": "https://apps.apple.com/us/app/cash-empire-clicker/id6787609925",
+      "ca": "https://apps.apple.com/ca/app/cash-empire-clicker/id6787609925",
+      "sizeMB": 83.2,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6787641780",
+      "title": "Fluxo: Gravity Runner",
+      "us": "https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780",
+      "ca": "https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780",
+      "sizeMB": 16.3,
+      "minIOS": "18.0",
+      "minIPadOS": null,
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6817125699",
+      "title": "Number Beasts: Bond Lab",
+      "us": "https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699",
+      "ca": "https://apps.apple.com/ca/app/number-beasts-bond-lab/id6817125699",
+      "sizeMB": 29,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6829238551",
+      "title": "Number Puzzles: Sumbriska",
+      "us": "https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551",
+      "ca": "https://apps.apple.com/ca/app/number-puzzles-sumbriska/id6829238551",
+      "sizeMB": 4.9,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6818795908",
+      "title": "PastRush: History Detective",
+      "us": "https://apps.apple.com/us/app/pastrush-history-detective/id6818795908",
+      "ca": "https://apps.apple.com/ca/app/pastrush-history-detective/id6818795908",
+      "sizeMB": 89.8,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6823566932",
+      "title": "Puffgrove: Grove Creatures",
+      "us": "https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932",
+      "ca": "https://apps.apple.com/ca/app/puffgrove-grove-creatures/id6823566932",
+      "sizeMB": 70.5,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6819697945",
+      "title": "RushOrb: Storm Atlas",
+      "us": "https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945",
+      "ca": "https://apps.apple.com/ca/app/rushorb-storm-atlas/id6819697945",
+      "sizeMB": 9.4,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6829816144",
+      "title": "Sumthread: Number Path Puzzle",
+      "us": "https://apps.apple.com/us/app/sumthread-number-path-puzzle/id6829816144",
+      "ca": "https://apps.apple.com/ca/app/id6829816144",
+      "sizeMB": 3.8,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6795311726",
+      "title": "Attention Age: Focus Test",
+      "us": "https://apps.apple.com/us/app/attention-age-focus-test/id6795311726",
+      "ca": "https://apps.apple.com/ca/app/attention-age-focus-test/id6795311726",
+      "sizeMB": 12.9,
+      "minIOS": "18.0",
+      "minIPadOS": null,
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6800187784",
+      "title": "BookingSolved: Client Booking",
+      "us": "https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784",
+      "ca": "https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784",
+      "sizeMB": 10.3,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6788619891",
+      "title": "Brainy Bucks: Math & Reading",
+      "us": "https://apps.apple.com/us/app/brainy-bucks-math-reading/id6788619891",
+      "ca": "https://apps.apple.com/ca/app/brainy-bucks-math-reading/id6788619891",
+      "sizeMB": 15.8,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6808798253",
+      "title": "Cognilo: Brain Training Games",
+      "us": "https://apps.apple.com/us/app/cognilo-brain-training-games/id6808798253",
+      "ca": "https://apps.apple.com/ca/app/cognilo-brain-training-games/id6808798253",
+      "sizeMB": 7.6,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6798048163",
+      "title": "EarnCheck: Shift & Pay Tracker",
+      "us": "https://apps.apple.com/us/app/earncheck-shift-pay-tracker/id6798048163",
+      "ca": "https://apps.apple.com/ca/app/earncheck-shift-pay-tracker/id6798048163",
+      "sizeMB": 19.2,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6795610975",
+      "title": "FocusPass: App Blocker",
+      "us": "https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975",
+      "ca": "https://apps.apple.com/ca/app/focuspass-app-blocker/id6795610975",
+      "sizeMB": 18.9,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": "11.0",
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6794488304",
+      "title": "Now: ADHD Task Starter",
+      "us": "https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304",
+      "ca": "https://apps.apple.com/ca/app/now-adhd-task-starter/id6794488304",
+      "sizeMB": 16.4,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6796729890",
+      "title": "ScopeBid: Estimate & Invoice",
+      "us": "https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890",
+      "ca": "https://apps.apple.com/ca/app/scopebid-estimate-invoice/id6796729890",
+      "sizeMB": 16,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6795713307",
+      "title": "SkillArena: Focus Training",
+      "us": "https://apps.apple.com/us/app/skillarena-focus-training/id6795713307",
+      "ca": "https://apps.apple.com/ca/app/skillarena-focus-training/id6795713307",
+      "sizeMB": 17.5,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6792393696",
+      "title": "Time Debt: Screen Time Limit",
+      "us": "https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696",
+      "ca": "https://apps.apple.com/ca/app/time-debt-screen-time/id6792393696",
+      "sizeMB": 18.5,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6792827344",
+      "title": "Dear You: Daily Letters",
+      "us": "https://apps.apple.com/us/app/dear-you-daily-letters/id6792827344",
+      "ca": "https://apps.apple.com/ca/app/dear-you-daily-letters/id6792827344",
+      "sizeMB": 17.2,
+      "minIOS": "17.0",
+      "minIPadOS": "17.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6794772046",
+      "title": "FORGED: Daily Bible for Men",
+      "us": "https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046",
+      "ca": "https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046",
+      "sizeMB": 20.3,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6820775927",
+      "title": "Lampstep: Bible for Real Life",
+      "us": "https://apps.apple.com/us/app/lampstep-bible-for-real-life/id6820775927",
+      "ca": "https://apps.apple.com/ca/app/lampstep-bible-for-real-life/id6820775927",
+      "sizeMB": 6.9,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6820778195",
+      "title": "Ninefruit: Fruit of the Spirit",
+      "us": "https://apps.apple.com/us/app/ninefruit-fruit-of-the-spirit/id6820778195",
+      "ca": "https://apps.apple.com/ca/app/ninefruit-fruit-of-the-spirit/id6820778195",
+      "sizeMB": 24.4,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6821770165",
+      "title": "Scrollway: Bible Study Game",
+      "us": "https://apps.apple.com/us/app/scrollway-bible-study-game/id6821770165",
+      "ca": "https://apps.apple.com/ca/app/scrollway-bible-study-game/id6821770165",
+      "sizeMB": 47.8,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6806461390",
+      "title": "SecondYes: Second Date Planner",
+      "us": "https://apps.apple.com/us/app/secondyes-second-date-planner/id6806461390",
+      "ca": "https://apps.apple.com/ca/app/secondyes-second-date-planner/id6806461390",
+      "sizeMB": 5.6,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6794421070",
+      "title": "UnFight: Couples & Marriage",
+      "us": "https://apps.apple.com/us/app/unfight-couples-marriage/id6794421070",
+      "ca": "https://apps.apple.com/ca/app/unfight-couples-marriage/id6794421070",
+      "sizeMB": 16,
+      "minIOS": "17.0",
+      "minIPadOS": null,
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6820304462",
+      "title": "Wayfold: Understand the Bible",
+      "us": "https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462",
+      "ca": "https://apps.apple.com/ca/app/wayfold-understand-the-bible/id6820304462",
+      "sizeMB": 35.3,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6806044403",
+      "title": "Asterfold: Sunset Planner",
+      "us": "https://apps.apple.com/us/app/asterfold-sunset-planner/id6806044403",
+      "ca": "https://apps.apple.com/ca/app/asterfold-sunset-planner/id6806044403",
+      "sizeMB": 10.1,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6819135509",
+      "title": "Body Unpacked: Health Atlas",
+      "us": "https://apps.apple.com/us/app/body-unpacked-health-atlas/id6819135509",
+      "ca": "https://apps.apple.com/ca/app/body-unpacked-health-atlas/id6819135509",
+      "sizeMB": 42.9,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6787461078",
+      "title": "CraveBreaker: Quit Vaping",
+      "us": "https://apps.apple.com/us/app/cravebreaker-quit-vaping/id6787461078",
+      "ca": "https://apps.apple.com/ca/app/cravebreaker-quit-vaping/id6787461078",
+      "sizeMB": 14,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6796910918",
+      "title": "DoseBeacon: Pill Reminder",
+      "us": "https://apps.apple.com/us/app/dosebeacon-pill-reminder/id6796910918",
+      "ca": "https://apps.apple.com/ca/app/dosebeacon-pill-reminder/id6796910918",
+      "sizeMB": 16.7,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6806471522",
+      "title": "Dropkin: Water Reminder",
+      "us": "https://apps.apple.com/us/app/dropkin-water-reminder/id6806471522",
+      "ca": "https://apps.apple.com/ca/app/dropkin-water-reminder/id6806471522",
+      "sizeMB": 29.1,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": "11.0",
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6792019825",
+      "title": "Family Ready: Emergency Plan",
+      "us": "https://apps.apple.com/us/app/family-ready-emergency-plan/id6792019825",
+      "ca": "https://apps.apple.com/ca/app/family-ready-emergency-plan/id6792019825",
+      "sizeMB": 20.2,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6787559121",
+      "title": "MoneyShield: Sub Tracker",
+      "us": "https://apps.apple.com/us/app/moneyshield-sub-tracker/id6787559121",
+      "ca": "https://apps.apple.com/ca/app/moneyshield-sub-tracker/id6787559121",
+      "sizeMB": 12.7,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6814637835",
+      "title": "My Midlife Story: Menopause",
+      "us": "https://apps.apple.com/us/app/my-midlife-story-menopause/id6814637835",
+      "ca": "https://apps.apple.com/ca/app/my-midlife-story-menopause/id6814637835",
+      "sizeMB": 16.3,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6820106548",
+      "title": "RoomMend: Safer Home Plans",
+      "us": "https://apps.apple.com/us/app/roommend-safer-home-plans/id6820106548",
+      "ca": "https://apps.apple.com/ca/app/roommend-safer-home-plans/id6820106548",
+      "sizeMB": 6.7,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6796299594",
+      "title": "Sleepward: Bedtime Routine",
+      "us": "https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594",
+      "ca": "https://apps.apple.com/ca/app/sleepward-bedtime-routine/id6796299594",
+      "sizeMB": 15.7,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "6800233450",
+      "title": "Sturdy: Strength on GLP-1",
+      "us": "https://apps.apple.com/us/app/sturdy-strength-on-glp-1/id6800233450",
+      "ca": "https://apps.apple.com/ca/app/sturdy-strength-on-glp-1/id6800233450",
+      "sizeMB": 14.2,
+      "minIOS": "18.0",
+      "minIPadOS": "18.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ]
+    }
+  ]
+}

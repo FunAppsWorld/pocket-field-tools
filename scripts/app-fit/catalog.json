@@ -1,0 +1,247 @@
+[
+  {
+    "id": "6830919010",
+    "g": "admin",
+    "name": "AheadSignal: Parking Timer"
+  },
+  {
+    "id": "6830901901",
+    "g": "admin",
+    "name": "Blip: Family Time Zone Clock"
+  },
+  {
+    "id": "6798048163",
+    "g": "admin",
+    "name": "EarnCheck: Shift & Pay Tracker"
+  },
+  {
+    "id": "6796729890",
+    "g": "admin",
+    "name": "ScopeBid: Estimate & Invoice"
+  },
+  {
+    "id": "6800187784",
+    "g": "admin",
+    "name": "BookingSolved: Client Booking"
+  },
+  {
+    "id": "6787559121",
+    "g": "admin",
+    "name": "MoneyShield: Sub Tracker"
+  },
+  {
+    "id": "6792019825",
+    "g": "admin",
+    "name": "Family Ready: Emergency Plan"
+  },
+  {
+    "id": "6794488304",
+    "g": "focus",
+    "name": "Now: ADHD Task Starter"
+  },
+  {
+    "id": "6795610975",
+    "g": "focus",
+    "name": "FocusPass: App Blocker"
+  },
+  {
+    "id": "6795311726",
+    "g": "focus",
+    "name": "Attention Age: Focus Test"
+  },
+  {
+    "id": "6795713307",
+    "g": "focus",
+    "name": "SkillArena: Focus Training"
+  },
+  {
+    "id": "6792393696",
+    "g": "focus",
+    "name": "Time Debt: Screen Time Limit"
+  },
+  {
+    "id": "6808798253",
+    "g": "focus",
+    "name": "Cognilo: Brain Training Games"
+  },
+  {
+    "id": "6823844166",
+    "g": "focus",
+    "name": "Oopsville: Big Consequences"
+  },
+  {
+    "id": "6788619891",
+    "g": "learning",
+    "name": "Brainy Bucks: Math & Reading"
+  },
+  {
+    "id": "6817125699",
+    "g": "learning",
+    "name": "Number Beasts: Bond Lab"
+  },
+  {
+    "id": "6824098747",
+    "g": "learning",
+    "name": "EchoMallow: English Listening"
+  },
+  {
+    "id": "6818795908",
+    "g": "learning",
+    "name": "PastRush: History Detective"
+  },
+  {
+    "id": "6829238551",
+    "g": "learning",
+    "name": "Number Puzzles: Sumbriska"
+  },
+  {
+    "id": "6829816144",
+    "g": "learning",
+    "name": "Sumthread: Number Path Puzzle"
+  },
+  {
+    "id": "6819705249",
+    "g": "learning",
+    "name": "MazeFang: Gate Logic Puzzle"
+  },
+  {
+    "id": "6832183767",
+    "g": "games",
+    "name": "GrimeBloom: Island Songs"
+  },
+  {
+    "id": "6825758988",
+    "g": "games",
+    "name": "Gecko Gulp: Eat & Grow"
+  },
+  {
+    "id": "6826991814",
+    "g": "games",
+    "name": "Moteparade"
+  },
+  {
+    "id": "6787609925",
+    "g": "games",
+    "name": "Cash Empire Clicker"
+  },
+  {
+    "id": "6787641780",
+    "g": "games",
+    "name": "Fluxo: Gravity Runner"
+  },
+  {
+    "id": "6823566932",
+    "g": "games",
+    "name": "Puffgrove: Grove Creatures"
+  },
+  {
+    "id": "6819697945",
+    "g": "games",
+    "name": "RushOrb: Storm Atlas"
+  },
+  {
+    "id": "6826941663",
+    "g": "reflect",
+    "name": "VerseInView: Bible Atlas"
+  },
+  {
+    "id": "6794772046",
+    "g": "reflect",
+    "name": "FORGED: Daily Bible for Men"
+  },
+  {
+    "id": "6820775927",
+    "g": "reflect",
+    "name": "Lampstep: Bible for Real Life"
+  },
+  {
+    "id": "6820778195",
+    "g": "reflect",
+    "name": "Ninefruit: Fruit of the Spirit"
+  },
+  {
+    "id": "6821770165",
+    "g": "reflect",
+    "name": "Scrollway: Bible Study Game"
+  },
+  {
+    "id": "6820304462",
+    "g": "reflect",
+    "name": "Wayfold: Understand the Bible"
+  },
+  {
+    "id": "6792827344",
+    "g": "reflect",
+    "name": "Dear You: Daily Letters"
+  },
+  {
+    "id": "6826415429",
+    "g": "home",
+    "name": "DinnerHandy: Easy Dinner Ideas"
+  },
+  {
+    "id": "6819138224",
+    "g": "home",
+    "name": "Leaveword: Hiking Trip Planner"
+  },
+  {
+    "id": "6806044403",
+    "g": "home",
+    "name": "Asterfold: Sunset Planner"
+  },
+  {
+    "id": "6820106548",
+    "g": "home",
+    "name": "RoomMend: Safer Home Plans"
+  },
+  {
+    "id": "6806461390",
+    "g": "home",
+    "name": "SecondYes: Second Date Planner"
+  },
+  {
+    "id": "6794421070",
+    "g": "home",
+    "name": "UnFight: Couples & Marriage"
+  },
+  {
+    "id": "6830896466",
+    "g": "routine",
+    "name": "DozeFold: Fall Back Asleep"
+  },
+  {
+    "id": "6796299594",
+    "g": "home",
+    "name": "Sleepward: Bedtime Routine"
+  },
+  {
+    "id": "6800233450",
+    "g": "routine",
+    "name": "Sturdy: Strength on GLP-1"
+  },
+  {
+    "id": "6806471522",
+    "g": "routine",
+    "name": "Dropkin: Water Reminder"
+  },
+  {
+    "id": "6796910918",
+    "g": "routine",
+    "name": "DoseBeacon: Pill Reminder"
+  },
+  {
+    "id": "6814637835",
+    "g": "routine",
+    "name": "My Midlife Story: Menopause"
+  },
+  {
+    "id": "6819135509",
+    "g": "routine",
+    "name": "Body Unpacked: Health Atlas"
+  },
+  {
+    "id": "6787461078",
+    "g": "routine",
+    "name": "CraveBreaker: Quit Vaping"
+  }
+]
