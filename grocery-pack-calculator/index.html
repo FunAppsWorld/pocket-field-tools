@@ -30,7 +30,7 @@
     <section id="planner" aria-label="Grocery pack calculator">
       <div class="work">
         <form id="inputs">
-          <div class="formhead"><h2>At the shelf</h2><p>Use the same ingredient and unit across both labels.</p></div>
+          <div class="formhead"><h2>At the shelf</h2><p>Use the same ingredient and unit across both labels.</p><p id="shared-note" hidden></p></div>
           <div class="formgroups">
             <div class="columns ingredient"><label>Ingredient<input name="food" type="text" maxlength="50" value="Dry pasta"></label><label>Unit<select name="unit"><option value="g">Grams (g)</option><option value="mL">Millilitres (mL)</option><option value="oz">Ounces (oz)</option><option value="pieces">Pieces</option></select></label></div>
             <div class="columns"><label>Recipe needs<input name="need" type="number" min="0.01" max="1000000" step="0.01" value="1000" required inputmode="decimal"></label><label>Already at home<input name="home" type="number" min="0" max="1000000" step="0.01" value="100" required inputmode="decimal"></label></div>
@@ -45,6 +45,12 @@
             <div aria-live="polite" aria-atomic="true" id="receipt"><p class="sum" id="total">$4.50</p><p class="order" id="order">2 × 500 g packs of dry pasta</p><dl><div><dt>Need to buy</dt><dd id="short">900 g</dd></div><div><dt>In the basket</dt><dd id="bought">1,000 g</dd></div><div><dt>Left after dinner</dt><dd id="surplus">100 g</dd></div></dl><p id="trade">An exact fit costs $0.75 more.</p></div>
             <button id="copy" type="button" class="copy">Copy grocery list</button><p id="copy-status" role="status"></p>
             <div id="manual" hidden><label>Grocery list<textarea id="copy-fallback" rows="5" readonly></textarea></label></div>
+            <section class="share-box" aria-label="Share these shelf prices">
+              <button id="share-basket" type="button" aria-describedby="share-help">Share this comparison</button>
+              <p id="share-help">Send an editable link with the pack prices, amounts and selected priority. Your ingredient name stays off the link.</p>
+              <p id="share-status" role="status"></p>
+              <div id="share-manual" hidden><label>Comparison link<input id="share-fallback" type="url" readonly></label></div>
+            </section>
           </div>
         </div>
       </div>

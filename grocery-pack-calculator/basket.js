@@ -43,6 +43,27 @@
     }
     return { cheap, fit };
   }
-  if (typeof module !== 'undefined' && module.exports) module.exports = { baskets };
-  else window.groceryPacks = { baskets };
+  function makeFragment(plan, priority) {
+    const parts = [plan.unit, plan.currency, priority, plan.need, plan.home,
+      plan.packs[0].size, plan.packs[0].price, plan.packs[1].size, plan.packs[1].price];
+    return '#basket-v1=' + parts.join('.');
+  }
+  function readFragment(hash) {
+    if (hash.length > 110 || !hash.startsWith('#basket-v1=')) return null;
+    const parts = hash.slice('#basket-v1='.length).split('.');
+    const [unit, currency, priority] = parts;
+    if (parts.length !== 9 || !['g','mL','oz','pieces'].includes(unit) ||
+        !['CAD','USD','GBP','EUR'].includes(currency) || !['cheap','fit'].includes(priority)) return null;
+    const digits = parts.slice(3);
+    if (digits.some(n => !/^(0|[1-9][0-9]{0,8})$/.test(n))) return null;
+    const [need, home, asize, acost, bsize, bcost] = digits.map(Number);
+    const amounts = [need, home, asize, bsize];
+    if (!need || !asize || !bsize || amounts.some(n => n > 100000000) ||
+        acost > 10000000 || bcost > 10000000 ||
+        (unit === 'pieces' && amounts.some(n => n % 100 !== 0))) return null;
+    return {unit, currency, priority, need, home, asize, acost, bsize, bcost};
+  }
+  const api = {baskets, makeFragment, readFragment};
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else window.groceryPacks = api;
 })();

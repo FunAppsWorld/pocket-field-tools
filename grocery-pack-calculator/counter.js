@@ -5,6 +5,13 @@
   const quantity = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
   let priority = 'cheap';
   let list = '';
+  let sharedPlan = '';
+  const appLink = document.querySelector('.app a');
+  const defaultLink = appLink.href;
+  const canonical = document.querySelector('link[rel="canonical"]');
+  const pageURL = new URL(canonical ? canonical.href : window.location.href);
+  pageURL.hash = '';
+  pageURL.search = '';
   function value(key, min, max, whole = false) {
     const field = form.elements.namedItem(key);
     const number = field.valueAsNumber;
@@ -29,12 +36,16 @@
   }
   function update() {
     byId('manual').hidden = true;
+    byId('share-manual').hidden = true;
+    byId('share-status').textContent = '';
+    sharedPlan = '';
     byId('copy-status').textContent = '';
     byId('unit-name').textContent = '(' + form.elements.unit.value + ')';
     byId('slip-currency').textContent = form.elements.currency.value;
     form.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
     try {
       const p = read();
+      sharedPlan = window.groceryPacks.makeFragment(p, priority);
       const fmtMoney = new Intl.NumberFormat('en-CA', {style:'currency', currency:p.currency, currencyDisplay:'narrowSymbol'});
       const money = cents => fmtMoney.format(cents / 100);
       const size = n => quantity.format(n / 100) + ' ' + (p.unit === 'pieces' && n === 100 ? 'piece' : p.unit);
@@ -84,5 +95,60 @@
       byId('copy-status').textContent = 'Select and copy the grocery list below.';
     }
   });
-  update();
+  byId('share-basket').addEventListener('click', async () => {
+    if (!sharedPlan) return;
+    const url = pageURL.href + sharedPlan;
+    const status = byId('share-status');
+    if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({title:'Grocery pack comparison', url});
+        status.textContent = 'Comparison passed to the share menu.';
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      status.textContent = 'Comparison link copied.';
+    } catch {
+      byId('share-manual').hidden = false;
+      const field = byId('share-fallback');
+      field.value = url; field.focus(); field.select();
+      status.textContent = 'Select and copy the comparison link below.';
+    }
+  });
+  function loadShared() {
+    const hash = window.location.hash;
+    const note = byId('shared-note');
+    if (!hash.startsWith('#basket-')) {
+      update();
+      return;
+    }
+    const data = window.groceryPacks.readFragment(hash);
+    appLink.href = defaultLink;
+    if (data) {
+      for (const key of ['need','home','asize','acost','bsize','bcost']) {
+        form.elements[key].value = String(data[key] / 100);
+      }
+      form.elements.unit.value = data.unit;
+      form.elements.currency.value = data.currency;
+      form.elements.food.value = '';
+      priority = data.priority;
+      const link = new URL(defaultLink);
+      link.searchParams.set('ct','encore-basket-share'); appLink.href = link.href;
+      note.textContent = 'Shared shelf comparison. Add an ingredient name or edit either pack to make it yours.';
+    } else {
+      form.reset();
+      priority = 'cheap';
+      note.textContent = 'This comparison link could not be read. The dry pasta example is ready to edit.';
+    }
+    note.hidden = false;
+    update();
+  }
+  // Ignore navigation to ordinary section anchors so the visitor's edits persist.
+  window.addEventListener('hashchange', () => {
+    if (window.location.hash.startsWith('#basket-')) loadShared();
+  });
+  loadShared();
 })();
