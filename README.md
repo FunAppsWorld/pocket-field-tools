@@ -70,3 +70,7 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 ## Half the Clues
 
 [Play 49 two-player rounds](https://funappsworld.github.io/pocket-field-tools/half-the-clues/?via=profile). Each partner gets different information. Combine the details to catch a train, solve a number puzzle or reconcile a timecard. [Teaching guide and eight SCORM 1.2 sets](https://funappsworld.github.io/pocket-field-tools/half-the-clues/teaching-guide.html?via=profile).
+
+## Pocket Listening Room
+
+[Hear four endings for one melody](https://funappsworld.github.io/pocket-field-tools/listening-room/same-melody-four-cadences.html?via=hub) or [try different entrances in a two-voice canon](https://funappsworld.github.io/pocket-field-tools/listening-room/round-canon-entry-delay.html?via=hub). Each instrument offers playable sound, MIDI and MusicXML. [Subscribe to the listening exercises](https://funappsworld.github.io/pocket-field-tools/listening-room/feed.xml).

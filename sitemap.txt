@@ -89,3 +89,6 @@ https://funappsworld.github.io/pocket-field-tools/sound-counter/odd-meter-metron
 https://funappsworld.github.io/pocket-field-tools/sound-counter/three-chord-melody-harmonizer.html
 https://funappsworld.github.io/pocket-field-tools/sound-counter/airport-gate-change-listening.html
 https://funappsworld.github.io/pocket-field-tools/sound-counter/music-box-same-or-different.html
+https://funappsworld.github.io/pocket-field-tools/listening-room/
+https://funappsworld.github.io/pocket-field-tools/listening-room/same-melody-four-cadences.html
+https://funappsworld.github.io/pocket-field-tools/listening-room/round-canon-entry-delay.html
