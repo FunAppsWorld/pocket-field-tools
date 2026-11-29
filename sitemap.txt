@@ -62,3 +62,11 @@ https://funappsworld.github.io/pocket-field-tools/notes/apple-text-replacement-p
 https://funappsworld.github.io/pocket-field-tools/take-along/invoice-due-date-calculator.html
 https://funappsworld.github.io/pocket-field-tools/take-along/rotating-gate-logic-puzzle.html
 https://funappsworld.github.io/pocket-field-tools/take-along/where-did-i-park-garage-note.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/admin.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/focus.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/learning.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/games.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/reflect.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/home.html
+https://funappsworld.github.io/pocket-field-tools/practice-calendar/routine.html
