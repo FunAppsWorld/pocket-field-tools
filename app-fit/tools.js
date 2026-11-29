@@ -53,12 +53,19 @@ if(typeof document!=='undefined'){
   const sec=s=>Math.floor(s/60)+' min '+(s%60)+' sec';
   copy.onclick=async()=>{try{await navigator.clipboard.writeText(output.textContent);el('copied').textContent='Result copied.';}catch{const r=document.createRange();r.selectNodeContents(output);window.getSelection().removeAllRanges();window.getSelection().addRange(r);el('copied').textContent='Result selected. Use Copy.';}};
   let current;
-  function wallet(fresh){
+  const puzzles={
+    'three-dimes':['us',[1,3,0,0],30],
+    'no-loonie':['ca',[1,0,4,2,2],110],
+    'one-cent-short':['us',[2,1,0,4],54],
+    'save-a-quarter':['ca',[0,0,1,3,0],30]
+  };
+  function wallet(fresh, preset=null){
+    if(preset)el('market').value=preset[0];
     const ca=el('market').value==='ca',values=ca?[200,100,25,10,5]:[25,10,5,1];
-    const stock=fresh?values.map(()=>1+Math.floor(Math.random()*4)):(ca?[1,1,2,2,3]:[2,3,2,4]);
+    const stock=preset?preset[1]:fresh?values.map(()=>1+Math.floor(Math.random()*4)):(ca?[1,1,2,2,3]:[2,3,2,4]);
     const pick=fresh?stock.map(c=>Math.floor(Math.random()*(c+1))):(ca?[0,1,1,0,1]:[1,1,1,2]);
     if(!pick.some(Boolean))pick[pick.length-1]=1;
-    const target=pick.reduce((s,c,i)=>s+c*values[i],0);
+    const target=preset?preset[2]:pick.reduce((s,c,i)=>s+c*values[i],0);
     current={values,stock,target};
     const paid=ca?Math.ceil((target+250)/500)*500:Math.ceil((target+100)/500)*500;
     el('sale').textContent='The customer pays '+fmt(paid)+'. The sale is '+fmt(paid-target)+'. Give '+fmt(target)+' in change.';
@@ -90,6 +97,16 @@ if(typeof document!=='undefined'){
     }
   }
   box.addEventListener('submit',run);
-  if(type==='coins'){wallet(false);el('market').onchange=()=>wallet(false);el('next').onclick=()=>wallet(true);el('hint').onclick=()=>{const {target,values,stock}=current,b=exactCoins(values,stock,target);send('One shortest way: '+b.use.map((n,i)=>n?n+' × '+(values[i]>=100?fmt(values[i]):values[i]+'¢'):'').filter(Boolean).join(' + ')+'. That gives '+fmt(target)+' in '+b.n+' coins.');};}
+  if(type==='coins'){
+    const request=new URLSearchParams(location.search),raw=request.get('draw')||'';
+    let preset=puzzles[request.get('round')];
+    const match=/^(ca|us)-([0-4]{4,5})-(\d{1,4})$/.exec(raw);
+    if(match){const country=match[1],stock=[...match[2]].map(Number),target=Number(match[3]),values=country==='ca'?[200,100,25,10,5]:[25,10,5,1];if(stock.length===values.length&&target>0&&target<=stock.reduce((n,c,i)=>n+c*values[i],0)&&exactCoins(values,stock,target))preset=[country,stock,target];}
+    wallet(false,Array.isArray(preset)?preset:null);
+    const clean=()=>{const url=new URL(location.href);url.searchParams.delete('round');url.searchParams.delete('draw');history.replaceState(null,'',url);};
+    el('market').onchange=()=>{clean();wallet(false);};el('next').onclick=()=>{clean();wallet(true);};
+    el('hint').onclick=()=>{const {target,values,stock}=current,b=exactCoins(values,stock,target);send('One shortest way: '+b.use.map((n,i)=>n?n+' × '+(values[i]>=100?fmt(values[i]):values[i]+'¢'):'').filter(Boolean).join(' + ')+'. That gives '+fmt(target)+' in '+b.n+' coins.');};
+    el('send-draw').onclick=async()=>{const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('draw',[el('market').value,current.stock.join(''),current.target].join('-'));u.searchParams.set('via','share');try{await navigator.clipboard.writeText(u.href);el('copied').textContent='Link to this exact drawer copied.';}catch{const field=el('draw-url');field.value=u.href;field.hidden=false;field.focus();field.select();}};
+  }
   else{if(type==='cities')el('day').value=clock(cityFormat(el('zone0').value),Date.now()).date;run();}
 }

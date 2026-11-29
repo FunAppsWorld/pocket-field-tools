@@ -6,7 +6,7 @@
   const known = new Map(cards.map(e=>[e.dataset.app,e]));
   const params = new URLSearchParams(location.search);
   const chosen = new Set((params.get('compare')||'').split(',').filter(id=>known.has(id)).slice(0,3));
-  const validSources = new Set(['directory','github','blog','partner','share','home']);
+  const validSources = new Set(['directory','github','blog','partner','share','home','bluesky','lesson']);
   const via = params.get('via');
   for (const el of document.querySelectorAll('[data-store]')) {
     if (!validSources.has(via)) continue;
