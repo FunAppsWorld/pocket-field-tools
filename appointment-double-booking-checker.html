@@ -46,7 +46,7 @@ Consult | 14:55 | 20 | 5</textarea></label><p class="muted" id="format">Up to 20
     for(const b of events.slice(i+1)){
      if(b.a>=a.c)break;
      const minutes=Math.min(a.c,b.c)-b.a,service=b.a<a.b?'Service overlap':'Reset overlap';
-     problems.push(service+': '+a.label+' and '+b.label+' share '+minutes+' min. The first block is clear at '+time(a.c)+'.');
+     problems.push(service+': '+a.label+' and '+b.label+' share '+minutes+' min. The first block is clear at '+time(a.c));
     }
     const row=document.createElement('tr');[a.label,time(a.a),time(a.b),time(a.c)].forEach(t=>add('td',t,row));rows.append(row);
    }
