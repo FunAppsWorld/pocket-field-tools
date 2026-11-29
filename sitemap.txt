@@ -160,3 +160,5 @@ https://funappsworld.github.io/pocket-field-tools/knew-your-pick/game-night.html
 https://funappsworld.github.io/pocket-field-tools/knew-your-pick/out-and-about.html
 https://funappsworld.github.io/pocket-field-tools/knew-your-pick/work-and-money.html
 https://funappsworld.github.io/pocket-field-tools/changed-message/
+https://funappsworld.github.io/pocket-field-tools/release-desk/
+https://funappsworld.github.io/pocket-field-tools/task-bookmarks/

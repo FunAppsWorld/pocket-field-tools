@@ -39,4 +39,4 @@ form.addEventListener('submit',event=>{
  const walk=Number(d.get('walk')),buffer=Number(d.get('buffer')),leave=dateText.format(new Date(deadline-(walk+buffer)*60000));
  show('Start walking back '+leave,[tied+' · '+dateText.format(new Date(deadline)),walk+' minutes walking · '+buffer+' minutes at the car']);
  addCopy('Copy walk-back reminder','Start walking back to the car '+leave+'. Parking deadline '+dateText.format(new Date(deadline))+'.');
-});</script></body></html>
+});</script><script defer src="task-bookmarks/origin.js"></script></body></html>
