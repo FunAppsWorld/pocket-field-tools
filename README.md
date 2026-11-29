@@ -47,3 +47,7 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 ## One Detail group practice
 
 [Play eight question sets](https://funappsworld.github.io/pocket-field-tools/one-detail/) or [download the offline and Moodle group kit](https://funappsworld.github.io/pocket-field-tools/one-detail/one-detail-group-kit.zip). Work through a midnight shift, a return journey in Luke, a logic gate and 46 other decisions. Each set can be shared one question at a time.
+
+## Français et español
+
+[Guide des applis et outils en français](https://funappsworld.github.io/pocket-field-tools/fr/guide-applis-iphone.html) · [Guía de apps y herramientas en español](https://funappsworld.github.io/pocket-field-tools/es/guia-apps-iphone.html). Each edition includes an overnight shift calculator, an English numbers listening exercise and an offline download.
