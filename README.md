@@ -95,3 +95,7 @@ Six browser tools with worked examples, from a birthday message time-zone calcul
 ## Field Arithmetic
 
 [Browse 200 calculators](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/?via=github), [open the editable Excel workbook](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/field-arithmetic.xlsx) or [find a worked example to share](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/publish-a-calculation.html). Ten collections cover commercial decisions, household planning, games, group learning and personal routines.
+
+## Pocket Casebook
+
+[Browse 200 practical activities](https://funappsworld.github.io/pocket-field-tools/casebook/), [use the classroom editions](https://funappsworld.github.io/pocket-field-tools/casebook/for-educators.html), or [play the 25-clue Ten-Dollar Market](https://jeopardylabs.com/play/the-ten-dollar-market-25-money-math-clues-by-brainy-bucks).
