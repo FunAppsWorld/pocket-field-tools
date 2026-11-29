@@ -29,6 +29,16 @@ function calculate(kind, n, months) {
 function bindCalculator(){
   const form=document.querySelector("[data-calc]"); if(!form) return;
   const fields=[...form.querySelectorAll("input[type=number]")], result=document.querySelector("#amount"), lines=document.querySelector("#breakdown");
+  if (form.dataset.calc === "quote" && new URLSearchParams(location.search).get("via") === "crew-guide") {
+    const crewJob = {price: 580, cost: 85, work: 15, travel: 3, target: 36};
+    fields.forEach(field => { field.value = crewJob[field.name]; });
+    document.querySelectorAll("a[data-apple], a[href^='https://www.patreon.com/checkout/']").forEach(link => {
+      const url = new URL(link.href);
+      const key = link.hasAttribute("data-apple") ? "ct" : "utm_campaign";
+      url.searchParams.set(key, "fw-crew-guide");
+      link.href = url.href;
+    });
+  }
   function render(){
     const n={};
     const invalid=fields.find(field=>!field.validity.valid||!Number.isFinite(field.valueAsNumber));
