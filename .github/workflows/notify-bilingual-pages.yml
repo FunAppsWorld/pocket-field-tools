@@ -25,6 +25,8 @@ on:
       - 'app-fieldnotes/*.html'
       - 'second-look/*.html'
       - 'second-look/partners/index.html'
+      - 'pick-a-case/*.html'
+      - 'pick-a-case/sitemap.xml'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
   contents: read
@@ -58,12 +60,15 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if path == "pick-a-case/": return True
+              if path.startswith("pick-a-case/"): return bool(re.fullmatch(r"pick-a-case/[a-z0-9-]+\.html", path))
               if path in ("pocket-sessions/", "pocket-sessions/index.html"): return True
               if path.startswith("pocket-sessions/"): return path != "pocket-sessions/embed.html" and bool(re.fullmatch(r"pocket-sessions/[a-z0-9-]+\.html", path))
               if path in ("field-arithmetic/index.html", "second-look/", "second-look/partners/", "second-look/index.html", "second-look/partners/index.html"): return True
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "pick-a-case/index.html": return base + "pick-a-case/"
               if path == "pocket-sessions/index.html": return base + "pocket-sessions/"
               if path in ("second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
               return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "rehearsals/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
@@ -84,6 +89,13 @@ jobs:
                           for loc in published.findall("{*}url/{*}loc"):
                               url = loc.text or ""
                               if url.startswith(base + "through-the-screen/") and page(url[len(base):]):
+                                  urls.append(url)
+                      if name == "pick-a-case/sitemap.xml" and f.get("status") != "removed":
+                          # Canonical pages are already in the published root sitemap.
+                          published = ElementTree.fromstring(fetch(base + "sitemap.xml"))
+                          for loc in published.findall("{*}url/{*}loc"):
+                              url = loc.text or ""
+                              if url.startswith(base + "pick-a-case/") and page(url[len(base):]):
                                   urls.append(url)
                       if page(name): urls.append(public_url(name))
           if not urls:
