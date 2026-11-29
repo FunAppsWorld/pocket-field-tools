@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Billable Utilization Calculator for Freelancers | Honest Little Apps</title>
+<meta name="description" content="See how much of your week is billable, whether another fixed-fee job fits, and what fee would close your weekly revenue gap. Free freelancer calculator.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/app-fieldnotes/billable-utilization-calculator.html">
+<meta property="og:title" content="Can you fit one more job into this week?">
+<meta property="og:description" content="Try the job against your booked hours, admin time and weekly revenue goal before you send a quote.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#142e28">
+<style>
+:root{color-scheme:light;--ink:#142e28;--muted:#495e55;--paper:#f6f7f0;--rule:#c7cec1;--green:#266448;--lime:#c1ef77;--white:#fff;--pending:#9cd3ff}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 "Inter","Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:.19em}a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #de8038;outline-offset:3px}
+main,nav,footer{width:min(1100px,calc(100% - 2.5rem));margin:auto}nav{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0;border-bottom:1px solid var(--rule);gap:1rem;flex-wrap:wrap}nav strong{font-family:Georgia,serif;font-size:1.2rem}nav a{font-weight:600;font-size:.94rem}
+header{max-width:50rem;margin:2.6rem 0 1.5rem}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.1}h1,h2{font-family:"DM Serif Text",Georgia,serif;font-weight:500;letter-spacing:-.035em}h1{font-size:clamp(2.55rem,5.5vw,4.7rem);max-width:15ch;margin-bottom:.85rem}header p{max-width:56ch;font-size:1.15rem;color:var(--muted)}h2{font-size:clamp(1.7rem,3vw,2.45rem);margin-bottom:.8rem}h3{margin-bottom:.5rem;font-size:1.15rem}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}.settings{background:var(--white);border:1px solid var(--rule);border-radius:1.1rem;padding:clamp(1rem,3vw,1.8rem)}label{display:block;font-weight:650;font-size:.93rem}input,select{font:inherit;color:var(--ink);background:#fafbf8;border:1px solid #8c9f92;border-radius:.4rem;padding:.55rem;width:100%;margin-top:.28rem}fieldset{padding:1rem 0 .3rem;border:none;border-top:1px solid var(--rule);margin:.9rem 0 0;min-width:0}legend{padding:0 .65rem 0 0;font-weight:720;color:var(--green)}.fields,.storegrid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}.preset{margin-bottom:1.2rem}.result{background:var(--ink);color:#f4f6ed;padding:clamp(1.2rem,3vw,2.1rem);border-radius:1.1rem}.result h2{color:#e8f2d9}.big{display:block;color:var(--lime);font-weight:760;font-size:clamp(3rem,7vw,5.5rem);line-height:1;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.bar{display:flex;background:#51635a;height:1.35rem;border-radius:.27rem;overflow:hidden;margin:1rem 0 .45rem}.bar span{display:block;height:100%;transition:width .35s ease}.booked{background:var(--lime)}.job{background:var(--pending)}.reserve{background:repeating-linear-gradient(125deg,#f1e2b3 0 3px,#746e59 3px 7px)}.legend{display:flex;flex-wrap:wrap;gap:.2rem .9rem;font-size:.87rem;color:#edf4e9}.key{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.3rem}.space{background:#51635a}.result p{margin:.7rem 0}.numbers{margin:1.2rem 0 0}.numbers div{display:flex;gap:.9rem;justify-content:space-between;padding:.6rem 0;border-top:1px solid #53665b}.numbers dd{margin:0;font-weight:750;text-align:right}.verdict{font-weight:600}.lead{max-width:70ch}.notes{margin:2.3rem 0}.notes p,.storegrid p{color:var(--muted)}.storegrid article{padding:1.25rem;background:white;border:1px solid var(--rule);border-radius:.8rem}.storegrid a{font-weight:720}.storegrid article p{margin-bottom:.6rem}.kicker{font-size:.88rem;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin-bottom:.4rem}footer{padding:1rem 0 2.5rem;border-top:1px solid var(--rule)}@media(max-width:760px){.board{grid-template-columns:1fr}header{margin-top:1.7rem}}@media(max-width:490px){.storegrid{grid-template-columns:1fr}.fields{gap:.6rem}main,nav,footer{width:calc(100% - 1.5rem)}}@media(prefers-reduced-motion:reduce){.bar span{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Site"><strong>Honest Little Apps</strong><a href="index.html">Browse the app guide</a></nav>
+<main>
+<header><p class="kicker">Freelance job planning</p><h1>Billable utilization calculator</h1><p>A client wants four hours on Friday. See what that job does to your calendar and the fee you need before you say yes.</p></header>
+<div class="board">
+<section class="settings" aria-label="Calculator inputs">
+<label class="preset">Load a sample week<select id="example"><option value="service">Service call · four hours on Friday</option><option value="creative">Design project · one revision round</option><option value="full">Almost full · weekend request</option><option value="custom" disabled>Custom week</option></select></label>
+<fieldset><legend>Time this week</legend><div class="fields">
+<label>Available hours<input id="capacity" type="number" min=".01" max="168" step="any" value="32"></label>
+<label>Billable hours booked<input id="booked" type="number" min="0" max="168" step="any" value="19"></label>
+<label>Hours kept for admin<input id="admin" type="number" min="0" max="168" step="any" value="5"></label>
+<label>New job hours<input id="job" type="number" min=".01" max="168" step="any" value="4"></label>
+</div></fieldset>
+<fieldset><legend>Money this week</legend><div class="fields">
+<label>Booked hourly rate<input id="rate" type="number" min="0" step="any" value="65"></label>
+<label>Weekly revenue goal<input id="goal" type="number" min="0" step="any" value="1600"></label>
+<label>New job fee offered<input id="fee" type="number" min="0" step="any" value="380"></label>
+<label>Currency<select id="currency"><option>USD</option><option>CAD</option><option>GBP</option><option>EUR</option></select></label>
+</div></fieldset></section>
+<section class="result" aria-live="polite" aria-atomic="true"><h2>Weekly forecast</h2>
+<div id="error" hidden></div><div id="forecast"><strong class="big" id="util">59.4%</strong><p id="utilText">of your week is booked. Taking this job brings that to 71.9%.</p>
+<div class="bar" aria-hidden="true"><span class="booked" id="bookBar" style="width:59.375%"></span><span class="job" id="jobBar" style="width:12.5%"></span><span class="reserve" id="adminBar" style="width:15.625%"></span></div>
+<div class="legend"><span><i class="key booked"></i>Booked</span><span><i class="key job"></i>New job</span><span><i class="key reserve"></i>Admin</span><span><i class="key space"></i>Open</span></div><p id="fit" class="verdict">The job fits. You still have 4 hours open after admin.</p>
+<dl class="numbers"><div><dt>New job's hourly equivalent</dt><dd id="equiv">$95.00</dd></div><div><dt>Fee needed to reach weekly goal</dt><dd id="floor">$365.00</dd></div><div><dt>Projected weekly revenue</dt><dd id="revenue">$1,615.00</dd></div></dl>
+<p id="verdict">The offered fee puts the week $15.00 over goal.</p></div><noscript>Enable JavaScript to change the sample forecast.</noscript></section></div>
+<section class="notes lead"><h2>What counts as billable?</h2><p>Enter the time a client has agreed to pay for. Count a paid site visit or a paid revision. Put unpaid proposals, invoicing and travel into the admin allowance. Available hours are the hours you plan to work after days off. Leave admin in that total so the percentage describes your whole working week.</p>
+<p>Divide booked client hours by available hours and multiply by 100. In the service-call example, 19 of 32 hours are booked, or 59.4%. A four-hour call brings that to 23 of 32 hours. After five hours of admin, there are still four hours free.</p>
+<h3>How much would this one job need to pay?</h3><p>Subtract the revenue already booked from the weekly goal. The calculator assumes you earn the full job fee this week. Use a weighted average for mixed hourly rates. Enter service fees before sales tax and leave reimbursed materials out of both revenue and the goal. A week can clear its revenue goal and still lose money on a particular job.</p>
+<p>The four-hour sample needs a $365 fee to reach $1,600. A $380 offer leaves $15 above goal. If the fixed-fee job takes five hours including cleanup, the fee stays the same and the effective rate falls from $95 to $76 an hour. Change “New job hours” to five to try it.</p></section>
+<section class="notes"><h2>Put the job on the books</h2><div class="storegrid">
+<article><h3>Send the quote</h3><p>ScopeBid lets you enter labor and materials, check the margin, and send a PDF estimate. Its first three quotes are free.</p><a href="https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;ct=fn-utilization&amp;mt=8">Get ScopeBid on the App Store</a></article>
+<article><h3>Confirm the time</h3><p>BookingSolved turns a client’s appointment request into an Apple Calendar booking and a reply you can send back.</p><a href="https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;ct=fn-utilization&amp;mt=8">Get BookingSolved on the App Store</a></article>
+</div></section></main><footer>Your figures stay in this browser tab.</footer>
+<script>
+const examples={service:[32,19,5,4,65,1600,380],creative:[35,20,6,8,90,2600,640],full:[30,24,5,4,75,2100,360]};
+const fields=['capacity','booked','admin','job','rate','goal','fee'];
+const el=id=>document.getElementById(id);
+const fmt=new Intl.NumberFormat('en',{maximumFractionDigits:2});
+const pct=new Intl.NumberFormat('en',{style:'percent',maximumFractionDigits:1});
+function forecastWeek(v){
+ const [capacity,booked,admin,job,rate,goal,fee]=v;
+ if(!v.every(Number.isFinite)||capacity<=0||job<=0||v.some(n=>n<0)||v.slice(0,4).some(n=>n>168))return null;
+ const bookedRevenue=booked*rate;
+ const revenue=bookedRevenue+fee;
+ const required=Math.max(0,goal-bookedRevenue);
+ const hourly=fee/job;
+ if(![bookedRevenue,revenue,required,hourly].every(Number.isFinite))return null;
+ return {capacity,booked,admin,job,util:booked/capacity,projected:(booked+job)/capacity,room:capacity-booked-admin-job,hourly,required,revenue,delta:revenue-goal};
+}
+function draw(){
+ const week=forecastWeek(fields.map(id=>el(id).valueAsNumber));
+ el('error').hidden=!!week;el('forecast').hidden=!week;
+ if(!week){el('error').textContent='Enter a number in every field. Available hours and new job hours must be greater than zero. Each time entry can be up to 168 hours.';return;}
+ const money=new Intl.NumberFormat('en',{style:'currency',currency:el('currency').value,currencyDisplay:'narrowSymbol'});
+ const m=n=>money.format(n);
+ const hours=n=>fmt.format(n)+(n===1?' hour':' hours');
+ el('util').textContent=pct.format(week.util);
+ el('utilText').textContent='of your week is booked. Taking this job brings that to '+pct.format(week.projected)+'.';
+ const range=Math.max(week.capacity,week.booked+week.admin+week.job);
+ for(const [id,n] of [['bookBar',week.booked],['jobBar',week.job],['adminBar',week.admin]])el(id).style.width=(n/range*100)+'%';
+ const room=Math.round(week.room*100)/100;
+ el('fit').textContent=room<0?'This job runs '+hours(-room)+' past your available week once admin is included.':room===0?'The job fits exactly. Every available hour is spoken for.':'The job fits. You still have '+hours(room)+' open after admin.';
+ el('equiv').textContent=m(week.hourly);el('floor').textContent=m(week.required);el('revenue').textContent=m(week.revenue);
+ const gap=Math.round(week.delta*100)/100;
+ el('verdict').textContent=gap===0?'The offered fee meets your weekly revenue goal exactly.':'The offered fee puts the week '+m(Math.abs(gap))+(gap>0?' over goal.':' short of goal.');
+}
+for(const id of fields)el(id).addEventListener('input',()=>{el('example').value='custom';draw();});
+el('currency').addEventListener('change',draw);
+el('example').addEventListener('change',()=>{const sample=examples[el('example').value];if(sample)fields.forEach((id,i)=>{el(id).value=sample[i];});draw();});
+draw();
+</script></body></html>
