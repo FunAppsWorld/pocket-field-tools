@@ -1,4 +1,4 @@
-name: Notify search engines of bilingual and template page updates
+name: Notify search engines of newly published guides and tools
 on:
   workflow_dispatch:
   push:
@@ -41,7 +41,7 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
-              return path == "notes/" or re.fullmatch(r"(fr|es|notes)/[a-z0-9-]+\.html", path) is not None
+              return path == "notes/" or re.fullmatch(r"(fr|es|notes|take-along)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
               return base + ("notes/" if path == "notes/index.html" else path)
           previous = event.get("before")
