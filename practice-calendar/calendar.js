@@ -73,7 +73,7 @@
     module.exports={schedule,calendar,google,apple,exercise}; return;
   }
   const requested = new URLSearchParams(location.search).get('via');
-  const allowed = ['ical','gcal','friend','github','feed','social','blog','pin','notes'];
+  const allowed = ['ical','gcal','friend','github','feed','social','blog','pin','notes','launchpad'];
   const source = allowed.includes(requested) ? requested : location.hostname.endsWith('.chatgpt.site') ? 'sites' : 'web';
   for (const link of document.querySelectorAll('[data-topic]')) {
     if (allowed.includes(requested)) {
