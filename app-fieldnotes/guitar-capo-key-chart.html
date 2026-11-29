@@ -79,4 +79,4 @@ byId('play').addEventListener('click',async()=>{
   }catch{stopAudio();byId('audioStatus').textContent='Audio preview could not start. The chord names are shown above.'}
 });
 render();
-</script><script id="pin-attribution">if(new URLSearchParams(location.search).get('utm_source')==='pinterest'){for(const a of document.querySelectorAll('a[href*="apps.apple.com"]')){const u=new URL(a.href);const ct=u.searchParams.get('ct');if(ct&&ct.startsWith('fn-')){u.searchParams.set('ct',ct+'-pin');a.href=u.href}}}</script></body></html>
+</script><script id="pin-attribution">if((new URLSearchParams(location.search).get('utm_source')||'').toLowerCase()==='pinterest'){for(const a of document.querySelectorAll('a[href*="apps.apple.com"]')){const u=new URL(a.href);const ct=u.searchParams.get('ct');if(ct&&ct.startsWith('fn-')){u.searchParams.set('ct',ct+'-pin');a.href=u.href}}}</script></body></html>
