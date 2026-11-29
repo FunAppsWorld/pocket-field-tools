@@ -1,0 +1,88 @@
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const form = byId('inputs');
+  const quantity = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
+  let priority = 'cheap';
+  let list = '';
+  function value(key, min, max, whole = false) {
+    const field = form.elements.namedItem(key);
+    const number = field.valueAsNumber;
+    const cents = Math.round(number * 100);
+    if (!Number.isFinite(number) || number < min || number > max ||
+      Math.abs(cents - number * 100) > 0.0000005 || (whole && !Number.isInteger(number))) {
+      field.setAttribute('aria-invalid', 'true');
+      const name = field.getAttribute('aria-label') || field.closest('label').firstChild.textContent.trim();
+      throw Error(name + (whole ? ' needs a whole number' : ' needs a number with up to two decimal places') +
+        ' from ' + min + ' to ' + quantity.format(max) + '.');
+    }
+    return cents;
+  }
+  function read() {
+    const unit = form.elements.unit.value, whole = unit === 'pieces';
+    return {
+      unit, currency: form.elements.currency.value, food: form.elements.food.value.trim() || 'Ingredient',
+      need: value('need', whole ? 1 : 0.01, 1000000, whole), home: value('home', 0, 1000000, whole),
+      packs: [{size: value('asize', whole ? 1 : 0.01, 1000000, whole), price: value('acost', 0, 100000)},
+              {size: value('bsize', whole ? 1 : 0.01, 1000000, whole), price: value('bcost', 0, 100000)}]
+    };
+  }
+  function update() {
+    byId('manual').hidden = true;
+    byId('copy-status').textContent = '';
+    byId('unit-name').textContent = '(' + form.elements.unit.value + ')';
+    byId('slip-currency').textContent = form.elements.currency.value;
+    form.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+    try {
+      const p = read();
+      const fmtMoney = new Intl.NumberFormat('en-CA', {style:'currency', currency:p.currency, currencyDisplay:'narrowSymbol'});
+      const money = cents => fmtMoney.format(cents / 100);
+      const size = n => quantity.format(n / 100) + ' ' + (p.unit === 'pieces' && n === 100 ? 'piece' : p.unit);
+      const { cheap, fit } = window.groceryPacks.baskets(p.need, p.home, p.packs);
+      const chosen = priority === 'cheap' ? cheap : fit;
+      const lines = [chosen.a,chosen.b].flatMap((count,i) => count ? [count + ' × ' +
+        size(p.packs[i].size) + ' ' + (count === 1 ? 'pack' : 'packs') + ' (' + (i === 0 ? 'A' : 'B') + ')'] : []);
+      const left = p.home + chosen.quantity - p.need;
+      byId('error').hidden = true; byId('valid-result').hidden = false;
+      byId('total').textContent = money(chosen.cents);
+      byId('order').textContent = lines.length ? p.food + ' · ' + lines.join(' + ') : 'Your cupboard already covers the recipe.';
+      byId('short').textContent = size(Math.max(0,p.need-p.home));
+      byId('bought').textContent = size(chosen.quantity);
+      byId('surplus').textContent = size(left);
+      byId('cheapest').setAttribute('aria-pressed',String(priority === 'cheap'));
+      byId('closest').setAttribute('aria-pressed',String(priority === 'fit'));
+      let detail;
+      if (!lines.length) detail = 'You can leave both packs on the shelf.';
+      else if (cheap.a === fit.a && cheap.b === fit.b) detail = 'This mix gives you both the lowest bill and the least left over.';
+      else if (priority === 'cheap') detail = 'The closer fit leaves ' + size(p.home+fit.quantity-p.need) +
+        ' and costs ' + money(fit.cents-cheap.cents) + ' more.';
+      else detail = 'The lower bill saves ' + money(fit.cents-cheap.cents) + ' and leaves ' +
+        size(p.home+cheap.quantity-p.need) + '.';
+      byId('trade').textContent = detail;
+      list = [p.food + ' — ' + (priority === 'cheap' ? 'lowest cost' : 'least left over'),
+        ...(lines.length ? lines : ['Nothing to buy.']),
+        'Basket total ' + money(chosen.cents) + ' ' + p.currency,
+        'Recipe ' + size(p.need) + ' · already at home ' + size(p.home) + ' · left after dinner ' + size(left)].join('\n');
+    } catch(e) {
+      list = ''; byId('valid-result').hidden = true; byId('error').hidden = false;
+      byId('error').textContent = e.message;
+    }
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', event => {event.preventDefault(); update();});
+  byId('cheapest').addEventListener('click', () => {priority = 'cheap'; update();});
+  byId('closest').addEventListener('click', () => {priority = 'fit'; update();});
+  byId('copy').addEventListener('click', async () => {
+    if (!list) return;
+    try {
+      await navigator.clipboard.writeText(list);
+      byId('copy-status').textContent = 'Grocery list copied.';
+    } catch {
+      byId('manual').hidden = false;
+      byId('copy-fallback').value = list; byId('copy-fallback').focus(); byId('copy-fallback').select();
+      byId('copy-status').textContent = 'Select and copy the grocery list below.';
+    }
+  });
+  update();
+})();

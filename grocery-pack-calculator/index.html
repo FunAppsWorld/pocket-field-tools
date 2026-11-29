@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e32">
+  <meta name="description" content="Calculate how many grocery packs to buy for a recipe. Compare the cheapest mix of two pack sizes with the basket that leaves the least unused, after counting what you already have.">
+  <meta property="og:title" content="Which packs should go in the basket? | Grocery Pack Calculator">
+  <meta property="og:description" content="Enter two shelf prices and the amount you need. Get the cheapest basket, the closest fit and a grocery list you can copy.">
+  <meta property="og:type" content="website">
+  <meta name="apple-itunes-app" content="app-id=6826415429">
+  <title>Grocery Pack Calculator | How Many Packages Do I Need?</title>
+  <link rel="icon" href="dinnerhandy.webp">
+  <link rel="stylesheet" href="pantry.css">
+  <script defer src="basket.js"></script>
+  <script defer src="counter.js"></script>
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/grocery-pack-calculator/"><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/grocery-pack-calculator/"><meta property="og:image" content="https://funappsworld.github.io/pocket-field-tools/grocery-pack-calculator/dinnerhandy.webp"></head>
+<body>
+  <a class="skip" href="#planner">Skip to the calculator</a>
+  <div class="mast"><nav aria-label="Site navigation"><a href="../">Honest Little Apps</a><span>DinnerHandy / Kitchen counter</span></nav></div>
+  <main>
+    <header class="lead">
+      <div><p class="eyebrow">Grocery pack calculator</p><h1>Which packs go in <em>the basket?</em></h1><p class="dek">Your recipe needs a kilo. There’s a little left in the cupboard. Enter two shelf prices to see which mix covers dinner for the least money.</p></div>
+      <figure class="shelf" aria-label="Example shelf labels for two packs of dry pasta">
+        <div class="packs" aria-hidden="true"><div class="bag small"><b>DRY<br>PASTA</b><i></i><span>300 g</span></div><div class="bag large"><b>DRY<br>PASTA</b><i></i><span>500 g</span></div></div>
+        <div class="shelfedge"><span><small>PACK A</small> $1.75</span><span><small>PACK B</small> $2.25</span></div>
+        <figcaption>Sample shelf prices</figcaption>
+      </figure>
+    </header>
+    <section id="planner" aria-label="Grocery pack calculator">
+      <div class="work">
+        <form id="inputs">
+          <div class="formhead"><h2>At the shelf</h2><p>Use the same ingredient and unit across both labels.</p></div>
+          <div class="formgroups">
+            <div class="columns ingredient"><label>Ingredient<input name="food" type="text" maxlength="50" value="Dry pasta"></label><label>Unit<select name="unit"><option value="g">Grams (g)</option><option value="mL">Millilitres (mL)</option><option value="oz">Ounces (oz)</option><option value="pieces">Pieces</option></select></label></div>
+            <div class="columns"><label>Recipe needs<input name="need" type="number" min="0.01" max="1000000" step="0.01" value="1000" required inputmode="decimal"></label><label>Already at home<input name="home" type="number" min="0" max="1000000" step="0.01" value="100" required inputmode="decimal"></label></div>
+            <fieldset><legend>Compare shelf packs</legend><div class="packgrid"><span></span><span>Size <span id="unit-name">(g)</span></span><span>Price per pack</span><strong>A</strong><input aria-label="Pack A size" name="asize" type="number" min="0.01" max="1000000" step="0.01" value="300" required inputmode="decimal"><input aria-label="Pack A price" name="acost" type="number" min="0" max="100000" step="0.01" value="1.75" required inputmode="decimal"><strong>B</strong><input aria-label="Pack B size" name="bsize" type="number" min="0.01" max="1000000" step="0.01" value="500" required inputmode="decimal"><input aria-label="Pack B price" name="bcost" type="number" min="0" max="100000" step="0.01" value="2.25" required inputmode="decimal"></div></fieldset>
+            <label class="currency">Shelf currency<select name="currency"><option value="CAD">Canadian dollars (CAD)</option><option value="USD">US dollars (USD)</option><option value="GBP">Pounds (GBP)</option><option value="EUR">Euros (EUR)</option></select></label>
+          </div>
+        </form>
+        <div class="ticket" aria-labelledby="ticket-title"><div class="ticket-top"><p>Shopping slip</p><span id="slip-currency">CAD</span></div><h2 id="ticket-title">Your basket</h2>
+          <p id="error" role="alert" hidden></p>
+          <div id="valid-result">
+            <div class="choice" role="group" aria-label="Basket priority"><button type="button" id="cheapest" aria-pressed="true">Lowest cost</button><button type="button" id="closest" aria-pressed="false">Least left over</button></div>
+            <div aria-live="polite" aria-atomic="true" id="receipt"><p class="sum" id="total">$4.50</p><p class="order" id="order">2 × 500 g packs of dry pasta</p><dl><div><dt>Need to buy</dt><dd id="short">900 g</dd></div><div><dt>In the basket</dt><dd id="bought">1,000 g</dd></div><div><dt>Left after dinner</dt><dd id="surplus">100 g</dd></div></dl><p id="trade">An exact fit costs $0.75 more.</p></div>
+            <button id="copy" type="button" class="copy">Copy grocery list</button><p id="copy-status" role="status"></p>
+            <div id="manual" hidden><label>Grocery list<textarea id="copy-fallback" rows="5" readonly></textarea></label></div>
+          </div>
+        </div>
+      </div>
+      <noscript><p>The slip shows the dry pasta example. Enable JavaScript to compare your own quantities and prices.</p></noscript>
+    </section>
+    <div class="after">
+      <section class="lesson"><h2>When a bigger pack wins</h2><p>For 1,000 g of pasta with 100 g already at home, the shopping list needs 900 g. Two 500 g packs at $2.25 cost <strong>$4.50</strong> and leave 100 g. Three 300 g packs at $1.75 use exactly the amount needed for <strong>$5.25</strong>. That extra 100 g is worth considering before paying another 75¢.</p><details><summary>Can I buy one of each size?</summary><p>Yes. For 750 g, a 250 g pack at $1.40 plus a 500 g pack at $2.20 costs $3.60 and fits exactly. The calculator checks mixed baskets as well as single-size baskets.</p></details><details><summary>Which weight should I enter for a can?</summary><p>Use the label quantity that matches your recipe. If it calls for drained beans, use the drained weight on both labels. If you measure what’s already in your cupboard, use that same unit there too.</p></details><details><summary>How are ties settled?</summary><p>For the lowest cost, ties go to the basket with the least left over. For the closest fit, ties go to the lower price. If both are equal, the basket with fewer packs wins. Prices are the shelf amounts you enter, before any extra checkout charges.</p></details></section>
+      <aside class="app"><img src="dinnerhandy.webp" alt="" width="60" height="60"><p class="eyebrow">DinnerHandy</p><h2>Still deciding what to cook?</h2><p>Tell DinnerHandy how much energy, time and washing-up you can spare. It picks one dinner and shows what to get out first.</p><a href="https://apps.apple.com/app/id6826415429?pt=129123876&amp;ct=encore-dinner&amp;mt=8">Get DinnerHandy on the App Store</a><small>iPhone and iPad · Free download with in-app purchases</small></aside>
+    </div>
+  </main>
+  <footer><a href="../">Honest Little Apps</a><a href="https://youneedthisapp.github.io/#directory">Browse the studio apps</a></footer>
+</body></html>

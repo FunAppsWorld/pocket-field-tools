@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Note Is in the Bass? Daily Piano Chord Inversions Quiz</title>
+<meta name="description" content="Play six piano triads and identify root position, first inversion or second inversion. Hear each chord, read the keys and send the same daily set to a friend.">
+<meta name="apple-itunes-app" content="app-id=6832183767"><meta name="theme-color" content="#192b4b">
+<meta property="og:title" content="Which note is in the bass?"><meta property="og:description" content="Six piano chords. Three possible positions. Play today's inversion challenge by ear or by sight.">
+<link rel="icon" href="grimebloom.webp"><link rel="stylesheet" href="music.css">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/piano-inversion-quiz/"><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/piano-inversion-quiz/"><meta property="og:image" content="https://funappsworld.github.io/pocket-field-tools/piano-inversion-quiz/grimebloom.webp"></head>
+<body>
+<header class="mast"><a href="../">Honest Little Apps</a><span>GrimeBloom Music Room</span></header>
+<main>
+<section class="intro">
+  <div><p class="label">Daily piano challenge</p><h1>Which note is<br>in the <em>bass?</em></h1><p class="lede">Move one note down and the same chord lands differently. Play six triads and name each inversion.</p></div>
+  <div class="stamp" aria-hidden="true"><div class="staff"><i></i><i></i><i></i></div><b>BASS<br>NOTES</b></div>
+</section>
+<section id="stage" class="panel" aria-labelledby="question">
+  <div class="topline"><p class="label" id="round">Six-chord set</p><div class="dots" id="dots" aria-label="Question progress"></div></div>
+  <div class="questionline"><h2 id="question" tabindex="-1">Find the lowest note.</h2><span id="day"></span></div>
+  <div id="playarea" hidden>
+    <p class="rootnotes" id="rootnotes"></p>
+    <div id="keys" class="keyboard" role="group" aria-label="Two-octave piano. Use left and right arrows to navigate keys. Space or Enter plays the focused note."></div>
+    <p class="voiceline"><span>Low to high</span><strong id="voicing"></strong></p>
+    <div class="soundrow"><button id="chord" class="play">Play chord</button><button id="arpeggio" class="outline">Play notes in order</button></div>
+    <p id="soundstatus" class="soundstatus" role="status"></p>
+    <fieldset class="answers"><legend>Which position do you hear or see?</legend><div><button data-answer="0">Root position</button><button data-answer="1">First inversion</button><button data-answer="2">Second inversion</button></div></fieldset>
+    <div id="feedback" class="feedback" aria-live="polite"></div>
+    <button id="next" class="next" hidden>Next chord</button>
+  </div>
+  <div id="finished" hidden><p id="summary"></p><div id="review"></div><div class="finishlinks"><a class="continue" href="https://apps.apple.com/app/id6832183767?pt=129123876&amp;ct=encore-inversions&amp;mt=8">Play the first island in GrimeBloom</a><button id="restart" class="outline">Replay this set</button></div></div>
+  <noscript><p>For C major, C–E–G is root position, E–G–C is first inversion, and G–C–E is second inversion. Enable JavaScript to play the daily set.</p></noscript>
+</section>
+<div class="sharing"><p id="sharehint">Send the same six chords to a friend.</p><button type="button" id="share">Copy challenge link</button><input id="copyfallback" aria-label="Link to this set" readonly hidden></div>
+<section class="extra"><div><p class="label">At the keyboard</p><h2>Same three notes.<br>Three ways to land.</h2><p>The root names the chord. The bass is the lowest sounding note. In C major, listen to how moving C, E or G to the bottom changes the weight of the chord.</p></div>
+  <div class="reference"><h3>Try all three C major voicings</h3>
+  <button data-example="0"><span>Root position</span><b>C · E · G</b></button>
+  <button data-example="1"><span>First inversion</span><b>E · G · C</b></button>
+  <button data-example="2"><span>Second inversion</span><b>G · C · E</b></button><span id="exstatus" role="status"></span></div>
+</section>
+<aside class="store"><img width="70" height="70" src="grimebloom.webp" alt="GrimeBloom’s island and flowering music notes"><div><p class="label">GrimeBloom · Island Songs</p><h2>Give an island its melody.</h2><p>Place notes, perform your line and hear the island bloom. The first 24 island puzzles are free.</p></div><a href="https://apps.apple.com/app/id6832183767?pt=129123876&amp;ct=encore-inversions&amp;mt=8">Get GrimeBloom on the App Store</a></aside>
+</main><footer><a href="../">Back to the collection</a><a href="https://youneedthisapp.github.io/#directory">Browse all studio apps</a></footer>
+<script type="module" src="play.mjs"></script>
+</body></html>
