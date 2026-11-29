@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const query = new URLSearchParams(location.search);
-  const sources = { profile: "hc-profile", partner: "hc-partner", classroom: "hc-lesson", lesson: "hc-lesson", embed: "hc-embed", slowden: "hc-arcade" };
+  const sources = { friend: "pair-friend-round", profile: "hc-profile", partner: "hc-partner", classroom: "hc-lesson", lesson: "hc-lesson", embed: "hc-embed", slowden: "hc-arcade" };
   let source = query.get("via");
   if (source === "embed" && query.get("utm_source") === "slowden") source = "slowden";
   if (document.body.dataset.lesson === "yes") source = "lesson";
@@ -60,7 +60,7 @@
   function showRole(role, focus = true) {
     activeRole = role;
     const label = role.toUpperCase();
-    $("card-heading").textContent = "Your clue � Card " + label;
+    $("card-heading").textContent = "Your clue · Card " + label;
     $("clue").textContent = info[role];
     $("role-paper").classList.toggle("b", role === "b");
     $("share-partner").textContent = "Send card " + (role === "a" ? "B" : "A");
@@ -90,7 +90,7 @@
   for (const b of document.querySelectorAll("[data-card]")) b.addEventListener("click", () => showRole(b.dataset.card));
   $("share-partner").addEventListener("click", () => {
     const other = activeRole === "a" ? "b" : "a";
-    share(tagged({ card:other, via:"partner" }),info.title + " � Card " + other.toUpperCase(),true);
+    share(tagged({ card:other, via:"partner" }),info.title + " · Card " + other.toUpperCase(),true);
   });
   $("pass-phone").addEventListener("click", () => {
     $("pass-heading").textContent = "Pass the phone to player " + (activeRole === "a" ? "B" : "A") + ".";
@@ -115,6 +115,54 @@
   $("again").addEventListener("click", () => phase("start"));
   const embed = $("copy-embed");
   if (embed) embed.addEventListener("click", () => share('<iframe src="' + tagged({embed:"1",via:"embed"}).replaceAll("&","&amp;") + '" title="' + info.title.replaceAll('"',"&quot;") + '" width="100%" height="780" loading="lazy"></iframe>',info.title));
+
+  // A finished pair can pass along a fresh round without revealing either clue.
+  const sourceStore = $("solved").querySelector("a[data-store]");
+  if (sourceStore && !isLesson) {
+    const idMatch = new URL(sourceStore.href).pathname.match(/id(\d+)\/?$/);
+    const appNames = {"6830919010":"AheadSignal: Parking Timer","6830901901":"Blip: Family Time Zone Clock","6832183767":"GrimeBloom: Island Songs","6825758988":"Gecko Gulp: Eat & Grow","6826941663":"VerseInView: Bible Atlas","6819138224":"Leaveword: Hiking Trip Planner","6819705249":"MazeFang: Gate Logic Puzzle","6830896466":"DozeFold: Fall Back Asleep","6826415429":"DinnerHandy: Easy Dinner Ideas","6826991814":"Moteparade","6824098747":"EchoMallow: English Listening","6823844166":"Oopsville: Big Consequences","6821770165":"Scrollway: Bible Study Game","6823566932":"Puffgrove: Grove Creatures","6829816144":"Sumthread: Number Path Puzzle","6829238551":"Number Puzzles: Sumbriska","6820304462":"Wayfold: Understand the Bible","6820775927":"Lampstep: Bible for Real Life","6819697945":"RushOrb: Storm Atlas","6817125699":"Number Beasts: Bond Lab","6806044403":"Asterfold: Sunset Planner","6818795908":"PastRush: History Detective","6819135509":"Body Unpacked: Health Atlas","6820106548":"RoomMend: Safer Home Plans","6820778195":"Ninefruit: Fruit of the Spirit","6814637835":"My Midlife Story: Menopause","6808798253":"Cognilo: Brain Training Games","6800233450":"Sturdy: Strength on GLP-1","6806461390":"SecondYes: Second Date Planner","6806471522":"Dropkin: Water Reminder","6800187784":"BookingSolved: Client Booking","6796729890":"ScopeBid: Estimate & Invoice","6798048163":"EarnCheck: Shift & Pay Tracker","6796910918":"DoseBeacon: Pill Reminder","6796299594":"Sleepward: Bedtime Routine","6795311726":"Attention Age: Focus Test","6795713307":"SkillArena: Focus Training","6794488304":"Now: ADHD Task Starter","6795610975":"FocusPass: App Blocker","6794421070":"UnFight: Couples & Marriage","6794772046":"FORGED: Daily Bible for Men","6792827344":"Dear You: Daily Letters","6792393696":"Time Debt: Screen Time Limit","6792019825":"Family Ready: Emergency Plan","6787609925":"Cash Empire Clicker","6787641780":"Fluxo: Gravity Runner","6788619891":"Brainy Bucks: Math & Reading","6787559121":"MoneyShield: Sub Tracker","6787461078":"CraveBreaker: Quit Vaping"};
+    const appName = idMatch && appNames[idMatch[1]];
+    if (appName) {
+      const shareRound = document.createElement("button");
+      shareRound.type = "button";
+      shareRound.textContent = "Send this round and app to a friend";
+      const panel = document.createElement("div");
+      panel.className = "actions";
+      const status = document.createElement("p");
+      status.setAttribute("role", "status");
+      const manual = document.createElement("textarea");
+      manual.hidden = true;
+      manual.readOnly = true;
+      manual.rows = 5;
+      manual.style.width = "100%";
+      manual.setAttribute("aria-label","Recommendation to copy");
+      const url = new URL("https://apps.apple.com/app/id" + idMatch[1]);
+      for (const [k,v] of [["pt","129123876"],["ct","pair-friend-app"],["mt","8"]]) url.searchParams.set(k,v);
+      const message = info.title + " — a two-person puzzle. Open different clue cards and solve it together.\n" +
+        tagged({via:"friend"}) + "\n\nThe companion iPhone app is " + appName + ".\n" + url.href;
+      shareRound.addEventListener("click",async () => {
+        manual.hidden = true;
+        status.textContent = "";
+        if (typeof navigator.share === "function") {
+          try { await navigator.share({title:info.title,text:message}); return; }
+          catch (err) { if (err.name === "AbortError") return; }
+        }
+        try {
+          await navigator.clipboard.writeText(message);
+          status.textContent = "Copied the round and app links. Paste them into your message.";
+        } catch {
+          manual.hidden = false;
+          manual.value = message;
+          manual.focus();
+          manual.select();
+          status.textContent = "Copy the selected message to share both links.";
+        }
+      });
+      panel.append(shareRound);
+      $("solved").append(panel, status, manual);
+    }
+  }
+
   const role = query.get("card");
   if (role === "a" || role === "b") showRole(role, false);
 })();
