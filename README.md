@@ -78,3 +78,5 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 ## Through the Screen
 
 [Browse the visual iPhone guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/?from=github). Each of the 49 apps has three official screenshots, one first-use task, U.S. and Canadian upfront prices, and a compact preview for websites. Browse [client work and pay](https://funappsworld.github.io/pocket-field-tools/through-the-screen/work.html), [music and games](https://funappsworld.github.io/pocket-field-tools/through-the-screen/games.html), or [Bible study](https://funappsworld.github.io/pocket-field-tools/through-the-screen/faith.html).
+
+Play [Knew Your Pick](https://funappsworld.github.io/pocket-field-tools/knew-your-pick/?via=github), a two-player prediction game with 49 decisions and eight themed decks. Send a challenge by link or embed a deck on a website. For English listening practice, [Catch the Change](https://funappsworld.github.io/pocket-field-tools/changed-message/?via=github) includes eight recorded messages, an audio SCORM course and an editable Moodle question bank.
