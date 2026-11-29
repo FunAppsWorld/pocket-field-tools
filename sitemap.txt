@@ -70,3 +70,15 @@ https://funappsworld.github.io/pocket-field-tools/practice-calendar/games.html
 https://funappsworld.github.io/pocket-field-tools/practice-calendar/reflect.html
 https://funappsworld.github.io/pocket-field-tools/practice-calendar/home.html
 https://funappsworld.github.io/pocket-field-tools/practice-calendar/routine.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/admin.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/exact-change-coin-drawer.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/focus.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/games.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/home.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/
+https://funappsworld.github.io/pocket-field-tools/app-fit/learning.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/pack-or-loose-materials-calculator.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/reflect.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/routine.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/small-group-discussion-time-planner.html
+https://funappsworld.github.io/pocket-field-tools/app-fit/three-city-family-call-overlap.html

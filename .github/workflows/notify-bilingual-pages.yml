@@ -9,6 +9,7 @@ on:
       - 'take-along/*.html'
       - 'notes/*.html'
       - 'practice-calendar/*.html'
+      - 'app-fit/*.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
   contents: read
@@ -42,9 +43,9 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
-              return path in ("notes/", "practice-calendar/") or re.fullmatch(r"(fr|es|notes|take-along|practice-calendar)/[a-z0-9-]+\.html", path) is not None
+              return path in ("notes/", "practice-calendar/", "app-fit/") or re.fullmatch(r"(fr|es|notes|take-along|practice-calendar|app-fit)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
-              return base + (path[:-10] if path in ("notes/index.html", "practice-calendar/index.html") else path)
+              return base + (path[:-10] if path in ("notes/index.html", "practice-calendar/index.html", "app-fit/index.html") else path)
           previous = event.get("before")
           urls = []
           if previous and set(previous) != {"0"}:
