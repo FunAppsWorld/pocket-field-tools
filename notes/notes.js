@@ -14,7 +14,12 @@ for (const link of document.querySelectorAll('a[data-internal]')) {
 }
 function showSelected() {
   const target = document.getElementById(location.hash.slice(1));
-  if (target && target.matches('details.note')) {target.open = true;}
+  if (!target || !target.matches('details.note')) return;
+  for (const note of document.querySelectorAll('details.note[open]')) {
+    if (note !== target) note.open = false;
+  }
+  target.open = true;
+  target.scrollIntoView({block: 'start'});
 }
 showSelected();
 window.addEventListener('hashchange', showSelected);
