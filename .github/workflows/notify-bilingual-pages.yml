@@ -1,0 +1,64 @@
+name: Notify search engines of bilingual page updates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'fr/*.html'
+      - 'es/*.html'
+      - '.github/workflows/notify-bilingual-pages.yml'
+permissions:
+  contents: read
+concurrency:
+  group: bilingual-indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Confirm publication and notify IndexNow
+        shell: python
+        run: |
+          import json, os, re, time
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+          from xml.etree import ElementTree
+          host = "funappsworld.github.io"
+          base = "https://" + host + "/pocket-field-tools/"
+          key = "22951b62ae5d49c39eaec1f664625328"
+          key_url = base + key + ".txt"
+          def fetch(url):
+              with urlopen(Request(url, headers={"User-Agent": "FunAppsWorld-publisher"}), timeout=15) as r:
+                  return r.read()
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          def page(path):
+              return re.fullmatch(r"(fr|es)/[a-z0-9-]+\.html", path) is not None
+          previous = event.get("before")
+          urls = []
+          if previous and set(previous) != {"0"}:
+              compare = json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/compare/" + previous + "..." + os.environ["GITHUB_SHA"]))
+              for f in compare.get("files", []):
+                  for name in [f.get("filename",""), f.get("previous_filename","")]:
+                      if page(name): urls.append(base+name)
+          if not urls:
+              xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
+              urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):])]
+          urls = sorted(set(urls))
+          if not urls: raise RuntimeError("No matching published URLs")
+          for attempt in range(8):
+              try:
+                  if fetch(key_url).decode().strip() == key:
+                      break
+              except (HTTPError, URLError): pass
+              time.sleep(15)
+          else: raise RuntimeError("Search verification file is unavailable")
+          data = json.dumps(dict(host=host,key=key,keyLocation=key_url,urlList=urls)).encode()
+          request = Request("https://api.indexnow.org/indexnow", data=data, headers={"Content-Type":"application/json; charset=utf-8","User-Agent":"FunAppsWorld-publisher"})
+          with urlopen(request,timeout=30) as result:
+              if result.status not in (200,202): raise RuntimeError(str(result.status))
+              receipt = "IndexNow HTTP " + str(result.status) + " for " + str(len(urls)) + " URLs"
+          print(receipt)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:
+              summary.write(receipt + "\n\n" + "\n".join("- " + url for url in urls) + "\n")
