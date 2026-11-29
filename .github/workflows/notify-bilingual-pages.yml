@@ -6,6 +6,7 @@ on:
     paths:
       - 'fr/*.html'
       - 'es/*.html'
+      - 'take-along/*.html'
       - 'notes/*.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:

@@ -60,3 +60,5 @@ Free browser projects by Honest Little Apps. The original four tools can also ru
 - [Running late appointment schedule calculator for three clients](https://funappsworld.github.io/pocket-field-tools/decision-desk/appointment-running-late-schedule-calculator.html?via=profile)
 - [Pay stub decimal hours vs timesheet hours and minutes calculator](https://funappsworld.github.io/pocket-field-tools/decision-desk/pay-stub-decimal-hours-discrepancy-calculator.html?via=profile)
 - [Membership vs drop-in cost break-even calculator](https://funappsworld.github.io/pocket-field-tools/decision-desk/membership-vs-drop-in-break-even-calculator.html?via=profile)
+
+[Invoice dates and calendar reminders](https://funappsworld.github.io/pocket-field-tools/take-along/invoice-due-date-calculator.html) · [Lantern Dock gate puzzles](https://funappsworld.github.io/pocket-field-tools/take-along/rotating-gate-logic-puzzle.html). Both can be embedded from their pages.
