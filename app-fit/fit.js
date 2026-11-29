@@ -5,6 +5,12 @@
   const cards = [...document.querySelectorAll('[data-app]')];
   const known = new Map(cards.map(e=>[e.dataset.app,e]));
   const params = new URLSearchParams(location.search);
+  if(params.get('embed')==='1' && document.getElementById('tool-form')){
+    document.documentElement.classList.add('embedded');
+    for(const a of document.querySelectorAll('a[href]')){
+      a.target='_blank';a.rel='noopener';
+    }
+  }
   const chosen = new Set((params.get('compare')||'').split(',').filter(id=>known.has(id)).slice(0,3));
   const validSources = new Set(['directory','github','blog','partner','share','home','bluesky','lesson']);
   const via = params.get('via');
