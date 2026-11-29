@@ -22,7 +22,7 @@ function halt() {
 }
 if(stop)stop.addEventListener('click',()=>{
  halt();
- announce('Stopped. Play again when you're ready.');
+ announce('Stopped. Play again when you’re ready.');
 });
 function schedule(delay,fn) {
  timers.push(setTimeout(fn,delay*1000));
@@ -59,7 +59,7 @@ function phrase(notes,at,step,kind='sine') {
 const final=()=>{stop.disabled=true;live=[];timers=[];};
 if(tool==='odd-meter-metronome') {
  const meter=get('meter'),speed=get('speed'),bar=get('counts');
- function groups(){return meter.value.split(' � ')[1].split('+').map(Number);}
+ function groups(){return meter.value.split(' · ')[1].split('+').map(Number);}
  function cells() {
   bar.replaceChildren();
   let pulse=0;
@@ -146,9 +146,9 @@ if(tool==='music-box-same-or-different') {
 }
 if(tool==='airport-gate-change-listening') {
  const examples=[
-  {text:'Attention passengers on Flight 614 to Denver. Your gate has changed. Please go to Gate B17, instead of Gate B70.',q:'Which gate should you go to?',opts:['B70','B17','B7'],correct:1,why:'"Instead of" introduces the old gate. B17 is the new gate.'},
+  {text:'Attention passengers on Flight 614 to Denver. Your gate has changed. Please go to Gate B17, instead of Gate B70.',q:'Which gate should you go to?',opts:['B70','B17','B7'],correct:1,why:'“Instead of” introduces the old gate. B17 is the new gate.'},
   {text:'This is the final boarding call for Flight 208 to Boston. Passengers in all groups may now board at Gate C6. If you are waiting at C16, please head to C6 immediately.',q:'What does someone waiting at C16 need to do?',opts:['Stay at C16','Wait for their group','Go to C6 now'],correct:2,why:'The announcement says all groups may board at C6 now.'},
-  {text:'Flight 492 to Calgary is still at Gate A12. We will start boarding at six forty, not six fourteen. Please stay near the gate.',q:'When does boarding start?',opts:['6:40','6:14','6:12'],correct:0,why:'"Not six fourteen" rules out 6:14. Listen for the stress on forty.'}
+  {text:'Flight 492 to Calgary is still at Gate A12. We will start boarding at six forty, not six fourteen. Please stay near the gate.',q:'When does boarding start?',opts:['6:40','6:14','6:12'],correct:0,why:'“Not six fourteen” rules out 6:14. Listen for the stress on forty.'}
  ];
  const select=get('recording'),player=get('record'),options=get('answers'),form=get('listen-form');
  const example=()=>examples[Number(select.value)];
