@@ -10,6 +10,8 @@ on:
       - 'notes/*.html'
       - 'practice-calendar/*.html'
       - 'app-fit/*.html'
+      - 'through-the-screen/*.html'
+      - 'through-the-screen/image-sitemap.xml'
       - 'half-the-clues/*.html'
       - 'task-bookmarks/index.html'
       - 'release-desk/index.html'
@@ -49,15 +51,21 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
-              return path in ("task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(fr|es|notes|take-along|practice-calendar|app-fit|before-offline|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
+              return path in ("through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
-              return base + (path[:-10] if path in ("task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
+              return base + (path[:-10] if path in ("through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []
           if previous and set(previous) != {"0"}:
               compare = json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/compare/" + previous + "..." + os.environ["GITHUB_SHA"]))
               for f in compare.get("files", []):
                   for name in [f.get("filename",""), f.get("previous_filename","")]:
+                      if name == "through-the-screen/image-sitemap.xml" and f.get("status") != "removed":
+                          published = ElementTree.fromstring(fetch(base + name))
+                          for loc in published.findall("{*}url/{*}loc"):
+                              url = loc.text or ""
+                              if url.startswith(base + "through-the-screen/") and page(url[len(base):]):
+                                  urls.append(url)
                       if page(name): urls.append(public_url(name))
           if not urls:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
