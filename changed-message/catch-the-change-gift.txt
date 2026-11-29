@@ -1,0 +1,55 @@
+::Catch the Change 1 - The bus outside the bakery::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-1.m4a">Play message 1</a></p><p>Where do you wait for the bus this week?</p> {
+~Outside the bakery
+=Outside the flower shop
+~At the crossing beside the bakery
+####“Wait by the flower shop” gives the new stop on the other side of the street.
+}
+
+::Catch the Change 2 - One drink to go::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-2.m4a">Play message 2</a></p><p>Which coffee needs a takeaway cup?</p> {
+=The black coffee
+~The coffee with milk
+~Both coffees
+####“The black one in a takeaway cup” tells the barista exactly which coffee is leaving.
+}
+
+::Catch the Change 3 - The bowls from pottery class::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-3.m4a">Play message 3</a></p><p>Which pickup plan works for both bowls?</p> {
+~Pick up both bowls on Friday
+~Pick up the blue on Friday and the white on Monday
+=Pick up the white on Friday and the blue on Monday
+####“The small white one on Friday” and “on Monday for the blue one” give separate pickup days.
+}
+
+::Catch the Change 4 - Saturday at the cinema::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-4.m4a">Play message 4</a></p><p>What time does the speaker now want to meet?</p> {
+~6\:45
+=6\:30
+~7\:00
+####“Half past six instead” moves the meeting to 6\:30 while the film stays at seven.
+}
+
+::Catch the Change 5 - The soup on the shopping list::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-5.m4a">Play message 5</a></p><p>What should the listener buy?</p> {
+=One can of soup and some bread
+~Two cans of soup and some bread
+~Some bread and no soup
+####“One more, and some bread” revises the quantity to buy after a can turns up at home.
+}
+
+::Catch the Change 6 - The book in the window::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-6.m4a">Play message 6</a></p><p>Which book is the customer buying?</p> {
+~The display copy with the boat on it
+~A different used book about boats
+=The used copy of the book on display
+####“A used copy of the same book” keeps the title the same and changes the copy the customer buys.
+}
+
+::Catch the Change 7 - An extra chair at lunch::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-7.m4a">Play message 7</a></p><p>What should the restaurant change?</p> {
+~Move three people to four o'clock
+=Keep noon and seat four people
+~Move four people to three o'clock
+####“Still coming at twelve” keeps the time, and “a table for four” gives the new party size.
+}
+
+::Catch the Change 8 - The spare key::[html]<p><a href\="https\://funappsworld.github.io/pocket-field-tools/changed-message/audio/message-8.m4a">Play message 8</a></p><p>Where can the listener find the key today?</p> {
+=In the dish under the mirror
+~In the blue mug by the door
+~Behind the mirror near the mug
+####“Today it's in the little dish” replaces the location the speaker remembered from yesterday.
+}
