@@ -84,3 +84,8 @@ https://funappsworld.github.io/pocket-field-tools/app-fit/small-group-discussion
 https://funappsworld.github.io/pocket-field-tools/app-fit/three-city-family-call-overlap.html
 https://funappsworld.github.io/pocket-field-tools/parking-meter-return-by-calculator.html
 https://funappsworld.github.io/pocket-field-tools/cook-once-two-dinners-calculator.html
+https://funappsworld.github.io/pocket-field-tools/sound-counter/
+https://funappsworld.github.io/pocket-field-tools/sound-counter/odd-meter-metronome.html
+https://funappsworld.github.io/pocket-field-tools/sound-counter/three-chord-melody-harmonizer.html
+https://funappsworld.github.io/pocket-field-tools/sound-counter/airport-gate-change-listening.html
+https://funappsworld.github.io/pocket-field-tools/sound-counter/music-box-same-or-different.html
