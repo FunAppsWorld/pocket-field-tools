@@ -1,0 +1,57 @@
+name: Check published App Store links
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '24 12 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'editions/apps-fr-es.csv'
+      - '.github/workflows/check-app-store-coverage.yml'
+permissions:
+  contents: read
+jobs:
+  storefronts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare four storefronts with the published guide
+        shell: python
+        run: |
+          import csv, io, json, os, time
+          from urllib.parse import urlencode
+          from urllib.request import Request, urlopen
+          from urllib.error import URLError
+          def get(url):
+              for attempt in range(3):
+                  try:
+                      with urlopen(Request(url, headers={"User-Agent":"FunAppsWorld-catalog/1.0","Accept":"*/*"}), timeout=18) as response:
+                          return response.read()
+                  except URLError:
+                      if attempt==2: raise
+                      time.sleep(3*(attempt+1))
+          def lookup(parameters):
+              data=json.loads(get("https://itunes.apple.com/lookup?"+urlencode(parameters)))
+              return {str(r["trackId"]): r for r in data["results"] if r.get("wrapperType")=="software" and str(r.get("artistId"))=="6787461080"}
+          url="https://raw.githubusercontent.com/FunAppsWorld/pocket-field-tools/"+os.environ["GITHUB_SHA"]+"/editions/apps-fr-es.csv"
+          expected={r["Apple ID"]:r["App"] for r in csv.DictReader(io.StringIO(get(url).decode("utf-8-sig")))}
+          if not expected: raise RuntimeError("The published catalog is empty")
+          report=["| Storefront | Known apps available | Newly discovered |","| --- | ---: | ---: |"]
+          problems=[];entries=[]
+          for market in ["us","ca","mx","es"]:
+              # The artist lookup discovers additions. Bulk ID lookups verify exactly the apps we link.
+              discovered=lookup(dict(id="6787461080",country=market,entity="software",limit=200))
+              if not discovered: raise RuntimeError("Apple returned no developer software for "+market)
+              confirmed=lookup(dict(id=",".join(expected),country=market,limit=200))
+              extra=discovered.keys()-expected.keys()
+              missing=expected.keys()-(confirmed.keys()|discovered.keys())
+              report.append(f"| {market.upper()} | {len(expected)-len(missing)}/{len(expected)} | {len(extra)} |")
+              for ident in sorted(extra):
+                  app=discovered[ident];entries.append(f'{market.upper()} new: {app["trackName"]} - {app["trackViewUrl"]}')
+              for ident in sorted(missing):
+                  problems.append(f"{market.upper()} lookup missing: {expected[ident]} ({ident})")
+              print(report[-1]);time.sleep(1)
+          text="\n".join(report+[""]+entries+problems)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f: f.write(text+"\n")
+          for line in entries+problems: print(line)
+          if entries or problems: raise SystemExit("The published app catalog needs review. See the storefront summary.")
