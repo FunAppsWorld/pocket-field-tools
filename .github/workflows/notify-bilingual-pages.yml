@@ -1,4 +1,4 @@
-name: Notify search engines of bilingual page updates
+name: Notify search engines of bilingual and template page updates
 on:
   workflow_dispatch:
   push:
@@ -6,6 +6,7 @@ on:
     paths:
       - 'fr/*.html'
       - 'es/*.html'
+      - 'notes/*.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
   contents: read
@@ -39,14 +40,16 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
-              return re.fullmatch(r"(fr|es)/[a-z0-9-]+\.html", path) is not None
+              return path == "notes/" or re.fullmatch(r"(fr|es|notes)/[a-z0-9-]+\.html", path) is not None
+          def public_url(path):
+              return base + ("notes/" if path == "notes/index.html" else path)
           previous = event.get("before")
           urls = []
           if previous and set(previous) != {"0"}:
               compare = json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/compare/" + previous + "..." + os.environ["GITHUB_SHA"]))
               for f in compare.get("files", []):
                   for name in [f.get("filename",""), f.get("previous_filename","")]:
-                      if page(name): urls.append(base+name)
+                      if page(name): urls.append(public_url(name))
           if not urls:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):])]
