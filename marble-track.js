@@ -18,7 +18,14 @@ function onTrack(track,t){
 }
 function bindRace(){
   const source=new URLSearchParams(location.search).get("via");
-  if(source==="film" || source==="short") document.querySelectorAll("a[data-apple]").forEach(link=>{const url=new URL(link.href);url.searchParams.set("ct",source==="film"?"fw-marble-film":"fw-marble-short");link.href=url.href;});
+  const campaign = {film: "fw-marble-film", short: "fw-marble-short", community: "fw-marble-poll"};
+  if (Object.prototype.hasOwnProperty.call(campaign, source)) {
+    document.querySelectorAll("a[data-apple]").forEach(link => {
+      const url = new URL(link.href);
+      url.searchParams.set("ct", campaign[source]);
+      link.href = url.href;
+    });
+  }
   const select=document.querySelector("#depth"),canvas=document.querySelector("canvas"),ctx=canvas.getContext("2d");
   let tracks,animation,run=0;
   const colors=["#83e7cf","#ffb276"],message=document.querySelector("#race-result");
