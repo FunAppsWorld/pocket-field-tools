@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Confirm publication and notify IndexNow
         shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           import json, os, re, time
           from pathlib import Path
@@ -30,7 +32,10 @@ jobs:
           key = "22951b62ae5d49c39eaec1f664625328"
           key_url = base + key + ".txt"
           def fetch(url):
-              with urlopen(Request(url, headers={"User-Agent": "FunAppsWorld-publisher"}), timeout=15) as r:
+              headers = {"User-Agent": "FunAppsWorld-publisher"}
+              if url.startswith("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/"):
+                  headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+              with urlopen(Request(url, headers=headers), timeout=15) as r:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
