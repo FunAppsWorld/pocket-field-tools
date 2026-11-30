@@ -461,19 +461,19 @@
    "unit": "semitones",
    "items": [
     [
-     "Beat 1 \u00b7 C",
+     "Beat 1",
      0
     ],
     [
-     "Beat 2 \u00b7 D",
+     "Beat 2",
      2
     ],
     [
-     "Beat 3 \u00b7 E",
+     "Beat 3",
      4
     ],
     [
-     "Beat 4 \u00b7 D",
+     "Beat 4",
      2
     ]
    ]
@@ -488,27 +488,27 @@
    "unit": "semitones",
    "items": [
     [
-     "Major \u00b7 root C",
+     "Major root",
      0
     ],
     [
-     "Major \u00b7 third E",
+     "Major third",
      4
     ],
     [
-     "Major \u00b7 fifth G",
+     "Major fifth",
      7
     ],
     [
-     "Minor \u00b7 root C",
+     "Minor root",
      0
     ],
     [
-     "Minor \u00b7 third E flat",
+     "Minor third",
      3
     ],
     [
-     "Minor \u00b7 fifth G",
+     "Minor fifth",
      7
     ]
    ]
@@ -1941,23 +1941,23 @@
    "unit": "semitones above C4",
    "items": [
     [
-     "C4",
+     "Pin 1",
      0
     ],
     [
-     "E4",
+     "Pin 2",
      4
     ],
     [
-     "G4",
+     "Pin 3",
      7
     ],
     [
-     "E4 again",
+     "Pin 4",
      4
     ],
     [
-     "D4",
+     "Pin 5",
      2
     ]
    ]
@@ -4692,23 +4692,23 @@
    "unit": "semitones above C4",
    "items": [
     [
-     "Beat 1 \u00b7 C4",
+     "Beat 1",
      0
     ],
     [
-     "Beat 2 \u00b7 E4",
+     "Beat 2",
      4
     ],
     [
-     "Beat 3 \u00b7 G4",
+     "Beat 3",
      7
     ],
     [
-     "Beat 4 \u00b7 E4",
+     "Beat 4",
      4
     ],
     [
-     "Beat 5 \u00b7 C4",
+     "Beat 5",
      0
     ]
    ]

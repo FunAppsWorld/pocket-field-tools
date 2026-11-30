@@ -58,7 +58,7 @@
       items.forEach(([label,note],i)=>{const y=229+i*(350/n);s+=rect(50,y-17,30,30,accent,6)+txt(65,y+4,i+1,16,"#ffffff",700,"middle")+txt(95,y+5,label,18,ink,700);wrap(note,46).slice(0,3).forEach((l,j)=>s+=txt(448,y+3+j*20,l,17));});
     }
     s+=rect(0,607,1000,123,ink)+txt(50,651,"Made with Pocket Diagram Studio",21,"#ffffff",700)+txt(50,687,"Scan to open a fresh copy of this tool",17,"#ecf1e9");
-    s+=`<a href="${esc(m.link)}"><g transform="translate(837 614) scale(${109/(m.qr.size+8)})" shape-rendering="crispEdges"><rect width="${m.qr.size+8}" height="${m.qr.size+8}" fill="#fff"/><path transform="translate(4 4)" d="${esc(m.qr.path)}" fill="#101923"/></g></a>`;
+    s+=`<a href="${esc(m.link)}"><g transform="translate(${965-(m.qr.size+8)*2} ${607+Math.floor((123-(m.qr.size+8)*2)/2)}) scale(2)" shape-rendering="crispEdges"><rect width="${m.qr.size+8}" height="${m.qr.size+8}" fill="#fff"/><path transform="translate(4 4)" d="${esc(m.qr.path)}" fill="#101923"/></g></a>`;
     return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title>${s}</svg>`;
   }
   return {render,esc,notes,palettes};
