@@ -1,5 +1,6 @@
 const sources = { journal: 'journal', catalog: 'catalog', share: 'share', launchpad: 'launchpad' };
-const source = sources[new URL(location.href).searchParams.get('src')];
+const sourceParameter = new URL(location.href).searchParams.get('src');
+const source = Object.hasOwn(sources, sourceParameter) ? sources[sourceParameter] : undefined;
 if (source) {
   for (const link of document.querySelectorAll('[data-campaign]')) {
     const url = new URL(link.href);
@@ -38,25 +39,25 @@ const clockTime = minutes => {
 };
 const duration = minutes => Math.floor(minutes / 60) + ' h ' + (minutes % 60) + ' min';
 const dayShift = days => {
-  if (days === -1) return ' on the previous day';
-  if (days === 1) return ' on the next day';
+  if (days === -1) return ' on the previous day.';
+  if (days === 1) return ' on the next day.';
   return '';
 };
 const money = value => value.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
 const calculators = {
   workBack: v => {
     const time = clockMinutes(v.get('end')) - Number(v.get('first')) - Number(v.get('second'));
-    return 'Start at ' + clockTime(time) + dayShift(Math.floor(time / 1440)) + '.';
+    return 'Start at ' + clockTime(time) + dayShift(Math.floor(time / 1440));
   },
   offset: v => {
     const time = clockMinutes(v.get('start')) + Math.round(Number(v.get('offset')) * 60);
-    return 'Their local start is ' + clockTime(time) + dayShift(Math.floor(time / 1440)) + '.';
+    return 'Their local start is ' + clockTime(time) + dayShift(Math.floor(time / 1440));
   },
   pay: v => {
     const start = clockMinutes(v.get('start'));
     const end = clockMinutes(v.get('end'));
     const minutes = (end - start + 1440) % 1440 - Number(v.get('break'));
-    return minutes < 0 ? 'The break exceeds elapsed shift time.' : duration(minutes) + ' paid time.';
+    return minutes < 0 ? 'The break exceeds elapsed shift time.' : duration(minutes) + ' paid time (' + (minutes / 60).toFixed(2) + ' decimal hours).';
   },
   quote: v => {
     const labor = Math.round(Number(v.get('hours')) * Number(v.get('rate')) * 100);
