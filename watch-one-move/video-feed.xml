@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+<rss xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>Watch One Move</title>
     <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
@@ -31,6 +31,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6832183767.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Hear the difference between a rising and falling melody" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.jpg"/>
+        <psc:chapter start="9.5" title="Hear the fourth note drop" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/f4/d7/43f4d778-ec81-01c8-44a4-5ec9067e442b/01-perform-the-island.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.html?t=9.5"/>
+        <psc:chapter start="21" title="Open GrimeBloom on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/cf/cd/afcfcdc4-ea19-0198-7612-e5e453ef1154/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6832183767?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Calculate when to walk back to a parking meter</title>
@@ -43,6 +48,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6830919010.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate when to walk back to a parking meter" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.jpg"/>
+        <psc:chapter start="9.5" title="Leave at 2:48" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/ce/4c/07ce4c4f-03d0-639c-638c-5dae6ed13844/01_ticket.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.html?t=9.5"/>
+        <psc:chapter start="21" title="Open AheadSignal on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/80/fa/f280fa39-af7f-1ec0-c8eb-c87c6124dc0d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6830919010?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Write a family call invitation across midnight</title>
@@ -55,6 +65,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6830901901.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a family call invitation across midnight" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.jpg"/>
+        <psc:chapter start="9.5" title="Name both local days" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/c1/5f/ccc15f1e-9dec-7d7f-0dc4-41dbd6377a6a/01_everyone_under_their_own_sky.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Blip on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/15/66/b1156628-1a1b-43d7-9ce3-8fb7b8348b2e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6830901901?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Pick a weeknight dinner by cleanup time</title>
@@ -67,6 +82,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6826415429.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Pick a weeknight dinner by cleanup time" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.jpg"/>
+        <psc:chapter start="9.5" title="The pasta leaves two minutes" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/a3/f6/b0a3f648-c18e-d4f2-ee45-730a46df1112/01_tonights_pick.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.html?t=9.5"/>
+        <psc:chapter start="21" title="Open DinnerHandy on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/71/ad/4271ad23-8218-eae9-cd2d-12d220314968/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6826415429?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Turn a middle-of-the-night thought into a morning note</title>
@@ -79,6 +99,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6830896466.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Turn a middle-of-the-night thought into a morning note" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.jpg"/>
+        <psc:chapter start="9.5" title="Give tomorrow one starting point" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/74/99/c9749966-d8e5-2664-d85f-f03e1e3bf7ce/01_night_kit.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.html?t=9.5"/>
+        <psc:chapter start="21" title="Open DozeFold on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/12/48/261248cd-51d0-d812-9352-e4e128a21271/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6830896466?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Plan a platform jump using a return ledge</title>
@@ -91,6 +116,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6825758988.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Plan a platform jump using a return ledge" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.jpg"/>
+        <psc:chapter start="9.5" title="Split the gap with a shed skin" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/41/ee/5e41eec4-e8b9-b4e2-37ce-da14cd42302f/03_adaptations.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Gecko Gulp on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/d0/f4/67d0f4f1-4a89-d7c6-35d1-ae03b370dc6e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6825758988?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Write a hiking return note someone can use</title>
@@ -103,6 +133,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819138224.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a hiking return note someone can use" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.jpg"/>
+        <psc:chapter start="9.5" title="Name the route and return time" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/18/c5/bd18c538-a74c-98ba-919e-14d20022d839/01_slip.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Leaveword on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/74/9b/d9749ba4-fd22-80c3-d036-c169a98e939d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819138224?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Solve a turning-gate maze by tracing the exit</title>
@@ -115,6 +150,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819705249.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Solve a turning-gate maze by tracing the exit" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.jpg"/>
+        <psc:chapter start="9.5" title="Work backward from the pen" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/18/60/d5186098-2623-6a6e-19ed-f591b06a43a0/01_swing_the_gates.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.html?t=9.5"/>
+        <psc:chapter start="21" title="Open MazeFang on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/f0/7c/47f07c2a-5a88-f0cf-4469-e9c9d38f11ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819705249?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Choose who crosses a rotating bridge first</title>
@@ -127,6 +167,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6826991814.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Choose who crosses a rotating bridge first" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.jpg"/>
+        <psc:chapter start="9.5" title="Match the bridge to the marcher" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/ad/8b/6fad8b32-e31c-3c97-4205-663a06743d09/01_song_in_progress.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Moteparade on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/39/84/153984ff-f1ff-0ada-c85d-c0b736fff7e2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6826991814?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Trace the four stops in Acts 16 in order</title>
@@ -139,6 +184,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6826941663.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Trace the four stops in Acts 16 in order" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.jpg"/>
+        <psc:chapter start="9.5" title="Neapolis is the third stop" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/eb/09/eeeb09fa-3ea6-4b1a-c43f-5727b0789bc3/01_atlas.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.html?t=9.5"/>
+        <psc:chapter start="21" title="Open VerseInView on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/fc/f4/4ffcf401-61be-008b-7d82-26e469893708/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6826941663?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Hear the correction in an English pickup message</title>
@@ -151,6 +201,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6824098747.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Hear the correction in an English pickup message" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.jpg"/>
+        <psc:chapter start="9.5" title="Listen for gate forty" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/86/6f/fb866f23-b66f-15d4-465e-33032c27ed45/01_01_case_brief.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.html?t=9.5"/>
+        <psc:chapter start="21" title="Open EchoMallow on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/c4/01/68c4012c-3e5a-7cfc-8259-f9afd5a411a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6824098747?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Predict the second consequence of a game decision</title>
@@ -163,6 +218,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6823844166.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Predict the second consequence of a game decision" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.jpg"/>
+        <psc:chapter start="9.5" title="Move the second pickup too" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/07/30/b807307b-86f4-02a2-55bf-0ed590b41b45/01_meet_the_neighbours.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Oopsville on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/ab/33/d9ab3387-543d-7b2a-8f77-7dba049dbf8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6823844166?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Test one change in a virtual pet habitat</title>
@@ -175,6 +235,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6823566932.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Test one change in a virtual pet habitat" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.jpg"/>
+        <psc:chapter start="9.5" title="Change one item and observe" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/b8/91/55b891b8-2434-37f9-0d48-f301faefce90/01_your_grove.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Puffgrove on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/19/df/7d19df94-6f99-4f8a-251a-8aa0d5e6cc39/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6823566932?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Retell the Good Samaritan story in three actions</title>
@@ -187,6 +252,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6821770165.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Retell the Good Samaritan story in three actions" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.jpg"/>
+        <psc:chapter start="9.5" title="Place the care at the inn second" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/d3/52/7ed352fe-0919-3455-c2bc-af1e137db015/05_games.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Scrollway on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/5d/0f/f15d0fe5-3831-7d35-1bde-e22bf7c2b8fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6821770165?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Log the water you actually drank from a bottle</title>
@@ -199,6 +269,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6806471522.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Log the water you actually drank from a bottle" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.jpg"/>
+        <psc:chapter start="9.5" title="The difference is 470 mL" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/dd/1e/04dd1e7a-9fe9-558d-bd23-b4d94ef6b25a/01_drink_water_watch_it_bloom.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Dropkin on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/91/a7/7a91a77c-f6f2-de2a-bbfc-19b4546a2fa7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6806471522?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Set an exit condition before opening a distracting app</title>
@@ -211,6 +286,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6795610975.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Set an exit condition before opening a distracting app" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.jpg"/>
+        <psc:chapter start="9.5" title="Choose the one reply" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/7f/09/217f09fd-a264-a346-c8eb-4fe7a0276b71/01_home_wallet.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.html?t=9.5"/>
+        <psc:chapter start="21" title="Open FocusPass on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/dd/dc/98dddcd9-e130-988d-d8ba-7947f0cae3a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6795610975?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Balance two target sums with one number move</title>
@@ -223,6 +303,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6829238551.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Balance two target sums with one number move" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.jpg"/>
+        <psc:chapter start="9.5" title="Move three across the bridge" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/3c/90/3e3c901f-3ced-f1f8-3526-947a2363eac1/01_flip_bridges.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Sumbriska on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/a5/b1/dda5b1cb-04bd-3fd2-84e5-e0fd5e5f137c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6829238551?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Find the next number on a target-sum path</title>
@@ -235,6 +320,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6829816144.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Find the next number on a target-sum path" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.jpg"/>
+        <psc:chapter start="9.5" title="Check that four is adjacent" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/95/10/3595104f-9a8c-3130-2fac-e231eeb92441/01_a_clever_little_break.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Sumthread on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/7d/4e/427d4e81-1c3a-7d13-18e9-9af84ebac5d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6829816144?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Turn a proverb into a calmer first sentence</title>
@@ -247,6 +337,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6820775927.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Turn a proverb into a calmer first sentence" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.jpg"/>
+        <psc:chapter start="9.5" title="Ask for the other side" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/fd/25/43fd2518-7396-cdde-27ec-54cb9a344ec3/01_hero_what_would_you_do.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Lampstep on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/55/04/13550496-067c-3216-ad42-f3d45db68405/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6820775927?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Use one verse to support a Bible study observation</title>
@@ -259,6 +354,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6820304462.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Use one verse to support a Bible study observation" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.jpg"/>
+        <psc:chapter start="9.5" title="Find the embrace in verse 20" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/9c/d8/999cd887-9662-ac18-8d3a-9195e21eb957/01_study_home.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Wayfold on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/2e/40/f32e40dd-d891-48a0-6ecc-c11d30e6ae93/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6820304462?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Use a number bond to carry the leftover into the next ten</title>
@@ -271,6 +371,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6817125699.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Use a number bond to carry the leftover into the next ten" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.jpg"/>
+        <psc:chapter start="9.5" title="Use two and carry five" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/e1/82/c1e182ce-cbe6-818a-d5bc-6c1f86a01108/01_hero_aim.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Number Beasts on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/df/b6/7fdfb680-5821-a66f-f03d-77ecc2cf4c6c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6817125699?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Read a changing marble track one hazard ahead</title>
@@ -283,6 +388,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819697945.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Read a changing marble track one hazard ahead" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.jpg"/>
+        <psc:chapter start="9.5" title="Read beyond the switch" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/f8/5c/07f85c0c-37b5-958f-8268-4d425582aff4/01_weather_dial_gameplay.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html?t=9.5"/>
+        <psc:chapter start="21" title="Open RushOrb on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/94/40/93944062-13ce-3468-8fc7-2cc521f69b2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819697945?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Read a sunset compass bearing before choosing a viewpoint</title>
@@ -295,6 +405,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6806044403.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Read a sunset compass bearing before choosing a viewpoint" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.jpg"/>
+        <psc:chapter start="9.5" title="Turn 15 degrees north of west" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/4b/95/a04b9565-be37-a3d6-4750-5611f3de0c8f/01_see_the_sun_s_path.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Asterfold on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/9c/85/cf9c85bc-66a2-9115-6eac-d933e35ce211/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6806044403?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Follow air from the windpipe to the air sacs</title>
@@ -307,6 +422,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819135509.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Follow air from the windpipe to the air sacs" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.jpg"/>
+        <psc:chapter start="9.5" title="Follow the smaller branches" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/48/b3/5948b388-7724-3a5b-b388-583387bfb0a0/01_body_atlas.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Body Unpacked on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/59/87/0159878a-a9f9-b47d-53b4-c0f47e9164e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819135509?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Date a historical photograph using the clues inside it</title>
@@ -319,6 +439,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6818795908.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Date a historical photograph using the clues inside it" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.jpg"/>
+        <psc:chapter start="9.5" title="Use 1924 as the earliest year" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/6d/c2/716dc2c4-ef35-c2c3-4a89-234dd4f239b9/01_case_files.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.html?t=9.5"/>
+        <psc:chapter start="21" title="Open PastRush on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/1c/73/751c7305-1c09-6a76-65ca-0a0dbeeb0554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6818795908?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Label a home repair photo so someone else can find it</title>
@@ -331,6 +456,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6820106548.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Label a home repair photo so someone else can find it" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.jpg"/>
+        <psc:chapter start="9.5" title="Name a landmark in the room" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/30/1e/b1301e15-8ba0-51e1-03b4-b8b94f6b179b/01_home_atlas.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.html?t=9.5"/>
+        <psc:chapter start="21" title="Open RoomMend on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/bb/13/e5bb13a9-18f2-8bf3-4b10-ef6d289cbe52/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6820106548?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Make patience observable in a small-group challenge</title>
@@ -343,6 +473,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6820778195.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Make patience observable in a small-group challenge" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.jpg"/>
+        <psc:chapter start="9.5" title="Choose a visible act of patience" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/70/3a/f9703a53-338f-01a9-2352-f157128769c6/01_today.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Ninefruit on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/75/ca/dd75ca83-f8d3-4f16-7e27-33fcb059ed5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6820778195?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Write a useful symptom note for your next appointment</title>
@@ -355,6 +490,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6814637835.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a useful symptom note for your next appointment" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.jpg"/>
+        <psc:chapter start="9.5" title="Pair a dated note with a question" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/82/53/c782538c-e73e-3a4f-c359-0342257ad063/01_track_menopause_one_tap.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.html?t=9.5"/>
+        <psc:chapter start="21" title="Open My Midlife Story on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/fd/3b/aafd3bd2-f40d-9dfb-e8e7-2eb46bd544cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6814637835?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Remember six items by grouping them into three pairs</title>
@@ -367,6 +507,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6808798253.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Remember six items by grouping them into three pairs" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.jpg"/>
+        <psc:chapter start="9.5" title="Recall the items in pairs" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/25/92/e32592fe-c6e8-1469-2f9e-2f243ca6910d/01_five_puzzles.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Cognilo on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/0f/85/0a0f85d7-7d6c-3967-37c1-c66b8dc3330c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6808798253?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Record a strength session so you can compare it later</title>
@@ -379,6 +524,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6800233450.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Record a strength session so you can compare it later" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.jpg"/>
+        <psc:chapter start="9.5" title="Match the variation, load and reps" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/04/b1/0804b142-eb2e-293e-74fb-39ee2f0a872a/01_weekly_planner.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Sturdy on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/45/8f/bc458fe8-528c-2ee5-4f2b-605ed9ae4b9b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6800233450?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Turn a vague second-date text into a choice</title>
@@ -391,6 +541,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6806461390.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Turn a vague second-date text into a choice" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.jpg"/>
+        <psc:chapter start="9.5" title="Offer two choices on one day" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/d9/78/58d978c7-654e-1637-de93-c6273dbbfda9/01_home_hero.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.html?t=9.5"/>
+        <psc:chapter start="21" title="Open SecondYes on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/44/25/a84425a9-0dd2-72a8-b09e-06a48c6dde22/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6806461390?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Turn a client text into an appointment with setup time</title>
@@ -403,6 +558,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6800187784.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Turn a client text into an appointment with setup time" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.jpg"/>
+        <psc:chapter start="9.5" title="Block 1:45 to 3:00" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/aa/27/b6aa27ee-2a46-5d16-dc5b-b5b340e81823/01_booking_result.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.html?t=9.5"/>
+        <psc:chapter start="21" title="Open BookingSolved on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/f0/ad/3bf0ad32-9cfe-86b1-af77-40167315c06c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6800187784?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Check paid shift hours after an unpaid break</title>
@@ -415,6 +575,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6798048163.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Check paid shift hours after an unpaid break" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.jpg"/>
+        <psc:chapter start="9.5" title="Eight hours after the break" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/bc/be/67bcbee1-60e5-1569-2cd2-1e9e3ffc3fb1/01_payday_check.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html?t=9.5"/>
+        <psc:chapter start="21" title="Open EarnCheck on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/2f/0a/322f0ad7-8fea-b83d-ee11-51f47c0879a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6798048163?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Calculate gross margin on a contractor quote</title>
@@ -427,6 +592,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6796729890.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate gross margin on a contractor quote" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.jpg"/>
+        <psc:chapter start="9.5" title="A 30% gross margin before overhead" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/30/73/c330730c-f3df-6fcf-5761-da0df1b2653e/01_hero_price_reveal.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.html?t=9.5"/>
+        <psc:chapter start="21" title="Open ScopeBid on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/3b/6e/303b6ef9-fa27-d18c-dfa0-7cf16a8558c6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6796729890?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Record an uncertain medication entry during a handoff</title>
@@ -439,6 +609,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6796910918.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Record an uncertain medication entry during a handoff" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.jpg"/>
+        <psc:chapter start="9.5" title="Keep an uncertain entry visible" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/ed/7a/21ed7a16-58ce-4659-974d-ead0b832d29d/01_senior_reminder.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.html?t=9.5"/>
+        <psc:chapter start="21" title="Open DoseBeacon on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/34/9c/87349cd1-035b-9e16-4caa-f4e7f8129112/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6796910918?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Choose one first action for tomorrow before bed</title>
@@ -451,6 +626,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6796299594.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Choose one first action for tomorrow before bed" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.jpg"/>
+        <psc:chapter start="9.5" title="Name tomorrow’s first action" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b3/fb/ecb3fb9f-d343-265d-04a6-d2eb7b9b7eaf/01_evening_reset.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Sleepward on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/5d/4b/f95d4b80-a8d5-96d0-5f78-3c992484951c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6796299594?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Compare focus scores without losing the baseline</title>
@@ -463,6 +643,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6795311726.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Compare focus scores without losing the baseline" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.jpg"/>
+        <psc:chapter start="9.5" title="Three more targets" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/5d/af/785daf7e-3af3-028a-700d-61a7c75cc972/01_baseline.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Attention Age on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/cd/58/ffcd58f8-7b26-58fc-2cf1-2b0bc15790ce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6795311726?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Compare two reaction rounds using the middle result</title>
@@ -475,6 +660,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6795713307.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Compare two reaction rounds using the middle result" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.jpg"/>
+        <psc:chapter start="9.5" title="Find the middle time of 300 ms" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/00/d8/e900d83f-3bb7-f794-9794-edc9c1d5f7d8/01_today_s_arena.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.html?t=9.5"/>
+        <psc:chapter start="21" title="Open SkillArena on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/f9/21/b5f92112-764b-e0fa-128a-24ff70be0787/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6795713307?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Shrink an avoided task to a two-minute first step</title>
@@ -487,6 +677,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6794488304.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Shrink an avoided task to a two-minute first step" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.jpg"/>
+        <psc:chapter start="9.5" title="Choose a first step you can see" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/ce/9e/bbce9e65-1d3b-3b45-8596-58b26df2883c/01_now_screen.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Now on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/b0/c4/02b0c42f-1848-a167-e09d-0bba4cde03c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6794488304?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Write a restart message after an argument</title>
@@ -499,6 +694,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6794421070.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a restart message after an argument" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.jpg"/>
+        <psc:chapter start="9.5" title="Name the interruption and a time" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/57/19/585719e3-b90b-6e7b-9180-d129d6b47e95/01_home.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.html?t=9.5"/>
+        <psc:chapter start="21" title="Open UnFight on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/0a/cc/130acc0d-857f-1952-e28e-37cd2acfc847/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6794421070?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Give a letter to your future self a meaningful opening date</title>
@@ -511,6 +711,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6792827344.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Give a letter to your future self a meaningful opening date" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.jpg"/>
+        <psc:chapter start="9.5" title="Set the date around the event" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/97/03/9897038d-dc17-5572-e9d1-43851a6e15f0/01-opened-daily-letter.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Dear You on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/98/bf/8d98bfa5-f04d-5afb-45fa-a5dad849a3f2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6792827344?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Build a ten-minute devotional around one concrete action</title>
@@ -523,6 +728,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6794772046.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Build a ten-minute devotional around one concrete action" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.jpg"/>
+        <psc:chapter start="9.5" title="Three minutes for prayer and action" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/61/a5/6e61a5fb-5478-e565-e110-85dceda822af/01_today_hero_day_1.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.html?t=9.5"/>
+        <psc:chapter start="21" title="Open FORGED on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/c9/0c/22c90c50-191d-7288-ce0a-f55d769c9e2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Calculate the weekly cost of one more scroll</title>
@@ -535,6 +745,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6792393696.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate the weekly cost of one more scroll" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.jpg"/>
+        <psc:chapter start="9.5" title="Five extensions make 50 minutes" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/00/0a/62000adb-c386-4440-621f-802b651fe7aa/01_mechanism.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Time Debt on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/b8/5e/eeb85e4d-2bfc-f49b-3daf-820cd608290f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6792393696?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Write a family meeting-point description that is unambiguous</title>
@@ -547,6 +762,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6792019825.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a family meeting-point description that is unambiguous" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.jpg"/>
+        <psc:chapter start="9.5" title="Name the entrance and the landmark" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/43/70/40437041-c917-cb31-4a1e-44fe42d712b3/01_home_readiness.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Family Ready on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/56/34/415634e3-1651-7bd9-0840-f4aa9c4ef967/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6792019825?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Calculate when a game upgrade pays for itself</title>
@@ -559,6 +779,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787609925.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate when a game upgrade pays for itself" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.jpg"/>
+        <psc:chapter start="9.5" title="The upgrade pays back in 20 seconds" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/6a/06/8e6a065c-d96b-112c-3215-80c4f8cef575/01_tap_to_print.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Cash Empire Clicker on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/f0/e5/a8f0e527-4ee1-6eeb-c50e-db83bb0e3969/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787609925?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>When should you flip gravity in a two-lane runner?</title>
@@ -571,6 +796,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787641780.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="When should you flip gravity in a two-lane runner?" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.jpg"/>
+        <psc:chapter start="9.5" title="Clear the first gate on the ceiling" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/9c/5c/939c5c67-9edc-0a25-5a0f-4bd1fb20cfd3/01_gameplay.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Fluxo on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/ba/ea/8ebaea47-03e7-d74e-2c77-062f33b996dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787641780?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Find the vowel sound that changes between two words</title>
@@ -583,6 +813,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6788619891.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Find the vowel sound that changes between two words" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.jpg"/>
+        <psc:chapter start="9.5" title="The final e changes the vowel" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/ec/45/72ec4588-f6e6-a937-7eff-0c6ee7c85505/01_quest_hub.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.html?t=9.5"/>
+        <psc:chapter start="21" title="Open Brainy Bucks on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/a2/d6/1ca2d6f5-fdcb-f21a-110f-c55f9d815ec0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6788619891?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Map a craving trigger to a planned response</title>
@@ -595,6 +830,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787461078.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Map a craving trigger to a planned response" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.jpg"/>
+        <psc:chapter start="9.5" title="Choose a response in advance" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/2c/03/b62c03e0-dc95-25ba-e1b0-f023f25c02ea/01_craving_rescue.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.html?t=9.5"/>
+        <psc:chapter start="21" title="Open CraveBreaker on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/2f/fb/a22ffb0d-cd0e-7ecb-7fd7-6daf2ce7ec60/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787461078?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
     <item>
       <title>Compare subscription renewals with your next payday</title>
@@ -607,6 +847,11 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.vtt" type="text/vtt" language="en" />
       <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787559121.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Compare subscription renewals with your next payday" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.jpg"/>
+        <psc:chapter start="9.5" title="The renewal falls before payday" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/63/a5/8163a5a6-3074-b906-9ca6-44d73cdf72ba/111.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html?t=9.5"/>
+        <psc:chapter start="21" title="Open MoneyShield on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/93/cb/9793cb1c-380e-8c82-44eb-e4ba7a0206ec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787559121?pt=129123876&amp;ct=wom-chapter&amp;mt=8"/>
+      </psc:chapters>
     </item>
   </channel>
 </rss>
