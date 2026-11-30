@@ -92,3 +92,27 @@
   document.documentElement.classList.add('enhanced');
 })();
 
+
+(() => {
+  'use strict';
+  const file = document.currentScript;
+  if (!file) return;
+  const codes = new URL('../number-studio/handoff/qr/', file.src);
+  for (const link of document.querySelectorAll('a.app-link')) {
+    const store = new URL(link.href);
+    const id = store.hostname === 'apps.apple.com' && store.pathname.match(/id(\d+)$/)?.[1];
+    if (!id) continue;
+    const details = document.createElement('details');
+    details.className = 'phone-handoff';
+    const summary = document.createElement('summary');
+    summary.textContent = 'Open on your iPhone with a QR code';
+    const image = document.createElement('img');
+    image.alt = 'App Store QR code for ' + link.textContent.replace(/^See /, '').split(' on the App Store')[0];
+    image.width = image.height = 188;
+    details.append(summary, image);
+    details.addEventListener('toggle', () => {
+      if (details.open && !image.hasAttribute('src')) image.src = new URL(id + '-desk.svg', codes).href;
+    });
+    link.after(details);
+  }
+})();

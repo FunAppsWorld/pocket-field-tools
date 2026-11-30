@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>World Clock Meeting Planner for Three Cities | Blip</title>
+  <meta name="description" content="Find a 30-minute meeting across three time zones. Set each person’s hours, compare daylight-saving changes and send one link with the local date and time for everyone.">
+  <link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/world-clock-meeting-planner.html">
+  <meta property="og:title" content="What time works for all three cities?">
+  <meta property="og:description" content="Choose everyone’s hours and find a 30-minute overlap, including overnight shifts and different daylight-saving dates.">
+  <meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/world-clock-meeting-planner.html">
+  <meta name="apple-itunes-app" content="app-id=6830901901">
+  <meta name="theme-color" content="#172747">
+  <style>
+    :root{color-scheme:light;--navy:#172747;--ink:#182641;--muted:#45546a;--paper:#fbf9f5;--line:#c8cbd1;--peach:#ffbd95;--lilac:#d6c7ff;--mint:#a7e0d1;--border:#708099;font:17px/1.47 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink)}
+    a{color:#243d74;text-underline-offset:.19em}
+    :focus-visible{outline:3px solid #b3400e;outline-offset:3px}
+    button,input,select,textarea{font:inherit;color:inherit}
+    button{cursor:pointer}button:disabled{cursor:default;opacity:.6}
+    .skip{position:absolute;left:-200vw}.skip:focus{left:.8rem;top:.6rem;background:#fff;padding:.5rem;z-index:3}
+    .wrap{width:min(1120px,calc(100% - 56px));margin:auto}
+    .brandbar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:63px;border-bottom:1px solid #d4d4d6}
+    .identity{display:flex;gap:10px;align-items:center;font-weight:730;letter-spacing:-.02em}
+    .mark{border:2px solid var(--navy);display:inline-block;width:22px;height:22px;border-radius:50%;position:relative}
+    .mark:before{content:'';position:absolute;left:8px;top:2px;width:5px;height:8px;border-left:2px solid var(--navy);border-bottom:2px solid var(--navy)}
+    .brandbar a,.back{font-size:.86rem}
+    .intro{padding:45px 0 28px}
+    h1,h2,h3,p{margin:0}
+    h1{font:500 clamp(2.5rem,7.4vw,5.8rem)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.064em;max-width:800px;text-wrap:balance}
+    .intro p{font-size:clamp(1.02rem,2.6vw,1.25rem);max-width:62ch;margin-top:19px}
+    .dials{background:var(--navy);border-radius:20px;padding:24px 8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));color:white}
+    .clock{text-align:center;min-width:0;padding:4px 12px}.clock+.clock{border-left:1px solid #52607b}
+    .clock:nth-child(1),fieldset:nth-child(1){--accent:var(--peach)}
+    .clock:nth-child(2),fieldset:nth-child(2){--accent:var(--lilac)}
+    .clock:nth-child(3),fieldset:nth-child(3){--accent:var(--mint)}
+    .dial{display:block;position:relative;margin:0 auto 12px;width:74px;height:74px;border:3px solid var(--accent);border-radius:50%;background:radial-gradient(circle at center,var(--accent) 0 3px,transparent 3.5px),radial-gradient(ellipse at 50% 7%,var(--accent) 0 1px,transparent 2px),radial-gradient(ellipse at 50% 93%,var(--accent) 0 1px,transparent 2px),radial-gradient(ellipse at 7% 50%,var(--accent) 0 1px,transparent 2px),radial-gradient(ellipse at 93% 50%,var(--accent) 0 1px,transparent 2px)}
+    .dial:before,.dial:after{content:'';position:absolute;left:calc(50% - 1.5px);bottom:50%;background:var(--accent);width:3px;border-radius:9px;transform-origin:50% 100%}
+    .dial:before{height:23%;transform:rotate(var(--hour))}.dial:after{height:37%;transform:rotate(var(--minute))}
+    .clock small{display:block;color:var(--accent);font-size:.88rem;font-weight:680;line-height:1.25;overflow-wrap:anywhere}
+    .clock strong{display:block;margin:2px 0 3px;font-weight:700;font-size:clamp(1.25rem,3.5vw,2.55rem);letter-spacing:-.05em;font-variant-numeric:tabular-nums;line-height:1.16}
+    .clock time{display:block;color:#e0e5ef;font-size:.83rem}
+    .clock.empty .dial:before,.clock.empty .dial:after{display:none}
+    .settings{padding:34px 0 8px}.settings h2,.resultset h2,.example h2,.app h2{font:500 clamp(1.6rem,3vw,2.22rem)/1.15 Georgia,serif;letter-spacing:-.04em}
+    .settings>p,.note,.example p,.app p{color:var(--muted);max-width:74ch}
+    .datebar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:17px 0}.datebar label,.group label{font-size:.88rem;font-weight:650}
+    .datebar input{max-width:100%}
+    input,select,.manual{border:1px solid var(--border);border-radius:6px;padding:7px 9px;background:white;min-width:0;font-size:16px}
+    .cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    fieldset{min-width:0;margin:0;padding:14px 16px 20px;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:9px;background:#fff}
+    legend{font-weight:750;padding:0 5px}
+    .group label{display:block;margin:5px 0 4px}.group select{display:block;width:100%}
+    .hours{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;margin-top:10px}.hours input{width:100%;max-width:100%}
+    .note{margin-top:10px;font-size:.85rem}.resultset{margin:23px 0 32px;padding:24px;border:1px solid var(--line);background:#fff;border-radius:12px}
+    .result-controls{display:grid;gap:8px;margin:16px 0}.result-controls label{font-weight:650}.result-controls select{width:min(100%,660px)}
+    .selected{border-left:4px solid #7253af;padding:0 0 0 15px;margin:19px 0}.selected div{margin:6px 0}
+    .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.button{display:inline-block;border:1px solid var(--navy);border-radius:6px;background:var(--navy);color:white;font-weight:670;padding:9px 15px;text-decoration:none}.button.light{background:white;color:var(--navy)}
+    .status{font-size:.9rem;margin:9px 0 0;color:var(--muted)}.manual{width:100%;min-height:6rem;margin-top:8px}
+    .lower{display:grid;grid-template-columns:1.13fr 1fr;gap:18px;margin:26px 0 40px}.example,.app{border:1px solid var(--line);border-radius:12px;padding:24px}.example p,.app p{margin:10px 0 14px}.app{background:#f1ecff}.back{display:inline-block;margin-bottom:30px}
+    .js{display:none}.enhanced .js{display:block}.enhanced .actions.js{display:flex}[hidden]{display:none!important}
+    noscript p{margin:20px 0} @media(max-width:780px){.wrap{width:calc(100% - 32px)}.cities,.lower{grid-template-columns:1fr}.settings{padding-top:24px}.resultset{padding:17px}.hours{max-width:550px}.intro{padding-top:32px}.datebar{gap:8px}.dials{padding:15px 1px}.clock{padding:2px 5px}.dial{width:51px;height:51px}.clock time{font-size:.72rem}.clock small{font-size:.78rem}.brandbar a{font-size:.78rem}.lower{gap:12px}}
+    @media(max-width:370px){.wrap{width:calc(100% - 22px)}.dials{border-radius:12px}.clock strong{font-size:1.02rem}.hours input{padding-inline:3px}.dial{width:43px;height:43px}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#planner">Skip to planner</a>
+  <div class="wrap">
+    <nav class="brandbar" aria-label="Publisher"><span class="identity"><span class="mark" aria-hidden="true"></span>Honest Little Apps</span><a href="./">Pocket Field Tools</a></nav>
+    <main>
+      <header class="intro"><h1>World clock meeting planner</h1><p>When can all three people actually talk? Pick a date and each person’s local hours to find a shared half hour.</p></header>
+      <section class="dials" aria-label="Selected start time in each city">
+        <div class="clock"><span class="dial" style="--hour:180deg;--minute:0deg" aria-hidden="true"></span><small>Toronto</small><strong>6:00 AM</strong><time>Thu, Dec 10 · GMT−5</time></div>
+        <div class="clock"><span class="dial" style="--hour:330deg;--minute:0deg" aria-hidden="true"></span><small>London</small><strong>11:00 AM</strong><time>Thu, Dec 10 · GMT</time></div>
+        <div class="clock"><span class="dial" style="--hour:300deg;--minute:0deg" aria-hidden="true"></span><small>Sydney</small><strong>10:00 PM</strong><time>Thu, Dec 10 · GMT+11</time></div>
+      </section>
+      <section class="settings" id="planner">
+        <h2>Find the overlap</h2>
+        <p>Start times fall on the hour or half hour in the organizer’s city. Everyone needs to be available for all 30 minutes.</p>
+        <div class="js">
+          <div class="datebar"><label for="day">Date in the organizer’s city</label><input id="day" type="date" min="2000-01-01" max="2099-12-31" value="2026-12-10" required></div>
+          <div class="cities" id="cities"></div>
+          <p class="note">Use each city’s own clock. An end time earlier than the start crosses midnight. Matching start and end times allow the full day.</p>
+        </div>
+        <noscript><p>Enable JavaScript to change cities and compare schedules. The example below shows two meeting times you can use as a guide.</p></noscript>
+      </section>
+      <section class="resultset js" aria-labelledby="summary">
+        <h2 id="summary" aria-live="polite" aria-atomic="true">Available start times</h2>
+        <p id="explanation" class="note"></p>
+        <div id="choice">
+          <div class="result-controls"><label for="times">Choose a start time</label><select id="times"></select></div>
+          <div class="selected" id="details" aria-live="polite"></div>
+          <div class="actions"><button type="button" class="button" id="send">Share this time</button><button type="button" class="button light" id="copy">Copy link</button></div>
+          <p id="feedback" class="status" role="status"></p>
+          <textarea id="manual" class="manual" aria-label="Meeting details and link to copy" readonly hidden></textarea>
+        </div>
+      </section>
+      <div class="lower">
+        <section class="example"><h2>Toronto, London and Sydney in December</h2>
+          <p>On Thursday, December 10, 2026, Toronto is open from 6 to 8 AM, London from 11 AM to 1 PM, and Sydney from 9 to 11 PM. Toronto can start at <strong>6:00 or 6:30 AM</strong>. The first call starts at 11:00 AM in London and 10:00 PM in Sydney. The second finishes at Sydney’s 11:00 PM cutoff.</p>
+          <button class="button light js" id="example" type="button">Load these three schedules</button>
+        </section>
+        <section class="app"><h2>Keep these cities on your iPhone</h2><p>Blip puts family members’ local clocks side by side, so the next time someone asks “Is it too late to call?” their time is already there.</p><a class="button" href="https://apps.apple.com/app/id6830901901?pt=129123876&amp;ct=three-clock-plan&amp;mt=8">See Blip on the App Store</a></section>
+      </div>
+      <a class="back" href="number-studio/whose-turn-is-it-to-choose-the-family-call-time.html">See whose turn it is to choose the family call time</a>
+    </main>
+  </div>
+  <script>
+  (() => {
+    'use strict';
+    if (!window.Intl || !Intl.DateTimeFormat.prototype.formatToParts) return;
+    const $ = id => document.getElementById(id);
+    const clockCards = Array.from(document.querySelectorAll('.clock'));
+    const defaults = {day: '2026-12-10', zones: ['America/Toronto','Europe/London','Australia/Sydney'], starts: ['06:00','11:00','21:00'], ends: ['08:00','13:00','23:00']};
+    const common = ['UTC','America/Toronto','Europe/London','Australia/Sydney','America/New_York','America/Los_Angeles','America/Chicago','America/Denver','America/Vancouver','America/St_Johns','America/Sao_Paulo','America/Mexico_City','Europe/Dublin','Europe/Paris','Europe/Berlin','Europe/Athens','Africa/Johannesburg','Africa/Nairobi','Asia/Dubai','Asia/Kolkata','Asia/Kathmandu','Asia/Singapore','Asia/Tokyo','Australia/Adelaide','Australia/Perth','Pacific/Auckland','Pacific/Honolulu'];
+    const city = zone => zone.split('/').pop().replaceAll('_',' ');
+    const zones = Array.from(new Set(common.concat(Intl.supportedValuesOf ? Intl.supportedValuesOf('timeZone') : [])));
+    const zoneSet = new Set(zones);
+    function make(tag, text, className) {
+      const node = document.createElement(tag);
+      if (text != null) node.textContent = text;
+      if (className) node.className = className;
+      return node;
+    }
+    const firstGroup = make('optgroup'); firstGroup.label='Common cities';
+    const restGroup = make('optgroup'); restGroup.label='More time zones';
+    zones.forEach(zone => {
+      const group = common.includes(zone) ? firstGroup : restGroup;
+      const option = make('option',city(zone) + (zone === 'UTC' ? '' : ' · ' + zone.replaceAll('_',' ')));
+      option.value=zone; group.append(option);
+    });
+    function labeled(group, label, input, id) {
+      const tag=make('label',label); tag.htmlFor=id; input.id=id; group.append(tag,input);
+    }
+    const controls = defaults.zones.map((zone,index) => {
+      const panel=make('fieldset'), name=['Organizer','Second person','Third person'][index];
+      panel.append(make('legend',name));
+      const group=make('div',null,'group'), select=make('select');
+      select.append(firstGroup.cloneNode(true),restGroup.cloneNode(true));select.value=zone;
+      labeled(group,'City or time zone',select,'zone'+index);
+      const hours=make('div',null,'hours');
+      const inputs=['Available from','Until'].map((label,i)=>{
+        const holder=make('div'), input=make('input'); input.type='time';input.step='60';input.required=true;input.value=(i?defaults.ends:defaults.starts)[index];
+        labeled(holder,label,input,(i?'until':'from')+index); hours.append(holder);return input;
+      });
+      group.append(hours);panel.append(group);$('cities').append(panel);
+      return {zone:select,start:inputs[0],end:inputs[1]};
+    });
+    const formatterCache = new Map();
+    function formatter(zone,kind) {
+      const key=zone+'/'+kind;
+      if (!formatterCache.has(key)) {
+        const options = {
+          parts:{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'},
+          time:{hour:'numeric',minute:'2-digit',hour12:true},
+          date:{weekday:'short',month:'short',day:'numeric',year:'numeric'},
+          shortDay:{weekday:'short',month:'short',day:'numeric'}
+        }[kind];
+        formatterCache.set(key,new Intl.DateTimeFormat('en-US',{timeZone:zone,...options}));
+      }
+      return formatterCache.get(key);
+    }
+    function wall(instant,zone) {
+      const p={};formatter(zone,'parts').formatToParts(instant).forEach(item=>{p[item.type]=item.value;});
+      const hour=Number(p.hour)%24,minute=Number(p.minute);
+      const date=p.year+'-'+p.month+'-'+p.day;
+      const offset=(Date.UTC(Number(p.year),Number(p.month)-1,Number(p.day),hour,minute)-instant)/60000;
+      return {date, hour, minute, localMinute:hour*60+minute, offset};
+    }
+    function offsetLabel(minutes) {
+      if (minutes===0) return 'GMT';
+      const absolute=Math.abs(minutes), rest=absolute%60;
+      return 'GMT'+(minutes<0?'−':'+')+Math.floor(absolute/60)+(rest?':'+String(rest).padStart(2,'0'):'');
+    }
+    const M=60000;
+    const timeOK=t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+    const minuteOfDay=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
+    const inWindow=(m,start,end)=> start===end || (start<end ? m>=start && m<end : m>=start || m<end);
+    function dateOK(day) {
+      if (!/^20\d\d-\d\d-\d\d$/.test(day)) return false;
+      const d=new Date(day+'T00:00:00Z');
+      return Number.isFinite(+d) && d.toISOString().slice(0,10)===day;
+    }
+    function stateFromForm() {
+      return {day:$('day').value,zones:controls.map(c=>c.zone.value),starts:controls.map(c=>c.start.value),ends:controls.map(c=>c.end.value)};
+    }
+    function valid(s) {
+      return dateOK(s.day) && s.zones.every(z=>zoneSet.has(z)) && s.starts.every(timeOK) && s.ends.every(timeOK);
+    }
+    function findSlots(s) {
+      const anchor=Date.parse(s.day+'T00:00:00Z'), slots=[];
+      const availability=s.zones.map((zone,i)=>({zone,from:minuteOfDay(s.starts[i]),to:minuteOfDay(s.ends[i])}));
+      // All supported dates use modern UTC offsets in 15-minute increments. Check every real minute of the proposed half hour so a clock change inside a window is handled precisely.
+      for(let start=anchor-15*60*M; start<anchor+38*60*M; start+=15*M) {
+        const organizer=wall(start,s.zones[0]);
+        if(organizer.date!==s.day || organizer.minute%30!==0) continue;
+        const works=availability.every(({zone,from,to})=>{
+          if(from===to) return true;
+          for(let at=start;at<start+30*M;at+=M) if(!inWindow(wall(at,zone).localMinute,from,to))return false;
+          return true;
+        });
+        if(works) slots.push(start);
+      }
+      return slots;
+    }
+    function setForm(s) {
+      $('day').value=s.day;controls.forEach((c,i)=>{c.zone.value=s.zones[i];c.start.value=s.starts[i];c.end.value=s.ends[i];});
+    }
+    let chosen, schedule, slots=[];
+    function renderClock(index,instant) {
+      const c=clockCards[index],z=schedule.zones[index],dial=c.querySelector('.dial');
+      c.querySelector('small').textContent=city(z);
+      c.classList.toggle('empty',instant==null);
+      c.querySelector('strong').textContent=instant==null?'—':formatter(z,'time').format(instant);
+      const date=c.querySelector('time');
+      if(instant==null){date.textContent='';date.removeAttribute('datetime');return;}
+      const w=wall(instant,z);date.dateTime=new Date(instant).toISOString();date.textContent=formatter(z,'shortDay').format(instant)+' · '+offsetLabel(w.offset);
+      dial.style.setProperty('--hour',(w.hour%12*30+w.minute/2)+'deg');dial.style.setProperty('--minute',w.minute*6+'deg');
+    }
+    function meetingLine(instant,zone) {
+      const end=instant+30*M,a=wall(instant,zone),b=wall(end,zone);
+      const prefix=formatter(zone,'date').format(instant)+' · ';
+      const clock=formatter(zone,'time');
+      if(a.date!==b.date || a.offset!==b.offset) return prefix+clock.format(instant)+' '+offsetLabel(a.offset)+' to '+formatter(zone,'date').format(end)+' · '+clock.format(end)+' '+offsetLabel(b.offset);
+      return prefix+clock.format(instant)+'–'+clock.format(end)+' '+offsetLabel(a.offset);
+    }
+    function resetFeedback() {$('feedback').textContent='';$('manual').hidden=true;}
+    function display(instant) {
+      chosen=instant;
+      resetFeedback();
+      const details=$('details');details.replaceChildren();
+      controls.forEach((c,i)=>{
+        renderClock(i,instant);
+        if(instant==null)return;
+        const zone=schedule.zones[i],line=make('div');
+        line.append(make('strong',city(zone)+' '),document.createTextNode(meetingLine(instant,zone)));details.append(line);
+      });
+    }
+    function refresh(prefer=null) {
+      schedule=stateFromForm();slots=valid(schedule)?findSlots(schedule):[];
+      const select=$('times');select.replaceChildren(); $('choice').hidden=!slots.length;
+      if(!slots.length) {
+        $('summary').textContent=valid(schedule)?'No shared half hour':'Finish the schedule';
+        $('explanation').textContent=valid(schedule)?'Try extending one person’s hours or choosing a different date in the organizer’s city.':'Choose a date between 2000 and 2099, plus a start and end time for each city.';
+        display(null);return;
+      }
+      const zone=schedule.zones[0];
+      $('summary').textContent=slots.length+' shared start time'+(slots.length===1?'':'s');
+      $('explanation').textContent='Choose a time in '+city(zone)+' to see everyone’s local date, start and finish.';
+      slots.forEach(instant=>{
+        const option=make('option',formatter(zone,'time').format(instant)+' · '+city(zone)+' · '+offsetLabel(wall(instant,zone).offset));option.value=String(instant);select.append(option);
+      });
+      const next=slots.includes(prefer)?prefer:slots[0];select.value=String(next);display(next);
+    }
+    function readShared() {
+      const data=new URLSearchParams(location.hash.slice(1));
+      if(data.get('v')!=='1')return null;
+      const s={day:data.get('d')||'',zones:[],starts:[],ends:[]};
+      for(let i=0;i<3;i++){s.zones.push(data.get('z'+i)||'');s.starts.push(data.get('a'+i)||'');s.ends.push(data.get('b'+i)||'');}
+      return valid(s)?{schedule:s,instant:Number(data.get('t'))}:null;
+    }
+    function shareURL() {
+      const url=new URL(document.querySelector('link[rel=canonical]').href),p=new URLSearchParams({v:'1',d:schedule.day,t:String(chosen)});
+      for(let i=0;i<3;i++){p.set('z'+i,schedule.zones[i]);p.set('a'+i,schedule.starts[i]);p.set('b'+i,schedule.ends[i]);}
+      url.hash=p.toString();return url.href;
+    }
+    function shareText() {return schedule.zones.map(z=>city(z)+' — '+meetingLine(chosen,z)).join('\n');}
+    async function copyResult(url,includeDetails) {
+      const text=includeDetails?shareText()+'\n'+url:url;
+      try {
+        await navigator.clipboard.writeText(text);$('feedback').textContent=includeDetails?'Meeting times and link copied.':'Link copied with these cities, hours and the selected time.';
+      } catch {
+        const field=$('manual');field.hidden=false;field.value=text;field.focus();field.select();$('feedback').textContent='Copy the selected text using your device.';
+      }
+    }
+    $('copy').addEventListener('click',()=>{resetFeedback();copyResult(shareURL(),false);});
+    $('send').addEventListener('click',async()=>{
+      resetFeedback();const url=shareURL();
+      if(navigator.share) {
+        try{await navigator.share({title:'A time for all three cities',text:shareText(),url});$('feedback').textContent='Meeting shared.';return;}
+        catch(error){if(error.name==='AbortError')return;}
+      }
+      await copyResult(url,true);
+    });
+    $('times').addEventListener('change',()=>display(Number($('times').value)));
+    $('day').addEventListener('input',()=>refresh(chosen));
+    $('cities').addEventListener('input',()=>refresh(chosen));
+    $('example').addEventListener('click',()=>{setForm(defaults);refresh();$('day').focus();});
+    function initial() {
+      const shared=readShared();
+      if(shared){setForm(shared.schedule);refresh(shared.instant);return;}
+      const today=wall(Math.floor(Date.now()/M)*M,defaults.zones[0]).date;
+      setForm({...defaults,day:dateOK(today)?today:defaults.day});refresh();
+    }
+    initial();window.addEventListener('hashchange',initial);document.documentElement.classList.add('enhanced');
+  })();
+  </script>
+</body>
+</html>
