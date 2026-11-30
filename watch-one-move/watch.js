@@ -34,7 +34,7 @@
   async function displayCode() {
     if (!panel.open) return;
     try {
-      catalogue ||= fetch(new URL('iphone-codes.json', document.baseURI))
+      catalogue ||= fetch(new URL('iphone-codes.json?v=20261130-1', document.baseURI))
         .then(response => {
           if (!response.ok) throw new Error('Unavailable');
           return response.json();
