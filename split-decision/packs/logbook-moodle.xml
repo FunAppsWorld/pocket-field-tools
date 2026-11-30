@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Logbook</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>How much water left the bottle?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A bottle starts with 600 mL. You pour out 200 mL for a friend, drink some and finish with 150 mL left. How much did you drink?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The bottle lost 450 mL in all. Subtract the 200 mL poured for a friend to leave 250 mL.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=how-much-water-left-the-bottle&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>250 mL</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>450 mL</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>350 mL</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Catch a duplicate water entry</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A note records one glass at 8:10 and another at 10:30. The imported log lists 8:10, 8:10 and 10:30, all 180 mL. What total matches the note?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The note confirms two glasses. Count the 8:10 glass once and add the 10:30 glass to get 360 mL.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=catch-a-duplicate-water-entry&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>180 mL</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>540 mL</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>360 mL</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trace a bite past the stomach</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Three labels fell off a digestive-system diagram. Which order follows a swallowed bite as it moves through these organs?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The esophagus carries the bite to the stomach. The stomach gradually empties its contents into the small intestine.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=trace-a-bite-past-the-stomach&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Esophagus, stomach, small intestine</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Stomach, esophagus, small intestine</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Esophagus, small intestine, stomach</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Can a sleep diary show cause?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A student’s 10-day diary shows longer sleep on days they walked to class. They also started class later on those days. What can the diary establish?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Walks and class times changed together. This diary cannot separate their effects.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=can-a-sleep-diary-show-cause&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Walking alone caused longer sleep</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Walking days and longer sleep coincided</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>A later class always lengthens sleep</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Count nights in your symptom diary</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A night diary has two entries dated Monday, one Tuesday and three Friday. How many different nights have an entry?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Count the dates once each. Monday, Tuesday and Friday account for six entries across three nights.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=count-nights-in-your-symptom-diary&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Six nights</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Three nights</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Four nights</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pick the missing appointment detail</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Jo wants to tell her clinician when a change began, how often she noticed it and what she was doing. Her note says “Since April 8, while washing dishes.” Which detail is missing?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;April 8 gives the start date and washing dishes gives the activity. The note leaves open how often it happened.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=pick-the-missing-appointment-detail&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Start date</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Activity</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Frequency</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Read a strength log at a glance</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Morgan&amp;#x27;s row log shows sets of 8, 8 and 6 on Monday. Thursday shows 7, 7 and 7 at the same weight. Which day has more total reps?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Monday adds up to 22 reps. Thursday adds up to 21, even though the last set is longer.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=read-a-strength-log-at-a-glance&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Thursday by one</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Monday by one</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They match</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which strength entries can you compare?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Sam wants to compare reps on the same exercise at the same weight. The first entry is a 10 kg goblet squat. Which later entry fits?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Only the first entry matches both the movement and the recorded weight. That leaves reps as the quantity Sam can compare.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=which-strength-entries-can-you-compare&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>10 kg goblet squat, 9 reps</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>12 kg goblet squat, 9 reps</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>10 kg shoulder press, 9 reps</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Read a medication reminder history</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A sample log shows “Reminder sent” at 8:00 and “Reminder dismissed” at 8:02. Which summary sticks to what the log records?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The second entry records an action on the reminder. Neither entry records what happened to the dose.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=read-a-medication-reminder-history&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>A dose was taken at 8:02</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The reminder was dismissed at 8:02</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>A dose was skipped at 8:00</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the latest medication list</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A folder holds “May 29, confirmed,” “June 1, confirmed” and “June 3, draft.” A sample form asks for the date of the newest confirmed list. Which date goes in the box?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Filter for the confirmed label first. Between the two remaining dates, June 1 comes later than May 29.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=find-the-latest-medication-list&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>May 29</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>June 3</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>June 1</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Read a craving log without double-counting</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An example diary has three entries: 8:10 bus stop, 8:12 same urge continued, and 3:30 new urge. How many separate urges did the writer identify?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The second entry follows the first urge. The writer marks only the afternoon entry as new.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=read-a-craving-log-without-double-counting&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>2</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>3</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>1</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the repeated cue in a log</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Of six example craving notes, three mention waiting for transit, two mention finishing lunch, and one mentions a film. Which cue appears in half the notes?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Three of six notes mention transit. That describes this person’s log without assigning a cause.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/logbook.html?round=find-the-repeated-cue-in-a-log&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Waiting for transit</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Finishing lunch</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Watching a film</text>
+    </answer>
+  </question>
+</quiz>

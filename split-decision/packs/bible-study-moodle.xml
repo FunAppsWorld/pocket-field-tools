@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Bible study</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Plot Joseph’s census journey</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You are drawing the journey in Luke 2:4. The first pin is Nazareth. Which town gets the destination pin?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Luke 2:4 traces Joseph’s journey from Nazareth in Galilee to Bethlehem in Judea.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=plot-josephs-census-journey&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/luke/2"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Bethany</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Jericho</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Bethlehem</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Restore the missing port in Acts</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A travel sketch of Acts 16:11–12 reads Troas, Samothrace, a blank, then Philippi. Which name belongs in the blank?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The travelers sailed to Neapolis after Samothrace, then went on to Philippi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=restore-the-missing-port-in-acts&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/acts/16"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Neapolis</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Lystra</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Corinth</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Match the parable to its clue</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In Luke 15, which lost item sends someone looking with a lamp and a broom?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;In Luke 15:8–10, a woman lights a lamp and sweeps her house to find a missing coin.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=match-the-parable-to-its-clue&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/luke/15"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>A coin</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>A sheep</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>A sandal</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which seed sprouted and withered?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A reader labels three scenes from Mark 4:3–8: birds eating seed, shoots drying in the sun, and thorns crowding plants. Where did the sun-dried shoots grow?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Mark 4:5–6 puts those shoots on rocky ground. They spring up quickly and wither because they have no roots.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=which-seed-sprouted-and-withered&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/mark/4"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Along the path</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>In rocky ground</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Among the thorns</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>When did Ruth arrive in Bethlehem?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Ruth 1:22 places Ruth and Naomi in Bethlehem as the barley harvest begins. Which detail could a timeline editor enter from that verse alone?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The writer gives a seasonal marker. The verse leaves the calendar day and travel time open.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=when-did-ruth-arrive-in-bethlehem&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/ruth/1"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>The day of the month</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The stage of the harvest</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The length of their journey</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>What did Jonah’s sailors try first?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In Jonah 1:12–15, Jonah tells the sailors to throw him overboard. What do they try before they finally agree?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Verse 13 gives the intervening action. The sailors pull for land, and the worsening sea defeats the attempt.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=what-did-jonahs-sailors-try-first&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/jonah/1"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>They row for shore</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They return to port and buy supplies</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They wait until morning</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A gentler reply to a sharp text</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A teammate texts, “You left me all the chairs again.” Which reply follows Proverbs 15:1 and offers a concrete repair?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The last reply acknowledges the missed turn and volunteers a fix. That puts the proverb’s gentle answer into ordinary language.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=a-gentler-reply-to-a-sharp-text&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/proverbs/15"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>“Fine. Next time, send a reminder.”</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>“It was only six chairs.”</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>“I missed my turn. I’ll take the chairs tonight.”</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which question actually invites an answer?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A friend says, “I’m tired of everyone rearranging my week.” Which first line puts the listening in James 1:19 into practice?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The question lets the friend name what happened before you offer a fix or assume you know.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=which-question-actually-invites-an-answer&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/james/1"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>“Want to tell me which change was hardest?”</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>“You should start saying no.”</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>“I know exactly what you mean.”</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Make a small promise you can check</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You owe a neighbour a borrowed book. Which promise gives both of you a clear way to tell whether you kept your word?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The choir-practice promise names an item, place and time. Following through gives faithfulness a visible shape.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=make-a-small-promise-you-can-check&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>“I’ll be a better borrower.”</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>“I’ll bring your book to choir practice tonight.”</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>“I’ll try to remember soon.”</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Whose good news are you celebrating?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Romans 12:15 invites people to share someone else’s joy. Your friend finally sold her first painting. Which question gives her room to relive the moment?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;That question keeps the first sale in the spotlight and gives your friend the floor.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=whose-good-news-are-you-celebrating&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/romans/12"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>“Can you introduce me to the buyer?”</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>“Would mine have sold for more?”</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>“What did it feel like when they said yes?”</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>What did Jesus set aside at supper?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;John 13 describes three actions at supper. Before taking a towel and pouring water, what does Jesus set aside?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;John 13:4–5 places the outer garments first, followed by the towel and then the water.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=what-did-jesus-set-aside-at-supper&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/john/13"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>His outer garments</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>A basin</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>A pair of sandals</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Who got the Samaritan’s two coins?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In Luke 10, the traveler has already taken the wounded man to shelter. Whom does he pay before leaving?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The Samaritan pays the innkeeper for continued care and promises to cover any extra cost on his return.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/bible-study.html?round=who-got-the-samaritans-two-coins&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://bible.usccb.org/bible/luke/10"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>The innkeeper</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The priest</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The man he helped</text>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Sound booth</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Hear the corrected pickup time</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Play the message. What pickup time should go on the calendar?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Transcript&lt;/strong&gt;&lt;br&gt;Let&amp;#x27;s meet outside at four fifteen. Sorry, I read that wrong. The pickup is at four fifty.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The speaker corrects four fifteen to four fifty. The second time replaces the first.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=hear-the-corrected-pickup-time&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>4:15</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>5:15</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>4:50</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which entrance is open after six?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Listen to the centre’s message. Your appointment is at 6:20. Which entrance should you use?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Transcript&lt;/strong&gt;&lt;br&gt;The river entrance is open until six. After that, please come around to the market entrance. The station entrance is for deliveries.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The river entrance closes at six. “After that” sends evening visitors to the market entrance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=which-entrance-is-open-after-six&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>The river entrance</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The market entrance</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The station entrance</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which coat did she lend?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Listen to the voicemail. Which coat does the caller want back?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Transcript&lt;/strong&gt;&lt;br&gt;I packed my grey wool coat, but the green raincoat I lent you is still at your place. Could you bring it over?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The grey coat is already packed. The phrase “I lent you” identifies the green raincoat.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=which-coat-did-she-lend&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>The green raincoat</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The grey wool coat</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The green wool coat</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Finish the three-note shell chord</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The shell band needs C, E and G sounding together. The tide pool plays E and the bell plays C. Which shell finishes the chord?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The shell supplies the one missing note. Together the three voices play C, E and G.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=finish-the-three-note-shell-chord&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>A</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>G</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>F</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Change chords with one finger</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Three shells ring A, C and E. The next chord needs A, C and F. Which single move keeps two shells ringing?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;A and C belong to both chords. Moving E to F supplies the new note while those two hold.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=change-chords-with-one-finger&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Move A to F</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Move C to F</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Move E to F</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the silent music-box beat</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A four-beat loop goes bell, rest, tap, tap. Beat one starts the first loop. What happens on beat ten?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Beats nine through twelve repeat beats one through four. Beat ten is the second position, the rest.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=find-the-silent-music-box-beat&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Bell</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Rest</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tap</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Read a music-box strip backward</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Four pins play low, low, high, middle. Turn the strip around so the last pin plays first. What do you hear?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Read the pins from right to left. The adjacent low notes now close the tune.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?round=read-a-music-box-strip-backward&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Middle, high, low, low</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Low, high, middle, low</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>High, middle, low, low</text>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,358 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Arcade logic</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fit a gecko through the gate</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A gecko has two tail beads. Each berry adds one before the next gate, which admits up to four beads. Which route gives the longest tail that still fits?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Two berries bring the tail to four. One leaves room unused and three makes the gecko too long.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=fit-a-gecko-through-the-gate&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>One berry, then gate</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Two berries, then gate</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Three berries, then gate</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trace the gecko’s last turn</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A gecko faces east. It turns left for a fly, right for a berry, then right again for the exit. Which direction does it face?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Follow its nose one turn at a time. East becomes north, then east again, then south.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=trace-the-geckos-last-turn&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>South</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>North</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>West</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Open the one-switch gate</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A gate opens when exactly one of its two lamps is on. Both lamps glow now. Which move opens it?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Switching off the left lamp leaves just the right one glowing. That meets the gate’s exact-one rule.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=open-the-one-switch-gate&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Switch off both</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Switch off the left lamp</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Leave both on</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Where can the last key work?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An amber key opens the kitchen. A blue key in the kitchen opens the attic. The attic holds a green key. Which door can require green as its only key?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;You can collect green only after visiting the kitchen and attic. Put its lock after both rooms.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=where-can-the-last-key-work&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>The exit beyond the attic</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The kitchen entrance</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The attic entrance</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Rescue the school play’s ending</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The bell cues the curtain, and the curtain cues the cast’s bow. The bell rope snaps. Which replacement restores both cues in order?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The crew still hears a bell and drops the curtain. The cast then gets its usual cue to bow.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=rescue-the-school-plays-ending&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Tell the cast to bow immediately</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Ring a handbell for the curtain crew</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Close the curtain after the bow</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>What stopped the town parade?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Nothing rolls until the banner is up. Nothing plays until the floats roll. Music and floats are both idle. Which single snag explains both?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;A rolled banner holds every float at the start. With no floats rolling, the musicians also wait.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=what-stopped-the-town-parade&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>A drummer lost a stick</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The last float has a flat</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The banner is still rolled up</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which grove toy gets more visits?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Your virtual pet visited the chime 4 times in 2 minutes and the pond 9 times in 6 minutes. Which drew more visits per minute?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The chime drew 2 visits a minute. The pond drew 1.5. The longer watch made the pond’s tally look bigger.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=which-grove-toy-gets-more-visits&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>The pond</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The chime</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They tied</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>What drew the creature back?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A creature spends longer by a seedpod after you move it and add a chime. Which next round tests the chime alone?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Leave the seedpod in its new spot. Compare equal watch periods with the chime present and absent.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=what-drew-the-creature-back&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Keep the pod there and remove the chime</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Move the pod back and remove the chime</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Add a second pet and keep the chime</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pick the weather for two obstacles</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In RushOrb, Frost holds ghost bridges and Blaze melts glass gates. The bridge comes first, then the gate. Which pair gets through?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Stay on Frost until the far side of the bridge, then call Blaze for the glass gate.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=pick-the-weather-for-two-obstacles&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Blaze, then Frost</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Frost, then Blaze</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Gale, then Frost</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the cheapest storm-wall route</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Your orb starts in Gale. Three split walls offer these lanes in order: Gale or Frost, Frost or Blaze, then Gale or Frost. Which route needs only one weather change?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Take Gale through the first wall, switch to Frost at the second and keep it for the third.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=find-the-cheapest-storm-wall-route&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Gale, Blaze, Gale</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Frost, Blaze, Frost</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Gale, Frost, Frost</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which idle upgrade pays back first?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;One upgrade costs 24 game coins and adds 3 coins per tick. Another costs 35 and adds 5 per tick. Which earns its own cost back sooner?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The 35-coin upgrade takes seven ticks. The cheaper one needs eight.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=which-idle-upgrade-pays-back-first&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>The 24-coin upgrade</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They tie</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The 35-coin upgrade</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Tap now or wait three ticks?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You have 8 game coins. One tap awards 4 now, or you can take a boost worth 2 per tick for the next three ticks. Which leaves the larger balance after three ticks?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Three boost payments add six coins. Starting from eight leaves fourteen.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=tap-now-or-wait-three-ticks&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>One tap, for 12</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The boost, for 14</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They tie at 12</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Clear the ceiling gate with one flip</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You start on the floor. The first gate blocks the ceiling, the second blocks the floor, and a flip switches lanes. When should you use your single flip?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Stay on the floor through gate one and cross to the ceiling for gate two.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=clear-the-ceiling-gate-with-one-flip&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Between the gates</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Before gate one</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>After gate two</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Count the gravity flips</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Start on the ceiling. The next four gates have only these open lanes, in order: floor, floor, ceiling, floor. What is the fewest flips that clears them?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Flip down before the first gate, up before the third and down before the fourth.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/arcade-logic.html?round=count-the-gravity-flips&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>2</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>4</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>3</text>
+    </answer>
+  </question>
+</quiz>

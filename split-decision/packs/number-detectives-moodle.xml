@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Number detectives</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Balance the island bridge</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Otter Island holds 8 but needs 5. Heron Island holds 2 but needs 5. Which bridge move balances both?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Move 3 away from 8 and toward 2. Both islands end at 5.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=balance-the-island-bridge&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Send 3 from Heron to Otter</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Send 3 from Otter to Heron</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Send 5 from Otter to Heron</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Repair the missing number bond</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You launch 3 into a beast marked 4. It grows when the sum is below 10. Which next shot will pop it with no leftover?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The first shot grows the beast to 7. Another 3 makes exactly 10.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=repair-the-missing-number-bond&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>6</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>3</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>7</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the unbroken number path</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The top row is 1, 2. Below it are 4, 3. Start at 1, use only horizontal or vertical steps and never revisit a tile. Make 3, then restart the sum and make 7.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;1 + 2 reaches the first target. Turn down to 3 and left to 4 for the second.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=find-the-unbroken-number-path&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>1, 4, 3, 2</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>1, 2, 4, 3</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>1, 2, 3, 4</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Where does the next sum end?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A path reads 3, 1, 2, 5, 4. Its targets are 4, 7 and 4, with the count restarting at every target. Which tile ends the middle segment?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;3 + 1 finishes the first segment. Start again at 2, then add 5 to reach 7.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=where-does-the-next-sum-end&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>The tile marked 5</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The tile marked 2</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The tile marked 4</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the missing number on the path</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A path must total 16 using four tiles. You’ve passed 2, 5 and 3 in order. Which last tile completes it?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The first three tiles total 10, so the last tile must contribute 6.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=find-the-missing-number-on-the-path&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>4</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>6</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>8</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Can these island totals work?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Three island targets are 4, 5 and 6. Flipping bridges can only move points between islands. Which starting totals rule out a solution immediately?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The targets need 15 points. A starting total of 14 stays 14 however many bridges you flip.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=can-these-island-totals-work&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>7, 3, 5</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>5, 5, 5</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>6, 4, 4</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>One launch, two number beasts</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A shot pops a beast at 10 and carries any excess forward. Fire 8 at a 5. Which second beast can the leftover pop exactly?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;8 + 5 makes 13. The extra 3 meets a 7 and makes a second 10.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=one-launch-two-number-beasts&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt; · &lt;a href="https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699"&gt;Source&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>7</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>3</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>5</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Where did the missing sticker go?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A sheet held 18 stickers. Leo gave 7 to Kai and put 4 on his notebook. How many are still on the sheet?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Seven went to Kai and four went on the notebook. That leaves seven of the original eighteen.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=where-did-the-missing-sticker-go&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>7</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>11</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>14</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Read the clue on the lunchbox</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;“Mina put the peach in the red lunchbox. She gave the blue one to Sam.” Which lunchbox does the story say has the peach?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The first sentence places the peach in the red lunchbox. The second tells us who received the blue one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?round=read-the-clue-on-the-lunchbox&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>The blue lunchbox</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>The red lunchbox</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Both lunchboxes</text>
+    </answer>
+  </question>
+</quiz>

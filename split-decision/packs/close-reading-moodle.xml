@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Close reading</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Date the photograph from its clues</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a fictional archive, a clock appears in a street photograph. Records say it was installed in 1912 and removed in 1918. Which proposed photo year fits?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;1915 falls inside the clock’s documented time on the street. The clock narrows the range without fixing an exact year.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=date-the-photograph-from-its-clues&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>1910</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>1915</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>1921</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Are these two eyewitness accounts?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Two newspapers describe the same ferry launch. The second says it reprinted the first paper’s report. How many independent accounts have you found in these clippings?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Both clippings lead back to the same report. A second printing adds a copy, not a second witness.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=are-these-two-eyewitness-accounts&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Two</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>None</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>One</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which home repair note is findable?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Your flatmate has to find a loose cabinet handle without calling you. Which note gives enough detail to pick the right one?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Room, landmark and exact part take your flatmate to one screw.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=which-home-repair-note-is-findable&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>“A cupboard handle is wobbly.”</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>“Kitchen hardware needs a look.”</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>“Kitchen, upper cabinet left of sink, lower screw.”</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Count the kitchen fixes once</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A walk-through lists a loose left pantry knob, a scuffed door and a loose knob on the left pantry door. How many distinct fixes belong on the list?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Both knob notes point to the same fitting. Keep its details in one entry and the scuffed door in another.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=count-the-kitchen-fixes-once&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Two</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Three</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>One</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find a second date that fits</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Both people are free from 6:30 until 8:00. Which plan fits start to finish, including the return walk?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The gallery plan ends at 7:50 with the walk included. Pottery ends at 8:05 and trivia at 8:10.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=find-a-second-date-that-fits&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>6:30 pottery, 80 minutes, 15-minute walk</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>7:00 trivia, 60 minutes, 10-minute walk</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>6:45 gallery, 50 minutes, 15-minute walk</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Turn a first-date detail into an invitation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A text reads “I&amp;#x27;d love to draw the old station sometime. Sundays are my only free mornings.” Which invitation remembers both details?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Sunday at 10 picks up the free morning and the sketch idea. It also gives the other person a concrete invitation to answer.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=turn-a-first-date-detail-into-an-invitation&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Saturday sketch walk at the station?</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Sunday at 10 to sketch the station?</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sunday dinner near the station?</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Ask for the missing detail</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;“I can take care of dinner.” You need to know whether to buy groceries on the way home. Which reply settles just that?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Asking who is picking up ingredients settles the grocery stop. Dinner time and menu choices leave that open.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=ask-for-the-missing-detail&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>What time are we eating?</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Are you picking up the ingredients too?</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>What sounds good tonight?</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which apology owns the action?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Rae changed a reservation without asking. Which line names what Rae did and offers a specific repair?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;It identifies the change Rae made and gives the other person a say in reversing it.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=which-apology-owns-the-action&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>I can see dinner matters to you.</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>I moved our table. Shall I call and move it back?</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>I felt rushed when I booked it.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Write the thank-you only you could send</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Your sister took two buses to bring your forgotten keys. Which line keeps the tiny detail she’ll recognize?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The buses and the keys pin the gratitude to one real favor.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=write-the-thank-you-only-you-could-send&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Thanks for being a star.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>I’m lucky to have family.</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Two buses for my spare keys. I still smile about that.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Give a future letter a date</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You want a letter dated February 23 to open exactly seven days later. In a year with a 28-day February, what date goes on the envelope?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;February 24–28 accounts for five days. March 1 and 2 bring the count to seven.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=give-a-future-letter-a-date&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>March 1</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>March 3</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>March 2</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Do both meeting cards name the door?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;One practice card says “library.” The other says “library side door.” The library has three entrances. What detail needs matching before the family drill?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The cards agree on a building. They still leave room for family members to pick different doors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=do-both-meeting-cards-name-the-door&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>The time the cards were written</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The number of people at the library</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Which library entrance</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the outdated family contact card</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The practice plan changed on May 12. Ana’s copy says May 14, Eli’s says May 2, and Noor’s says May 13. Which copy clearly predates the change?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;May 2 falls before the revision. A date after May 12 alone doesn’t prove a copy contains the right details.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/close-reading.html?round=find-the-outdated-family-contact-card&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Eli’s</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Noor’s</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ana’s</text>
+    </answer>
+  </question>
+</quiz>
