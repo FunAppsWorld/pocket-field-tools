@@ -1,0 +1,28 @@
+<section class="story" id="quote-check" aria-labelledby="quote-check-title">
+  <h2 id="quote-check-title">Would you quote $480 or $500?</h2>
+  <p>A crew will spend $240 on materials and $160 on labour to repair a deck. The customer wants a price before tax. Which quote leaves 20 cents of gross profit from every dollar the customer pays?</p>
+  <details>
+    <summary>Check the two quotes</summary>
+    <p><strong>$480 leaves $80.</strong> Adding 20% to the $400 cost gives a 20% markup. The crew keeps $80 of the $480 sale before overhead, about 16.7 cents per dollar.</p>
+    <p><strong>$500 leaves $100.</strong> If the job costs 80 cents per dollar sold, divide $400 by 0.80 to get $500. Check it the other way: $100 ÷ $500 = 20% gross margin.</p>
+    <p>Try a change order with a partner. An extra board takes the direct cost to $440. What price keeps the same margin?</p>
+    <details>
+      <summary>Check the change order</summary>
+      <p>$550 before tax. The extra $50 on the quote covers the $40 board and leaves another $10 in gross profit. The crew now keeps $110 of the $550 sale before overhead.</p>
+    </details>
+    <p>To try the same job on iPhone, start a ScopeBid quote and enter the labour and materials. The first three quotes include PDF export. Monthly or annual Pro adds unlimited quoting, job costing and invoicing.</p>
+    <div class="links">
+      <a data-market="ca" href="https://apps.apple.com/ca/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;ct=wom-quote-check&amp;mt=8">ScopeBid on the Canadian App Store</a>
+      <a data-market="us" href="https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;ct=wom-quote-check&amp;mt=8">U.S. App Store</a>
+    </div>
+  </details>
+</section>
+<script>
+  if (new URLSearchParams(location.search).get('via') === 'octe') {
+    for (const link of document.querySelectorAll('a[data-market]')) {
+      const destination = new URL(link.href);
+      destination.searchParams.set('ct', 'scope-octe');
+      link.href = destination.href;
+    }
+  }
+</script>
