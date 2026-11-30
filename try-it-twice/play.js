@@ -1,7 +1,7 @@
 "use strict";
 
 const current = new URL(location.href);
-const sources = new Set(["embed", "feed", "share", "slowden", "techtools", "blog", "teach", "directory", "pin"]);
+const sources = new Set(["embed", "feed", "share", "slowden", "techtools", "blog", "teach", "directory", "pin", "bluesky"]);
 const source = current.searchParams.get("via");
 const isEmbed = current.searchParams.get("view") === "embed";
 const number = new Intl.NumberFormat("en", { maximumFractionDigits: 2 });
@@ -63,7 +63,13 @@ function calculator(row, mount, show) {
     const values = fields.map(field => field.valueAsNumber);
     const results = row.equations.map(equation => evaluate(equation, values));
     if (results.some(result => !Number.isFinite(result))) return;
-    const explanations = row.rule.split("; ").map((line, i) => line.replace("%s", number.format(results[i])));
+    const explanations = row.rule.split("; ").map((line, i) => {
+      const result = results[i];
+      const amount = number.format(result);
+      if (!line.includes("$%s")) return line.replace("%s", amount);
+      const money = result < 0 ? `-$${number.format(Math.abs(result))}` : `$${amount}`;
+      return line.replace("$%s", () => money);
+    });
     show("Your two results", explanations);
   };
   form.addEventListener("submit", event => {
@@ -191,6 +197,33 @@ function routedUrl(url, via, embed = false) {
   return tagged;
 }
 
+function storefronts() {
+  const links = Array.from(document.querySelectorAll(".appbox [data-store]"));
+  if (links.length !== 2) return;
+  const [primary, secondary] = links;
+  const requested = current.searchParams.get("store");
+  const country = requested === "us" || requested === "ca" ? requested : (/-CA$/i.test(navigator.language) ? "ca" : "us");
+  if (country === "ca") {
+    const usLink = primary.href;
+    primary.href = secondary.href;
+    secondary.href = usLink;
+    secondary.textContent = "U.S. App Store";
+  }
+  primary.setAttribute("aria-label", `${primary.textContent.trim().replace(/\s*\u2197$/, "")} (${country === "ca" ? "Canadian" : "U.S."} App Store)`);
+  for (const link of links) {
+    if (sources.has(source)) {
+      const appUrl = new URL(link.href);
+      const tag = appUrl.searchParams.get("ct");
+      appUrl.searchParams.set("ct", tag.replace(/-(us|ca)$/, `-${source}-$1`));
+      link.href = appUrl.href;
+    }
+    if (isEmbed) {
+      link.target = "_blank";
+      link.rel = "noopener";
+    }
+  }
+}
+
 function exercise() {
   const data = document.querySelector("#exercise-data");
   if (!data) return;
@@ -209,18 +242,7 @@ function exercise() {
   else if (row.type === "order") sequence(row, mount, show);
   else choice(row, mount, show);
   document.querySelector("[data-share]").addEventListener("click", () => copy(String(routedUrl(canonical, "share")), document.querySelector("[data-share-status]")));
-  for (const link of document.querySelectorAll("[data-store]")) {
-    if (sources.has(source)) {
-      const appUrl = new URL(link.href);
-      const tag = appUrl.searchParams.get("ct");
-      appUrl.searchParams.set("ct", tag.replace(/-(us|ca)$/, `-${source}-$1`));
-      link.href = appUrl.href;
-    }
-    if (isEmbed) {
-      link.target = "_blank";
-      link.rel = "noopener";
-    }
-  }
+  storefronts();
 }
 
 function publisher() {
