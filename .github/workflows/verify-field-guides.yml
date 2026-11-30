@@ -7,6 +7,9 @@ on:
       - 'field-guides/**'
       - 'scripts/verify-field-guides.py'
       - '.github/workflows/verify-field-guides.yml'
+concurrency:
+  group: published-field-guides
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
@@ -18,7 +21,6 @@ jobs:
       - name: Check public activities, App Store listings and Apple Smart App Banners
         run: python3 scripts/verify-field-guides.py
       - name: Submit the nine verified guide URLs to IndexNow
-        if: github.event_name == 'workflow_dispatch' || contains(join(github.event.head_commit.modified, ','), 'field-guides/index.html') || contains(join(github.event.head_commit.modified, ','), 'field-guides/cards/') || contains(join(github.event.head_commit.modified, ','), '.github/workflows/verify-field-guides.yml')
         shell: python
         run: |
           import csv, json, os
