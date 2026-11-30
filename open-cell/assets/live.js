@@ -9,6 +9,7 @@ if(via){
  document.querySelectorAll('[data-route]').forEach(a=>a.href=tagged(a.href));
  document.querySelectorAll('[data-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaigns[via]);a.href=u.href});
 }
+if(via==='club')document.querySelectorAll('[data-region="gb"]').forEach(a=>a.parentElement.prepend(a));
 function calculate(node,values){
  if(typeof node==='number')return values[node];
  const [op,...args]=node;
