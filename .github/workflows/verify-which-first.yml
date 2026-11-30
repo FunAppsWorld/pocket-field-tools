@@ -39,7 +39,7 @@ jobs:
           for trial in range(36):
               try:
                   raw = fetch(base + 'sitemap.xml?check=published')
-                  if b'parking-hike-sunset-time' in raw: break
+                  if b'<image:image>' in raw and b'parking-hike-sunset-time' in raw: break
               except Exception:
                   pass
               time.sleep(4)
