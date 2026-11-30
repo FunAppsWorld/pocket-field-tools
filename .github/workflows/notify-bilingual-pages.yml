@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'which-first/*.html'
       - 'three-slips/*.html'
       - 'fr/*.html'
       - 'es/*.html'
@@ -63,6 +64,8 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if path in ("which-first/", "which-first/index.html"): return True
+              if path.startswith("which-first/"): return not path.startswith("which-first/embed-") and bool(re.fullmatch(r"which-first/[a-z0-9-]+\.html", path))
               if path == "second-turn/": return True
               if path.startswith("second-turn/"): return bool(re.fullmatch(r"second-turn/[a-z0-9-]+\.html", path))
               if path == "three-slips/" or re.fullmatch(r"three-slips/[a-z0-9-]+\.html", path): return True
@@ -74,6 +77,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "which-first/index.html": return base + "which-first/"
               if path == "second-turn/index.html": return base + "second-turn/"
               if path == "three-slips/index.html": return base + "three-slips/"
               if path == "pick-a-case/index.html": return base + "pick-a-case/"
