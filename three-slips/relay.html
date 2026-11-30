@@ -29,7 +29,7 @@ const teamNames=["Gold","Lilac","Mint","Coral"];
 const categories=["Music","Logic","Numbers"];
 const id=name=>document.getElementById(name);
 const source=new URLSearchParams(location.search).get("via");
-const allowedSources=new Set(["party","web","offline","reader","friend","slowden","openplayer","everygame","blog","books","feed","directory","guassia","itch","itchio","opg","gamejolt","newgrounds","github","relay"]);
+const allowedSources=new Set(["party","web","offline","reader","friend","slowden","openplayer","everygame","blog","books","feed","directory","guassia","itch","itchio","opg","arcade","gamejolt","newgrounds","github","relay"]);
 const via=allowedSources.has(source)?source:"party";
 function tagged(link){const url=new URL(link);url.searchParams.set("via",via);return url.href}
 id("browse").href=tagged(id("browse").href);
