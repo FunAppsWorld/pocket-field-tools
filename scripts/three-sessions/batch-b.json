@@ -1,0 +1,402 @@
+[
+  {
+    "id": "6820304462",
+    "title": "Lead a Bible discussion from one verse",
+    "hook": "Bring a question that someone can answer with the passage open in front of them.",
+    "sessions": [
+      {
+        "name": "Find what the storyteller actually says",
+        "task": "Read Luke 15:8–9. List two things the woman does, then identify one claim about her that the verses leave open.",
+        "min": 4,
+        "slug": "bible-study-fact-or-inference"
+      },
+      {
+        "name": "Give each question a job",
+        "task": "Sort the three Mark 2 prompts. Read one aloud and ask a partner whether it calls for a detail, an interpretation or an action.",
+        "min": 5,
+        "slug": "small-group-bible-study-question-types"
+      },
+      {
+        "name": "Write a question worth bringing back",
+        "task": "Pick one detail that puzzled the group. Make a discussion card with the verse, your question and the line you would reread first.",
+        "min": 5,
+        "slug": "bible-study-evidence-question-builder"
+      }
+    ]
+  },
+  {
+    "id": "6817125699",
+    "title": "Build number bonds through ten",
+    "hook": "Give a learner a way to explain where every counter went when eight and seven became fifteen.",
+    "sessions": [
+      {
+        "name": "Read a teen number in two frames",
+        "task": "Draw a full ten-frame and add four marks in a second frame. Ask someone to name the total and point to the ten they can see without counting.",
+        "min": 3,
+        "slug": "teen-number-tens-frame"
+      },
+      {
+        "name": "Find the missing partner",
+        "task": "Set the target at fifteen. Match each number with its missing part, then cover the answers and explain one pair using a drawing.",
+        "min": 4,
+        "slug": "missing-bond-to-fifteen"
+      },
+      {
+        "name": "Show where the seven went",
+        "task": "Work through 8 + 7. Move just enough counters from the seven to fill the ten, then tell a partner what remains.",
+        "min": 5,
+        "slug": "build-a-bridge-through-ten"
+      }
+    ]
+  },
+  {
+    "id": "6819697945",
+    "title": "Rehearse the gate before the next run",
+    "hook": "A weather switch only helps if the gate reads it in time. Work out exactly where you would tap.",
+    "sessions": [
+      {
+        "name": "Call the weather at each gate",
+        "task": "Trace the three practice gates in order. Say which weather should be active on entry and mark the two gaps where you need to switch.",
+        "min": 3,
+        "slug": "weather-switch-runner-gate-puzzle"
+      },
+      {
+        "name": "Read a four-second checkpoint",
+        "task": "Sort taps around the 4.0-second sample. Choose one that occurs before the check and one after, and explain the difference.",
+        "min": 3,
+        "slug": "timing-game-early-late-inputs"
+      },
+      {
+        "name": "Record one retry worth testing",
+        "task": "Pick a landmark where the run went wrong. Write the original input and outcome, then name one change to try at the same spot.",
+        "min": 4,
+        "slug": "one-button-runner-replay-log"
+      }
+    ]
+  },
+  {
+    "id": "6806044403",
+    "title": "Scout one sunset photograph",
+    "hook": "Choose a gap in the horizon, decide where to stand and leave with a three-frame shot list.",
+    "sessions": [
+      {
+        "name": "Find the opening that faces 284°",
+        "task": "Compare the sample sunset bearing with the three horizon openings. Mark the one you would scout and note its bearing range.",
+        "min": 3,
+        "slug": "sunset-bearing-viewpoint-choice"
+      },
+      {
+        "name": "Put the lighthouse on the left",
+        "task": "Read the pier, slip and terrace notes. Pick a position with the lighthouse left and open water right, then sketch that frame in two lines.",
+        "min": 4,
+        "slug": "horizon-obstruction-camera-position-puzzle"
+      },
+      {
+        "name": "Pack three frames into the walk",
+        "task": "Choose a wide view, a middle-distance subject and one close detail at the same spot. Copy the three-frame list before you head out.",
+        "min": 5,
+        "slug": "photo-walk-shot-list-at-sunset"
+      }
+    ]
+  },
+  {
+    "id": "6819135509",
+    "title": "Read an anatomy diagram from the labels out",
+    "hook": "Use a front-view drawing to settle whose left it is and where each callout actually ends.",
+    "sessions": [
+      {
+        "name": "Borrow the diagram’s point of view",
+        "task": "Stand facing a partner or imagine someone across a table. Point to the shoulder on the right of the page and name it from the drawn person's perspective.",
+        "min": 3,
+        "slug": "anatomy-diagram-left-right"
+      },
+      {
+        "name": "Follow the leader lines",
+        "task": "Trace each line all the way to its endpoint before naming the joint. Check your three labels against where A, B and C land.",
+        "min": 3,
+        "slug": "trace-anatomy-label-lines"
+      },
+      {
+        "name": "Make one cue you can check",
+        "task": "Choose one structure from the drawing, hide its label and write a location clue. Give the clue to a partner and check the answer against the original diagram.",
+        "min": 5,
+        "slug": "anatomy-flashcard-cue-maker"
+      }
+    ]
+  },
+  {
+    "id": "6818795908",
+    "title": "Build a museum case from three scraps of evidence",
+    "hook": "A date stamp and a diary can be authentic and still answer different questions.",
+    "sessions": [
+      {
+        "name": "Date the visit on the postcard",
+        "task": "Identify the visit, mailing and museum receipt dates. Write a one-line answer to “When was the writer at the pier?” and underline its source.",
+        "min": 4,
+        "slug": "postcard-three-dates-puzzle"
+      },
+      {
+        "name": "Give each museum claim its witness",
+        "task": "Use the ticket, programme and diary to support three different statements. Choose which one you would cite to establish an encore.",
+        "min": 4,
+        "slug": "museum-label-claim-evidence"
+      },
+      {
+        "name": "Curate an object on your desk",
+        "task": "Write a caption for a key, mug or ticket. Give one detail you can see, then ask one question a future curator would need another source to answer.",
+        "min": 6,
+        "slug": "object-source-caption-maker"
+      }
+    ]
+  },
+  {
+    "id": "6820106548",
+    "title": "Give a repair photo a location someone can find",
+    "hook": "A second photo is useful only if another person can work out where the first one was taken.",
+    "sessions": [
+      {
+        "name": "Write a caption that survives moving day",
+        "task": "Pick a repair photo or imagine a loose strip beside a threshold. Name the room, the nearest fixed landmark and the detail visible in the picture.",
+        "min": 4,
+        "slug": "room-photo-repair-caption"
+      },
+      {
+        "name": "Find the matching follow-up",
+        "task": "Read the three follow-up captions. Choose the one that would identify the original radiator spot even if the bedroom furniture had been moved.",
+        "min": 3,
+        "slug": "same-room-photo-pair"
+      },
+      {
+        "name": "Put the repair record back in order",
+        "task": "Arrange the first photo, quote, booking and follow-up photo. Read your timeline to someone who never saw the room and ask which photo shows the result.",
+        "min": 4,
+        "slug": "repair-ticket-timeline"
+      }
+    ]
+  },
+  {
+    "id": "6820778195",
+    "title": "Practice three fruits of the Spirit this week",
+    "hook": "Choose words for the interruption, the good news and the small promise that is about to slip.",
+    "sessions": [
+      {
+        "name": "Rehearse the interruption",
+        "task": "Pick a moment when you tend to rush someone, such as a child finishing a story. Write the exact sentence you can say to give them another turn.",
+        "min": 4,
+        "slug": "fruit-of-the-spirit-patience-plan"
+      },
+      {
+        "name": "Be specific about a friend’s good news",
+        "task": "Recall one step your friend took before the good news arrived. Draft a response that names that step and asks something you genuinely want to hear about.",
+        "min": 4,
+        "slug": "fruit-of-the-spirit-joy-with-a-friend"
+      },
+      {
+        "name": "Keep the promise when the plan changes",
+        "task": "Work out how the cups can reach the gathering by six even though you are late. Write the first message you would send to make the handoff happen.",
+        "min": 3,
+        "slug": "fruit-of-the-spirit-faithfulness-activity"
+      }
+    ]
+  },
+  {
+    "id": "6814637835",
+    "title": "Prepare a menopause appointment from your own notes",
+    "hook": "A blank Tuesday and a symptom-free Tuesday tell the clinician different things. Bring the distinction into the room.",
+    "sessions": [
+      {
+        "name": "Mark the missing day",
+        "task": "Compare the three sample diary entries. Identify which day has no information, then find one place where an empty line in your own notes could be clearer.",
+        "min": 3,
+        "slug": "diary-gap-versus-zero"
+      },
+      {
+        "name": "Separate what happened from what you wonder",
+        "task": "Sort the sample into observation, context and question. Try the same with one sentence from your own notes, using only details you remember.",
+        "min": 4,
+        "slug": "appointment-diary-three-kinds-of-note"
+      },
+      {
+        "name": "Choose the two questions to take in",
+        "task": "Draft the question you most want answered and one backup. Put them in the order you would ask if the visit were short.",
+        "min": 5,
+        "slug": "appointment-follow-up-question-list"
+      }
+    ]
+  },
+  {
+    "id": "6808798253",
+    "title": "Run a three-part puzzle break",
+    "hook": "Switch from rotating a shape to rearranging letters to recalling a route, with an answer to check at each stop.",
+    "sessions": [
+      {
+        "name": "Turn the corner clockwise",
+        "task": "Draw the three-square L, predict the new arm directions after a quarter turn, then rotate the paper to check.",
+        "min": 3,
+        "slug": "rotate-an-l-shape-clockwise"
+      },
+      {
+        "name": "Spend every letter once",
+        "task": "Match each four-letter scramble to its clue. Pick one answer and cross out its original letters one by one to check the match.",
+        "min": 4,
+        "slug": "anagram-pairs-with-short-clues"
+      },
+      {
+        "name": "Walk the route from memory",
+        "task": "Put the bakery, clock tower, park and bridge in order from the clues. Cover the sequence and say all four stops back to a partner.",
+        "min": 4,
+        "slug": "reconstruct-a-four-stop-memory-route"
+      }
+    ]
+  },
+  {
+    "id": "6800233450",
+    "title": "Keep a gym log you can use next time",
+    "hook": "Capture which machine you used and what you actually did when your original plan changed.",
+    "sessions": [
+      {
+        "name": "Identify the exact machine",
+        "task": "Use a machine you already know or a sample label. Record the equipment name, its marked setting and one landmark that distinguishes it from its neighbour.",
+        "min": 3,
+        "slug": "gym-log-equipment-settings"
+      },
+      {
+        "name": "Close the session you actually did",
+        "task": "Compare the sample plan with the post-session note. Write a completed entry that accounts for the occupied row machine.",
+        "min": 3,
+        "slug": "planned-versus-completed-gym-log"
+      },
+      {
+        "name": "Confirm the next meet-up",
+        "task": "Draft one message with a day, time, meeting point and a simple fallback if either partner is delayed. Read it once from the other person's point of view.",
+        "min": 4,
+        "slug": "workout-partner-schedule-confirmation"
+      }
+    ]
+  },
+  {
+    "id": "6806461390",
+    "title": "Turn a first-date detail into a second invitation",
+    "hook": "Leave with a specific invitation, a time that works and a second plan if it rains.",
+    "sessions": [
+      {
+        "name": "Start with a detail you remember",
+        "task": "Recall a place, food or interest they mentioned. Turn it into one outing and offer a time you can actually keep.",
+        "min": 4,
+        "slug": "second-date-follow-up-specific-detail"
+      },
+      {
+        "name": "Fit the outing to both calendars",
+        "task": "Use the two available windows and the museum's last-entry time. Pick a full hour and check both its start and finish against the constraints.",
+        "min": 3,
+        "slug": "second-date-time-window"
+      },
+      {
+        "name": "Give the rain plan a real place",
+        "task": "Choose an outdoor meeting spot and a nearby indoor alternative. Draft a short invitation that leaves the other person room to say what works.",
+        "min": 4,
+        "slug": "rain-plan-second-date-text"
+      }
+    ]
+  },
+  {
+    "id": "6806471522",
+    "title": "Make a bottle log you can read the next day",
+    "hook": "Use the capacity on the label, the amount you actually know and the day the bottle was finished.",
+    "sessions": [
+      {
+        "name": "Read both bottle labels",
+        "task": "Compare two bottles. Copy each printed capacity and unit alongside a physical detail so someone else could point to the right one.",
+        "min": 3,
+        "slug": "reusable-bottle-label-maker"
+      },
+      {
+        "name": "Separate your bottle from the shared pitcher",
+        "task": "Use the sample to decide which amount belongs in one person's log. Identify what extra information would be needed to count water poured from the shared pitcher.",
+        "min": 3,
+        "slug": "shared-pitcher-personal-water-log"
+      },
+      {
+        "name": "Follow a bottle past midnight",
+        "task": "Sort the fill, sip and finish by their timestamps. Record the finish date as well as the time so tomorrow's entry stays unambiguous.",
+        "min": 3,
+        "slug": "bottle-diary-crossed-midnight"
+      }
+    ]
+  },
+  {
+    "id": "6800187784",
+    "title": "Turn a booking thread into one calendar entry",
+    "hook": "Trace a client's last accepted time before it reaches the calendar.",
+    "sessions": [
+      {
+        "name": "Get a specific slot into the reply",
+        "task": "Draft a proposed booking with a date, start time, duration and location. Read it back and check whether the client could confirm it with one word.",
+        "min": 4,
+        "slug": "appointment-time-clarification-text"
+      },
+      {
+        "name": "Spot the message that confirms it",
+        "task": "Review the replies to two suggested slots. Pick the one that settles the appointment, then name the detail still missing from another reply.",
+        "min": 3,
+        "slug": "spot-an-unconfirmed-client-booking"
+      },
+      {
+        "name": "Build the entry from the confirmed text",
+        "task": "Turn the Room 204 fitting message into a title, start and end time, and location. Compare each field against the message before you finish.",
+        "min": 4,
+        "slug": "map-appointment-text-to-calendar-fields"
+      }
+    ]
+  },
+  {
+    "id": "6798048163",
+    "title": "Check a shift against a pay statement",
+    "hook": "Work from the hours you recorded to a precise question payroll can investigate.",
+    "sessions": [
+      {
+        "name": "Rebuild the two parts of the shift",
+        "task": "Put the four punches in time order and draw a gap between the separate work periods. Keep both start–finish pairs for comparison.",
+        "min": 4,
+        "slug": "rebuild-a-split-shift-time-log"
+      },
+      {
+        "name": "Read the decimal before comparing",
+        "task": "Look at the example showing 7.50 decimal hours. Convert the fractional hour into minutes and write the duration in ordinary clock language.",
+        "min": 3,
+        "slug": "decimal-hours-vs-hours-and-minutes"
+      },
+      {
+        "name": "Write the missing-shift question",
+        "task": "Draft a message naming the pay period, the dated shift and the specific discrepancy. Keep employee numbers and banking information out of the example.",
+        "min": 5,
+        "slug": "missing-shift-payroll-email"
+      }
+    ]
+  },
+  {
+    "id": "6796729890",
+    "title": "Write a quote the client can approve",
+    "hook": "Keep the included work, materials handoff and latest revision clear enough for a client to sign the right version.",
+    "sessions": [
+      {
+        "name": "Sort the cabinet quote",
+        "task": "Read the cabinet-door, hinge and drawer-front lines. Decide what the quoted price buys and which extra work would need separate approval.",
+        "min": 4,
+        "slug": "quote-scope-inclusions-exclusions-and-options"
+      },
+      {
+        "name": "Put the materials handoff in writing",
+        "task": "Pick one client-supplied item and one item you will bring. Add a checkpoint for confirming the delivery before the job depends on it.",
+        "min": 5,
+        "slug": "customer-supplied-materials-quote-wording"
+      },
+      {
+        "name": "Identify the version to approve",
+        "task": "Trace the change in finish and the addition of a fifth shelf through the three quotes. Write the revision number you would put in the customer's approval message.",
+        "min": 3,
+        "slug": "quote-revision-number-client-handoff"
+      }
+    ]
+  }
+]
