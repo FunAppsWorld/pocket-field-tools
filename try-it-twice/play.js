@@ -1,7 +1,7 @@
 "use strict";
 
 const current = new URL(location.href);
-const sources = new Set(["embed", "feed", "share", "slowden", "techtools", "blog", "teach", "directory", "pin", "bluesky"]);
+const sources = new Set(["embed", "feed", "share", "slowden", "techtools", "blog", "teach", "directory", "pin", "bluesky", "roundbell"]);
 const source = current.searchParams.get("via");
 const isEmbed = current.searchParams.get("view") === "embed";
 const number = new Intl.NumberFormat("en", { maximumFractionDigits: 2 });
