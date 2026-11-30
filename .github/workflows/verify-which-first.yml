@@ -1,0 +1,93 @@
+name: Verify live app comparisons and phone handoffs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'which-first/**'
+      - '.github/workflows/verify-which-first.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Install QR decoding tools
+        run: python -m pip -q install pillow cairosvg zxing-cpp
+      - name: Follow the public reader and partner paths
+        shell: python
+        run: |
+          import concurrent.futures, io, json, re, time
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlparse, parse_qs
+          from xml.etree import ElementTree as ET
+          from html.parser import HTMLParser
+          from PIL import Image
+          import cairosvg, zxingcpp
+          base = 'https://funappsworld.github.io/pocket-field-tools/which-first/'
+          headers = {'User-Agent': 'HonestLittleApps-PublicReleaseCheck/1.0'}
+          def fetch(url):
+              for trial in range(3):
+                  try:
+                      with urlopen(Request(url, headers=headers), timeout=24) as response:
+                          assert response.status == 200
+                          return response.read()
+                  except Exception:
+                      if trial == 2: raise
+                      time.sleep(2 + trial)
+          for trial in range(36):
+              try:
+                  raw = fetch(base + 'sitemap.xml?check=published')
+                  if b'parking-hike-sunset-time' in raw: break
+              except Exception:
+                  pass
+              time.sleep(4)
+          else: raise AssertionError('Published comparison sitemap unavailable')
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.stores = []
+                  self.hrefs = []
+              def handle_starttag(self,tag,attrs):
+                  a = dict(attrs)
+                  if tag == 'a' and 'href' in a:
+                      self.hrefs.append(a['href'])
+                      if 'data-store' in a: self.stores.append(a['href'])
+          uris = [x.text for x in ET.fromstring(raw).iter('{*}loc')]
+          guides = [u for u in uris if u != base]
+          assert len(set(guides)) == 21 and all('embed-' not in g for g in guides)
+          hub = Links()
+          hub.feed(fetch(base).decode())
+          assert all(u in [urljoin(base,h) for h in hub.hrefs] for u in guides)
+          slides = next(h for h in hub.hrefs if 'docs.google.com/presentation/' in h)
+          assert b'Which iPhone App Fits Today?' in fetch(slides)
+          def test_guide(url):
+              filename = url.rsplit('/', 1)[-1]
+              ids = []
+              for dst,tag in [(url,'which-guide'),(base + 'embed-' + filename,'which-embed')]:
+                  doc = Links()
+                  doc.feed(fetch(dst).decode())
+                  group = []
+                  for href in doc.stores:
+                      u = urlparse(href)
+                      assert u.netloc == 'apps.apple.com'
+                      assert parse_qs(u.query) == {'pt':['129123876'],'ct':[tag],'mt':['8']}
+                      group.append(re.fullmatch(r'/app/id(\d+)',u.path).group(1))
+                  assert len(group)>=2
+                  ids.append(group)
+              assert ids[0]==ids[1]
+              return set(ids[0])
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              ids = set.union(*pool.map(test_guide,guides))
+          assert len(ids)==49
+          def test_qr(id):
+              data=fetch(base + 'qr/'+id+'.svg')
+              img=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=data,output_width=500,output_height=500)))
+              decoded=zxingcpp.read_barcode(img)
+              assert decoded and decoded.text == 'https://apps.apple.com/app/id'+id+'?pt=129123876&ct=which-qr&mt=8', id
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool: list(pool.map(test_qr,ids))
+          for store in ['us','ca']:
+              result=json.loads(fetch('https://itunes.apple.com/lookup?country='+store+'&entity=software&limit=200&id='+','.join(sorted(ids))))
+              assert {str(x['trackId']) for x in result['results'] if x.get('wrapperType')=='software'}==ids
+          print('PASS: public hub + 21 guides + 21 embedded comparisons + 49 decoded QR destinations + 49 US and CA Apple IDs + anonymous Google Slides preview')
