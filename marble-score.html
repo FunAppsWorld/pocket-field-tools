@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marble Music Box — play a three-note logic puzzle</title>
+<meta name="description" content="Can three marbles play G, C, E? Drop a marble, hear the bell and watch the switch change sides. Play six shareable music-box puzzles.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/marble-score.html">
+<meta name="apple-itunes-app" content="app-id=6826991814">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#142a28;color:#f8f2df;font:1rem/1.5 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:26px clamp(17px,5vw,44px) 46px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}header{border-bottom:1px solid #597069;padding-bottom:14px}a{color:#ffe2a6;text-underline-offset:3px}header a,footer{font-size:.87rem}h1{font:normal clamp(2.5rem,9vw,4.5rem)/1.02 Georgia,serif;letter-spacing:-.055em;margin:32px 0 10px}h2{font-size:1.37rem;margin:0}p{margin:8px 0 15px}.lead{color:#d3dbce;font-size:1.08rem;max-width:54ch}.panel{background:#1e3833;border:1px solid #648071;border-radius:21px;padding:clamp(14px,4vw,25px);margin:23px 0}.target{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.notes{font:700 clamp(2rem,9vw,3.4rem)/1.1 Georgia,serif;color:#ffda8b;letter-spacing:.08em}button,select{border:1px solid #8fa398;background:#213e36;color:#fff7e4;font:inherit;border-radius:8px;padding:8px 12px;cursor:pointer;min-height:44px}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffdb91;outline-offset:4px}button:disabled{cursor:default;opacity:.5}table{margin:16px 0;width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:7px 3px;border-bottom:1px solid #486259;text-align:center}th{font-size:.9rem;color:#d7e2d5}td:nth-child(n+2){font:bold 1.3rem Georgia,serif}table[data-side="0"] :is(td,th):nth-child(2),table[data-side="1"] :is(td,th):nth-child(3){background:#354f3f;color:#ffe6a8}.ball{font-weight:750;width:100%;max-width:125px;color:#162d29;border:1px solid #cbd9bd;background:#e9aa6c}.b{background:#83d4c1}.c{background:#b4c5ff}.buttons{display:flex;gap:8px;flex-wrap:wrap}.status{min-height:3em;margin-bottom:8px}.store{padding:19px 0;border-top:1px solid #597069}.store a{display:inline-block;margin:0 15px 10px 0}footer{margin-top:24px;border-top:1px solid #486259;padding-top:13px}.small{font-size:.88rem;color:#d5dacb}#fallback{width:100%;padding:8px;color:#142a28} [hidden]{display:none!important}
+</style></head>
+<body><main><header><strong>Honest Little Apps</strong><a href="music-box-punch-strip-maker.html">Punch a tune</a></header>
+<h1>Marble music box</h1><p class="lead">Drop three marbles to play the tune. Read the left column for the first drop, the right for the second, then the left again. Each marble gets one turn.</p>
+<div class="panel"><div class="target"><div><label for="score">Choose a tune</label><br><select id="score"></select></div><strong id="target" class="notes" aria-label="Target notes">G · C · E</strong></div>
+<table id="board" data-side="0"><thead><tr><th scope="col">Drop a marble</th><th scope="col">Left</th><th scope="col">Right</th></tr></thead><tbody>
+<tr><td><button class="ball" data-ball="A">Drop A</button></td><td>D</td><td>C</td></tr>
+<tr><td><button class="ball b" data-ball="B">Drop B</button></td><td>E</td><td>G</td></tr>
+<tr><td><button class="ball c" data-ball="C">Drop C</button></td><td>G</td><td>A</td></tr>
+</tbody></table><p class="status" id="status" role="status" aria-live="polite">First drop reads the left column.</p><div class="buttons"><button id="listen">Hear the target</button><button id="reset">Start over</button><button id="share">Copy puzzle link</button></div><p class="small" id="feedback" role="status"></p><input id="fallback" readonly hidden aria-label="Puzzle URL"></div>
+<section class="store"><h2>Try a turning bridge in Moteparade</h2><p>Send a wind-up Mote across a bridge and it turns for the next one. The first 20 Parade boards, Songbook Volume I and the Workshop are free. Extra worlds and songbooks are one-time purchases.</p>
+<a href="https://apps.apple.com/us/app/moteparade/id6826991814?pt=129123876&amp;ct=marble-score&amp;mt=8">US App Store</a><a href="https://apps.apple.com/ca/app/moteparade/id6826991814?pt=129123876&amp;ct=marble-score&amp;mt=8">Canadian App Store</a></section>
+<footer><a href="apps.html">Browse the iPhone app directory</a></footer><noscript>Enable JavaScript to drop the marbles. For G, C, E the solution is C, A, B.</noscript></main>
+<script>
+const pitches={A:['D','C'],B:['E','G'],C:['G','A']};
+const freq={C:261.63,D:293.66,E:329.63,G:392,A:440};
+const orders=['CAB','ABC','BCA','ACB','BAC','CBA'];
+const byId=id=>document.getElementById(id);
+const notesFor=order=>Array.from(order,(ball,index)=>pitches[ball][index%2]).join('');
+const tunes=orders.map(notesFor),select=byId('score'),buttons=[...document.querySelectorAll('[data-ball]')];
+let chosen=[],audio;
+for(const [i,tune] of tunes.entries()){const opt=document.createElement('option');opt.value=tune;opt.textContent=(i+1)+' · '+Array.from(tune).join(' ');select.add(opt);}
+function loadTune(){const t=location.hash.slice(1);select.value=tunes.includes(t)?t:tunes[0];restart();}
+function restart(){chosen=[];byId('board').dataset.side='0';byId('target').textContent=Array.from(select.value).join(' · ');byId('status').textContent='First drop reads the left column.';buttons.forEach(b=>b.disabled=false);byId('feedback').textContent='';byId('fallback').hidden=true;}
+async function chime(notes){try{audio??=new(window.AudioContext||window.webkitAudioContext)();await audio.resume();const start=audio.currentTime+.02;Array.from(notes).forEach((n,i)=>{const o=audio.createOscillator(),v=audio.createGain(),at=start+i*.46;o.frequency.value=freq[n];o.type='sine';v.gain.setValueAtTime(.001,at);v.gain.exponentialRampToValueAtTime(.23,at+.012);v.gain.exponentialRampToValueAtTime(.001,at+.60);o.connect(v);v.connect(audio.destination);o.start(at);o.stop(at+.62);});}catch{byId('feedback').textContent='Audio unavailable. The board shows every note.';}}
+for(const button of buttons){button.addEventListener('click',()=>{const ball=button.dataset.ball;if(chosen.includes(ball)||chosen.length>=3)return;chosen.push(ball);button.disabled=true;const played=notesFor(chosen);chime(played.at(-1));byId('board').dataset.side=String(chosen.length%2);
+const story=chosen.join(' → ')+' played '+Array.from(played).join(' · ')+'. ';
+if(chosen.length===3){byId('status').textContent=story+(played===select.value?'That’s the tune! Send this puzzle to a friend, or choose another tune.':'This tune needs '+Array.from(select.value).join(' · ')+'. Start over and try another order.');}else{byId('status').textContent=story+'Next drop reads the '+(chosen.length%2?'right':'left')+' column.';}});}
+select.addEventListener('change',()=>{history.replaceState(null,'','#'+select.value);restart();});window.addEventListener('hashchange',loadTune);
+byId('listen').onclick=()=>chime(select.value);byId('reset').onclick=restart;
+byId('share').onclick=async()=>{const u=new URL(document.querySelector('link[rel=canonical]').href);u.hash=select.value;try{await navigator.clipboard.writeText(u.href);byId('feedback').textContent='Puzzle link copied without the answer.';}catch{const el=byId('fallback');el.value=u.href;el.hidden=false;el.select();byId('feedback').textContent='Copy the selected puzzle link.';}};loadTune();
+</script></body></html>
