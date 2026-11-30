@@ -11,6 +11,20 @@ if (['arcade','bluesky','pinterest','screenshot','blog','profile'].includes(sour
 }
 if ($('controls')) {
   const cards = [...document.querySelectorAll('.card')];
+  const mainPeriod = $('months');
+  const requestedPeriod = new URLSearchParams(location.search).get('months');
+  if ([...mainPeriod.options].some(option => option.value === requestedPeriod)) mainPeriod.value = requestedPeriod;
+  function setPeriod(value) {
+    mainPeriod.value = value;
+    const address = new URL(location.href);
+    address.searchParams.set('months', value);
+    history.replaceState(null, '', address);
+    update();
+  }
+  for (const select of document.querySelectorAll('select[data-period]')) {
+    select.parentElement.hidden = false;
+    select.onchange = () => setPeriod(select.value);
+  }
   const dollars = cents => (cents / 100).toLocaleString('en-US',{style:'currency',currency:'USD'});
   function update() {
     const months = Number($('months').value), filter = $('filter').value;
@@ -20,6 +34,7 @@ if ($('controls')) {
       const calc = card.querySelector('.calc');
       if (!calc) continue;
       const up = Number(calc.dataset.up);
+      calc.querySelector('select[data-period]').value = String(months);
       calc.querySelector('[data-month-total]').textContent = dollars(Number(calc.dataset.m) * months + up);
       calc.querySelector('[data-year-total]').textContent = dollars(Number(calc.dataset.y) * Math.ceil(months/12) + up);
       calc.querySelector('[data-interval]').textContent = months + (months === 1 ? ' month' : ' months') + ' of access, including any download price.';
@@ -34,7 +49,8 @@ if ($('controls')) {
     card.scrollIntoView({block:'start'});
   }
   $('controls').hidden = false;
-  $('months').onchange = $('filter').onchange = update;
+  mainPeriod.onchange = () => setPeriod(mainPeriod.value);
+  $('filter').onchange = update;
   $('app').onchange = () => { if ($('app').value) { location.hash = $('app').value; reveal(); } };
   addEventListener('hashchange',reveal); update(); reveal();
 }
