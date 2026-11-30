@@ -30,10 +30,16 @@
     const apps = new Map(rounds.map(r => [r.id, r]));
     const source = Object.hasOwn(campaigns, via) ? campaigns[via] : 'split-web';
     const stores = Array.from(apps.values(), r => '<li>'+esc(r.name)+' · '+
-      ['us','ca'].map(region => '<a target="_blank" rel="noopener" href="'+esc(apple(r, region, source+'-finish'))+'">'+region.toUpperCase()+' App Store</a>').join(' / ')+'</li>').join('');
+      ['us','ca'].map(region => '<a target="_blank" rel="noopener" href="'+esc(apple(r, region, source+'-finish'))+'">'+region.toUpperCase()+' App Store</a>').join(' / ')+phoneChoice(r)+'</li>').join('');
     return '<details><summary>Send a friend one puzzle</summary><p>Choose the one they would enjoy. The answer stays hidden.</p>'+
       rounds.map((r,i) => '<button data-favorite="'+i+'">'+esc(r.title)+'</button>').join(' ')+'</details>'+
       '<details><summary>'+(['district','class','settlement'].includes(via)?'Facilitator links':'Explore the iPhone apps from this match')+'</summary><ul>'+stores+'</ul></details>';
+  }
+  function phoneChoice(r) {
+    if (via !== 'slowden') return '';
+    return '<details><summary>Open on your iPhone</summary><p>Choose your App Store, then scan with your iPhone camera.</p>'+
+      ['us','ca'].map(region => '<button data-phone-code="'+region+r.id+'">'+(region==='us'?'United States':'Canada')+'</button>').join(' ')+
+      '<div aria-live="polite" data-phone-result></div></details>';
   }
   function media(r) {
     if (!r.audio) return '';
@@ -81,6 +87,19 @@
   stage.addEventListener('click', e=>{
     const btn=e.target.closest('button');
     if(!btn)return;
+    if (btn.dataset.phoneCode) {
+      const result = btn.parentElement.querySelector('[data-phone-result]');
+      result.textContent = 'Loading code…';
+      import('./phone-codes.js').then(({drawCode}) => {
+        const canvas = document.createElement('canvas');
+        canvas.style.cssText = 'width:min(240px,100%);height:auto;image-rendering:pixelated';
+        canvas.setAttribute('role','img');
+        canvas.setAttribute('aria-label',btn.textContent+' App Store QR code');
+        drawCode(canvas, btn.dataset.phoneCode);
+        result.replaceChildren(canvas);
+      }).catch(() => {result.textContent = 'Use the App Store links above.';});
+      return;
+    }
     if(btn.hasAttribute('data-choice') && !revealed) {
       guesses.push(Number(btn.dataset.choice));
       if(guesses.length===(teams?2:1)) {
