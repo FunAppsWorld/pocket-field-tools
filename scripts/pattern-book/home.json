@@ -1,0 +1,992 @@
+[
+  {
+    "id": "6820106548",
+    "slug": "room-photo-repair-caption",
+    "title": "Write a room photo caption a repairer can use",
+    "hook": "A close-up of a peeling edge could belong to three rooms. Give the reader a way to find it.",
+    "task": "Name the room, a fixed landmark and the detail the picture actually shows. Use the caption beside your photo.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Room",
+          "Back hall"
+        ],
+        [
+          "Fixed landmark",
+          "the tall cabinet beside the laundry door"
+        ],
+        [
+          "Visible detail",
+          "the lower left corner of the trim has lifted"
+        ]
+      ],
+      "template": "In {0}, at {1}, the photo shows this detail — {2}."
+    },
+    "note": "A fixed landmark stays useful after someone moves a chair or clears the floor.",
+    "cta": "Keep the caption beside a room photo in RoomMend."
+  },
+  {
+    "id": "6820106548",
+    "slug": "same-room-photo-pair",
+    "title": "Which photos show the same repair location?",
+    "hook": "Two bedrooms have identical doors. Match the follow-up shot to the original location.",
+    "task": "The original caption says “north bedroom, window wall, left edge of radiator.” Choose the follow-up caption that locates the same spot without relying on movable furniture.",
+    "kind": "pick",
+    "data": [
+      "North bedroom, window wall, left radiator edge, taken Friday",
+      "North bedroom, beside the green laundry basket, taken Friday",
+      "Guest bedroom, window wall, left radiator edge, taken Friday"
+    ],
+    "note": "The first two location details identify the room and wall. The radiator edge narrows the photo to the same part of that wall.",
+    "cta": "Mark a spot on a room photo in RoomMend."
+  },
+  {
+    "id": "6820106548",
+    "slug": "repair-ticket-timeline",
+    "title": "Rebuild a home repair ticket from four notes",
+    "hook": "A repair was booked before the second photo was taken. Put the actual record back together.",
+    "task": "The first photo was Monday. The quote arrived Tuesday. The visit was booked only after the quote. The second photo was taken after the visit. Sort the record from earliest to latest.",
+    "kind": "order",
+    "data": [
+      "Monday photo of the chipped door trim",
+      "Tuesday quote arrives",
+      "Visit booked for Friday",
+      "Second photo after the visit"
+    ],
+    "note": "The four entries tell you what was seen, what was quoted, what was arranged and what was visible afterward.",
+    "cta": "Use RoomMend to group follow-up photos by room."
+  },
+  {
+    "id": "6820106548",
+    "slug": "home-walkthrough-photo-index",
+    "title": "Match a walkthrough photo to its room note",
+    "hook": "On a room walkthrough, a filename like IMG_0981 tells the next person very little.",
+    "task": "The photo index lists H1 at the hall coat hooks, K2 at the sink cabinet and B3 by the upstairs wardrobe. Match each index code to its caption.",
+    "kind": "match",
+    "data": [
+      [
+        "H1",
+        "Loose hook above the entry bench"
+      ],
+      [
+        "K2",
+        "Mark inside the cupboard below the tap"
+      ],
+      [
+        "B3",
+        "Trim beside the upstairs wardrobe door"
+      ]
+    ],
+    "note": "A short code can connect a close-up to a wider room photo even when the two files are viewed apart.",
+    "cta": "Build a room-by-room photo index in RoomMend."
+  },
+  {
+    "id": "6806461390",
+    "slug": "rain-plan-second-date-text",
+    "title": "Write a second-date invitation with a rain plan",
+    "hook": "The walk sounded good until rain showed up in the forecast. Offer the same time with a second option.",
+    "task": "Choose a time, an outdoor idea and an indoor option. Copy the invitation if it sounds like you.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Time",
+          "Saturday around 2"
+        ],
+        [
+          "Outdoor idea",
+          "a walk through the market"
+        ],
+        [
+          "Indoor alternative",
+          "tea at the cafe across the street"
+        ]
+      ],
+      "template": "I had a good time with you. Would you be up for {1} on {0}? If it rains, {2} would work too. How does that sound?"
+    },
+    "note": "Keeping the time fixed means the other person only has to decide whether the outing works.",
+    "cta": "Build a short list of second-date ideas in SecondYes."
+  },
+  {
+    "id": "6806461390",
+    "slug": "second-date-time-window",
+    "title": "Choose a second date that fits two calendars",
+    "hook": "You both have a free hour, but the museum has a last-entry time. Find the invitation you can actually keep.",
+    "task": "You can meet from 2:15 until 3:45. The other person can meet from 2:30 until 3:30. The museum admits its last visitor at 2:45. Which one-hour museum plan fits?",
+    "kind": "pick",
+    "data": [
+      "Meet at the museum at 2:30 and finish at 3:30",
+      "Meet at the museum at 2:15 and finish at 3:15",
+      "Meet at the museum at 2:50 and finish at 3:50"
+    ],
+    "note": "The shared window is 2:30 to 3:30. The 2:30 start also makes the museum cutoff.",
+    "cta": "Keep the workable plan with your other ideas in SecondYes."
+  },
+  {
+    "id": "6806461390",
+    "slug": "second-date-follow-up-specific-detail",
+    "title": "Turn one detail from a first date into a follow-up text",
+    "hook": "“We should hang out again” gives the other person very little to answer. Bring back a detail they actually mentioned.",
+    "task": "Use something you remember, a related outing and a time you can genuinely offer.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Detail from your conversation",
+          "the used record shop you mentioned"
+        ],
+        [
+          "Outing",
+          "have a browse together"
+        ],
+        [
+          "Time",
+          "Sunday after lunch"
+        ]
+      ],
+      "template": "I kept thinking about {0}. Would you like to {1} on {2}?"
+    },
+    "note": "A familiar detail gives the invitation context, and one concrete time makes it easy to answer or suggest another.",
+    "cta": "Turn that detail into a private invitation in SecondYes."
+  },
+  {
+    "id": "6806461390",
+    "slug": "date-ideas-match-three-preferences",
+    "title": "Match three date ideas to three requests",
+    "hook": "A quiet table, a short outing and a reservation-free evening call for different suggestions.",
+    "task": "Sam asks for somewhere to talk without music. Alex has 25 minutes. Ren can only decide on the day. Match each person to the only option that explicitly meets their request.",
+    "kind": "match",
+    "data": [
+      [
+        "Sam wants quiet conversation",
+        "A ticketed hour in a quiet courtyard"
+      ],
+      [
+        "Alex has 25 minutes available",
+        "A 20-minute express gallery visit with a timed ticket"
+      ],
+      [
+        "Ren needs to decide on the day",
+        "A walk-in evening show with no advance booking"
+      ]
+    ],
+    "note": "Match the invitation to the constraint the person actually gave. The three requests do not tell you anything else about their preferences.",
+    "cta": "Save a three-idea invitation in SecondYes."
+  },
+  {
+    "id": "6794421070",
+    "slug": "rewrite-household-request",
+    "title": "Turn a household complaint into a specific request",
+    "hook": "Two full recycling bags are easier to discuss than “you never help.” Draft words you can say aloud.",
+    "task": "Describe something observable, write what it affects for you and request one action with a time.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "What you noticed",
+          "there are two full bags beside the door"
+        ],
+        [
+          "Effect on you",
+          "I have to move them to get outside"
+        ],
+        [
+          "One request",
+          "take them out before dinner"
+        ]
+      ],
+      "template": "I noticed {0}. For me, that means {1}. Would you be willing to {2}?"
+    },
+    "note": "A request with a clear finish lets the other person say yes, say no or suggest an alternative.",
+    "cta": "Try another way to phrase a difficult request in UnFight."
+  },
+  {
+    "id": "6794421070",
+    "slug": "observation-or-assumption-text",
+    "title": "Which text describes what actually happened?",
+    "hook": "A late reply can mean several things. Pick a first sentence that leaves room to ask.",
+    "task": "Your message history shows a text sent at 6:00 and the first reply at 7:10. You have no other information. Which opening states only something both people could verify?",
+    "kind": "pick",
+    "data": [
+      "I sent the message at six and saw your reply at ten past seven.",
+      "You knew I was waiting and decided to ignore me.",
+      "You must have forgotten our plans for the evening."
+    ],
+    "note": "The timestamps are in the thread. Neither the reason for the delay nor what the other person remembered is in that record.",
+    "cta": "Rehearse calmer opening words in UnFight."
+  },
+  {
+    "id": "6794421070",
+    "slug": "repair-text-after-interrupting",
+    "title": "Write a repair text after interrupting someone",
+    "hook": "One interruption is specific enough to own without guessing how the other person felt.",
+    "task": "Name what you did, what the other person was explaining and how you will make space to hear it.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Action you can own",
+          "I spoke over you"
+        ],
+        [
+          "Topic they were explaining",
+          "what happened at work"
+        ],
+        [
+          "What you can do next",
+          "listen until you tell me you are finished"
+        ]
+      ],
+      "template": "When you were explaining {1}, {0}. I am sorry. If you want to pick it up again, I can {2}."
+    },
+    "note": "Offer a next step that is under your control. The other person gets to decide whether to reopen the topic.",
+    "cta": "Use UnFight to practice a repair before sending it."
+  },
+  {
+    "id": "6794421070",
+    "slug": "two-person-listening-turns",
+    "title": "Put a two-person listening round in order",
+    "hook": "Try one short exchange in which both people can tell when their turn begins.",
+    "task": "In this exercise the speaker goes first. The listener repeats the point before asking about it, and the speaker checks the repeat before any question. Put those four turns in order.",
+    "kind": "order",
+    "data": [
+      "Speaker names one point",
+      "Listener repeats that point in their own words",
+      "Speaker confirms or corrects the repeat",
+      "Listener asks one follow-up question"
+    ],
+    "note": "The check comes before the question so the question can address what the speaker meant.",
+    "cta": "Practice restarting a conversation in UnFight."
+  },
+  {
+    "id": "6830896466",
+    "slug": "night-thought-morning-reminder",
+    "title": "Write a one-line night thought for tomorrow",
+    "hook": "The school form comes to mind after the lights are out. Give tomorrow-you one place to pick it up.",
+    "task": "Name the thought, one first action and a daytime cue you will recognize. Keep any details you prefer to keep private out of the example.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Thought to park",
+          "the unsigned school form"
+        ],
+        [
+          "One first action",
+          "look in the blue folder"
+        ],
+        [
+          "Daytime cue",
+          "breakfast tomorrow"
+        ]
+      ],
+      "template": "When I get to {2}, I want to {1}. The thought I parked was about {0}."
+    },
+    "note": "A concrete cue and a small first action make the note readable later without reconstructing the whole night.",
+    "cta": "Fold a thought and revisit it at the Morning Desk in DozeFold."
+  },
+  {
+    "id": "6830896466",
+    "slug": "remembered-task-or-prediction",
+    "title": "Sort a late-night thought into the right morning pile",
+    "hook": "“I missed the cutoff” feels definite. The email only says the date changed. Practice separating what you know from what you can check.",
+    "task": "A fact is directly recorded. A prediction describes what might happen. A question points to something you can look up. Match each note to its label.",
+    "kind": "match",
+    "data": [
+      [
+        "The email arrived at 8:12.",
+        "Recorded fact"
+      ],
+      [
+        "Maybe all the places will be gone.",
+        "Prediction"
+      ],
+      [
+        "What is the closing date in the updated form?",
+        "Question to look up"
+      ]
+    ],
+    "note": "A next-day note can hold an open question without treating the worst guess as settled.",
+    "cta": "Keep the question for morning in DozeFold."
+  },
+  {
+    "id": "6830896466",
+    "slug": "one-question-morning-inbox",
+    "title": "Draft the morning email that is keeping you awake",
+    "hook": "If you already know whom to ask, preserve the question and leave the composing for daylight.",
+    "task": "Write a recipient, the missing detail and the daytime moment when you want to look at it again.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Person or team",
+          "the venue coordinator"
+        ],
+        [
+          "Detail to check",
+          "which entrance opens before nine"
+        ],
+        [
+          "Daytime review cue",
+          "when I open my calendar"
+        ]
+      ],
+      "template": "Review {2}. My draft for {0} reads, “Could you confirm {1}?”"
+    },
+    "note": "The draft labels a question for later review. You can edit it before choosing whether to send anything.",
+    "cta": "Keep a short night note for a daytime review in DozeFold."
+  },
+  {
+    "id": "6830896466",
+    "slug": "where-did-i-leave-the-document",
+    "title": "Choose the night note that will find the right document",
+    "hook": "Three files say “final.” Choose the clue that identifies the one you were using.",
+    "task": "At 10:20 you edited the blue-cover proposal in the Client B folder. Two other folders also have a file called Final. Which note gives morning-you enough information to find this copy?",
+    "kind": "pick",
+    "data": [
+      "Client B folder, blue-cover proposal, edited about 10:20",
+      "Find Final somewhere on the laptop",
+      "Look for a recent proposal from a client"
+    ],
+    "note": "The folder, cover and approximate edit time give three ways to recognize the same file. Asking your memory for just “Final” leaves all three candidates.",
+    "cta": "Fold the identifying clue into a note in DozeFold."
+  },
+  {
+    "id": "6830896466",
+    "slug": "morning-decision-parking-note",
+    "title": "Park an unfinished decision for the morning",
+    "hook": "A choice can wait more easily on paper when you have named the information you still need.",
+    "task": "Name the decision, the one missing fact and where you expect to find it.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Decision",
+          "which train to book"
+        ],
+        [
+          "Missing fact",
+          "what time the workshop actually ends"
+        ],
+        [
+          "Where to check",
+          "the organizer’s confirmation email"
+        ]
+      ],
+      "template": "I am leaving the choice of {0} for later. Before I decide, I want to check {1} in {2}."
+    },
+    "note": "This note preserves the decision point without asking you to settle it tonight.",
+    "cta": "Save the decision for morning review in DozeFold."
+  },
+  {
+    "id": "6796299594",
+    "slug": "evening-work-shutdown-note",
+    "title": "Make an end-of-day note for unfinished work",
+    "hook": "Leave a bookmark inside the task so you can reopen it without rereading the whole project.",
+    "task": "Name the file or task, the last finished piece and the next visible action.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "File or task",
+          "the workshop slides"
+        ],
+        [
+          "Last completed piece",
+          "captions for slides 1–4"
+        ],
+        [
+          "Next visible action",
+          "add the route map on slide 5"
+        ]
+      ],
+      "template": "Signing off on {0}. I finished this part — {1}. Next time I’ll {2}."
+    },
+    "note": "Name a visible change like a slide or paragraph so the note is easy to verify tomorrow.",
+    "cta": "Put tomorrow’s first priority in Sleepward."
+  },
+  {
+    "id": "6796299594",
+    "slug": "bedtime-checklist-departure-order",
+    "title": "Put a next-day departure checklist in order",
+    "hook": "A late start can come from a single missing dependency. Test a three-item evening setup.",
+    "task": "The bag can only be zipped after the signed form goes inside. The form can only be signed after it is printed. Arrange the three steps in the only order that works.",
+    "kind": "order",
+    "data": [
+      "Print the form",
+      "Sign the form and place it inside the bag",
+      "Zip the packed bag"
+    ],
+    "note": "The sequence works backward from the packed bag to the last item it needs.",
+    "cta": "Build tomorrow’s evening checklist in Sleepward."
+  },
+  {
+    "id": "6796299594",
+    "slug": "tomorrows-three-priorities",
+    "title": "Which three priorities have a clear finish?",
+    "hook": "A tomorrow list that says “admin, kitchen, project” leaves three more decisions for morning.",
+    "task": "In this rehearsal all three priorities must name an observable finish. Which list passes?",
+    "kind": "pick",
+    "data": [
+      "Send the signed form, put the mug on the shelf, email the two-page draft.",
+      "Get on top of admin, put the mug on the shelf, email the two-page draft.",
+      "Send the signed form, sort out the kitchen, think about the project."
+    ],
+    "note": "Sending, shelving and emailing each have a checkable finish. “Get on top of” leaves its finish undefined.",
+    "cta": "Choose three concrete priorities for tomorrow in Sleepward."
+  },
+  {
+    "id": "6796299594",
+    "slug": "evening-boundary-message",
+    "title": "Write a short end-of-day availability message",
+    "hook": "Give a collaborator a time to expect an answer without promising to finish a task tonight.",
+    "task": "Pick a stopping time, what you will look at next and when you can send an update.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Stopping time",
+          "6:00"
+        ],
+        [
+          "Item to review",
+          "the two layout options"
+        ],
+        [
+          "Next update",
+          "tomorrow before lunch"
+        ]
+      ],
+      "template": "I’m signing off at {0}. I’ll review {1} and send an update {2}."
+    },
+    "note": "An update can be an answer or a progress note. Promise only the checkpoint you can keep.",
+    "cta": "Use Sleepward to set down what can wait until tomorrow."
+  },
+  {
+    "id": "6800233450",
+    "slug": "gym-log-equipment-settings",
+    "title": "Make a gym equipment settings note",
+    "hook": "Seat position 5 is useful only if you remember which machine you used. Make a repeatable label for your own record.",
+    "task": "Enter the equipment label, the setting as printed and a detail that helps you recognize the same unit.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Equipment label",
+          "seated row, unit 2"
+        ],
+        [
+          "Setting as printed",
+          "seat position 5"
+        ],
+        [
+          "Location or identifying detail",
+          "beside the north window"
+        ]
+      ],
+      "template": "I used {0} at {2} and recorded the setting as “{1}.”"
+    },
+    "note": "Settings are identifiers on a particular machine. Recording the unit makes comparisons easier later.",
+    "cta": "Keep your own session record in Sturdy."
+  },
+  {
+    "id": "6800233450",
+    "slug": "planned-versus-completed-gym-log",
+    "title": "Spot the planned entry in a workout log",
+    "hook": "A packed gym changed the session. See which row belongs in the completed record.",
+    "task": "Your plan listed the bike, row machine and stretches. Afterward, your session note reads “bike and stretches today because the row machine was occupied.” Which completed entry is supported?",
+    "kind": "pick",
+    "data": [
+      "Bike and stretches completed. Row machine unavailable.",
+      "Bike, row machine and stretches all completed.",
+      "Row machine completed. Bike and stretches scheduled for later."
+    ],
+    "note": "The plan records an intention. The session note records what you actually did on the day.",
+    "cta": "Keep planned sessions and personal training notes in Sturdy."
+  },
+  {
+    "id": "6800233450",
+    "slug": "training-diary-labels",
+    "title": "Match workout diary details to their fields",
+    "hook": "A gear note, a session label and an attendance note answer different questions when you look back.",
+    "task": "Equipment means the item used. A session label is your name for the entry. Attendance means who was present. Match the sample notes.",
+    "kind": "match",
+    "data": [
+      [
+        "“Wednesday at the community centre”",
+        "Session label"
+      ],
+      [
+        "“Resistance band marked blue”",
+        "Equipment"
+      ],
+      [
+        "“Met Jo at the front desk”",
+        "Attendance"
+      ]
+    ],
+    "note": "Consistent labels help you find a past entry using the clue you actually remember.",
+    "cta": "Start a personal weekly training record in Sturdy."
+  },
+  {
+    "id": "6800233450",
+    "slug": "workout-partner-schedule-confirmation",
+    "title": "Draft a workout partner check-in text",
+    "hook": "Make the meeting point precise enough that neither person has to search the whole building.",
+    "task": "Give a day and time, a specific meeting point and a fallback message if the plan changes.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Meeting time",
+          "Thursday at 5:30"
+        ],
+        [
+          "Exact meeting point",
+          "the lobby bench by reception"
+        ],
+        [
+          "Fallback",
+          "text before heading over"
+        ]
+      ],
+      "template": "Are we still on for {0}? I’ll meet you at {1}. If plans change, let’s {2}."
+    },
+    "note": "A meeting point and a way to handle changes keep the message useful even when the time moves.",
+    "cta": "Plan your own next session in Sturdy."
+  },
+  {
+    "id": "6806471522",
+    "slug": "reusable-bottle-label-maker",
+    "title": "Make a label for two similar water bottles",
+    "hook": "A clear bottle and a spare can look identical in a water log. Build a label from details you recognize.",
+    "task": "Name the bottle, copy its printed capacity with the unit and add a visible detail. Use the real label instead of guessing a size.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Short name",
+          "Desk bottle"
+        ],
+        [
+          "Printed capacity and unit",
+          "600 mL"
+        ],
+        [
+          "Identifying detail",
+          "yellow cap"
+        ]
+      ],
+      "template": "{0} · {1} · {2}"
+    },
+    "note": "The colour tells you which bottle you meant. The printed unit tells you what the number describes.",
+    "cta": "Save your usual bottles in Dropkin."
+  },
+  {
+    "id": "6806471522",
+    "slug": "shared-pitcher-personal-water-log",
+    "title": "Which drink belongs in a personal bottle log?",
+    "hook": "The pitcher is empty, but three people used it. Find the amount one person can actually account for.",
+    "task": "One person finished their own labelled 350 mL bottle. Three people also poured from a shared one-litre pitcher. Nobody recorded their shares. Which entry is directly supported?",
+    "kind": "pick",
+    "data": [
+      "One finished 350 mL bottle, with personal pitcher share unknown.",
+      "One finished 350 mL bottle plus the entire shared litre.",
+      "One finished 350 mL bottle plus exactly a third of the pitcher."
+    ],
+    "note": "The bottle has a known owner and amount. Headcount alone does not establish how the pitcher was divided.",
+    "cta": "Log the bottle you finished in Dropkin."
+  },
+  {
+    "id": "6806471522",
+    "slug": "water-log-bottle-status",
+    "title": "Match a bottle note to its fill status",
+    "hook": "A refill and a finished bottle look the same if both are recorded as “one bottle.” Read the evidence first.",
+    "task": "Use the labels filled, partly used and finished. Match each observation to the one status it actually establishes.",
+    "kind": "match",
+    "data": [
+      [
+        "“I just topped the bottle up to its mark.”",
+        "Filled"
+      ],
+      [
+        "“I drank some water at lunch and some is still in the bottle.”",
+        "Partly used"
+      ],
+      [
+        "“I drank the last sip from my bottle.”",
+        "Finished"
+      ]
+    ],
+    "note": "A refill records what went into the bottle. A finished entry describes what the drinker actually consumed.",
+    "cta": "Keep finished-bottle entries in Dropkin."
+  },
+  {
+    "id": "6806471522",
+    "slug": "bottle-diary-crossed-midnight",
+    "title": "Order a water-bottle note across midnight",
+    "hook": "A late-shift bottle was filled on Monday and finished on Tuesday. Put the events on the right side of midnight.",
+    "task": "At 11:50 p.m. Monday the bottle was filled. A sip was noted at 11:58 p.m. Monday and the last sip at 12:08 a.m. Tuesday. Sort the three event labels by their timestamps.",
+    "kind": "order",
+    "data": [
+      "Monday 11:50 p.m. — bottle filled",
+      "Monday 11:58 p.m. — a sip noted",
+      "Tuesday 12:08 a.m. — last sip noted"
+    ],
+    "note": "Midnight changes the date. The finishing date can differ from the date you filled the bottle.",
+    "cta": "Record finished bottles in Dropkin."
+  },
+  {
+    "id": "6796910918",
+    "slug": "caregiver-reminder-handoff-note",
+    "title": "Write a caregiver reminder handoff with a source",
+    "hook": "“All done” leaves the next reader guessing who said it and when. Preserve the wording of the update.",
+    "task": "Use a time, a source and only what that person reported or observed. This is a record of a conversation.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Time of update",
+          "9:10 a.m. on Tuesday"
+        ],
+        [
+          "Source of update",
+          "the morning caregiver"
+        ],
+        [
+          "Exact status reported",
+          "Sam saw the reminder. Completion was not discussed."
+        ]
+      ],
+      "template": "At {0}, {1} provided this update — {2}."
+    },
+    "note": "A reminder being seen and an action being confirmed are different records. Keep uncertainty in the wording.",
+    "cta": "Keep reported reminder status and history in DoseBeacon."
+  },
+  {
+    "id": "6796910918",
+    "slug": "reminder-seen-or-action-confirmed",
+    "title": "Read a reminder log without filling in the blanks",
+    "hook": "An alert appeared and someone tapped it. What does the record actually establish?",
+    "task": "The activity list shows “reminder displayed, 8:00” and “reminder opened, 8:04.” There is no personal confirmation. Choose the note that can be copied without adding an assumption.",
+    "kind": "pick",
+    "data": [
+      "Reminder opened at 8:04. Completion unconfirmed.",
+      "Opening the reminder confirms completion at 8:04.",
+      "No completion entry proves the action was missed at 8:00."
+    ],
+    "note": "An interface event records an interaction with the reminder. The missing confirmation leaves the status unknown.",
+    "cta": "See reported, delayed and uncertain statuses in DoseBeacon."
+  },
+  {
+    "id": "6796910918",
+    "slug": "care-log-entry-versus-event-time",
+    "title": "Put a caregiver update in timestamp order",
+    "hook": "The note was typed after a phone call. Keep the time of the call separate from the time the record was entered.",
+    "task": "At 9:05 the call started. At 9:08 an update was given. At 9:20 the note was saved. At 9:25 another caregiver read it. Rebuild this history in chronological order.",
+    "kind": "order",
+    "data": [
+      "9:05 — check-in call starts",
+      "9:08 — caller gives the update",
+      "9:20 — note entered",
+      "9:25 — note read by the next caregiver"
+    ],
+    "note": "The note-entry timestamp shows when the record was made. The report inside it has its own time.",
+    "cta": "Review the sequence of recorded updates in DoseBeacon."
+  },
+  {
+    "id": "6796910918",
+    "slug": "correct-a-care-log-entry",
+    "title": "Draft a correction to a caregiver log",
+    "hook": "A follow-up call clarified an earlier note. Preserve enough context to tell the two accounts apart.",
+    "task": "Identify the original entry, what changed in the wording and the source of the clarification. Leave out names or details you prefer to keep private.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Original entry",
+          "Monday’s 8:40 check-in"
+        ],
+        [
+          "Clarified wording",
+          "the reminder was acknowledged, and the action was not confirmed"
+        ],
+        [
+          "Source and time",
+          "follow-up call at 10:15"
+        ]
+      ],
+      "template": "This clarifies the entry from {0}. Updated wording — {1}. Source of clarification — {2}."
+    },
+    "note": "A dated clarification lets the next reader distinguish the original report from the later information.",
+    "cta": "Keep track of uncertain entries in DoseBeacon."
+  },
+  {
+    "id": "6814637835",
+    "slug": "appointment-one-question-note",
+    "title": "Turn a week of notes into one appointment question",
+    "hook": "A page of diary entries is hard to read aloud. Pull out one example and the question you most want to ask.",
+    "task": "Write a short observation in your own words, mention when it happened and ask an open question for your appointment.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "What you noticed",
+          "I wrote “awake earlier than planned” in my diary"
+        ],
+        [
+          "When or how often you noted it",
+          "on three mornings last week"
+        ],
+        [
+          "Question for the visit",
+          "Which details would you like me to record before our next visit?"
+        ]
+      ],
+      "template": "{0}, {1}. I’d like to ask, “{2}”"
+    },
+    "note": "The example gives your question context without trying to explain why the change happened.",
+    "cta": "Organize your questions for a visit in My Midlife Story."
+  },
+  {
+    "id": "6814637835",
+    "slug": "diary-gap-versus-zero",
+    "title": "Tell a missed diary entry from a “none today” entry",
+    "hook": "Three blank squares can mean three days without notes. Read a weekly journal without guessing.",
+    "task": "Monday has an explicit “none noticed” entry. Tuesday is blank. Wednesday has a written entry. Which description matches the record?",
+    "kind": "pick",
+    "data": [
+      "Monday says none noticed, Tuesday has no entry, and Wednesday has an entry.",
+      "Monday and Tuesday both confirm none noticed.",
+      "Three days were recorded because three dates are displayed."
+    ],
+    "note": "An empty date records no answer. An explicit “none noticed” is an answer written by the person keeping the diary.",
+    "cta": "Keep your own day-by-day notes in My Midlife Story."
+  },
+  {
+    "id": "6814637835",
+    "slug": "appointment-diary-three-kinds-of-note",
+    "title": "Sort appointment notes into observation, context and question",
+    "hook": "Three short lines can carry more useful detail than a paragraph of guesses.",
+    "task": "Observation means what the writer noticed. Context means what was happening around it. Question means what they would like to ask. Match each line to its role.",
+    "kind": "match",
+    "data": [
+      [
+        "“I wrote down two early wake-ups this week.”",
+        "Observation"
+      ],
+      [
+        "“I was staying in a different apartment.”",
+        "Context"
+      ],
+      [
+        "“What else would be useful to track?”",
+        "Question"
+      ]
+    ],
+    "note": "A context line describes circumstances. Keeping it separate leaves room to discuss whether it matters.",
+    "cta": "Prepare a concise appointment summary in My Midlife Story."
+  },
+  {
+    "id": "6814637835",
+    "slug": "appointment-follow-up-question-list",
+    "title": "Make a two-question follow-up card for a visit",
+    "hook": "If you have just a few minutes left, it helps to know which question gets asked first.",
+    "task": "Enter the visit topic, your highest-priority question and one backup question. Copy the card into your appointment notes.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Visit topic",
+          "reviewing the notes I brought"
+        ],
+        [
+          "Ask first",
+          "Which detail in this summary should I explain in more depth?"
+        ],
+        [
+          "Ask if time allows",
+          "What would make my next summary easier for you to use?"
+        ]
+      ],
+      "template": "I’d like to talk about {0}. My first question is “{1}” If there is time, I’d also like to ask “{2}”"
+    },
+    "note": "The labels keep the first question visible even if time runs short.",
+    "cta": "Gather the card with your other visit questions in My Midlife Story."
+  },
+  {
+    "id": "6819135509",
+    "slug": "anatomy-diagram-left-right",
+    "title": "Read left and right on a front-view body diagram",
+    "hook": "Two drawings can show the same shoulder on opposite sides of the page. Practice reading the figure from its own point of view.",
+    "task": "A person in a front-view drawing faces you, as if standing across a table. The illustrator marks the shoulder on your right side of the page. Which shoulder belongs to the person in the drawing?",
+    "kind": "pick",
+    "data": [
+      "The person’s left shoulder",
+      "The person’s right shoulder",
+      "Neither shoulder can be identified from this front view"
+    ],
+    "note": "Face a person across a table and your right faces their left. Left and right labels on a body refer to the person depicted.",
+    "cta": "Explore labelled structures in Body Unpacked."
+  },
+  {
+    "id": "6819135509",
+    "slug": "trace-anatomy-label-lines",
+    "title": "Trace a label line on an anatomy diagram",
+    "hook": "A label beside the elbow can point somewhere else. Follow the end of the line.",
+    "task": "This drawing gives three callouts. A ends below the elbow at the wrist. B ends at the bend between upper arm and forearm. C ends above the upper arm at the shoulder. Match each callout to the structure it actually marks.",
+    "kind": "match",
+    "data": [
+      [
+        "Callout A",
+        "Wrist"
+      ],
+      [
+        "Callout B",
+        "Elbow"
+      ],
+      [
+        "Callout C",
+        "Shoulder"
+      ]
+    ],
+    "note": "Where the line ends determines the label. Where the letter fits on the page can be a layout choice.",
+    "cta": "Review another labelled region in Body Unpacked."
+  },
+  {
+    "id": "6819135509",
+    "slug": "anatomy-flashcard-cue-maker",
+    "title": "Make an anatomy flashcard with a location clue",
+    "hook": "“Name the bone” is hard to reuse without the original picture. Give the card a cue and a way to check it.",
+    "task": "Name a structure, describe where you would look for it and write the source label you will use to check your answer.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Structure to recall",
+          "kneecap"
+        ],
+        [
+          "Location clue",
+          "the front of the knee"
+        ],
+        [
+          "Label to check",
+          "patella in the knee diagram"
+        ]
+      ],
+      "template": "Front of card — Which structure is at {1}? Back of card — {0}. Check against {2}."
+    },
+    "note": "A location cue tests your recall, and a check label makes the card usable again later.",
+    "cta": "Use Body Unpacked to check another atlas label."
+  },
+  {
+    "id": "6819135509",
+    "slug": "study-anatomy-region-order",
+    "title": "Order shoulder, elbow and wrist along one arm",
+    "hook": "Start at the hand and trace an arm toward the torso. Which joint do you meet first?",
+    "task": "Three labels have fallen off the page. Place the wrist, elbow and shoulder in the order you pass them when you trace from the hand toward the torso along the same arm.",
+    "kind": "order",
+    "data": [
+      "Wrist",
+      "Elbow",
+      "Shoulder"
+    ],
+    "note": "The wrist joins the hand to the forearm. The elbow is the next joint, followed by the shoulder at the trunk.",
+    "cta": "Review another region in the Body Unpacked atlas."
+  },
+  {
+    "id": "6787461078",
+    "slug": "vaping-trigger-log-example",
+    "title": "Make a short vaping-trigger diary entry",
+    "hook": "“The commute” covers 40 minutes. Record the exact moment you want to recognize next time.",
+    "task": "Fill in where you were, what changed just before the urge and what you chose to do next. Use your own words.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Place or moment",
+          "waiting for my ride after work"
+        ],
+        [
+          "What changed",
+          "the bus display changed from two minutes to twelve"
+        ],
+        [
+          "What I did next",
+          "opened the crossword I had saved"
+        ]
+      ],
+      "template": "At {0}, I noticed the urge when {1}. My next action was {2}."
+    },
+    "note": "A specific moment gives you something recognizable to look for when you review your own entries.",
+    "cta": "Keep a record of your own triggers in CraveBreaker."
+  },
+  {
+    "id": "6787461078",
+    "slug": "vape-break-alternative-invitation",
+    "title": "Write an invitation for a different work break",
+    "hook": "A regular break can still include the person you usually spend it with. Offer a time and a different place.",
+    "task": "Pick a break time, an activity you want to do and a place where the other person can meet you.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Break time",
+          "our 2:30 break"
+        ],
+        [
+          "What I want to do",
+          "walk once around the block"
+        ],
+        [
+          "Meeting point",
+          "the front desk"
+        ]
+      ],
+      "template": "Want to {1} during {0}? I’ll meet you at {2} if you’re free."
+    },
+    "note": "The invitation names what you want to do and leaves the other person free to join or decline.",
+    "cta": "Choose a personal break activity to log in CraveBreaker."
+  },
+  {
+    "id": "6787461078",
+    "slug": "trigger-versus-next-action",
+    "title": "Sort a craving diary into cue, moment and response",
+    "hook": "A short diary entry can hold three different pieces of information. Pull out the part you can recognize again.",
+    "task": "Here, setting means where the person was, cue means the specific change they noticed, and response means what they did afterward. Match each line from a fictional entry.",
+    "kind": "match",
+    "data": [
+      [
+        "“At the train platform after work.”",
+        "Setting"
+      ],
+      [
+        "“The delay announcement came on.”",
+        "Cue"
+      ],
+      [
+        "“I called my sister while I waited.”",
+        "Response"
+      ]
+    ],
+    "note": "A setting can last a while. A cue is the moment within it that the writer chose to record.",
+    "cta": "Review your own cue and activity entries in CraveBreaker."
+  },
+  {
+    "id": "6787461078",
+    "slug": "read-a-craving-log-without-guessing",
+    "title": "What can two craving-log entries actually tell you?",
+    "hook": "Two mentions of the same bus stop are worth noticing. See how far the evidence goes.",
+    "task": "Tuesday and Friday each have one entry at the bus stop after work. No other days have entries. Which summary is supported by this diary alone?",
+    "kind": "pick",
+    "data": [
+      "Both recorded entries happened at the bus stop after work.",
+      "The bus stop caused every urge that week.",
+      "There were no urges on the days without entries."
+    ],
+    "note": "The entries establish where these two recorded moments happened. They leave the rest of the week open.",
+    "cta": "Compare the entries you choose to keep in CraveBreaker."
+  }
+]

@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "6830919010",
+    "slug": "parking-garage-location-note",
+    "title": "Parking garage location note",
+    "hook": "“Near the lift” sounds precise until you discover the second lift lobby.",
+    "task": "Build a short note you can send to someone collecting the car. Include a level, a permanent marker and the entrance you used.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Level and bay",
+          "Level P3, bay 317"
+        ],
+        [
+          "Permanent marker",
+          "Blue lift lobby, column C7"
+        ],
+        [
+          "Pedestrian entrance",
+          "Market Street doors"
+        ]
+      ],
+      "template": "I parked at {0}, beside {1}. On foot, enter through {2}."
+    },
+    "note": "A painted column number is easier to find again than a vehicle that could move.",
+    "cta": "Use AheadSignal to keep the parking bay with the return timer."
+  },
+  {
+    "id": "6830919010",
+    "slug": "which-parking-zone-goes-on-the-receipt",
+    "title": "Which parking zone belongs on your receipt?",
+    "hook": "A paid receipt can still point to the wrong block. Catch a zone mismatch while you are beside the sign.",
+    "task": "In this example, the sign beside your bay says zone 804. Across the street is zone 840. The payment screen remembers 840, while the meter beside you is numbered 18. Which zone should appear on the receipt?",
+    "kind": "pick",
+    "data": [
+      "804",
+      "840",
+      "18"
+    ],
+    "note": "804 identifies the zone on your side in this example. The machine number and last-used zone identify different things.",
+    "cta": "Keep the session details together in AheadSignal before you walk away."
+  },
+  {
+    "id": "6830919010",
+    "slug": "read-a-parking-ticket-from-a-machine",
+    "title": "Read a parking machine ticket",
+    "hook": "Three numbers on one parking ticket can answer three different questions.",
+    "task": "Read this sample. It shows machine K14, bay 52 and valid until 16:40. Match each item to the question it answers.",
+    "kind": "match",
+    "data": [
+      [
+        "K14",
+        "Which machine issued the ticket?"
+      ],
+      [
+        "52",
+        "Which numbered space was entered?"
+      ],
+      [
+        "16:40",
+        "When does this ticket end?"
+      ]
+    ],
+    "note": "A machine reference can help identify a payment issue. The bay and expiry help you check the session itself.",
+    "cta": "Open AheadSignal to keep the parking session and walk back in view."
+  },
+  {
+    "id": "6830919010",
+    "slug": "reverse-a-route-through-a-parking-garage",
+    "title": "Reverse your walking route through a parking garage",
+    "hook": "Retrace the route to your bay when the shopping centre has several exits.",
+    "task": "You left your bay, passed column D2, crossed the glass bridge, rode the lift up and entered the bookseller. Starting at the bookseller, put the return landmarks in order.",
+    "kind": "order",
+    "data": [
+      "Ride the lift down",
+      "Cross the glass bridge",
+      "Pass column D2",
+      "Reach your bay"
+    ],
+    "note": "Reversing the outward landmarks gives you a return route without guessing which garage exit you used.",
+    "cta": "Use AheadSignal to record the bay before your next walk."
+  },
+  {
+    "id": "6830919010",
+    "slug": "parking-expiry-handoff-text",
+    "title": "Parking expiry handoff text",
+    "hook": "Hand the keys to someone else without making them hunt through old texts for the expiry time.",
+    "task": "Write a handoff with the current ticket deadline, the bay and one action you have agreed. Copy only what the other driver needs.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Car location",
+          "East lot, row E, bay 11"
+        ],
+        [
+          "Ticket deadline",
+          "4:20 pm today"
+        ],
+        [
+          "Agreed handoff",
+          "Meet at the east doors at 4:05 pm"
+        ]
+      ],
+      "template": "Car handoff\nLocation: {0}\nCurrent parking expires: {1}\nOur plan: {2}"
+    },
+    "note": "A meeting time and a ticket expiry are separate details. Keeping both visible prevents an ambiguous “see you at four.”",
+    "cta": "Take the bay and expiry into AheadSignal for your own return."
+  },
+  {
+    "id": "6830901901",
+    "slug": "international-family-call-invitation",
+    "title": "International family call invitation",
+    "hook": "“Sunday at seven” can put the same family call on two different days.",
+    "task": "Draft one invitation with the calendar date, local clock time and city for both people. Replace the example with times you have checked.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Caller’s local date, time and city",
+          "Sunday 6 December, 3:30 pm in Toronto"
+        ],
+        [
+          "Other person’s local date, time and city",
+          "Monday 7 December, 7:30 am in Sydney"
+        ],
+        [
+          "Call details",
+          "20 minutes on our usual video link"
+        ]
+      ],
+      "template": "Can we catch up {0}? That is {1} for you. I have planned {2}. Does that work on your side?"
+    },
+    "note": "Spelling out both dates makes an overnight difference easy to spot before either person accepts.",
+    "cta": "Check each person’s local clock in Blip before sending."
+  },
+  {
+    "id": "6830901901",
+    "slug": "read-an-overnight-time-zone-invite",
+    "title": "Read an overnight time zone invitation",
+    "hook": "Spot the calendar-day change before you copy an invitation into a family chat.",
+    "task": "A caller is on Sunday at 8:40 pm. For this call the other person is six hours ahead. Which label belongs on their copy of the invitation?",
+    "kind": "pick",
+    "data": [
+      "Monday, 2:40 am",
+      "Sunday, 2:40 am",
+      "Monday, 8:40 am"
+    ],
+    "note": "Four hours reach Monday at 12:40 am. Two more reach 2:40 am. The date and clock both change.",
+    "cta": "See your family’s local dates side by side in Blip."
+  },
+  {
+    "id": "6830901901",
+    "slug": "label-time-zone-offsets-on-call-invites",
+    "title": "Label UTC offsets on a call invitation",
+    "hook": "Turn a UTC meeting time into three clearly labelled local clocks.",
+    "task": "The invitation says 15:00 UTC. Use the fixed offsets shown for this exercise to match the three clocks. No daylight-saving lookup is needed.",
+    "kind": "match",
+    "data": [
+      [
+        "UTC−03:00",
+        "12:00 noon"
+      ],
+      [
+        "UTC+02:00",
+        "17:00"
+      ],
+      [
+        "UTC+05:30",
+        "20:30"
+      ]
+    ],
+    "note": "The half hour matters as much as the hour. A place using a half-hour offset will not share the minute number on the original invite.",
+    "cta": "Use Blip to check real local clocks before setting a family call."
+  },
+  {
+    "id": "6830901901",
+    "slug": "put-family-voice-notes-in-time-order",
+    "title": "Put family voice notes in time order",
+    "hook": "Three relatives leave voice notes from different clocks. Find which one actually arrived first.",
+    "task": "All dates are the same Tuesday. Ana sends at 08:15 in UTC−03:00, Jo at 12:10 in UTC+00:00 and Liv at 14:35 in UTC+02:00. Arrange the senders from earliest to latest.",
+    "kind": "order",
+    "data": [
+      "Ana at 08:15",
+      "Jo at 12:10",
+      "Liv at 14:35"
+    ],
+    "note": "Their UTC times are 11:15, 12:10 and 12:35. Converting to one clock makes the sequence visible.",
+    "cta": "Compare family clocks in Blip before you reply."
+  },
+  {
+    "id": "6830901901",
+    "slug": "missed-family-call-reschedule-message",
+    "title": "Reschedule a missed family call across time zones",
+    "hook": "Offer two real choices so a missed call does not turn into a week of “when are you free?”",
+    "task": "Write each option with both people’s day and time. Add the time by which you need a reply.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Option A with both local times",
+          "Tuesday 6 pm for me / Wednesday 8 am for you"
+        ],
+        [
+          "Option B with both local times",
+          "Thursday 7 pm for me / Friday 9 am for you"
+        ],
+        [
+          "When a reply would help",
+          "Monday evening on my side"
+        ]
+      ],
+      "template": "Sorry we missed each other. Does either of these work?\nA. {0}\nB. {1}\nIf you can, let me know by {2}."
+    },
+    "note": "Two labelled choices let the other person reply with one letter while still checking their own calendar.",
+    "cta": "Find two workable windows on the family clocks in Blip."
+  },
+  {
+    "id": "6798048163",
+    "slug": "missing-shift-payroll-email",
+    "title": "Missing shift payroll email template",
+    "hook": "Flag a missing shift with enough detail for payroll to locate one entry.",
+    "task": "Enter the pay period, the shift as recorded and where the discrepancy appears. Omit account and employee ID numbers.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Pay period",
+          "1–14 November"
+        ],
+        [
+          "Shift from your record",
+          "8 November, 1 pm–6 pm, stockroom"
+        ],
+        [
+          "Difference to check",
+          "The five-hour shift is absent from the itemized hours"
+        ]
+      ],
+      "template": "Hello payroll,\nCould you check my entry for {0}? My shift record shows {1}. {2}. Please let me know which entry this was posted under or whether you need the shift record. Thank you."
+    },
+    "note": "A dated shift and a specific discrepancy give payroll something they can look up.",
+    "cta": "Use EarnCheck to compare your recorded shifts with the statement."
+  },
+  {
+    "id": "6798048163",
+    "slug": "match-shift-log-to-pay-statement",
+    "title": "Match your shift log to a pay statement",
+    "hook": "A payday, a pay period and a shift date are three different search keys.",
+    "task": "A sample statement lists a pay period of 2–15 March and a payment date of 20 March. The shift log includes a shift on 12 March. Match the labels.",
+    "kind": "match",
+    "data": [
+      [
+        "12 March",
+        "When this shift was worked"
+      ],
+      [
+        "2–15 March",
+        "Interval covered by this statement"
+      ],
+      [
+        "20 March",
+        "Date the statement says payment was issued"
+      ]
+    ],
+    "note": "Start with the covered interval when looking for a shift. The payment date can fall outside that interval.",
+    "cta": "Review the shifts in the relevant pay period in EarnCheck."
+  },
+  {
+    "id": "6798048163",
+    "slug": "decimal-hours-vs-hours-and-minutes",
+    "title": "Read decimal hours on a timesheet",
+    "hook": "A decimal point can turn a half hour into a misleading clock time.",
+    "task": "Your statement explicitly labels the column “decimal hours.” One shift reads 7.50. Which clock-duration note matches it?",
+    "kind": "pick",
+    "data": [
+      "7 hours 30 minutes",
+      "7 hours 50 minutes",
+      "7 hours 5 minutes"
+    ],
+    "note": "Half of 60 minutes is 30 minutes. In the same format, 7.25 represents seven hours and fifteen minutes.",
+    "cta": "Compare the times on your own statement with the shifts saved in EarnCheck."
+  },
+  {
+    "id": "6798048163",
+    "slug": "rebuild-a-split-shift-time-log",
+    "title": "Rebuild a split shift time log",
+    "hook": "Four punches can look like two separate workdays until you put them in sequence.",
+    "task": "On the same date you started at 08:10, left at 11:40, returned at 15:15 and finished at 18:05. Arrange the four punch labels from first to last.",
+    "kind": "order",
+    "data": [
+      "08:10 clock in",
+      "11:40 clock out",
+      "15:15 clock in",
+      "18:05 clock out"
+    ],
+    "note": "The two recorded work intervals are 08:10–11:40 and 15:15–18:05. The gap is 11:40–15:15.",
+    "cta": "Keep each worked interval available for payday in EarnCheck."
+  },
+  {
+    "id": "6796729890",
+    "slug": "customer-supplied-materials-quote-wording",
+    "title": "Customer-supplied materials quote wording",
+    "hook": "A quote can say “materials supplied” and still leave both sides expecting the other to buy the fittings.",
+    "task": "Name one item the customer supplies, one item you supply and the point when you will confirm what has arrived.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Customer supplies",
+          "Two boxed pendant fixtures"
+        ],
+        [
+          "Our estimate includes",
+          "Mounting hardware listed on the estimate"
+        ],
+        [
+          "Check before work",
+          "Confirm the fixtures and hardware on site before installation"
+        ]
+      ],
+      "template": "Materials in this estimate\nCustomer supplies: {0}.\nOur estimate includes: {1}.\nBefore work begins: {2}."
+    },
+    "note": "Use item names and quantities where you have them. Both parties can then spot a missing part before the job starts.",
+    "cta": "Place the agreed scope beside the estimate in ScopeBid."
+  },
+  {
+    "id": "6796729890",
+    "slug": "quote-scope-inclusions-exclusions-and-options",
+    "title": "Sort quote inclusions, exclusions and options",
+    "hook": "Keep a client from reading an optional extra as part of the base price.",
+    "task": "A quote says “paint the cabinet doors,” “replacement hinges not included” and “drawer fronts available for an additional $80.” Match each line to its role.",
+    "kind": "match",
+    "data": [
+      [
+        "Paint the cabinet doors",
+        "Base work included"
+      ],
+      [
+        "Replacement hinges",
+        "Excluded from this quote"
+      ],
+      [
+        "Drawer fronts for an additional $80",
+        "Priced optional extra"
+      ]
+    ],
+    "note": "Each label answers a different question about what the base total buys.",
+    "cta": "Build the next itemized estimate in ScopeBid."
+  },
+  {
+    "id": "6796729890",
+    "slug": "quote-revision-number-client-handoff",
+    "title": "Which quote revision should a client approve?",
+    "hook": "Stop an old attachment from becoming the accepted price.",
+    "task": "Quote Q18 revision 1 covers four shelves. Revision 2 changes the finish. Revision 3 keeps that finish and adds the fifth shelf the client requested. Which document contains the agreed scope?",
+    "kind": "pick",
+    "data": [
+      "Q18 revision 3",
+      "Q18 revision 1 with the original total",
+      "Q18 revision 2 with the finish update alone"
+    ],
+    "note": "One complete revision should contain the fifth shelf and the finish together. Naming it in the handoff avoids mixing prices between versions.",
+    "cta": "Prepare the revised job estimate in ScopeBid before sending it."
+  },
+  {
+    "id": "6796729890",
+    "slug": "job-estimate-assumptions-note",
+    "title": "Job estimate assumptions note",
+    "hook": "Put the condition behind a quote where the customer can see it.",
+    "task": "Enter a measurable assumption, the part of the estimate relying on it and how you will handle a change.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Assumption",
+          "the delivery vehicle can reach the ground-floor loading door"
+        ],
+        [
+          "Affected work",
+          "the unloading time included in this estimate"
+        ],
+        [
+          "If it changes",
+          "review the access route and agree any additional handling before unloading"
+        ]
+      ],
+      "template": "This estimate assumes {0}. This affects {1}. If site conditions differ, we will {2}."
+    },
+    "note": "Tie the assumption to the affected work so a later conversation can stay specific.",
+    "cta": "Keep your pricing and scope together in ScopeBid."
+  },
+  {
+    "id": "6800187784",
+    "slug": "appointment-time-clarification-text",
+    "title": "Appointment time clarification text",
+    "hook": "Turn “Friday after lunch” into a booking the client can actually confirm.",
+    "task": "Choose a dated time, the duration and the location. Copy the proposed appointment as one short reply.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Proposed day, date and time",
+          "Friday 12 June at 1:30 pm"
+        ],
+        [
+          "Duration",
+          "45 minutes"
+        ],
+        [
+          "Location",
+          "the King Street studio"
+        ]
+      ],
+      "template": "Would {0} work for you? I have allowed {1} at {2}. Please reply to confirm or suggest another time."
+    },
+    "note": "A proposal gives the client one concrete appointment to accept or change.",
+    "cta": "Move the confirmed appointment from the conversation into BookingSolved."
+  },
+  {
+    "id": "6800187784",
+    "slug": "spot-an-unconfirmed-client-booking",
+    "title": "Spot an unconfirmed client booking",
+    "hook": "“That should work” can leave a calendar full of appointments that nobody actually agreed to.",
+    "task": "You proposed either Tuesday at 10 or Thursday at 2. Which client reply confirms one slot without another question?",
+    "kind": "pick",
+    "data": [
+      "Please book Thursday at 2.",
+      "Either could work for me.",
+      "I will know after lunch."
+    ],
+    "note": "Only the first reply selects a specific offered time and asks you to book it.",
+    "cta": "Turn the selected client message into an appointment in BookingSolved."
+  },
+  {
+    "id": "6800187784",
+    "slug": "map-appointment-text-to-calendar-fields",
+    "title": "Map a booking text to calendar fields",
+    "hook": "Catch a room number before it accidentally becomes part of the appointment time.",
+    "task": "The client confirms “Fitting, 14:40–15:10, Room 204.” Match the parts of the text to the calendar fields.",
+    "kind": "match",
+    "data": [
+      [
+        "Fitting",
+        "Event title"
+      ],
+      [
+        "14:40–15:10",
+        "Start and end time"
+      ],
+      [
+        "Room 204",
+        "Location"
+      ]
+    ],
+    "note": "Keeping the location separate makes the room visible even if a calendar view shortens the title.",
+    "cta": "Review the proposed Apple Calendar event in BookingSolved."
+  },
+  {
+    "id": "6800187784",
+    "slug": "follow-an-appointment-reschedule-thread",
+    "title": "Follow an appointment reschedule thread",
+    "hook": "Read the most recent confirmed time in a thread with two earlier suggestions.",
+    "task": "At 09:01 you offer Wednesday at 3. At 09:08 the client asks for Thursday at 3. At 09:11 you offer Thursday at 4. At 09:16 the client accepts that offer. Rebuild the message order.",
+    "kind": "order",
+    "data": [
+      "Wednesday at 3 offered",
+      "Thursday at 3 requested",
+      "Thursday at 4 offered",
+      "Thursday at 4 accepted"
+    ],
+    "note": "Thursday at 4 is the confirmed time. Thursday at 3 was a request that did not become the appointment.",
+    "cta": "Carry the final confirmed time into BookingSolved."
+  },
+  {
+    "id": "6787559121",
+    "slug": "subscription-renewal-decision-note",
+    "title": "Subscription renewal decision note",
+    "hook": "Capture why you kept a subscription while the reason is still fresh.",
+    "task": "Enter the service, the date you plan to review it and a concrete use that would make another term worthwhile.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Service",
+          "Photo archive plan"
+        ],
+        [
+          "Review date",
+          "18 August"
+        ],
+        [
+          "What would justify another term",
+          "The shared album is still in regular use"
+        ]
+      ],
+      "template": "Subscription review: {0}\nReview on: {1}\nAnother term makes sense to me if: {2}."
+    },
+    "note": "A specific reason gives you something to check when the renewal approaches.",
+    "cta": "Track the next renewal date in MoneyShield."
+  },
+  {
+    "id": "6787559121",
+    "slug": "recognize-a-renewal-date-on-a-receipt",
+    "title": "Find the renewal date on a subscription receipt",
+    "hook": "Receipts often show three dates. Only one tells you when the next charge is scheduled.",
+    "task": "A sample receipt says “Issued 5 March,” “Service through 4 April” and “Next automatic charge 5 April.” Which date belongs in a renewal reminder?",
+    "kind": "pick",
+    "data": [
+      "5 April",
+      "4 April",
+      "5 March"
+    ],
+    "note": "The receipt explicitly gives 5 April as the next automatic charge. Set an earlier review date if you want time to decide.",
+    "cta": "Keep upcoming renewal dates visible in MoneyShield."
+  },
+  {
+    "id": "6787559121",
+    "slug": "subscription-status-labels-explained",
+    "title": "Read subscription status labels",
+    "hook": "Distinguish an active renewal from access that is already set to end.",
+    "task": "Match the wording shown by these imaginary providers to the status described. Use only the stated terms.",
+    "kind": "match",
+    "data": [
+      [
+        "Renews on 17 May",
+        "Another charge is scheduled"
+      ],
+      [
+        "Access ends 17 May; renewal turned off",
+        "Access remains until the stated end date"
+      ],
+      [
+        "Payment due; update billing to continue",
+        "The provider is requesting payment information"
+      ]
+    ],
+    "note": "Provider wording varies. Keep a copy of the exact status when reviewing recurring costs.",
+    "cta": "Review which renewals you still expect in MoneyShield."
+  },
+  {
+    "id": "6787559121",
+    "slug": "put-subscription-trial-notices-in-order",
+    "title": "Put subscription trial notices in order",
+    "hook": "Place four dated notices on one timeline before deciding which date to watch.",
+    "task": "The service lists these events in May. Arrange them by calendar date, from first to last.",
+    "kind": "order",
+    "data": [
+      "2 May: trial begins",
+      "8 May: reminder email",
+      "10 May: last trial day",
+      "11 May: first charge scheduled"
+    ],
+    "note": "A reminder email, the final trial day and the first planned charge are separate events in this example.",
+    "cta": "Put the next charge in MoneyShield so it is easy to revisit."
+  },
+  {
+    "id": "6792019825",
+    "slug": "household-contact-card-update-request",
+    "title": "Household contact card update request",
+    "hook": "Find out which details have changed before an old phone number is needed.",
+    "task": "Name the role to confirm, your reply deadline and where your household keeps the updated card. Leave personal numbers out of the public example.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Contact role",
+          "Our out-of-town contact"
+        ],
+        [
+          "Reply deadline",
+          "Sunday evening"
+        ],
+        [
+          "Where we keep the current card",
+          "the shared household folder"
+        ]
+      ],
+      "template": "Could you confirm the current details for {0} privately by {1}? Once confirmed, we will update {2}. Please flag any change in the best way to reach them."
+    },
+    "note": "A short request names the missing detail without copying everyone’s personal contacts into a group message.",
+    "cta": "Keep the verified contact on your offline Family Ready card."
+  },
+  {
+    "id": "6792019825",
+    "slug": "label-household-backup-contacts",
+    "title": "Label household backup contacts",
+    "hook": "“Call Alex” means little if a relative does not know which Alex or why.",
+    "task": "A sample family card has three roles. Match each role to the descriptor the household assigned.",
+    "kind": "match",
+    "data": [
+      [
+        "Primary household contact",
+        "First person the household has agreed to call"
+      ],
+      [
+        "Alternate household contact",
+        "Person designated if the first contact is unavailable"
+      ],
+      [
+        "Out-of-town contact",
+        "Person in a different area who can relay household updates"
+      ]
+    ],
+    "note": "The labels describe roles this household chose. Confirm the actual people and their permission privately.",
+    "cta": "Keep the role alongside the person’s details in Family Ready."
+  },
+  {
+    "id": "6792019825",
+    "slug": "find-the-current-family-contact-card",
+    "title": "Find the current family contact card",
+    "hook": "Three saved copies, one verified update. Identify which version to carry.",
+    "task": "Your household uses the latest verified revision. Copy A was verified 4 September. Copy B was verified 18 September after a number changed. Copy C is a January draft printed yesterday. Which is current?",
+    "kind": "pick",
+    "data": [
+      "Copy B, verified 18 September",
+      "Copy C, printed yesterday",
+      "Copy A, verified 4 September"
+    ],
+    "note": "A print date tells you when a copy was made. The verification date tells you when the contact details were checked.",
+    "cta": "Save the verified contacts together in Family Ready."
+  },
+  {
+    "id": "6792019825",
+    "slug": "family-meeting-place-description",
+    "title": "Family meeting place description",
+    "hook": "“Meet by the school” can send two people to opposite entrances.",
+    "task": "Describe an agreed place with a named entrance, a fixed landmark and an alternate already chosen by your household.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Named entrance or address",
+          "The library’s west entrance on Oak Street"
+        ],
+        [
+          "Fixed landmark",
+          "beside the stone book-return slot"
+        ],
+        [
+          "Agreed alternate",
+          "the posted community-centre reception desk"
+        ]
+      ],
+      "template": "Our agreed meeting place is {0}, {1}. Our agreed alternate is {2}. Share changes with the household when we update this plan."
+    },
+    "note": "A stable landmark and the street side make an agreed location easier to recognize. Use the plan appropriate to the situation.",
+    "cta": "Keep your household plan with the offline contacts in Family Ready."
+  },
+  {
+    "id": "6794488304",
+    "slug": "first-step-for-an-overdue-email",
+    "title": "First step for an overdue email",
+    "hook": "Open a draft with one sentence already decided.",
+    "task": "Enter who you need to write to, the specific topic and one question that would move the email forward.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Recipient",
+          "Morgan"
+        ],
+        [
+          "Topic",
+          "the revised meeting date"
+        ],
+        [
+          "One useful question",
+          "Would Tuesday afternoon work for you?"
+        ]
+      ],
+      "template": "Hello {0},\nI’m writing about {1}. {2}"
+    },
+    "note": "A greeting and one real question make a usable first draft. You can add context after those lines exist.",
+    "cta": "Start a short first-step timer for the draft in Now."
+  },
+  {
+    "id": "6794488304",
+    "slug": "turn-a-vague-task-into-a-first-action",
+    "title": "Turn a vague task into a first action",
+    "hook": "Choose something visible to do when “sort out the paperwork” keeps sitting on a list.",
+    "task": "The only thing on the desk is a sealed envelope. You need an action you can start in ten seconds, using only what is in front of you. Which fits?",
+    "kind": "pick",
+    "data": [
+      "Open the envelope and place the first page face up.",
+      "Finish the entire paperwork project.",
+      "Get next month’s filing system organized."
+    ],
+    "note": "The first option tells you what your hands can do now and has a visible stopping point.",
+    "cta": "Use that concrete first step to start a timer in Now."
+  },
+  {
+    "id": "6794488304",
+    "slug": "name-a-stopping-point-for-small-tasks",
+    "title": "Name a stopping point for a small task",
+    "hook": "Decide what “one step done” will look like before the timer starts.",
+    "task": "Match the requested small task with the visible result that proves this one step is complete.",
+    "kind": "match",
+    "data": [
+      [
+        "Create an empty invoice draft",
+        "An unsent invoice exists with a draft number"
+      ],
+      [
+        "Put one appointment on the calendar",
+        "One dated event appears on the chosen day"
+      ],
+      [
+        "Open the reference document",
+        "Its first page is visible on screen"
+      ]
+    ],
+    "note": "A visible finish line can be smaller than the project. It lets you decide deliberately whether to continue.",
+    "cta": "Set a short timer for just that step in Now."
+  },
+  {
+    "id": "6794488304",
+    "slug": "restart-note-for-an-interrupted-task",
+    "title": "Restart note for an interrupted task",
+    "hook": "Leave one useful sentence for the version of you who comes back after lunch.",
+    "task": "Record what is already done, the next physical or on-screen action and where to look.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Completed piece",
+          "The first two headings are in place"
+        ],
+        [
+          "Next action",
+          "write a single example under the second heading"
+        ],
+        [
+          "Where to start",
+          "the draft named Client handover"
+        ]
+      ],
+      "template": "When I return: open {2}. {0}. My next move is to {1}."
+    },
+    "note": "A restart note preserves the exact place to resume without requiring you to reconstruct the whole project.",
+    "cta": "Start that next move in Now when you return."
+  },
+  {
+    "id": "6795610975",
+    "slug": "app-access-intention-note",
+    "title": "Write a purpose for a timed app pass",
+    "hook": "Give one app visit a job and a clear exit before you unlock it.",
+    "task": "Name the app, the one thing you need from it and the point where the visit can end.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "App",
+          "Messages"
+        ],
+        [
+          "One purpose",
+          "send the pickup address"
+        ],
+        [
+          "Exit cue",
+          "the message shows as sent"
+        ]
+      ],
+      "template": "I’m opening {0} to {1}. I can close it once {2}."
+    },
+    "note": "An observable exit cue makes it easier to tell whether the original job is finished.",
+    "cta": "Put a timed pass in front of the next visit with FocusPass."
+  },
+  {
+    "id": "6795610975",
+    "slug": "choose-an-exit-cue-for-a-phone-app",
+    "title": "Choose an exit cue for a phone app",
+    "hook": "Give a quick visit a finish line that is under your control.",
+    "task": "You opened a group chat to send the gate number. Which exit cue completes that job without depending on anyone replying?",
+    "kind": "pick",
+    "data": [
+      "Close the chat after the gate number is sent.",
+      "Close it after every friend has reacted.",
+      "Close it when the group stops posting."
+    ],
+    "note": "Sending the information is within your control. The other two cues depend on people who may reply much later.",
+    "cta": "Set a timed pass for the chat in FocusPass."
+  },
+  {
+    "id": "6795610975",
+    "slug": "match-phone-session-to-a-finish-line",
+    "title": "Match a phone session to a finish line",
+    "hook": "Spot the difference between a short lookup and an open-ended visit.",
+    "task": "Match each intended phone task with an observable finish line for that exact task.",
+    "kind": "match",
+    "data": [
+      [
+        "Look up the bus platform",
+        "The platform number is written down"
+      ],
+      [
+        "Send a receipt photo",
+        "The image appears in the outgoing message"
+      ],
+      [
+        "Save a recipe ingredient list",
+        "The ingredients are in your shopping note"
+      ]
+    ],
+    "note": "A useful finish line names the thing you came away with.",
+    "cta": "Make the next short visit deliberate with a timed FocusPass."
+  },
+  {
+    "id": "6795610975",
+    "slug": "find-when-a-timed-app-pass-ended",
+    "title": "Find when a timed app pass ended",
+    "hook": "An app can reopen after a pass expires. Separate the original visit from the next one.",
+    "task": "The log shows a pass requested at 10:02, opened at 10:03, expired at 10:08 and requested again at 10:15. Arrange the event labels in time order.",
+    "kind": "order",
+    "data": [
+      "10:02 request",
+      "10:03 open",
+      "10:08 expiry",
+      "10:15 new request"
+    ],
+    "note": "The 10:15 event starts a new decision. It is seven minutes after the first pass expired.",
+    "cta": "Use FocusPass to set the length of your next app visit."
+  },
+  {
+    "id": "6795311726",
+    "slug": "compare-focus-test-scores-with-the-same-rules",
+    "title": "Compare attention practice scores fairly",
+    "hook": "A higher raw score can be a less useful comparison when the timer changes.",
+    "task": "Last Friday you counted correct targets in 30 seconds with the sound off. Which next run repeats both settings?",
+    "kind": "pick",
+    "data": [
+      "30 seconds with sound off",
+      "60 seconds with sound off",
+      "30 seconds with sound on"
+    ],
+    "note": "The first run keeps both settings the same. You can record other conditions separately when comparing your own results.",
+    "cta": "Compare your own practice results over time in Attention Age."
+  },
+  {
+    "id": "6795311726",
+    "slug": "attention-practice-session-note",
+    "title": "Attention practice session note",
+    "hook": "Remember the interruption behind an unusual result without trying to diagnose it.",
+    "task": "Enter the drill, the result in its original units and one factual observation about the session.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Drill and duration",
+          "Symbol search, 30 seconds"
+        ],
+        [
+          "Result and units",
+          "17 correct targets"
+        ],
+        [
+          "Session conditions",
+          "Doorbell rang midway through the round"
+        ]
+      ],
+      "template": "Practice record\nDrill: {0}\nResult: {1}\nConditions: {2}"
+    },
+    "note": "This record describes one practice session. The conditions provide context when you revisit it.",
+    "cta": "Compare future rounds against your own earlier results in Attention Age."
+  },
+  {
+    "id": "6795311726",
+    "slug": "target-counting-drill-hits-misses-and-false-alarms",
+    "title": "Hits, misses and false alarms in a target counting drill",
+    "hook": "Learn which kind of mistake changed a practice score.",
+    "task": "A target is a blue square. Match each recorded action to its scoring label in this exercise.",
+    "kind": "match",
+    "data": [
+      [
+        "Tapped a blue square",
+        "Hit"
+      ],
+      [
+        "Let a blue square pass",
+        "Miss"
+      ],
+      [
+        "Tapped a yellow triangle",
+        "False alarm"
+      ]
+    ],
+    "note": "Hits and false alarms both involve taps. Only hits were taps on a target.",
+    "cta": "Try a short attention challenge in Attention Age."
+  },
+  {
+    "id": "6795311726",
+    "slug": "find-the-odd-letter-pair-visual-scan",
+    "title": "Find the swapped letter pair",
+    "hook": "One six-letter label differs by a single swapped pair. Find it before checking the answer.",
+    "task": "The reference label is T R A C E S. Of the three supplied labels, select the one with the C and E positions swapped.",
+    "kind": "pick",
+    "data": [
+      "T R A E C S",
+      "T R A C E S",
+      "T R C A E S"
+    ],
+    "note": "The reference has C fourth and E fifth. Swapping them produces T R A E C S.",
+    "cta": "Compare the next short focus challenge with your own results in Attention Age."
+  },
+  {
+    "id": "6795713307",
+    "slug": "alternating-arrow-rule-switch-challenge",
+    "title": "Alternating arrow rule challenge",
+    "hook": "One change in the instruction flips the right answer for the very same arrow.",
+    "task": "Odd turns copy the arrow. Even turns reverse it. Turn one shows left, turn two shows up and turn three shows right. Which three responses follow the rule?",
+    "kind": "pick",
+    "data": [
+      "Left, down, right",
+      "Right, up, left",
+      "Left, up, right"
+    ],
+    "note": "Only the second turn uses the reverse rule. Reversing up gives down.",
+    "cta": "Try another short skill challenge in SkillArena."
+  },
+  {
+    "id": "6795713307",
+    "slug": "symbol-code-matching-practice",
+    "title": "Symbol code matching practice",
+    "hook": "Decode three two-mark messages using just the key on the page.",
+    "task": "In this exercise a dot means one point and a dash means three points. Match each two-mark message with its total.",
+    "kind": "match",
+    "data": [
+      [
+        "Dot, dot",
+        "2 points"
+      ],
+      [
+        "Dot, dash",
+        "4 points"
+      ],
+      [
+        "Dash, dash",
+        "6 points"
+      ]
+    ],
+    "note": "Each mark contributes its own value. Changing a dot to a dash adds two points to the pair.",
+    "cta": "Take a fresh skill challenge in SkillArena and track your personal best."
+  },
+  {
+    "id": "6795713307",
+    "slug": "sort-sprint-times-with-tiebreaks",
+    "title": "Sort sprint times with a tiebreak",
+    "hook": "Two players finish in the same time. Apply the scoring rule before declaring the winner.",
+    "task": "Fastest time ranks first. On a tie, fewer errors wins. Place these three practice runs from first to last.",
+    "kind": "order",
+    "data": [
+      "Rae: 18 seconds, zero errors",
+      "Bo: 18 seconds, one error",
+      "Kit: 20 seconds, zero errors"
+    ],
+    "note": "Rae and Bo tie on time, so their errors separate them. Kit follows both because time is the primary rule.",
+    "cta": "Play a timed challenge against your own best in SkillArena."
+  },
+  {
+    "id": "6795713307",
+    "slug": "personal-best-challenge-rules-card",
+    "title": "Personal best challenge rules card",
+    "hook": "Make a rematch worth comparing by agreeing what counts before the first round.",
+    "task": "Name the drill, how the score is counted and the condition both attempts must use.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Challenge",
+          "Thirty-second symbol sort"
+        ],
+        [
+          "Scoring rule",
+          "One point for every correct placement"
+        ],
+        [
+          "Same condition for both runs",
+          "Use the same card set and 30-second limit"
+        ]
+      ],
+      "template": "Rematch rules\nChallenge: {0}\nScore: {1}\nBoth attempts: {2}\nFirst result: ____  Rematch: ____"
+    },
+    "note": "Fixed rules make a personal best meaningful across two attempts.",
+    "cta": "Try to beat your own best in SkillArena."
+  },
+  {
+    "id": "6792393696",
+    "slug": "screen-time-tradeoff-note",
+    "title": "Screen time trade-off note",
+    "hook": "Write down what an extra phone session would displace before deciding whether to take it.",
+    "task": "Name the activity you want to extend, the time it would use and the specific plan that would move.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Phone activity",
+          "Watch the last two clips"
+        ],
+        [
+          "Extra time",
+          "10 minutes"
+        ],
+        [
+          "Plan that would move",
+          "the ten minutes set aside to pack lunch"
+        ]
+      ],
+      "template": "Taking {1} for “{0}” uses time I had set aside for {2}. My decision for this session: ____."
+    },
+    "note": "Putting the alternative on the same line makes the trade-off concrete.",
+    "cta": "Use Time Debt to compare extra phone time with tomorrow’s plan."
+  },
+  {
+    "id": "6792393696",
+    "slug": "find-an-overlap-in-a-screen-time-plan",
+    "title": "Find the overlap in a screen time plan",
+    "hook": "A spare ten minutes can already belong to something else.",
+    "task": "You have a free-looking gap from 8:40 to 8:50. Your written plan also sets aside 8:45–9:00 to pack a bag. If you use all ten minutes on your phone, which five minutes overlap?",
+    "kind": "pick",
+    "data": [
+      "8:45–8:50",
+      "8:40–8:45",
+      "8:50–8:55"
+    ],
+    "note": "The overlap begins at the later start, 8:45, and ends at the earlier finish, 8:50.",
+    "cta": "Review a planned phone-time trade-off in Time Debt."
+  },
+  {
+    "id": "6792393696",
+    "slug": "match-screen-time-rules-to-their-triggers",
+    "title": "Match screen time rules to their triggers",
+    "hook": "Three phone limits can sound alike until you identify what activates each one.",
+    "task": "Use the literal wording of each sample personal rule. Match the rule to the event that triggers it.",
+    "kind": "match",
+    "data": [
+      [
+        "Stop when the 15-minute timer rings",
+        "Elapsed session time"
+      ],
+      [
+        "Put the phone down at 9:30 pm",
+        "A fixed clock time"
+      ],
+      [
+        "Close the app when the boarding pass is saved",
+        "A completed task"
+      ]
+    ],
+    "note": "A timer, a clock and a completed task answer different questions about when to stop.",
+    "cta": "Compare your planned phone time with its later cost in Time Debt."
+  },
+  {
+    "id": "6792393696",
+    "slug": "screen-time-borrowing-ledger-example",
+    "title": "Screen time borrowing ledger example",
+    "hook": "Rebuild a small time budget after two extensions and one repayment.",
+    "task": "At 7:10 pm the balance starts at zero. At 7:20 you borrow eight minutes, at 7:40 you borrow four more and at 8:00 you return five. Put the balances after each event in order.",
+    "kind": "order",
+    "data": [
+      "Starting balance: 0 minutes",
+      "After first extension: 8 minutes",
+      "After second extension: 12 minutes",
+      "After repayment: 7 minutes"
+    ],
+    "note": "The balance tracks outstanding minutes. Eight plus four minus five leaves seven minutes.",
+    "cta": "Review how another extension changes the next day in Time Debt."
+  },
+  {
+    "id": "6808798253",
+    "slug": "rotate-an-l-shape-clockwise",
+    "title": "Rotate an L shape clockwise",
+    "hook": "A quarter-turn changes which corner has the two arms. Picture the turn before selecting the answer.",
+    "task": "Imagine an L made of three squares. From the corner, one arm points up and one points right. Rotate the whole shape 90 degrees clockwise. Where do its arms point now?",
+    "kind": "pick",
+    "data": [
+      "Right and down",
+      "Left and down",
+      "Left and up"
+    ],
+    "note": "Up rotates to right, and right rotates to down. Their shared corner turns with both arms.",
+    "cta": "Try the spatial puzzles in Cognilo."
+  },
+  {
+    "id": "6808798253",
+    "slug": "anagram-pairs-with-short-clues",
+    "title": "Match short anagrams to their clues",
+    "hook": "The same four letters can mean a price or a small cut in paper. Sort three word pairs.",
+    "task": "Each clue names an English word made by rearranging the four letters in the left column, using each letter exactly once.",
+    "kind": "match",
+    "data": [
+      [
+        "RATE",
+        "TEAR, a rip"
+      ],
+      [
+        "EAST",
+        "SEAT, a place to sit"
+      ],
+      [
+        "POST",
+        "STOP, a halt"
+      ]
+    ],
+    "note": "Check the letter counts as well as the meanings. None of the answers adds or removes a letter.",
+    "cta": "Try the word puzzles in Cognilo for another short round."
+  },
+  {
+    "id": "6808798253",
+    "slug": "reconstruct-a-four-stop-memory-route",
+    "title": "Reconstruct a four-stop memory route",
+    "hook": "Keep four clues in mind and build the only possible route.",
+    "task": "The bakery was the first stop. The park was immediately after the clock tower. The bridge was the last stop. Arrange all four stops using each once.",
+    "kind": "order",
+    "data": [
+      "Bakery",
+      "Clock tower",
+      "Park",
+      "Bridge"
+    ],
+    "note": "First and last are fixed. The two remaining positions must contain the clock tower immediately followed by the park.",
+    "cta": "Play another short memory or logic puzzle in Cognilo."
+  },
+  {
+    "id": "6808798253",
+    "slug": "make-a-three-item-recall-prompt",
+    "title": "Make a three-item recall prompt",
+    "hook": "Turn three ordinary objects into a tiny recall game you can send to a friend.",
+    "task": "Enter three distinct everyday objects. The message includes a reading instruction and a reverse-order challenge.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First object",
+          "key"
+        ],
+        [
+          "Second object",
+          "shell"
+        ],
+        [
+          "Third object",
+          "cup"
+        ]
+      ],
+      "template": "Read these three objects once, then look away: {0}, {1}, {2}.\nCan you say them in reverse order before looking back?"
+    },
+    "note": "To score a round, compare the answer with the original list read from bottom to top. Swap the objects for a fresh prompt.",
+    "cta": "Take the next memory puzzle in Cognilo."
+  }
+]

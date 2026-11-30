@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "6823844166",
+    "slug": "block-party-ripple-order",
+    "title": "Block party chain-reaction puzzle",
+    "hook": "A moved table, a missed bus and a late cake all start with one small decision.",
+    "task": "Rebuild the town’s story. Ben misses the bus because he stops to move the table. The baker lends him a bike after he misses it. The cake arrives once he finishes the bike ride.",
+    "kind": "order",
+    "data": [
+      "Ben moves the table",
+      "Ben misses the bus",
+      "The baker lends Ben a bike",
+      "The cake arrives"
+    ],
+    "note": "Each event supplies the reason for the next. The bike belongs after the missed bus and before the delivery.",
+    "cta": "Explore another chain of neighbourhood consequences in Oopsville."
+  },
+  {
+    "id": "6823844166",
+    "slug": "missing-confetti-counterfactual",
+    "title": "The missing confetti counterfactual",
+    "hook": "Cross out the evidence that could never have changed the outcome.",
+    "task": "The hall door locks at eight. Mara arrives at nine with the confetti. She is the only person with any, and she cannot enter. Which single change would get her confetti inside?",
+    "kind": "pick",
+    "data": [
+      "Mara arrives at seven while the door is open",
+      "The party band starts an hour later",
+      "The caretaker paints the door a brighter colour"
+    ],
+    "note": "Only the arrival change puts Mara on the right side of the lock while she still has the confetti.",
+    "cta": "See how choices travel through the town in Oopsville."
+  },
+  {
+    "id": "6823844166",
+    "slug": "town-witness-matching-game",
+    "title": "Match the town witnesses to their evidence",
+    "hook": "Three neighbours remember one picnic differently. See whose account answers each question.",
+    "task": "Match each witness to the detail their own account establishes. The gardener counted chairs; the driver stamped the arrival time; the host wrote a note explaining the move indoors.",
+    "kind": "match",
+    "data": [
+      [
+        "Did the chairs arrive before noon?",
+        "The driver’s time stamp"
+      ],
+      [
+        "How many chairs came?",
+        "The gardener’s count"
+      ],
+      [
+        "Why did guests eat indoors?",
+        "The host’s note"
+      ]
+    ],
+    "note": "A useful witness is the one who recorded the detail being asked about.",
+    "cta": "Meet the neighbours and follow what they remember in Oopsville."
+  },
+  {
+    "id": "6823844166",
+    "slug": "cause-effect-story-seed",
+    "title": "Cause-and-effect story starter",
+    "hook": "Give a story three linked beats a partner can turn into a tiny town scene.",
+    "task": "Enter an ordinary choice, its immediate consequence and a person who has to respond. Read the card aloud and let your partner invent that person’s next move.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First choice",
+          "Move the bandstand beside the bakery"
+        ],
+        [
+          "Immediate consequence",
+          "The bread queue blocks the drummer’s entrance"
+        ],
+        [
+          "Person affected",
+          "The early-shift baker"
+        ]
+      ],
+      "template": "Opening choice — {0}.\nBecause of it — {1}.\nHand the scene to {2}. What will they do, and who will remember?"
+    },
+    "note": "A consequence gives the next character something specific to react to.",
+    "cta": "Start a new neighbourhood story in Oopsville."
+  },
+  {
+    "id": "6788619891",
+    "slug": "short-vowel-word-ladder",
+    "title": "Short-vowel word ladder from cat to dog",
+    "hook": "Change one letter at a time. A tempting shortcut breaks the ladder.",
+    "task": "Put these four words in order, starting at CAT and ending at DOG. Each step must change exactly one letter and keep all three positions.",
+    "kind": "order",
+    "data": [
+      "CAT",
+      "COT",
+      "COG",
+      "DOG"
+    ],
+    "note": "CAT to COG changes two letters. COT bridges the gap, then COG connects to DOG.",
+    "cta": "Try the next phonics or reading quest in Brainy Bucks."
+  },
+  {
+    "id": "6788619891",
+    "slug": "pencil-box-equal-groups",
+    "title": "Equal groups with a pencil box",
+    "hook": "A teacher has 18 pencils. Two trays look almost right.",
+    "task": "Each of three tables must receive the same number of pencils. All 18 must be used. Which set of trays can the teacher carry straight to the tables?",
+    "kind": "pick",
+    "data": [
+      "6 pencils, 6 pencils, 6 pencils",
+      "5 pencils, 6 pencils, 7 pencils",
+      "6 pencils, 6 pencils, 5 pencils"
+    ],
+    "note": "The first set uses all 18 with the same count at every table. The second uses 18 unevenly; the third leaves one behind.",
+    "cta": "Play a short number quest in Brainy Bucks."
+  },
+  {
+    "id": "6788619891",
+    "slug": "story-clues-read-and-match",
+    "title": "Short reading comprehension clue game",
+    "hook": "Find the exact words that answer three questions about a tiny lost-and-found story.",
+    "task": "Read once. “On Friday, Ava found a yellow mitten under the slide. She took it to the school office.” Match each question to the words that answer it.",
+    "kind": "match",
+    "data": [
+      [
+        "When did Ava find it?",
+        "On Friday"
+      ],
+      [
+        "Where was it lying?",
+        "Under the slide"
+      ],
+      [
+        "Where did she take it?",
+        "The school office"
+      ]
+    ],
+    "note": "The location changes between the discovery and the hand-in. Read the verb in the question first.",
+    "cta": "Try another reading quest in Brainy Bucks."
+  },
+  {
+    "id": "6788619891",
+    "slug": "make-your-own-sight-word-hunt",
+    "title": "Make a three-word reading hunt",
+    "hook": "Turn tonight’s book into a word hunt using three words your reader already knows.",
+    "task": "Choose three short words that appear in your book. Make a card to read together. Your reader can point instead of interrupting the story.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First word",
+          "the"
+        ],
+        [
+          "Second word",
+          "said"
+        ],
+        [
+          "Third word",
+          "look"
+        ]
+      ],
+      "template": "Our word hunt\nPoint when you find “{0}”. Give a little wave for “{1}”. Tap the page once for “{2}”.\nAt the end, find one of the words again and read its sentence together."
+    },
+    "note": "Choosing words from the actual book makes every clue findable.",
+    "cta": "Continue with a phonics or reading quest in Brainy Bucks."
+  },
+  {
+    "id": "6817125699",
+    "slug": "teen-number-tens-frame",
+    "title": "Teen numbers on two ten-frames",
+    "hook": "A full frame and four counters tell you exactly which number card to pick.",
+    "task": "The first ten-frame holds ten counters. The second has four. Which number sentence keeps the first frame intact and describes the picture?",
+    "kind": "pick",
+    "data": [
+      "10 + 4 = 14",
+      "9 + 5 = 14",
+      "10 + 5 = 15"
+    ],
+    "note": "Both of the first two sums total 14, but only ten and four describe the two frames as drawn.",
+    "cta": "Carry the idea into a new bond puzzle in Number Beasts."
+  },
+  {
+    "id": "6817125699",
+    "slug": "missing-bond-to-fifteen",
+    "title": "Match the missing addends to fifteen",
+    "hook": "Three beasts each need 15. Their number cards are already partly filled.",
+    "task": "Each pair must total exactly 15. Match the visible number on each beast to the missing number.",
+    "kind": "match",
+    "data": [
+      [
+        "4 already shown",
+        "11 needed"
+      ],
+      [
+        "7 already shown",
+        "8 needed"
+      ],
+      [
+        "9 already shown",
+        "6 needed"
+      ]
+    ],
+    "note": "You can check any match by adding its two numbers back together.",
+    "cta": "Launch a number into a new bond in Number Beasts."
+  },
+  {
+    "id": "6817125699",
+    "slug": "build-a-bridge-through-ten",
+    "title": "Make ten to solve 8 plus 7",
+    "hook": "Watch why the seven splits into two and five when it meets an eight.",
+    "task": "Put the worked lines in order. Begin with 8 + 7. First split the 7, next group the pieces making ten, then replace that group by ten, then simplify.",
+    "kind": "order",
+    "data": [
+      "8 + 2 + 5",
+      "(8 + 2) + 5",
+      "10 + 5",
+      "15"
+    ],
+    "note": "Eight needs two to reach ten. Those two come from the seven and leave five.",
+    "cta": "Practice decomposing another number in Number Beasts."
+  },
+  {
+    "id": "6817125699",
+    "slug": "number-bond-story-card",
+    "title": "Write a number bond story card",
+    "hook": "Make a two-colour counting puzzle that someone can act out with buttons.",
+    "task": "Pick an object and two colours. The card gives a partner six objects in one colour and four in the other, then asks them to cover a group.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Object, plural",
+          "buttons"
+        ],
+        [
+          "First colour",
+          "blue"
+        ],
+        [
+          "Second colour",
+          "green"
+        ]
+      ],
+      "template": "Set out six {1} {0} and four {2} {0}. Count the total. Cover the {2} group. If ten {0} are on the table and six are showing, how many are hidden?\nAnswer to reveal after the guess: four."
+    },
+    "note": "The total stays at ten when one group is covered. The hidden group is its missing part.",
+    "cta": "Find the missing part of another bond in Number Beasts."
+  },
+  {
+    "id": "6824098747",
+    "slug": "english-listening-platform-change",
+    "title": "English listening practice for a platform change",
+    "hook": "The announcement says two platform numbers. Only one gets you on the train.",
+    "task": "Ask a partner to read this once, or read it yourself. “The 8:40 train to York was due on four. It will now leave from six. The time is unchanged.” Which note should a traveller keep?",
+    "kind": "pick",
+    "data": [
+      "York, 8:40, platform six",
+      "York, 8:40, platform four",
+      "York, 6:40, platform four"
+    ],
+    "note": "“Was due” gives the old platform. “Will now leave” carries the correction.",
+    "cta": "Hear a short English message and test your interpretation in EchoMallow."
+  },
+  {
+    "id": "6824098747",
+    "slug": "voicemail-repair-phrases",
+    "title": "Match English voicemail clarification phrases",
+    "hook": "A name, a date and a phone digit get lost in a noisy voicemail. Ask for exactly the missing detail.",
+    "task": "Each listener missed one part of the message. Match the gap to the shortest question that would resolve it.",
+    "kind": "match",
+    "data": [
+      [
+        "Was the surname Hale or Hail?",
+        "Could you spell the surname?"
+      ],
+      [
+        "Was the visit Tuesday or Thursday?",
+        "Which day is the visit?"
+      ],
+      [
+        "Was the last digit four or five?",
+        "What was the final digit?"
+      ]
+    ],
+    "note": "Narrow questions let the speaker repair one gap without repeating the whole message.",
+    "cta": "Practise picking out spoken details in EchoMallow."
+  },
+  {
+    "id": "6824098747",
+    "slug": "locker-pickup-sequence",
+    "title": "English sequencing drill for a locker pickup",
+    "hook": "“Before” and “after” do different jobs in this four-step parcel message.",
+    "task": "Rebuild the instructions. “Before typing the code, tap Collect. The door opens after you type it. Take the parcel only once the door opens.”",
+    "kind": "order",
+    "data": [
+      "Tap Collect",
+      "Type the code",
+      "Wait for the door to open",
+      "Take the parcel"
+    ],
+    "note": "Start with the action before the code and finish with the action that needs an open door.",
+    "cta": "Try an English listening case in EchoMallow."
+  },
+  {
+    "id": "6824098747",
+    "slug": "read-back-a-meeting-change",
+    "title": "Meeting-change read-back practice",
+    "hook": "Write a one-sentence reply that catches a wrong day, time or meeting room.",
+    "task": "Use made-up details or an upcoming practice scenario. Have one person read the announcement, then ask the listener to confirm all three details without looking.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "New day",
+          "Thursday"
+        ],
+        [
+          "New time",
+          "three fifteen"
+        ],
+        [
+          "New room",
+          "Maple Room"
+        ]
+      ],
+      "template": "Speaker: “The meeting has moved to {0} at {1} in the {2}.”\nListener: “Let me check I heard you. That’s {0} at {1} in the {2}, correct?”"
+    },
+    "note": "The listener has three distinct details to check. Swap one detail and try again.",
+    "cta": "Open EchoMallow for a spoken-English challenge."
+  },
+  {
+    "id": "6818795908",
+    "slug": "postcard-three-dates-puzzle",
+    "title": "Postcard chronology puzzle for history class",
+    "hook": "A postcard carries three dates. Which one tells you when the writer was at the pier?",
+    "task": "A fictional postcard reads “At the pier, 6 May.” Its postmark says 8 May. A museum stamp says “Received 2 June.” Which date does the writer give for the visit?",
+    "kind": "pick",
+    "data": [
+      "6 May",
+      "8 May",
+      "2 June"
+    ],
+    "note": "The writer dated the visit. The other marks document mailing and museum receipt, two different events.",
+    "cta": "Examine another set of exhibits in PastRush."
+  },
+  {
+    "id": "6818795908",
+    "slug": "museum-label-claim-evidence",
+    "title": "Match a museum claim to its evidence",
+    "hook": "A dated ticket can settle the price. It cannot tell you how the concert sounded.",
+    "task": "In this fictional exhibit, a ticket lists admission, a dated programme lists the opener and a diary describes an encore. Match each narrow claim to the source that actually supports it.",
+    "kind": "match",
+    "data": [
+      [
+        "Admission was two shillings",
+        "Printed ticket"
+      ],
+      [
+        "A quartet opened the concert",
+        "Dated programme"
+      ],
+      [
+        "One listener said the encore was quiet",
+        "Diary entry"
+      ]
+    ],
+    "note": "A diary can establish what its writer reported. A programme establishes the announced order.",
+    "cta": "Weigh the evidence in a PastRush history case."
+  },
+  {
+    "id": "6818795908",
+    "slug": "rebuild-a-flooded-archive-timeline",
+    "title": "Archive timeline puzzle with four paper clues",
+    "hook": "A dry ledger, a flood photograph and a new shelf tell one storage-room story.",
+    "task": "This fictional archive has four records. The inventory was written before the flood. The photograph shows the flood. The repair invoice came two days later. The inspection explicitly approved the completed repair.",
+    "kind": "order",
+    "data": [
+      "The old inventory",
+      "The flood photograph",
+      "The repair invoice",
+      "The inspection approval"
+    ],
+    "note": "The before-and-after statements create a full chain even though none of the records includes a calendar year.",
+    "cta": "Put another set of history exhibits in order in PastRush."
+  },
+  {
+    "id": "6818795908",
+    "slug": "object-source-caption-maker",
+    "title": "Museum object caption writing prompt",
+    "hook": "Write a caption that distinguishes an object’s visible detail from the question it leaves open.",
+    "task": "Use an object you can see. Name it, record one observable detail and ask one question that would need another source. The finished caption can sit beside the object.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Object",
+          "Enamel railway mug"
+        ],
+        [
+          "Visible detail",
+          "The rim has two chips"
+        ],
+        [
+          "Question for another source",
+          "Who used the mug on the night shift?"
+        ]
+      ],
+      "template": "{0}\nLook closely: {1}.\nQuestion for the next exhibit: {2}"
+    },
+    "note": "A precise observation can stand on its own while the question points to evidence still missing.",
+    "cta": "Follow a trail of exhibits in PastRush."
+  },
+  {
+    "id": "6829238551",
+    "slug": "sum-island-fixed-token-puzzle",
+    "title": "Fixed-token island sum puzzle",
+    "hook": "One bridge token can change sides. The fixed stones rule out two attractive placements.",
+    "task": "Left island has fixed stones 2 and 4 and needs 9. Right island has a fixed 5 and needs 12. Two loose stones, 3 and 7, must go on opposite islands. Where do they belong?",
+    "kind": "pick",
+    "data": [
+      "3 on the left and 7 on the right",
+      "7 on the left and 3 on the right",
+      "Both stones on the right"
+    ],
+    "note": "The left island starts at 6 and needs 3. That leaves 7 beside the fixed 5 on the right.",
+    "cta": "Move a bridge in another Sumbriska island puzzle."
+  },
+  {
+    "id": "6829238551",
+    "slug": "bridge-tile-deduction-sequence",
+    "title": "Three-island bridge deduction puzzle",
+    "hook": "A dead-end island tells you which bridge to settle first.",
+    "task": "Put the deductions in the forced order. Blue can receive only tile 4 and is short 4. Once tile 4 has gone to Blue, Red can only take 3. After Red uses 3, Gold is left with 6.",
+    "kind": "order",
+    "data": [
+      "Give 4 to Blue",
+      "Give 3 to Red",
+      "Give 6 to Gold"
+    ],
+    "note": "Starting with the island that has a single candidate removes that tile from the remaining choices.",
+    "cta": "Explore another set of number bridges in Sumbriska."
+  },
+  {
+    "id": "6829238551",
+    "slug": "island-sum-impossible-board",
+    "title": "Which island-sum board is impossible?",
+    "hook": "Three tiny boards look alike. One cannot be solved even with every stone available.",
+    "task": "Each board has loose stones 2, 3 and 5. Assign each stone to exactly one of two empty islands. Which pair of targets is impossible?",
+    "kind": "pick",
+    "data": [
+      "4 and 6",
+      "2 and 8",
+      "5 and 5"
+    ],
+    "note": "No subset makes 4. Two and eight use 2 opposite 3 + 5. Five and five use 5 opposite 2 + 3.",
+    "cta": "Test a new arrangement in Sumbriska."
+  },
+  {
+    "id": "6829238551",
+    "slug": "two-island-puzzle-setter",
+    "title": "Make a two-island puzzle for a partner",
+    "hook": "Name two islands and hide the answer to a small four-stone challenge.",
+    "task": "Give two islands different names and name the bridge between them. The card supplies the fixed targets and four loose stones. Hand it to a partner before reading the key.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First island",
+          "Pine"
+        ],
+        [
+          "Second island",
+          "Reed"
+        ],
+        [
+          "Bridge",
+          "Heron Bridge"
+        ]
+      ],
+      "template": "At {2}, share stones 1, 2, 4 and 8 between {0} and {1}. Use each exactly once. {0} needs 5; {1} needs 10.\nPartner key: {0} takes 1 and 4; {1} takes 2 and 8."
+    },
+    "note": "These four stones give each target a unique combination. Swap the island names to make a fresh card.",
+    "cta": "Build or solve another island board in Sumbriska."
+  },
+  {
+    "id": "6829816144",
+    "slug": "number-trail-same-sum-wrong-turn",
+    "title": "Number trail puzzle with a decoy sum",
+    "hook": "Two moves make the same first total. Only one leaves a way to finish.",
+    "task": "Use the grid with top row A=1, B=2, C=4 and bottom row D=2, E=6, F=3. Start at A, move along edges only and never revisit a square. Reach a running total of 3 after two squares and 7 after three. Which first move works?",
+    "kind": "pick",
+    "data": [
+      "A to B",
+      "A to D",
+      "A to E"
+    ],
+    "note": "Both B and D give 3. Only B touches the 4 at C for the next total. E is diagonal from A.",
+    "cta": "Trace a path through a fresh board in Sumthread."
+  },
+  {
+    "id": "6829816144",
+    "slug": "ordered-running-sum-trail",
+    "title": "Put the running-sum checkpoints in order",
+    "hook": "Read a trail whose labels show totals instead of the numbers you stepped on.",
+    "task": "The numbers along a trail are 3, 1, 5 and 2 in that order. Start with zero and keep a running total. Put the checkpoint labels in the order they appear.",
+    "kind": "order",
+    "data": [
+      "Total 3",
+      "Total 4",
+      "Total 9",
+      "Total 11"
+    ],
+    "note": "Each checkpoint includes every earlier step. The increases are exactly 3, 1, 5 and 2.",
+    "cta": "Follow a checkpoint trail in Sumthread."
+  },
+  {
+    "id": "6829816144",
+    "slug": "grid-path-rule-spotter",
+    "title": "Match the number path to its rule violation",
+    "hook": "A diagonal hop, a repeated square and a skipped checkpoint are three different mistakes.",
+    "task": "The board has A B on top and C D below. Edges only; each square may be used once. A is the start and B must be visited before D. Match each route to its first violation.",
+    "kind": "match",
+    "data": [
+      [
+        "A → D",
+        "Diagonal hop on the first move"
+      ],
+      [
+        "A → B → A",
+        "Returned to an already used square"
+      ],
+      [
+        "A → C → D",
+        "Reached D before the B checkpoint"
+      ]
+    ],
+    "note": "Label the first broken rule. A later issue cannot change what made the route invalid first.",
+    "cta": "Try a new route with Sumthread."
+  },
+  {
+    "id": "6829816144",
+    "slug": "make-a-hidden-number-trail",
+    "title": "Make a hidden-number trail challenge",
+    "hook": "A partner gets the checkpoints. You keep the turns that produced them.",
+    "task": "Give your trail a name and choose names for its start and finish. The card includes a playable 2-by-3 grid with a checked answer.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Trail name",
+          "The orchard path"
+        ],
+        [
+          "Start name",
+          "North gate"
+        ],
+        [
+          "Finish name",
+          "Red shed"
+        ]
+      ],
+      "template": "{0}\nTop row: 1, 2, 4. Bottom row: 8, 5, 3.\nStart at the top left ({1}); finish at the bottom right ({2}). Move along edges, use each square at most once and hit 3 after two squares, 7 after three and 10 after four.\nSetter key: right, right, down."
+    },
+    "note": "The first target forces a move to 2. The next forces 4, so the last move lands on 3.",
+    "cta": "Take on another number path in Sumthread."
+  },
+  {
+    "id": "6819705249",
+    "slug": "maze-gate-two-exits-logic",
+    "title": "Maze gate logic with two exits",
+    "hook": "The nearest exit looks open until you follow where its next arrow points.",
+    "task": "A token starts at Hall and follows one-way arrows. Set Hall to either Loft or Yard. Loft always sends it back to Hall. Yard always sends it to Pen. Which setting reaches Pen without a repeated room?",
+    "kind": "pick",
+    "data": [
+      "Hall points to Yard",
+      "Hall points to Loft",
+      "Either setting reaches Pen"
+    ],
+    "note": "Hall → Yard → Pen reaches the goal. Hall → Loft → Hall creates a loop.",
+    "cta": "Turn a gate and guide another Fang in MazeFang."
+  },
+  {
+    "id": "6819705249",
+    "slug": "trace-a-one-way-gate-maze",
+    "title": "Trace a one-way gate maze",
+    "hook": "Five rooms share a wall, but only the arrows decide where the token travels.",
+    "task": "Start at Nest. Its arrow points to Arch. Arch sends the token to Well; Well sends it to Pen. Loft is nearby but has no incoming arrow. Order the visited rooms, including the start.",
+    "kind": "order",
+    "data": [
+      "Nest",
+      "Arch",
+      "Well",
+      "Pen"
+    ],
+    "note": "Physical proximity to Loft never creates an arrow into it.",
+    "cta": "Guide a sleeping Fang through another gate puzzle in MazeFang."
+  },
+  {
+    "id": "6819705249",
+    "slug": "gate-path-outcomes-match",
+    "title": "Match the gate map to its ending",
+    "hook": "Can you spot a loop before tracing every turn with your finger?",
+    "task": "Read each miniature map from A. X is a wall; P is the pen. An arrow describes the next step every time that room is visited.",
+    "kind": "match",
+    "data": [
+      [
+        "A → B → A",
+        "Repeating loop"
+      ],
+      [
+        "A → B → X",
+        "Stops at a wall"
+      ],
+      [
+        "A → C → P",
+        "Reaches the pen"
+      ]
+    ],
+    "note": "Revisiting a room with an unchanged arrow repeats its future route.",
+    "cta": "Read the next gate layout in MazeFang."
+  },
+  {
+    "id": "6819705249",
+    "slug": "make-a-paperless-gate-riddle",
+    "title": "Make a one-way gate riddle",
+    "hook": "Name three rooms and turn them into a route someone else can solve aloud.",
+    "task": "Use three different room names. The card gives a friend a choice between two passages and explains how to test the answer.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Starting room",
+          "Kitchen"
+        ],
+        [
+          "Loop room",
+          "Pantry"
+        ],
+        [
+          "Goal room",
+          "Courtyard"
+        ]
+      ],
+      "template": "Start in {0}. The striped door leads to {1}. Its only exit returns to {0}. The dotted door leads straight to {2}. Which door reaches {2} without visiting any room twice?\nAnswer: the dotted door."
+    },
+    "note": "Different room names keep the route easy to trace. The striped door always returns you to the starting point.",
+    "cta": "Set a gate in motion in MazeFang."
+  },
+  {
+    "id": "6832183767",
+    "slug": "clap-the-missing-downbeat",
+    "title": "Find the missing downbeat in a clap pattern",
+    "hook": "Three bars start with a clap. A fourth bar loses its first sound.",
+    "task": "Every four-beat bar follows CLAP, tap, tap, rest. The last bar reads blank, tap, tap, rest. What belongs on its first beat? Try performing all four beats before you choose.",
+    "kind": "pick",
+    "data": [
+      "A clap",
+      "A rest",
+      "Two taps on the same beat"
+    ],
+    "note": "The downbeat is the first beat in this pattern. The rest belongs at the end of each bar.",
+    "cta": "Place notes in an island song in GrimeBloom."
+  },
+  {
+    "id": "6832183767",
+    "slug": "melody-contour-shape-match",
+    "title": "Melodic contour matching game",
+    "hook": "Sing three short note patterns and feel which one changes direction.",
+    "task": "Within one octave the pitches run C, D, E, F, G from low to high. Match each three-note melody to its shape. Use the letters or sing them.",
+    "kind": "match",
+    "data": [
+      [
+        "C–E–G",
+        "Rises twice"
+      ],
+      [
+        "G–E–C",
+        "Falls twice"
+      ],
+      [
+        "C–G–E",
+        "Rises, then falls"
+      ]
+    ],
+    "note": "Contour follows the direction of each move even when the distances are different.",
+    "cta": "Build a melodic line on a GrimeBloom island."
+  },
+  {
+    "id": "6832183767",
+    "slug": "four-beat-melody-clue-puzzle",
+    "title": "Four-beat melody sequencing puzzle",
+    "hook": "Four different pitches, four clues and one playable phrase.",
+    "task": "Use C, D, E and G once each. Beat one is C. Beat four is E. G sounds immediately after D. Put the notes in performance order.",
+    "kind": "order",
+    "data": [
+      "C",
+      "D",
+      "G",
+      "E"
+    ],
+    "note": "C and E hold the ends. The adjacent D–G pair must occupy beats two and three.",
+    "cta": "Choose the next notes in GrimeBloom."
+  },
+  {
+    "id": "6832183767",
+    "slug": "name-a-four-beat-soundscape",
+    "title": "Four-beat soundscape maker",
+    "hook": "Make a tiny percussion score using sounds you can make at a desk.",
+    "task": "Choose a short sound for beat one, a contrasting sound for beat two, and a title. The score repeats the first sound on beat three and leaves beat four silent.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First sound",
+          "desk tap"
+        ],
+        [
+          "Second sound",
+          "finger snap"
+        ],
+        [
+          "Title",
+          "Rain at the window"
+        ]
+      ],
+      "template": "{2} — a four-beat loop\n1. {0}\n2. {1}\n3. {0}\n4. Rest\nRepeat twice. On the last repeat, hold the silence instead of restarting."
+    },
+    "note": "The repeated sound gives the loop a recognisable shape; the rest makes its ending audible.",
+    "cta": "Take your next melody to an island in GrimeBloom."
+  },
+  {
+    "id": "6832183767",
+    "slug": "melody-transposition-by-one-step",
+    "title": "Transpose a three-note melody by one scale step",
+    "hook": "Move every note up one place and keep the melodic shape.",
+    "task": "Use the ordered scale C, D, E, F, G, A, B. Move each note of D–F–E up exactly one place in this list. Which melody do you get?",
+    "kind": "pick",
+    "data": [
+      "E–G–F",
+      "E–F–G",
+      "C–E–D"
+    ],
+    "note": "D moves to E, F to G and E to F. This is a shift by one scale degree, so the direction of each move stays intact.",
+    "cta": "Play with a new note pattern in GrimeBloom."
+  },
+  {
+    "id": "6825758988",
+    "slug": "gecko-stepping-stone-logic",
+    "title": "Gecko stepping-stone logic puzzle",
+    "hook": "A long jump looks efficient, until it leaves the gecko facing a gap.",
+    "task": "On a numbered ledge, the gecko starts at 0. Safe stones are at 2, 3, 5 and 7. Jump exactly two or three spaces forward each time. Which proposed route lands only on safe stones and ends at 7?",
+    "kind": "pick",
+    "data": [
+      "0 → 2 → 5 → 7",
+      "0 → 3 → 6 → 7",
+      "0 → 2 → 3 → 5 → 7"
+    ],
+    "note": "The valid jumps are two, three and two. The other routes either touch 6 or include a one-space jump.",
+    "cta": "Try another jump in Gecko Gulp."
+  },
+  {
+    "id": "6825758988",
+    "slug": "gecko-berry-trail-sequence",
+    "title": "Berry trail turn-order puzzle",
+    "hook": "One berry stains a stone before the next jump can use it.",
+    "task": "In this practice story the gecko eats a blue berry before it can shed a blue skin. A beetle then drags the shed skin onto a switch. Only once the switch is held can the gecko reach the gold berry.",
+    "kind": "order",
+    "data": [
+      "Eat the blue berry",
+      "Leave the blue skin",
+      "The beetle places the skin on the switch",
+      "Reach the gold berry"
+    ],
+    "note": "Each step provides the condition needed for the next one.",
+    "cta": "See how shed skins change your next jump in Gecko Gulp."
+  },
+  {
+    "id": "6825758988",
+    "slug": "gecko-coordinate-jump-practice",
+    "title": "Gecko coordinate jump practice",
+    "hook": "Three leaf labels give you a starting square and a direction. Find each landing.",
+    "task": "Columns read A, B, C from left to right. Rows 1, 2, 3 increase upward. Each move is exactly one square. Match the directions to the destination.",
+    "kind": "match",
+    "data": [
+      [
+        "From A2, one square right",
+        "B2"
+      ],
+      [
+        "From C1, one square up",
+        "C2"
+      ],
+      [
+        "From B2, one square up",
+        "B3"
+      ]
+    ],
+    "note": "A horizontal jump changes the letter; a vertical jump changes the row number.",
+    "cta": "Play a movement round in Gecko Gulp."
+  },
+  {
+    "id": "6825758988",
+    "slug": "gecko-nature-trail-challenge-maker",
+    "title": "Make a gecko jump challenge for two",
+    "hook": "Give a partner a short jumps-only route with a checkable finish.",
+    "task": "Choose names for the start, the middle and the finish. The card supplies numbered stones and one odd jump your partner must catch.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Start landmark",
+          "Log pile"
+        ],
+        [
+          "Middle landmark",
+          "Moss patch"
+        ],
+        [
+          "Finish landmark",
+          "Leaf arch"
+        ]
+      ],
+      "template": "Start at 0 ({0}). Move to 2, then to 4 ({1}), then to 7, then to 9 ({2}). You may jump only two spaces. Which move breaks the rule?\nAnswer: 4 to 7 is three spaces."
+    },
+    "note": "Giving every jump the same rule makes the odd move easy to verify.",
+    "cta": "Try eating, growing and jumping in Gecko Gulp."
+  },
+  {
+    "id": "6826991814",
+    "slug": "wind-up-bridge-queue-puzzle",
+    "title": "Wind-up bridge queue logic puzzle",
+    "hook": "Three wind-up creatures reach a one-lane bridge. The biggest one waits.",
+    "task": "The blue beetle must cross before the red hare. The brass mouse can cross only after the red hare. What is the crossing order?",
+    "kind": "order",
+    "data": [
+      "Blue beetle",
+      "Red hare",
+      "Brass mouse"
+    ],
+    "note": "Link both clues through the red hare. It must be after blue and before brass.",
+    "cta": "Set creatures moving across a turning bridge in Moteparade."
+  },
+  {
+    "id": "6826991814",
+    "slug": "turning-bridge-beat-window",
+    "title": "Turning bridge beat-window puzzle",
+    "hook": "A bridge faces east for only one beat in a four-beat cycle. Choose the creature that can cross.",
+    "task": "The bridge faces north on beat 1, east on 2, south on 3 and west on 4. Each creature attempts to cross once, from the side named on its card. Who gets across?",
+    "kind": "pick",
+    "data": [
+      "East moth arriving on beat 2",
+      "South beetle arriving on beat 4",
+      "North mouse arriving on beat 3"
+    ],
+    "note": "Only the moth arrives when the named side matches the bridge’s orientation.",
+    "cta": "Try another timed bridge crossing in Moteparade."
+  },
+  {
+    "id": "6826991814",
+    "slug": "windup-score-symbol-matching",
+    "title": "Wind-up score symbol matching game",
+    "hook": "Read three tiny scores that decide when a toy moves.",
+    "task": "In this puzzle X means move and a dot means wait. Read four positions from left to right, starting on beat one. Match each score to its movement.",
+    "kind": "match",
+    "data": [
+      [
+        "X · X ·",
+        "Moves on beats one and three"
+      ],
+      [
+        "· X · X",
+        "Moves on beats two and four"
+      ],
+      [
+        "X X · ·",
+        "Moves twice, then waits twice"
+      ]
+    ],
+    "note": "Each position uses one beat even when the creature waits.",
+    "cta": "Explore the wind-up songbook in Moteparade."
+  },
+  {
+    "id": "6826991814",
+    "slug": "two-player-windup-conductor",
+    "title": "Two-player wind-up conductor card",
+    "hook": "Give two players different entrances on a four-beat parade score.",
+    "task": "Name the two performers and choose a short name for their parade. The score tells each player when to tap and leaves one beat for a shared rest.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First performer",
+          "Brass fox"
+        ],
+        [
+          "Second performer",
+          "Clock mouse"
+        ],
+        [
+          "Parade name",
+          "The moonlight crossing"
+        ]
+      ],
+      "template": "{2}\nBeat 1: {0} taps alone.\nBeat 2: {1} taps alone.\nBeat 3: {0} and {1} tap together.\nBeat 4: both rest. Count aloud and repeat."
+    },
+    "note": "A shared third beat gives both players an audible check that they are still together.",
+    "cta": "Conduct another mechanical procession in Moteparade."
+  },
+  {
+    "id": "6787609925",
+    "slug": "idle-game-bottleneck-puzzle",
+    "title": "Idle game production bottleneck puzzle",
+    "hook": "Three fictional machines feed one line. Upgrading the fastest one would leave output untouched.",
+    "task": "A printer makes 12 tokens per minute, a sorter handles 7 and a packer handles 10. Every token must pass through all three. With full buffers, which single upgrade can raise finished output immediately?",
+    "kind": "pick",
+    "data": [
+      "Raise the sorter from 7 to 9",
+      "Raise the printer from 12 to 15",
+      "Raise the packer from 10 to 12"
+    ],
+    "note": "The sorter caps steady output at 7. Raising it to 9 lets the whole line finish 9 per minute.",
+    "cta": "Choose an upgrade for your printing operation in Cash Empire Clicker."
+  },
+  {
+    "id": "6787609925",
+    "slug": "idle-game-upgrade-prerequisites",
+    "title": "Idle game upgrade tree ordering puzzle",
+    "hook": "There’s enough currency to buy everything, but the shop still blocks three upgrades.",
+    "task": "In this example the press has no prerequisite. The feeder requires the press. The sorter requires the feeder. The automatic packer requires the sorter. Order the purchases.",
+    "kind": "order",
+    "data": [
+      "Press",
+      "Feeder",
+      "Sorter",
+      "Automatic packer"
+    ],
+    "note": "Currency is only one constraint. Each purchase also depends on the unlock immediately before it.",
+    "cta": "Explore the research lab in Cash Empire Clicker."
+  },
+  {
+    "id": "6787609925",
+    "slug": "idle-game-resource-labels",
+    "title": "Match game economy clues to the right metric",
+    "hook": "A full wallet, a fast press and a full shelf describe three different limits.",
+    "task": "In a fictional idle workshop, one reading measures stored currency, one measures flow over time and one gives the maximum storage space. Match the readings to their meanings.",
+    "kind": "match",
+    "data": [
+      [
+        "83 coins now",
+        "Current balance"
+      ],
+      [
+        "6 coins per minute",
+        "Production rate"
+      ],
+      [
+        "Up to 120 coins fit",
+        "Storage capacity"
+      ]
+    ],
+    "note": "Balance answers “how much now,” rate answers “how fast,” and capacity answers “how much fits.”",
+    "cta": "Manage a cash-printing line in Cash Empire Clicker."
+  },
+  {
+    "id": "6787609925",
+    "slug": "idle-game-upgrade-test-log",
+    "title": "Idle game upgrade experiment card",
+    "hook": "Compare the same length of play on either side of one game upgrade.",
+    "task": "Pick an upgrade, a fixed test duration and one game setting you will hold constant. The card leaves spaces for observed output before and after the change.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Upgrade to test",
+          "Faster feeder"
+        ],
+        [
+          "Length of each run",
+          "60 seconds"
+        ],
+        [
+          "Setting to keep fixed",
+          "No manual taps"
+        ]
+      ],
+      "template": "Test: {0}\nRun length: {1}. Fixed rule: {2}.\nBefore upgrade, tokens produced: ____\nAfter upgrade, tokens produced: ____\nDifference in tokens: ____\nDid any other condition change during the test? ____"
+    },
+    "note": "Use output made during each run. Comparing total wallet balances can hide the cost of the upgrade.",
+    "cta": "Test your next in-game upgrade in Cash Empire Clicker."
+  },
+  {
+    "id": "6787641780",
+    "slug": "gravity-runner-lane-switch-puzzle",
+    "title": "Gravity runner lane-switch puzzle",
+    "hook": "Four gates alternate between floor and ceiling. Can you name every safe landing?",
+    "task": "At each gate the safe lane is opposite the barrier. The four barriers arrive in this order: floor spike, ceiling beam, ceiling beam, floor spike. Choose the safe lanes at gates one through four.",
+    "kind": "pick",
+    "data": [
+      "Ceiling, floor, floor, ceiling",
+      "Floor, ceiling, ceiling, floor",
+      "Ceiling, floor, ceiling, floor"
+    ],
+    "note": "The repeated ceiling barrier makes the runner stay on the floor through the middle two gates.",
+    "cta": "Try a floor-to-ceiling run in Fluxo."
+  },
+  {
+    "id": "6787641780",
+    "slug": "gravity-flip-command-order",
+    "title": "Gravity flip command-order challenge",
+    "hook": "A runner must clear two opposite barriers with exactly two flips.",
+    "task": "Start on the floor. A floor barrier arrives first, then a ceiling barrier. Flip immediately before each barrier and clear it before the next flip. Put the four events in order.",
+    "kind": "order",
+    "data": [
+      "Flip to the ceiling",
+      "Clear the floor barrier",
+      "Flip to the floor",
+      "Clear the ceiling barrier"
+    ],
+    "note": "The runner needs the opposite lane at the moment each barrier is reached.",
+    "cta": "Take on another gravity-flip run in Fluxo."
+  },
+  {
+    "id": "6787641780",
+    "slug": "runner-replay-error-diagnosis",
+    "title": "Match the runner replay to its mistake",
+    "hook": "Three crash replays all end at a gate, but they give three different clues.",
+    "task": "In this drill a single flip changes lanes instantly. Each runner starts on the floor facing a floor barrier. Match the replay to the mistake.",
+    "kind": "match",
+    "data": [
+      [
+        "The replay contains no flip at all",
+        "Stayed in the blocked lane"
+      ],
+      [
+        "First flip happens after contact",
+        "Flipped too late"
+      ],
+      [
+        "Two flips occur before contact",
+        "Returned to the starting lane"
+      ]
+    ],
+    "note": "Count the flips before contact. The second flip undoes the first, even if the first was timed perfectly.",
+    "cta": "Practice reading the next obstacle in Fluxo."
+  },
+  {
+    "id": "6787641780",
+    "slug": "gravity-runner-callout-card",
+    "title": "Make a two-player gravity runner drill",
+    "hook": "One player calls the obstacle, the other calls the safe lane. The third call tests whether they listened.",
+    "task": "Name a floor obstacle, a ceiling obstacle and your course. Read the caller’s line without showing your partner the key.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Floor obstacle",
+          "Rolling barrel"
+        ],
+        [
+          "Ceiling obstacle",
+          "Hanging bell"
+        ],
+        [
+          "Course name",
+          "Switchback tunnel"
+        ]
+      ],
+      "template": "{2}\nCaller: {0} on the floor! {1} overhead! {1} overhead again! {0} on the floor!\nRunner calls one safe lane per obstacle.\nAnswer key: ceiling, floor, floor, ceiling."
+    },
+    "note": "Repeating the middle obstacle catches a runner who flips on every call without checking.",
+    "cta": "Put the floor-or-ceiling decision into motion in Fluxo."
+  }
+]
