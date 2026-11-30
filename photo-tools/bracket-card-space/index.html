@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Estimate memory-card space for an exposure-bracketed photo shoot. Compare one card, split RAW and JPEG cards, or mirrored backups using your camera’s measured file sizes.">
+  <title>Exposure bracketing storage calculator | Honest Little Apps</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color: #20382e; background: #f6f6ed; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main, footer { width: min(100%, 42rem); margin: auto; padding: 1.2rem clamp(1rem, 4vw, 2rem); }
+    main { padding-top: clamp(1.5rem, 6vw, 3.5rem); }
+    h1 { margin: 0 0 .7rem; font: 600 clamp(2rem, 7vw, 3.4rem)/1.03 Georgia, serif; letter-spacing: -.04em; }
+    h2 { font-size: 1.15rem; margin: 0; }
+    p { margin: .45rem 0 1rem; }
+    .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1rem; }
+    .wide { grid-column: 1 / -1; }
+    label { display: block; font-weight: 650; margin-bottom: .25rem; }
+    input, select { width: 100%; min-height: 46px; padding: .55rem; border: 1px solid #718277; border-radius: .35rem; background: #fff; color: inherit; font: inherit; }
+    :focus-visible { outline: 3px solid #006d8e; outline-offset: 2px; }
+    [aria-invalid="true"] { border: 2px solid #a52b1a; }
+    .error { margin: .2rem 0 0; color: #8e2516; font-size: .92rem; }
+    .result { background: #193d32; color: #fff; padding: 1rem 1.2rem; margin: 1.25rem 0; border-radius: .45rem; }
+    .result h2 { color: #d0e5cd; font-size: 1rem; }
+    output { display: block; font-size: clamp(1.15rem, 4vw, 1.5rem); font-weight: 650; }
+    .result ul { margin: .45rem 0 0; padding-left: 1.3rem; }
+    .result ul:empty { display: none; }
+    details { border-block: 1px solid #bdc8bd; }
+    summary { font-weight: 650; cursor: pointer; padding: .75rem 0; min-height: 44px; }
+    footer { padding-top: 0; }
+    a { display: inline-block; padding: .65rem 0; min-height: 44px; color: #215b46; }
+    [hidden] { display: none; }
+    @media (max-width: 32rem) { .fields { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Exposure bracketing storage calculator</h1>
+    <p>How much space will tonight’s shoot take on each card? Start with one test frame from your camera and enter its file size in decimal MB.</p>
+    <div class="fields">
+      <div>
+        <label for="positions">Shooting positions</label>
+        <input id="positions" type="number" inputmode="numeric" value="12" min="1" max="100000" step="1" required aria-describedby="positions-error">
+        <p class="error" id="positions-error" hidden></p>
+      </div>
+      <div>
+        <label for="frames">Frames per position</label>
+        <input id="frames" type="number" inputmode="numeric" value="5" min="1" max="100000" step="1" required aria-describedby="frames-error">
+        <p class="error" id="frames-error" hidden></p>
+      </div>
+      <div class="wide">
+        <label for="mode">How does your camera save files?</label>
+        <select id="mode">
+          <option value="single">One file per frame on one card</option>
+          <option value="together">RAW + JPEG together on one card</option>
+          <option value="split">RAW on card 1, JPEG on card 2</option>
+          <option value="mirror">Same files backed up on both cards</option>
+        </select>
+      </div>
+      <div>
+        <label for="primary" id="size-label">Average file size (MB)</label>
+        <input id="primary" type="number" inputmode="decimal" value="24" min="0.01" max="100000" step="any" required aria-describedby="primary-error">
+        <p class="error" id="primary-error" hidden></p>
+      </div>
+      <div id="jpeg-field" hidden>
+        <label for="jpeg">Average JPEG size (MB)</label>
+        <input id="jpeg" type="number" inputmode="decimal" value="6" min="0.01" max="100000" step="any" required disabled aria-describedby="jpeg-error">
+        <p class="error" id="jpeg-error" hidden></p>
+      </div>
+    </div>
+    <div class="result" aria-live="polite" aria-atomic="true">
+      <h2>Estimated card space</h2>
+      <output id="summary" for="positions frames mode primary jpeg">60 exposures · 1.44 GB on one card</output>
+      <ul id="breakdown"><li>Card 1 · 1.44 GB (1.34 GiB)</li></ul>
+    </div>
+    <noscript><p>The result shown uses 12 positions, 5 frames and 24 MB per frame. Enable JavaScript to change the estimate.</p></noscript>
+    <details>
+      <summary>Check the calculation and units</summary>
+      <p>12 positions × 5 frames = 60 exposures. At 24 MB each, the shoot uses 1,440 MB, or 1.44 GB (about 1.34 GiB). With a separate 6 MB JPEG per exposure, allow another 0.36 GB on whichever card saves the JPEGs.</p>
+      <p>Card makers use decimal GB (1,000,000,000 bytes). Some computers report GiB (1,073,741,824 bytes). A mirrored pair needs the full shoot on each card. For mirrored RAW + JPEG, enter the combined size of both files for one exposure.</p>
+      <p>Compression varies with the scene. Compare the estimate with the free space on each formatted card and leave room for extra frames.</p>
+    </details>
+  </main>
+  <footer>Made by <a href="https://headless-quhsreirtff-simpletonfacts-140e.wix-site-host.com/apps/asterfold.html">Honest Little Apps</a></footer>
+  <script>
+    const byId = id => document.getElementById(id);
+    const number = new Intl.NumberFormat('en', { maximumFractionDigits: 2 });
+    const inputs = Array.from(document.querySelectorAll('input'));
+    const mode = byId('mode');
+    function capacity(bytes, unit) {
+      const value = bytes / unit;
+      return value < 0.01 ? 'under 0.01' : number.format(value);
+    }
+    function update() {
+      const split = mode.value === 'split';
+      const mirror = mode.value === 'mirror';
+      const hasJpeg = split || mode.value === 'together';
+      byId('jpeg-field').hidden = !hasJpeg;
+      byId('jpeg').disabled = !hasJpeg;
+      byId('size-label').textContent = hasJpeg ? 'Average RAW size (MB)' : mirror ? 'Total MB per exposure on each card' : 'Average file size (MB)';
+      let valid = true;
+      for (const input of inputs) {
+        const invalid = !input.disabled && !input.validity.valid;
+        valid = valid && !invalid;
+        input.setAttribute('aria-invalid', String(invalid));
+        const message = byId(input.id + '-error');
+        message.hidden = !invalid;
+        message.textContent = invalid ? (input.step === '1' ? 'Enter a whole number from 1 to 100,000.' : 'Enter a size from 0.01 to 100,000 MB.') : '';
+      }
+      const summary = byId('summary');
+      const breakdown = byId('breakdown');
+      breakdown.replaceChildren();
+      if (!valid) {
+        summary.textContent = 'Update the marked values to see card space.';
+        return;
+      }
+      const exposures = byId('positions').valueAsNumber * byId('frames').valueAsNumber;
+      const primary = exposures * byId('primary').valueAsNumber * 1000000;
+      const jpeg = hasJpeg ? exposures * byId('jpeg').valueAsNumber * 1000000 : 0;
+      const cards = split ? [primary, jpeg] : mirror ? [primary, primary] : [primary + jpeg];
+      const total = cards.reduce((sum, bytes) => sum + bytes, 0);
+      summary.textContent = number.format(exposures) + (exposures === 1 ? ' exposure' : ' exposures') + ' · ' + capacity(total, 1e9) + ' GB ' + (cards.length === 1 ? 'on one card' : 'across two cards');
+      cards.forEach((bytes, index) => {
+        const row = document.createElement('li');
+        const type = split ? (index === 0 ? ' (RAW)' : ' (JPEG)') : '';
+        row.textContent = 'Card ' + (index + 1) + type + ' · ' + capacity(bytes, 1e9) + ' GB (' + capacity(bytes, 1073741824) + ' GiB)';
+        breakdown.append(row);
+      });
+    }
+    inputs.forEach(input => input.addEventListener('input', update));
+    mode.addEventListener('change', update);
+    update();
+  </script>
+</body>
+</html>
