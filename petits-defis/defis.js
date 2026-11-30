@@ -1,7 +1,7 @@
 "use strict";
 
 const current = new URL(location.href);
-const sources = new Set(["embed", "feed", "share", "slowden", "techtools", "blog", "teach", "directory", "pin", "bluesky", "roundbell", "wix", "consultation"]);
+const sources = new Set(["embed", "feed", "share", "slowden", "techtools", "blog", "teach", "directory", "pin", "bluesky", "roundbell", "wix", "consultation", "prim76"]);
 const source = current.searchParams.get("via");
 const isEmbed = current.searchParams.get("view") === "embed";
 const number = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 2 });
@@ -193,35 +193,139 @@ function sequence(row, mount, show) {
 function routedUrl(url, via, embed = false) {
   const tagged = new URL(url);
   tagged.searchParams.set("via", via);
+  tagged.searchParams.set("store", requestedCountry());
   if (embed) tagged.searchParams.set("view", "embed");
   return tagged;
 }
 
-function storefronts() {
-  const links = Array.from(document.querySelectorAll(".store [data-store]"));
-  if (links.length !== 2) return;
-  const [primary, secondary] = links;
-  const requested = current.searchParams.get("store");
-  const country = requested === "us" ? "us" : "ca";
-  if (country === "us") {
-    const usLink = primary.href;
-    primary.href = secondary.href;
-    secondary.href = usLink;
-    secondary.textContent = "App Store Canada";
+// Public Apple storefront records checked on 30 November 2026.
+const europeanApps = {
+  "6787461078": {"slug":{"fr":"cravebreaker-quit-vaping","be":"cravebreaker-quit-vaping","ch":"cravebreaker-quit-vaping"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6787559121": {"slug":{"fr":"moneyshield-sub-tracker","be":"moneyshield-sub-tracker","ch":"moneyshield-sub-tracker"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6787609925": {"slug":{"fr":"cash-empire-clicker","be":"cash-empire-clicker","ch":"cash-empire-clicker"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6787641780": {"slug":{"fr":"fluxo-gravity-runner","be":"fluxo-gravity-runner","ch":"fluxo-gravity-runner"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6788619891": {"slug":{"fr":"brainy-bucks-math-reading","be":"brainy-bucks-math-reading","ch":"brainy-bucks-math-reading"},"price":{"fr":2.99,"be":2.99,"ch":3.0},"fr":false},
+  "6792019825": {"slug":{"fr":"family-ready-emergency-plan","be":"family-ready-emergency-plan","ch":"family-ready-emergency-plan"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6792393696": {"slug":{"fr":"time-debt-screen-time-limit","be":"time-debt-phone-screen-limit","ch":"time-debt-screen-time-limit"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6792827344": {"slug":{"fr":"dear-you-daily-letters","be":"dear-you-letters-to-yourself","ch":"dear-you-daily-letters"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6794421070": {"slug":{"fr":"unfight-couples-marriage","be":"unfight-couples-marriage","ch":"unfight-couples-marriage"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6794488304": {"slug":{"fr":"now-adhd-task-starter","be":"now-adhd-task-starter","ch":"now-adhd-task-starter"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6794772046": {"slug":{"fr":"forged-daily-bible-for-men","be":"forged-daily-bible-for-men","ch":"forged-daily-bible-for-men"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6795311726": {"slug":{"fr":"attention-age-focus-test","be":"attention-age-focus-test","ch":"attention-age-focus-test"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6795610975": {"slug":{"fr":"focuspass-bloqueur-dapps","be":"focuspass-app-blocker","ch":"focuspass-app-blocker"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6795713307": {"slug":{"fr":"skillarena-focus-training","be":"skillarena-focus-training","ch":"skillarena-focus-training"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6796299594": {"slug":{"fr":"sleepward-bedtime-routine","be":"sleepward-bedtime-routine","ch":"sleepward-bedtime-routine"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6796729890": {"slug":{"fr":"scopebid-estimate-invoice","be":"scopebid-quote-invoice","ch":"scopebid-estimate-invoice"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6796910918": {"slug":{"fr":"dosebeacon-pill-reminder","be":"dosebeacon-pill-reminder","ch":"dosebeacon-pill-reminder"},"price":{"fr":2.99,"be":2.99,"ch":3.0},"fr":false},
+  "6798048163": {"slug":{"fr":"earncheck-shift-pay-tracker","be":"earncheck-shift-pay-tracker","ch":"earncheck-shift-pay-tracker"},"price":{"fr":2.99,"be":2.99,"ch":3.0},"fr":false},
+  "6800187784": {"slug":{"fr":"bookingsolved-client-booking","be":"bookingsolved-client-booking","ch":"bookingsolved-client-booking"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6800233450": {"slug":{"fr":"sturdy-strength-on-glp-1","be":"sturdy-strength-on-glp-1","ch":"sturdy-strength-on-glp-1"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6806044403": {"slug":{"fr":"asterfold-sunset-planner","be":"asterfold-sunset-planner","ch":"asterfold-sunset-planner"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6806461390": {"slug":{"fr":"secondyes-second-date-planner","be":"secondyes-second-date-planner","ch":"secondyes-second-date-planner"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6806471522": {"slug":{"fr":"dropkin-water-reminder","be":"dropkin-water-reminder","ch":"dropkin-water-reminder"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6808798253": {"slug":{"fr":"cognilo-brain-training-games","be":"cognilo-brain-training-games","ch":"cognilo-brain-training-games"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6814637835": {"slug":{"fr":"my-midlife-story-menopause","be":"my-midlife-story-menopause","ch":"my-midlife-story-menopause"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6817125699": {"slug":{"fr":"number-beasts-bond-lab","be":"number-beasts-bond-lab","ch":"number-beasts-bond-lab"},"price":{"fr":2.99,"be":2.99,"ch":3.0},"fr":false},
+  "6818795908": {"slug":{"fr":"pastrush-history-detective","be":"pastrush-history-detective","ch":"pastrush-history-detective"},"price":{"fr":2.99,"be":2.99,"ch":3.0},"fr":false},
+  "6819135509": {"slug":{"fr":"body-unpacked-health-atlas","be":"body-unpacked-health-atlas","ch":"body-unpacked-health-atlas"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6819138224": {"slug":{"fr":"leaveword-hiking-trip-planner","be":"leaveword-hiking-trip-planner","ch":"leaveword-hiking-trip-planner"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6819697945": {"slug":{"fr":"rushorb-storm-atlas","be":"rushorb-storm-atlas","ch":"rushorb-storm-atlas"},"price":{"fr":2.99,"be":2.99,"ch":3.0},"fr":false},
+  "6819705249": {"slug":{"fr":"mazefang-gate-logic-puzzle","be":"mazefang-gate-logic-puzzle","ch":"mazefang-gate-logic-puzzle"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6820106548": {"slug":{"fr":"roommend-safer-home-plans","be":"roommend-safer-home-plans","ch":"roommend-safer-home-plans"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6820304462": {"slug":{"fr":"wayfold-understand-the-bible","be":"wayfold-understand-the-bible","ch":"wayfold-understand-the-bible"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6820775927": {"slug":{"fr":"lampstep-bible-for-real-life","be":"lampstep-bible-for-real-life","ch":"lampstep-bible-for-real-life"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6820778195": {"slug":{"fr":"ninefruit-fruit-of-the-spirit","be":"ninefruit-fruit-of-the-spirit","ch":"ninefruit-fruit-of-the-spirit"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6821770165": {"slug":{"fr":"scrollway-bible-study-game","be":"scrollway-bible-study-game","ch":"scrollway-bible-study-game"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6823566932": {"slug":{"fr":"puffgrove-grove-creatures","be":"puffgrove-grove-creatures","ch":"puffgrove-grove-creatures"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6823844166": {"slug":{"fr":"oopsville-big-consequences","be":"oopsville-big-consequences","ch":"oopsville-big-consequences"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6824098747": {"slug":{"fr":"echomallow-english-listening","be":"echomallow-english-listening","ch":"echomallow-english-listening"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6825758988": {"slug":{"fr":"gecko-gulp-eat-grow","be":"gecko-gulp-eat-grow","ch":"gecko-gulp-eat-grow"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6826415429": {"slug":{"fr":"dinnerhandy-easy-dinner-ideas","be":"dinnerhandy-easy-dinner-ideas","ch":"dinnerhandy-easy-dinner-ideas"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6826941663": {"slug":{"fr":"verseinview-bible-atlas","be":"verseinview-bible-atlas","ch":"verseinview-bible-atlas"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6826991814": {"slug":{"fr":"moteparade","be":"moteparade","ch":"moteparade"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6829238551": {"slug":{"fr":"number-puzzles-sumbriska","be":"number-puzzles-sumbriska","ch":"number-puzzles-sumbriska"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6829816144": {"slug":{"fr":"sumthread-number-path-puzzle","be":"sumthread-number-path-puzzle","ch":"sumthread-number-path-puzzle"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6830896466": {"slug":{"fr":"dozefold-fall-back-asleep","be":"dozefold-fall-back-asleep","ch":"dozefold-fall-back-asleep"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6830901901": {"slug":{"fr":"blip-family-time-zone-clock","be":"blip-family-time-zone-clock","ch":"blip-family-time-zone-clock"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false},
+  "6830919010": {"slug":{"fr":"aheadsignal-stationnement","be":"aheadsignal-parking-timer","ch":"aheadsignal-parking-timer"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":true},
+  "6832183767": {"slug":{"fr":"grimebloom-island-songs","be":"grimebloom-island-songs","ch":"grimebloom-island-songs"},"price":{"fr":0.0,"be":0.0,"ch":0.0},"fr":false}
+};
+
+const countries = {ca: "Canada", us: "États-Unis", fr: "France", be: "Belgique", ch: "Suisse"};
+function requestedCountry() {
+  const selected = current.searchParams.get("store");
+  if (Object.hasOwn(countries, selected)) return selected;
+  const language = navigator.language.toLowerCase();
+  return ({"fr-fr": "fr", "fr-be": "be", "fr-ch": "ch"})[language] || "ca";
+}
+
+function carryCountry(country) {
+  for (const link of document.querySelectorAll("a[href]")) {
+    const url = new URL(link.href, current);
+    if (url.origin !== current.origin || !url.pathname.includes("/petits-defis/")) continue;
+    if (!url.pathname.endsWith("/") && !url.pathname.endsWith(".html")) continue;
+    url.searchParams.set("store", country);
+    link.href = url.href;
   }
-  primary.setAttribute("aria-label", `${primary.textContent.trim().replace(/\s*\u2197$/, "")} (App Store ${country === "ca" ? "Canada" : "\u00c9tats-Unis"})`);
-  for (const link of links) {
-    if (sources.has(source)) {
-      const appUrl = new URL(link.href);
-      const tag = appUrl.searchParams.get("ct");
-      appUrl.searchParams.set("ct", tag.replace(/-(us|ca)$/, `-${source}-$1`));
-      link.href = appUrl.href;
+}
+
+function storefronts() {
+  const primary = document.querySelector(".store .install");
+  if (!primary) return;
+  const box = primary.parentElement;
+  const alternate = box.querySelector("a[data-store]:not(.install)");
+  if (!alternate) return;
+  const originals = {ca: primary.href, us: alternate.href};
+  const appId = new URL(originals.ca).pathname.match(/id(\d+)$/)?.[1];
+  const edition = europeanApps[appId];
+  if (!edition) return;
+  const name = primary.textContent.trim().replace(/\s*↗$/, "");
+  const note = box.querySelector("p");
+  const oldNote = note.textContent;
+  const label = create("label", "Pays de l’App Store ", {class: "store-country"});
+  const select = create("select", "", {"aria-label": "Pays de l’App Store"});
+  for (const [value, text] of Object.entries(countries)) select.add(new Option(text, value));
+  label.append(select);
+  box.prepend(label);
+
+  function regionalLink(country) {
+    const url = new URL(originals[country] || originals.ca);
+    if (edition.slug[country]) {
+      url.pathname = "/" + country + "/app/" + edition.slug[country] + "/id" + appId;
+      const ref = sources.has(source) ? source : "web";
+      url.searchParams.set("ct", "pd-" + ref + "-" + country);
+    } else if (sources.has(source)) {
+      url.searchParams.set("ct", url.searchParams.get("ct").replace(/-(us|ca)$/, "-" + source + "-$1"));
     }
-    if (isEmbed) {
+    return url.href;
+  }
+  function display(country) {
+    select.value = country;
+    primary.href = regionalLink(country);
+    primary.setAttribute("aria-label", name + " (App Store " + countries[country] + ")");
+    const other = country === "us" ? "ca" : "us";
+    alternate.href = regionalLink(other);
+    alternate.textContent = "App Store " + countries[other];
+    if (edition.slug[country]) {
+      const amount = edition.price[country];
+      const formatted = new Intl.NumberFormat("fr-" + country.toUpperCase(), {
+        style: "currency", currency: country === "ch" ? "CHF" : "EUR"
+      }).format(amount);
+      note.textContent = (amount ? "Prix du téléchargement : " + formatted : "Téléchargement gratuit") +
+        " au 30 novembre 2026. " + (edition.fr ? "App disponible en français." : "App en anglais.");
+    } else note.textContent = oldNote;
+    if (isEmbed) for (const link of [primary, alternate]) {
       link.target = "_blank";
       link.rel = "noopener";
     }
   }
+  select.addEventListener("change", () => {
+    current.searchParams.set("store", select.value);
+    history.replaceState(null, "", current.href);
+    display(select.value);
+    carryCountry(select.value);
+  });
+  display(requestedCountry());
 }
 
 function exercise() {
@@ -258,6 +362,7 @@ function publisher() {
     const base = new URL(`${chooser.value}.html`, current);
     const embed = routedUrl(base, "embed", true);
     const frame = create("iframe", "", { src: String(embed), title: chooser.selectedOptions[0].textContent, loading: "lazy", width: "100%", height: "680", style: "border:0;max-width:800px" });
+    base.searchParams.set("store", requestedCountry());
     preview.href = base.href;
     textarea.value = frame.outerHTML;
     status.textContent = "";
@@ -270,4 +375,5 @@ function publisher() {
 
 if (isEmbed) document.body.classList.add("embed");
 exercise();
+if (current.searchParams.has("store") || requestedCountry() !== "ca") carryCountry(requestedCountry());
 publisher();
