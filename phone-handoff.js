@@ -20,7 +20,7 @@
       const cards = regions.map(([region, title]) => {
         const figure = document.createElement('figure');
         const image = new Image(124, 124);
-        image.alt = 'Scan to open ' + label + ' in the ' + title + ' App Store';
+        image.alt = 'Scan to open ' + label + ' in the ' + (region === 'ca' ? 'Canadian' : title) + ' App Store';
         image.src = 'data:image/png;base64,' + pair[region];
         const caption = document.createElement('figcaption');
         caption.textContent = title;
