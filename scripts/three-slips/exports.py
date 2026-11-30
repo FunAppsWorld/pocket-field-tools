@@ -183,6 +183,12 @@ def export_epub(path, rows, name, base):
     entries["nav.xhtml"] = xhtml(title, f'''<header><p class="eyebrow">HONEST LITTLE APPS</p>
 <h1>{escape(name)}</h1><p>Read each clue and settle on an order for the three tiles. Turn one page to check your answer.</p></header>
 <nav epub:type="toc" id="toc"><h2>Puzzles</h2><ol>{''.join(toc)}</ol></nav>''')
+    cover = path.parent / "music-game-logic-cover.jpg"
+    if path.name == "music-and-game-logic.epub" and cover.is_file():
+        manifest.extend(['<item id="cover-image" href="music-game-logic-cover.jpg" media-type="image/jpeg" properties="cover-image"/>', '<item id="cover-page" href="cover.xhtml" media-type="application/xhtml+xml"/>'])
+        spine.insert(0, '<itemref idref="cover-page"/>')
+        entries["music-game-logic-cover.jpg"] = cover.read_bytes()
+        entries["cover.xhtml"] = xhtml("Cover", '<main><img src="music-game-logic-cover.jpg" alt="Music and game logic. Three chord slips in gold, lilac and cream." style="max-width:100%;height:auto"/></main>')
     package = f'''<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">urn:uuid:{uid}</dc:identifier>

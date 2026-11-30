@@ -4,7 +4,10 @@
   const source = allowed.has(params.get('via')) ? params.get('via') : 'web';
   for (const link of document.querySelectorAll('[data-apple],[data-route]')) {
     const url = new URL(link.href);
-    if (link.hasAttribute('data-apple')) url.searchParams.set('ct','slips-'+source);
+    if (link.hasAttribute('data-apple')) {
+      url.searchParams.set('ct','slips-'+source);
+      if (window.self !== window.top) { link.target='_blank'; link.rel='noopener'; }
+    }
     else if (source !== 'web') url.searchParams.set('via',source);
     link.href = url.href;
   }
