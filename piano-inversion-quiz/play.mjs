@@ -163,10 +163,11 @@ const composer = new URL('https://classroom.google.com/share');
 composer.searchParams.set('url', setLink('classroom').href);
 classroom.href = composer.href;
 classroom.hidden = false;
-if (new URL(location.href).searchParams.get('via') === 'classroom') {
+const visitSource = new URL(location.href).searchParams.get('via');
+if (visitSource === 'classroom' || visitSource === 'openplayer') {
   document.querySelectorAll('a[href^="https://apps.apple.com/app/id6832183767"]').forEach(link => {
     const destination = new URL(link.href);
-    destination.searchParams.set('ct', 'encore-classroom');
+    destination.searchParams.set('ct', visitSource === 'classroom' ? 'encore-classroom' : 'encore-openplayer');
     link.href = destination.href;
   });
 }
