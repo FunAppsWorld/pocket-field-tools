@@ -13,7 +13,9 @@ for(const dir of [target,path.join(target,'live')])for(const name of fs.readdirS
  if(name==='room.js'){let s=fs.readFileSync(p,'utf8').replaceAll(base,second).replace("'pb-room'","'pb-cfroom'");fs.writeFileSync(p,s);}
 }
 const browse=fs.readFileSync(path.join(target,'index.html'),'utf8');out('browse.html',browse);
-const apps=require('./apps.json'),all=['games','business','groups','home'].flatMap(n=>require('./'+n+'.json'));
+const catalogDir=path.join(__dirname,'..','pattern-book');
+const apps=require(path.join(catalogDir,'apps.json'));
+const all=['games','business','groups','home'].flatMap(name=>require(path.join(catalogDir,name+'.json')));
 const groups=[['English listening','english-listening-platform-change','Catch the platform correction'],['Number bonds','missing-bond-to-fifteen','Find the pair that makes fifteen'],['Music','melody-contour-shape-match','Listen for the change in direction'],['Logic','maze-gate-two-exits-logic','Choose the gate that opens'],['Reading','short-vowel-word-ladder','Change one letter at a time'],['History','museum-label-claim-evidence','Match the museum label to its evidence']];
 const replace=(s,a,b)=>s.replace(a,()=>b);
 let front=browse.replace(/<title>.*?<\/title>/,'<title>Pick a classroom warm-up | Pattern Book Classroom</title>').replace(/<meta name="description" content="[^"]+">/,'<meta name="description" content="Try a free music, English, maths or logic warm-up in a browser. Pick one for your class or play a three-part round on one screen.">').replace(/<meta property="og:title" content="[^"]+">/,'<meta property="og:title" content="Pick a classroom warm-up">').replace(/<meta property="og:description" content="[^"]+">/,'<meta property="og:description" content="Six ways to start class. Play one activity or a three-part round with the group.">').replace(base+'"',second+'"').replace(/<meta property="og:url" content="[^"]+">/,'<meta property="og:url" content="'+second+'">');
