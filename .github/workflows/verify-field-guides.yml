@@ -17,3 +17,27 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check public activities, App Store listings and Apple Smart App Banners
         run: python3 scripts/verify-field-guides.py
+      - name: Submit the nine verified guide URLs to IndexNow
+        if: github.event_name == 'workflow_dispatch' || contains(join(github.event.head_commit.modified, ','), 'field-guides/index.html') || contains(join(github.event.head_commit.modified, ','), 'field-guides/cards/') || contains(join(github.event.head_commit.modified, ','), '.github/workflows/verify-field-guides.yml')
+        shell: python
+        run: |
+          import csv, json, os
+          from urllib.request import Request, urlopen
+          host = "funappsworld.github.io"
+          base = f"https://{host}/pocket-field-tools/"
+          key = "22951b62ae5d49c39eaec1f664625328"
+          key_url = base + key + ".txt"
+          with urlopen(key_url, timeout=20) as key_response:
+              assert key_response.read().decode().strip() == key
+          with open("field-guides/activity-links.csv", encoding="utf8", newline="") as manifest:
+              urls = {row["illustrated_example"] for row in csv.DictReader(manifest)}
+          urls.add(base + "field-guides/")
+          assert len(urls) == 9 and all(url.startswith(base + "field-guides/") for url in urls)
+          payload = json.dumps({"host": host, "key": key, "keyLocation": key_url, "urlList": sorted(urls)}).encode()
+          req = Request("https://api.indexnow.org/indexnow", data=payload, headers={"Content-Type":"application/json; charset=utf-8", "User-Agent":"FunAppsWorld-publisher"})
+          with urlopen(req, timeout=30) as receipt:
+              assert receipt.status in (200, 202)
+              line = f"IndexNow accepted {len(urls)} verified guide URLs (HTTP {receipt.status})."
+              print(line)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf8") as summary:
+                  print(line, file=summary)
