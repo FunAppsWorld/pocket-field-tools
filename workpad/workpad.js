@@ -1,6 +1,9 @@
 'use strict';
-const source = new URL(location.href).searchParams.get('via');
-const campaigns = { gallery: 'workpad-gallery', share: 'workpad-share', vault: 'workpad-vault' };
+const campaigns = { gallery: 'workpad-gallery', share: 'workpad-share', vault: 'workpad-vault', markdownlist: 'workpad-mdlist' };
+const partnerHosts = { 'markdownlist.com': 'markdownlist', 'vaults.obsidian-community.com': 'gallery' };
+const explicitSource = new URL(location.href).searchParams.get('via');
+const referrerHost = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./,'') : '';
+const source = Object.hasOwn(campaigns, explicitSource) ? explicitSource : partnerHosts[referrerHost];
 const campaign = Object.hasOwn(campaigns, source) ? campaigns[source] : 'workpad-web';
 function carry(link) {
   const u = new URL(link.href);
