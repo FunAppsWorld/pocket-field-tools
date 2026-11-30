@@ -3,7 +3,7 @@
   const stage = document.getElementById('stage');
   const params = new URLSearchParams(location.search);
   const via = params.get('via');
-  const campaigns = { district: 'split-district', class: 'split-class', lms: 'split-lms', share: 'split-share', embed: 'split-embed', github: 'split-github', hub:'split-hub', settlement:'split-settlement', slowden:'split-slowden' };
+  const campaigns = { reader: 'split-reader', district: 'split-district', class: 'split-class', lms: 'split-lms', share: 'split-share', embed: 'split-embed', github: 'split-github', hub:'split-hub', settlement:'split-settlement', slowden:'split-slowden' };
   if (params.get('view')==='embed' && params.get('mode')!=='teams') document.body.classList.add('embed');
   if(location.protocol==='file:') document.querySelector('[data-offline]')?.remove();
   const campaign = campaigns[via] || 'split-web';
