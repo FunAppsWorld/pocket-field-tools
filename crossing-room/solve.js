@@ -36,7 +36,12 @@
       frame.style.cssText='display:block;width:100%;height:74vh;min-height:360px;border:1px solid #a7b7a9;border-radius:.4rem';
       const local=document.querySelector('.solve');
       local.style.display='none';
-      local.before(frame);
+      const alternate=document.createElement('p');
+      const original=document.createElement('a');
+      original.href=new URL(puzzle.slug+'.html',room).href;
+      original.textContent='Use the studio solver';
+      alternate.append(original);
+      local.before(alternate,frame);
       solver.href=external.href;
       solver.target='_blank';
       solver.rel='noopener';
