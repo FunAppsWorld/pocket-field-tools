@@ -121,6 +121,10 @@ jobs:
                   assert {a["data-market"] for a in anchors} >= ({"fr","ca"} if lang == "fr" else {"mx","es"}), url
                   for anchor in anchors:
                       store(anchor["href"],anchor["data-market"],app,"lr-"+lang+"-tool")
+                  pricing = doc.matches("a","data-plan-market")
+                  assert {a["data-plan-market"] for a in pricing} == markets, url
+                  for anchor in pricing:
+                      store(anchor["href"],anchor["data-plan-market"],app,"lr-"+lang+"-plans")
               return alt, ids, paid
 
           def check(url):
@@ -247,13 +251,34 @@ jobs:
                       page.locator("#correction").fill("14c")
                       page.locator("#fix button").click()
                       expect(page.locator("#fixresult")).to_have_text("Carte corrigée." if lang == "fr" else "Tarjeta corregida.")
+                      for tool in ("parking","call","gate"):
+                          visit(lang+"/"+tool+".html#plans")
+                          expect(page.locator("#plans")).to_have_attribute("open","")
+                          expect(page.locator("#plans .local-listings a")).to_have_count(5)
+                          assert page.locator("#plans dt").count() == (3 if tool == "parking" else 2)
                       assert not errors, errors
                       context.close()
               browser.close()
           PY
 
-      - name: Submit the verified 51 language pages to IndexNow
+      - name: Check public Google Sites and both price-table tabs without signing in
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[live-check]')
+        shell: python
+        run: |
+          import csv, io
+          from urllib.request import urlopen
+          sheet = "1c5ksHDh_s7Xv-YR2sUdH0UHbTpIHQA36Qhook5cu-I4"
+          site = urlopen("https://sites.google.com/view/honest-apps-prix-precios/home", timeout=25).read().decode()
+          assert sheet in site and "language-room/fr/" in site and "language-room/es/" in site
+          for gid in ("1353965577", "62478062"):
+              url = f"https://docs.google.com/spreadsheets/d/{sheet}/gviz/tq?tqx=out:csv&gid={gid}&range=A8:A56&headers=0"
+              with urlopen(url,timeout=25) as r:
+                  rows = list(csv.reader(io.StringIO(r.read().decode("utf-8-sig"))))
+              names = {row[0] for row in rows if row}
+              assert len(names) >= 49 and "AheadSignal" in names and "EchoMallow" in names, (gid,len(names))
+          print("Verified the public Google Site and 49 apps on both public Sheets tabs.")
+      - name: Submit the verified 51 language pages to IndexNow
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[notify-languages]')
         shell: python
         run: |
           import json, os
