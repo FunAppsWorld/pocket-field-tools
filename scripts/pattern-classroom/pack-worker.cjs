@@ -1,7 +1,8 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),crypto=require('node:crypto');
 const root=path.resolve(process.argv[2]),dest=path.resolve(process.argv[3]);
-const activities=['business','games','groups','home'].flatMap(k=>require('./'+k+'.json'));
+const catalogDir=path.join(__dirname,'..','pattern-book');
+const activities=['business','games','groups','home'].flatMap(name=>require(path.join(catalogDir,name+'.json')));
 const groups=new Map();
 function add(dir,rel=''){
  for(const name of fs.readdirSync(dir)){
