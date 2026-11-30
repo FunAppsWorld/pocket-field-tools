@@ -14,7 +14,7 @@ jobs:
     timeout-minutes: 12
     steps:
       - name: Install QR decoding tools
-        run: python -m pip -q install pillow cairosvg zxing-cpp
+        run: python -m pip -q install pillow cairosvg zxing-cpp selenium
       - name: Follow the public reader and partner paths
         shell: python
         run: |
@@ -54,7 +54,7 @@ jobs:
                   if tag == 'a' and 'href' in a:
                       self.hrefs.append(a['href'])
                       if 'data-store' in a: self.stores.append(a['href'])
-          uris = [x.text for x in ET.fromstring(raw).iter('{*}loc')]
+          uris = [x.text for x in ET.fromstring(raw).findall('.//{*}loc')]
           guides = [u for u in uris if u != base]
           assert len(set(guides)) == 21 and all('embed-' not in g for g in guides)
           hub = Links()
@@ -91,3 +91,29 @@ jobs:
               result=json.loads(fetch('https://itunes.apple.com/lookup?country='+store+'&entity=software&limit=200&id='+','.join(sorted(ids))))
               assert {str(x['trackId']) for x in result['results'] if x.get('wrapperType')=='software'}==ids
           print('PASS: public hub + 21 guides + 21 embedded comparisons + 49 decoded QR destinations + 49 US and CA Apple IDs + anonymous Google Slides preview')
+      - name: Test the iPhone-width interaction in Chrome
+        shell: python
+        run: |
+          from selenium import webdriver
+          from selenium.webdriver.common.by import By
+          from selenium.webdriver.chrome.options import Options
+          from selenium.webdriver.support.ui import WebDriverWait
+          opts=Options()
+          opts.add_argument('--headless=new')
+          opts.add_argument('--no-sandbox')
+          opts.add_experimental_option('mobileEmulation',{'deviceMetrics':{'width':390,'height':844,'pixelRatio':2},'userAgent':'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1'})
+          with webdriver.Chrome(options=opts) as driver:
+              driver.get('https://funappsworld.github.io/pocket-field-tools/which-first/')
+              assert driver.execute_script('return [innerWidth,document.documentElement.scrollWidth]')==[390,390]
+              driver.find_element(By.ID,'search').send_keys('GrimeBloom')
+              assert driver.find_element(By.CSS_SELECTOR,'[data-count]').text=='1 guide'
+              driver.find_element(By.CSS_SELECTOR,'[data-find]:not([hidden])').click()
+              button=driver.find_element(By.CSS_SELECTOR,'[data-save]')
+              button.click()
+              assert button.get_attribute('aria-pressed')=='true'
+              driver.find_element(By.CSS_SELECTOR,'[data-share]').click()
+              url=driver.find_element(By.CSS_SELECTOR,'[data-shortlist] input').get_attribute('value')
+              assert '#list=6826991814' in url
+              driver.get(url)
+              assert driver.find_element(By.CSS_SELECTOR,'[data-shortlist] li a').get_attribute('href').endswith('ct=which-list&mt=8')
+              print('PASS: 390px mobile layout, search, save and share-to-phone route')
