@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Focus and routines
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6830896466@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:Give tomorrow one small job
+DESCRIPTION:Turn a thought bouncing around at night into a line you can ret
+ urn to in the morning.\nOpen the free activity and related iPhone app:\nht
+ tps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/foc
+ us-and-routines-calendar.html?via=ics#app-6830896466
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6830896466
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6795311726@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Check accuracy as well as speed
+DESCRIPTION:Compare two imaginary focus rounds and see which one actually h
+ ad fewer errors.\nOpen the free activity and related iPhone app:\nhttps://
+ funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/focus-and
+ -routines-calendar.html?via=ics#app-6795311726
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6795311726
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6795610975@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Write one exception for a focus block
+DESCRIPTION:Decide when an app pass is useful before the distracting app is
+  open.\nOpen the free activity and related iPhone app:\nhttps://funappswor
+ ld.github.io/pocket-field-tools/weekly-on-the-calendar/focus-and-routines-
+ calendar.html?via=ics#app-6795610975
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6795610975
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6794488304@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Turn ‘work on it’ into the first visible action
+DESCRIPTION:Break a big task into a step you could complete before the time
+ r rings.\nOpen the free activity and related iPhone app:\nhttps://funappsw
+ orld.github.io/pocket-field-tools/weekly-on-the-calendar/focus-and-routine
+ s-calendar.html?via=ics#app-6794488304
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6794488304
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6795713307@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:Remember the first turn of a grid path
+DESCRIPTION:Trace the path once\, then start over and see where your memory
+  changes it.\nOpen the free activity and related iPhone app:\nhttps://funa
+ ppsworld.github.io/pocket-field-tools/weekly-on-the-calendar/focus-and-rou
+ tines-calendar.html?via=ics#app-6795713307
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6795713307
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6792393696@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Compare a quick phone check with a full session
+DESCRIPTION:Put both durations on the same chart and see how the minutes ad
+ d up.\nOpen the free activity and related iPhone app:\nhttps://funappsworl
+ d.github.io/pocket-field-tools/weekly-on-the-calendar/focus-and-routines-c
+ alendar.html?via=ics#app-6792393696
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6792393696
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+BEGIN:VEVENT
+UID:focus-and-routines-calendar-6796299594@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Give tomorrow a closing note
+DESCRIPTION:Choose the first task and write the one thing that can safely w
+ ait until later.\nOpen the free activity and related iPhone app:\nhttps://
+ funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/focus-and
+ -routines-calendar.html?via=ics#app-6796299594
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/focus-and-routines-calendar.html?via=ics#app-6796299594
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=7
+END:VEVENT
+END:VCALENDAR

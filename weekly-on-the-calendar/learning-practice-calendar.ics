@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Learning practice
+BEGIN:VEVENT
+UID:learning-practice-calendar-6832183767@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Pick the highest note before you replay the phrase
+DESCRIPTION:Listen once\, choose the beat\, then see whether the second lis
+ ten changes your answer.\nOpen the free activity and related iPhone app:\n
+ https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/l
+ earning-practice-calendar.html?via=ics#app-6832183767
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/learning-practice-calendar.html?via=ics#app-6832183767
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:learning-practice-calendar-6824098747@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Catch the polite no in a short reply
+DESCRIPTION:Hear the reply once\, commit to yes or no\, then read the clue 
+ that gave it away.\nOpen the free activity and related iPhone app:\nhttps:
+ //funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/learnin
+ g-practice-calendar.html?via=ics#app-6824098747
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/learning-practice-calendar.html?via=ics#app-6824098747
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:learning-practice-calendar-6817125699@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Show two different ways to make ten
+DESCRIPTION:Split a short row of counters and see what changes when one col
+ our moves across.\nOpen the free activity and related iPhone app:\nhttps:/
+ /funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/learning
+ -practice-calendar.html?via=ics#app-6817125699
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/learning-practice-calendar.html?via=ics#app-6817125699
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:learning-practice-calendar-6818795908@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:Put the Apollo 11 steps in time order
+DESCRIPTION:Build a small timeline and check which exhibit comes before the
+  landing.\nOpen the free activity and related iPhone app:\nhttps://funapps
+ world.github.io/pocket-field-tools/weekly-on-the-calendar/learning-practic
+ e-calendar.html?via=ics#app-6818795908
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/learning-practice-calendar.html?via=ics#app-6818795908
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:learning-practice-calendar-6788619891@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:Build 306 with hundreds\, tens and ones
+DESCRIPTION:Use the place-value diagram and check what the zero tells you.\
+ nOpen the free activity and related iPhone app:\nhttps://funappsworld.gith
+ ub.io/pocket-field-tools/weekly-on-the-calendar/learning-practice-calendar
+ .html?via=ics#app-6788619891
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/learning-practice-calendar.html?via=ics#app-6788619891
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:learning-practice-calendar-6819135509@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Practise two words that describe body direction
+DESCRIPTION:Explain a position twice\, once in ordinary language and once w
+ ith an anatomy term.\nOpen the free activity and related iPhone app:\nhttp
+ s://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/learn
+ ing-practice-calendar.html?via=ics#app-6819135509
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/learning-practice-calendar.html?via=ics#app-6819135509
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+END:VCALENDAR

@@ -34,6 +34,7 @@ on:
       - 'second-turn/*.html'
       - 'second-turn/sitemap.xml'
       - 'diagram-studio/*.html'
+      - 'weekly-on-the-calendar/*.html'
       - 'iphone-setups/*.html'
       - 'publisher-relay/*.html'
       - 'publisher-relay/sitemap.xml'
@@ -70,6 +71,7 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if path == "weekly-on-the-calendar/" or re.fullmatch(r"weekly-on-the-calendar/[a-z0-9-]+\.html", path): return True
               if path in ("language-room/", "language-room/fr/", "language-room/es/"): return True
               if re.fullmatch(r"language-room/(?:(?:fr|es)/)?[a-z0-9-]+\.html", path): return True
               if path == "iphone-setups/" or re.fullmatch(r"iphone-setups/[a-z0-9-]+\.html", path): return True
@@ -89,6 +91,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "weekly-on-the-calendar/index.html": return base + "weekly-on-the-calendar/"
               if path in ("language-room/index.html", "language-room/fr/index.html", "language-room/es/index.html"): return base + path[:-10]
               if path == "iphone-setups/index.html": return base + "iphone-setups/"
               if path == "publisher-relay/index.html": return base + "publisher-relay/"
