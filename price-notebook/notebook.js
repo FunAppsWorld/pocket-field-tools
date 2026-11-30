@@ -16,7 +16,7 @@ function showEstimate(box) {
 }
 if (typeof document !== 'undefined') {
   const params = new URLSearchParams(location.search);
-  const channels = {github:'pn-github',catalog:'pn-catalog',shared:'pn-shared',budget:'pn-budget',embed:'pn-embed',data:'pn-data'};
+  const channels = {github:'pn-github',catalog:'pn-catalog',shared:'pn-shared',budget:'pn-budget',embed:'pn-embed',data:'pn-data',purchase:'pn-purchase'};
   const via = params.get('via');
   if (Object.hasOwn(channels,via)) {
     document.querySelectorAll('a[data-apple]').forEach(a => {const url=new URL(a.href);url.searchParams.set('ct',channels[via]);a.href=url;});
@@ -26,17 +26,41 @@ if (typeof document !== 'undefined') {
   const finder = document.querySelector('#find');
   if (finder) {
     const category = document.querySelector('#genre');
+    const purchase = document.querySelector('#purchase');
     const cards = Array.from(document.querySelectorAll('.card'));
+    const purchaseFromUrl = params.get('purchase');
+    if (purchase && Array.from(purchase.options).some(option => option.value === purchaseFromUrl)) {
+      purchase.value = purchaseFromUrl;
+    }
     function filter() {
       const term = finder.value.trim().toLowerCase();
+      const selected = purchase?.value || '';
       let count = 0;
-      for(const card of cards) {
-        card.hidden = !card.textContent.toLowerCase().includes(term) || (category.value && card.dataset.genre !== category.value);
-        if(!card.hidden) count++;
+      for (const card of cards) {
+        const options = (card.dataset.purchases || '').split(' ');
+        card.hidden = !card.textContent.toLowerCase().includes(term)
+          || Boolean(category.value && card.dataset.genre !== category.value)
+          || Boolean(selected && !options.includes(selected));
+        if (!card.hidden) count++;
+        if (!via) {
+          const url = new URL(card.href);
+          if (selected) url.searchParams.set('via', 'purchase');
+          else if (url.searchParams.get('via') === 'purchase') url.searchParams.delete('via');
+          card.href = url.href;
+        }
       }
       document.querySelector('#count').textContent = count + (count === 1 ? ' app' : ' apps');
     }
-    finder.addEventListener('input',filter);category.addEventListener('change',filter);
+    finder.addEventListener('input', filter);
+    category.addEventListener('change', filter);
+    purchase?.addEventListener('change', () => {
+      const url = new URL(location.href);
+      if (purchase.value) url.searchParams.set('purchase', purchase.value);
+      else url.searchParams.delete('purchase');
+      history.replaceState(history.state, '', url);
+      filter();
+    });
+    filter();
   }
   document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{
     const value = document.getElementById(btn.dataset.copy).value;
