@@ -1,0 +1,70 @@
+.phone-handoff .phone-route {
+  margin-top: .9rem;
+  padding-top: .85rem;
+  border-top: 1px solid currentColor;
+  max-width: 30rem;
+}
+.phone-handoff .phone-route summary {
+  width: fit-content;
+  cursor: pointer;
+  font-size: .92rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.phone-handoff .phone-route summary:focus-visible,
+.phone-handoff .phone-route button:focus-visible,
+.phone-handoff .phone-route input:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.phone-handoff .phone-route p { font-size: .88rem; line-height: 1.55; }
+.phone-handoff .phone-route .phone-codes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: .85rem 0;
+}
+.phone-handoff .phone-route figure {
+  display: block;
+  margin: 0;
+  padding: .65rem;
+  background: #fff;
+  color: #172b3d;
+  border: 1px solid #c5cfda;
+  border-radius: .55rem;
+}
+.phone-handoff .phone-route figure img {
+  display: block;
+  width: min(124px, 100%);
+  height: auto;
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 0;
+}
+.phone-handoff .phone-route figcaption {
+  margin-top: .25rem;
+  text-align: center;
+  font-size: .78rem;
+  font-weight: 650;
+}
+.phone-handoff .phone-route [hidden] { display: none; }
+.phone-handoff .phone-route-buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+.phone-handoff .phone-route button {
+  padding: .45rem .67rem;
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: .83rem;
+  cursor: pointer;
+}
+.phone-handoff .phone-route input {
+  display: block;
+  width: 100%;
+  margin-top: .5rem;
+  padding: .5rem;
+  font: inherit;
+}
+.phone-handoff .phone-route .phone-status { margin-bottom: 0; }
