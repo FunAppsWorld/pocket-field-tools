@@ -152,10 +152,10 @@ jobs:
           Path(os.environ["RUNNER_TEMP"],"room_cases.json").write_text(json.dumps(cases),encoding="utf-8")
           print(f"Verified {len(urls)} routes, {len(catalog)} apps in both languages and five storefronts; live={live}.")
           PY
-      - name: Install Chromium
+      - name: Prepare mobile browser checks
         run: |
           python -m pip install --disable-pip-version-check playwright==1.55.0
-          python -m playwright install --with-deps chromium
+          google-chrome --version
       - name: Exercise mobile filters, pricing, organic campaigns and browser tools
         shell: bash
         run: |
@@ -182,7 +182,7 @@ jobs:
               q = parse_qs(u.query)
               assert q.get("ct") == [tag] and q.get("pt") == ["129123876"] and q.get("mt") == ["8"], href
           with sync_playwright() as p:
-              browser = p.chromium.launch()
+              browser = p.chromium.launch(channel="chrome")
               for base in origins:
                   for lang in ("fr","es"):
                       context = browser.new_context(viewport={"width":390,"height":844}, device_scale_factor=2, is_mobile=True, has_touch=True)
@@ -251,3 +251,24 @@ jobs:
                       context.close()
               browser.close()
           PY
+
+      - name: Submit the verified 51 language pages to IndexNow
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[live-check]')
+        shell: python
+        run: |
+          import json, os
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlsplit
+          import xml.etree.ElementTree as ET
+          room = os.environ["PUBLIC_ROOM"]
+          key = "22951b62ae5d49c39eaec1f664625328"
+          key_location = room.rsplit("language-room/", 1)[0] + key + ".txt"
+          assert urlopen(key_location, timeout=20).read().decode().strip() == key
+          sitemap = ET.fromstring(urlopen(room + "sitemap.xml", timeout=20).read())
+          urls = [loc.text for loc in sitemap.findall("{*}url/{*}loc")]
+          assert len(set(urls)) == 51 and all(u.startswith(room) for u in urls)
+          payload = dict(host=urlsplit(room).hostname, key=key, keyLocation=key_location, urlList=urls)
+          request = Request("https://api.indexnow.org/indexnow", data=json.dumps(payload).encode(), headers={"Content-Type":"application/json; charset=utf-8"})
+          with urlopen(request, timeout=20) as response:
+              assert response.status in (200, 202)
+              print(f"IndexNow HTTP {response.status} for all {len(urls)} verified language-room pages.")
