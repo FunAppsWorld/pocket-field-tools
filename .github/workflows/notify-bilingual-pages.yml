@@ -31,6 +31,8 @@ on:
       - 'pick-a-case/sitemap.xml'
       - 'second-turn/*.html'
       - 'second-turn/sitemap.xml'
+      - 'publisher-relay/*.html'
+      - 'publisher-relay/sitemap.xml'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
   contents: read
@@ -64,6 +66,8 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if path == "publisher-relay/": return True
+              if path.startswith("publisher-relay/"): return path != "publisher-relay/card.html" and bool(re.fullmatch(r"publisher-relay/[a-z0-9-]+\.html", path))
               if path in ("which-first/", "which-first/index.html"): return True
               if path.startswith("which-first/"): return not path.startswith("which-first/embed-") and bool(re.fullmatch(r"which-first/[a-z0-9-]+\.html", path))
               if path == "second-turn/": return True
@@ -77,6 +81,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "publisher-relay/index.html": return base + "publisher-relay/"
               if path == "which-first/index.html": return base + "which-first/"
               if path == "second-turn/index.html": return base + "second-turn/"
               if path == "three-slips/index.html": return base + "three-slips/"
@@ -116,6 +121,12 @@ jobs:
                               url = loc.text or ""
                               if url.startswith(base + "second-turn/") and page(url[len(base):]):
                                   urls.append(url)
+                      if name == "publisher-relay/sitemap.xml" and f.get("status") != "removed":
+                          relay_map = ElementTree.fromstring(fetch(base + "publisher-relay/sitemap.xml"))
+                          for loc in relay_map.findall("{*}url/{*}loc"):
+                              relay_url = loc.text or ""
+                              if relay_url.startswith(base + "publisher-relay/") and page(relay_url[len(base):]):
+                                  urls.append(relay_url)
                       if page(name): urls.append(public_url(name))
           if not urls:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))

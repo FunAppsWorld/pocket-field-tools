@@ -1,6 +1,7 @@
 
 (() => {
- const source=window.RELAY_APPS[new URLSearchParams(location.search).get('app')];
+ const appId=new URLSearchParams(location.search).get('app');
+ const source=/^\d{10}$/.test(appId??'') ? window.RELAY_APPS[appId] : undefined;
  const root=document.querySelector('main');
  if(!source){root.textContent='Choose an app from the App Preview Relay catalog.';return;}
  const make=(tag,t,cls='')=>{const e=document.createElement(tag);e.textContent=t;e.className=cls;return e;};
