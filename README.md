@@ -1,5 +1,7 @@
 # Pocket Field Tools
 
+[App Label Reader](https://funappsworld.github.io/pocket-field-tools/app-label-reader/?from=github) compares privacy, ads, ages and purchases across all 49 U.S. listings. [Compare three ad-free math apps](https://funappsworld.github.io/pocket-field-tools/app-label-reader/ad-free-math-apps.html?from=github), [check client work apps](https://funappsworld.github.io/pocket-field-tools/app-label-reader/client-work-apps.html?from=github), or [get the sourced label dataset](https://funappsworld.github.io/pocket-field-tools/app-label-reader/app-store-label-dataset.html?from=github).
+
 [Watch One Move](https://funappsworld.github.io/pocket-field-tools/watch-one-move/) offers a 28-second worked video and timed captions for each app. [Play the two-gate gravity runner](https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html) or [try the free daily memory game](https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html#recall-practice).
 
 [Three Sessions](https://funappsworld.github.io/pocket-field-tools/three-sessions/) lets you put a short three-part practice plan into Google Calendar, Apple Calendar or Outlook. Pick from 49 plans across work, learning, music and home.
