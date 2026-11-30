@@ -26,6 +26,7 @@
   }
   function applySource() {
     if (miniature) appLink.href = campaign('partner-widget');
+    else if (params.get('ref') === 'worked-example') appLink.href = campaign('lesson-replay');
     else if (params.get('ref') === 'result' && /^#v=-?\d+,-?\d+,-?\d+$/.test(location.hash) && values().join(',') === location.hash.slice(3))
       appLink.href = campaign('shared-result');
   }
