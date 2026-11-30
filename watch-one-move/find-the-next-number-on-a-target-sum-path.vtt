@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Your path must hit 5 and then 9. You have already collected 2 and 3. What value comes next?
+
+00:00:06.000 --> 00:00:09.500
+2 + 3 = 5 / Next target · 9
+
+00:00:09.500 --> 00:00:15.500
+Choose 4 if it is adjacent and legal.
+
+00:00:15.500 --> 00:00:21.000
+The next target is cumulative, so subtract the sum you already have.
+
+00:00:21.000 --> 00:00:28.000
+Sumthread: Number Path Puzzle. Trace one path through a grid while hitting each target sum in order.
