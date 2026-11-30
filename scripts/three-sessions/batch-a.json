@@ -1,0 +1,427 @@
+[
+  {
+    "id": "6830919010",
+    "title": "Find the car and hand over the keys",
+    "hook": "Could a second driver find your bay and tell when to move the car from one text?",
+    "sessions": [
+      {
+        "name": "Read the pay-station slip",
+        "task": "On the sample receipt, point to the machine ID, bay number and paid-until time. Cover the slip and say which two details a second driver needs first.",
+        "min": 3,
+        "slug": "read-a-parking-ticket-from-a-machine"
+      },
+      {
+        "name": "Give directions from the lift",
+        "task": "Imagine arriving by a different entrance. Draft a location note with a floor, a fixed landmark and the correct lift, then remove any clue that could drive away.",
+        "min": 4,
+        "slug": "parking-garage-location-note"
+      },
+      {
+        "name": "Hand off the deadline",
+        "task": "The ticket ends at 4:40 and the person getting the keys expects to arrive at 4:30. Write one text that makes the ten-minute gap and the agreed next move clear.",
+        "min": 3,
+        "slug": "parking-expiry-handoff-text"
+      }
+    ]
+  },
+  {
+    "id": "6830901901",
+    "title": "Set a family call across midnight",
+    "hook": "Make an invitation that still makes sense on the other side of midnight.",
+    "sessions": [
+      {
+        "name": "Catch the date change",
+        "task": "Work through the six-hour difference in the example. Say both weekdays out loud before deciding which invitation the person ahead should see.",
+        "min": 3,
+        "slug": "read-an-overnight-time-zone-invite"
+      },
+      {
+        "name": "Draft the two-city invitation",
+        "task": "Pick two cities your family knows and check both local times for the chosen date. Write a single invitation that either person could copy straight into a calendar.",
+        "min": 5,
+        "slug": "international-family-call-invitation"
+      },
+      {
+        "name": "Offer two replacement times",
+        "task": "One person misses the call after dinner. Give them two replacement slots in both cities and a reply deadline, so their answer can be as short as A or B.",
+        "min": 4,
+        "slug": "missed-family-call-reschedule-message"
+      }
+    ]
+  },
+  {
+    "id": "6832183767",
+    "title": "Build a four-beat island tune",
+    "hook": "Give a tiny tune a pulse, a shape and an ending you can recognize.",
+    "sessions": [
+      {
+        "name": "Hold the silent beat",
+        "task": "Clap the repeating bar with a real rest on beat four. Do it twice without speeding up, then fill the missing first beat in the puzzle.",
+        "min": 3,
+        "slug": "clap-the-missing-downbeat"
+      },
+      {
+        "name": "Trace a melody in the air",
+        "task": "Play or sing each three-note phrase. Show its two changes of direction with your hand before revealing the matching shape.",
+        "min": 4,
+        "slug": "melody-contour-shape-match"
+      },
+      {
+        "name": "Name your soundscape",
+        "task": "Pick two sounds you can make at a desk. Enter them in the score, perform the resulting four-beat loop and give it a title a second listener would remember.",
+        "min": 5,
+        "slug": "name-a-four-beat-soundscape"
+      }
+    ]
+  },
+  {
+    "id": "6826415429",
+    "title": "Plan supper with one clean pan",
+    "hook": "Choose dinner by what the cook and the person washing up can actually manage.",
+    "sessions": [
+      {
+        "name": "Test the one-burner menu",
+        "task": "Imagine the oven is full and there is one frying pan. Read each method and choose the dish you can finish without borrowing another piece of equipment.",
+        "min": 3,
+        "slug": "one-burner-dinner-menu-puzzle"
+      },
+      {
+        "name": "Count what needs washing",
+        "task": "Match each sample meal to its cookware. Pick the one you would want to clean up after a late shift and name the item that decided it.",
+        "min": 3,
+        "slug": "kitchen-cleanup-menu-matching-game"
+      },
+      {
+        "name": "Settle the dinner vote",
+        "task": "Choose two dishes you can make from what is already at home. Put both into the vote and give the household a reply time that leaves room to start cooking.",
+        "min": 4,
+        "slug": "leftover-ingredients-dinner-vote"
+      }
+    ]
+  },
+  {
+    "id": "6830896466",
+    "title": "Leave tomorrow a usable note",
+    "hook": "Turn a half-remembered task into a note you can act on in daylight. Try the examples while awake.",
+    "sessions": [
+      {
+        "name": "Sort the thought",
+        "task": "Take the sample notes one at a time. Label each as a fact, a prediction or a question, then pick the one you could actually look up tomorrow.",
+        "min": 3,
+        "slug": "remembered-task-or-prediction"
+      },
+      {
+        "name": "Save the clue that finds the file",
+        "task": "Three folders hold documents called Final. Choose the note that points to the right proposal, then name the detail you would use first in the morning.",
+        "min": 2,
+        "slug": "where-did-i-leave-the-document"
+      },
+      {
+        "name": "Park one open decision",
+        "task": "Imagine you need to choose a meeting time but have not seen the agenda. Draft a note with the choice, the missing fact and where to check it tomorrow.",
+        "min": 3,
+        "slug": "morning-decision-parking-note"
+      }
+    ]
+  },
+  {
+    "id": "6825758988",
+    "title": "Plan the gecko’s next three jumps",
+    "hook": "A landing can look close enough and still break the jump rule.",
+    "sessions": [
+      {
+        "name": "Call the landing square",
+        "task": "Start in the middle of the practice grid. For each direction, say the destination out loud before matching it, then explain which part of the coordinate changed.",
+        "min": 3,
+        "slug": "gecko-coordinate-jump-practice"
+      },
+      {
+        "name": "Cross the safe stones",
+        "task": "Trace the three routes with a finger and check each distance as you land. Pick the route that reaches seven and identify the first bad jump on one rival route.",
+        "min": 4,
+        "slug": "gecko-stepping-stone-logic"
+      },
+      {
+        "name": "Set a trap for a second player",
+        "task": "Name three stops and build a trail card. Give it to someone else to find the odd jump, then ask them to repair that move using the stated rule.",
+        "min": 5,
+        "slug": "gecko-nature-trail-challenge-maker"
+      }
+    ]
+  },
+  {
+    "id": "6819138224",
+    "title": "Leave a hiking plan someone can read",
+    "hook": "Test three messages a friend might actually need before and during a walk.",
+    "sessions": [
+      {
+        "name": "Pin down the meeting spot",
+        "task": "Picture two entrances with matching signs. Write a meetup description that points to one entrance and includes a permanent landmark nearby.",
+        "min": 4,
+        "slug": "trailhead-meetup-pin-description"
+      },
+      {
+        "name": "Walk the route in words",
+        "task": "Choose a familiar loop or use the sample. Write the route in walking order, then add a dated return time so a friend can read the plan back to you.",
+        "min": 5,
+        "slug": "hiking-route-note-for-a-friend"
+      },
+      {
+        "name": "Replace the old plan",
+        "task": "Imagine the party chooses a shorter loop. Draft an update that names the old route, gives the replacement and states the revised return time.",
+        "min": 3,
+        "slug": "trail-route-update-message"
+      }
+    ]
+  },
+  {
+    "id": "6819705249",
+    "title": "Read a one-way maze before turning a gate",
+    "hook": "Learn to spot a loop before the Fang takes its first step.",
+    "sessions": [
+      {
+        "name": "Trace the arrows",
+        "task": "Follow the arrow from Nest and say every room you enter until you reach the pen. Check whether the nearby loft ever belongs in the route.",
+        "min": 3,
+        "slug": "trace-a-one-way-gate-maze"
+      },
+      {
+        "name": "Diagnose the dead end",
+        "task": "Sort the miniature maps by how the run ends. For a loop, name the first room that repeats. For a wall, name the last room you could enter.",
+        "min": 4,
+        "slug": "gate-path-outcomes-match"
+      },
+      {
+        "name": "Build a two-door challenge",
+        "task": "Give the rooms new names and make a riddle for someone else. Let them choose a door before showing how to trace its route.",
+        "min": 5,
+        "slug": "make-a-paperless-gate-riddle"
+      }
+    ]
+  },
+  {
+    "id": "6826991814",
+    "title": "Conduct a wind-up bridge crossing",
+    "hook": "Take a queue of toy creatures from a four-beat score to a timed crossing.",
+    "sessions": [
+      {
+        "name": "Read taps and rests",
+        "task": "Tap once for every X and stay still for every dot. Perform each four-beat score, then match it to the movement you just made.",
+        "min": 3,
+        "slug": "windup-score-symbol-matching"
+      },
+      {
+        "name": "Time the bridge",
+        "task": "Tap four beats while naming the four bridge directions. Match each creature’s arrival to the direction on that beat and pick the one that can cross.",
+        "min": 4,
+        "slug": "turning-bridge-beat-window"
+      },
+      {
+        "name": "Conduct a duet",
+        "task": "Name two performers and give each a part. Tap the generated score together twice, listening for the beat when both players go quiet.",
+        "min": 5,
+        "slug": "two-player-windup-conductor"
+      }
+    ]
+  },
+  {
+    "id": "6826941663",
+    "title": "Read a Bible journey on a map",
+    "hook": "Move from the atlas key to a four-stop journey someone else can trace.",
+    "sessions": [
+      {
+        "name": "Decode the atlas key",
+        "task": "Use the sample key to match a settlement, a journey and a region to their marks. Point to the mark you would follow when a passage moves between towns.",
+        "min": 3,
+        "slug": "bible-atlas-map-legend-practice"
+      },
+      {
+        "name": "Trace the journey to Philippi",
+        "task": "Read Acts 16:11–12, then put the four stops in order. Find the port immediately before Philippi and retell that last leg in one sentence.",
+        "min": 5,
+        "slug": "paul-route-troas-to-philippi"
+      },
+      {
+        "name": "Write a passage pin",
+        "task": "Choose one stop from the journey. Build a note with the place, passage and one detail another reader could verify in those verses.",
+        "min": 4,
+        "slug": "bible-map-passage-pin-note"
+      }
+    ]
+  },
+  {
+    "id": "6824098747",
+    "title": "Catch the change in a spoken message",
+    "hook": "Practise what to keep, what to ask and what to repeat when an English announcement changes.",
+    "sessions": [
+      {
+        "name": "Catch the new platform",
+        "task": "Listen to the York announcement once, or ask someone to read it aloud. Write the destination, departure time and current platform from memory, then check your note.",
+        "min": 3,
+        "slug": "english-listening-platform-change"
+      },
+      {
+        "name": "Ask the smallest useful question",
+        "task": "For each voicemail, say just the question that would recover its missing detail. Read your choice aloud as though the caller were still on the line.",
+        "min": 4,
+        "slug": "voicemail-repair-phrases"
+      },
+      {
+        "name": "Read back the new meeting",
+        "task": "Create a practice announcement with a room, a time and a day. Have a partner change one detail, then repeat the final plan without looking.",
+        "min": 5,
+        "slug": "read-back-a-meeting-change"
+      }
+    ]
+  },
+  {
+    "id": "6823844166",
+    "title": "Follow a small choice through town",
+    "hook": "Take one change at a block party and find who feels it next.",
+    "sessions": [
+      {
+        "name": "Trace the late cake",
+        "task": "Put Ben’s four events in order. After each event, finish the sentence ‘That matters because…’ with the next thing that happens.",
+        "min": 4,
+        "slug": "block-party-ripple-order"
+      },
+      {
+        "name": "Rescue the confetti",
+        "task": "Adjust one fact in the locked-hall story so the confetti can make it inside. Check your choice against the time, the door and the person carrying it.",
+        "min": 3,
+        "slug": "missing-confetti-counterfactual"
+      },
+      {
+        "name": "Build your own ripple",
+        "task": "Start with an extra chair left outside a party. Invent the first consequence and the neighbour it affects, then pass the story to someone else to finish.",
+        "min": 5,
+        "slug": "cause-effect-story-seed"
+      }
+    ]
+  },
+  {
+    "id": "6823566932",
+    "title": "Keep a tiny creature field journal",
+    "hook": "Find out what you really saw after moving one object in a pretend habitat.",
+    "sessions": [
+      {
+        "name": "Set up a habitat question",
+        "task": "Choose a resting spot and an object for the creature to explore. Finish the habitat brief with one behaviour someone watching for a minute could recognize.",
+        "min": 4,
+        "slug": "design-a-tiny-creature-habitat"
+      },
+      {
+        "name": "Isolate one change",
+        "task": "The lantern and bed moved on the same turn. Choose two comparison rounds that let you test the lantern, and name what should stay in place.",
+        "min": 3,
+        "slug": "cozy-pet-game-fair-test"
+      },
+      {
+        "name": "Record the first thing it did",
+        "task": "Use a real game observation or invent a practice round. Write what the creature did before and after one change, using actions that another player could see.",
+        "min": 4,
+        "slug": "virtual-pet-habitat-change-log"
+      }
+    ]
+  },
+  {
+    "id": "6821770165",
+    "title": "Retell a Bible story from three clues",
+    "hook": "Practise spotting the detail that makes one story different from another.",
+    "sessions": [
+      {
+        "name": "Follow the mat",
+        "task": "Read Mark 2:1–12 and order the roof-story cards. Retell the scene in two sentences that show who carries the mat at the beginning and at the end.",
+        "min": 5,
+        "slug": "mark-two-roof-story-sequence"
+      },
+      {
+        "name": "Separate the two searches",
+        "task": "Read the paired stories in Luke 15:4–10. Choose one action that belongs only to the lost-coin story and explain why the celebration fits both.",
+        "min": 4,
+        "slug": "parable-lost-coin-close-reading"
+      },
+      {
+        "name": "Write a clue for another reader",
+        "task": "Pick either passage from this series. Write one clue with an answer the text can settle, then send just the question to a second player.",
+        "min": 5,
+        "slug": "make-a-bible-quiz-clue"
+      }
+    ]
+  },
+  {
+    "id": "6829238551",
+    "title": "Set a two-island number puzzle",
+    "hook": "Work from a forced move to a puzzle another person can solve.",
+    "sessions": [
+      {
+        "name": "Fill the missing island sums",
+        "task": "Add the fixed stones on each island. Say what each target is missing before you place either loose stone, then use the other island to check.",
+        "min": 4,
+        "slug": "sum-island-fixed-token-puzzle"
+      },
+      {
+        "name": "Find the impossible pair",
+        "task": "Try splitting stones 2, 3 and 5 between the islands. Point to a target the available stones can never make and explain why the shared total alone did not settle it.",
+        "min": 4,
+        "slug": "island-sum-impossible-board"
+      },
+      {
+        "name": "Set a two-island challenge",
+        "task": "Name both islands and the bridge. Give a second player the target card with the answer covered, then compare the combinations you each found.",
+        "min": 5,
+        "slug": "two-island-puzzle-setter"
+      }
+    ]
+  },
+  {
+    "id": "6829816144",
+    "title": "Trace a number path past its first fork",
+    "hook": "Two paths can hit the first target. Only one still has the right neighbour for the next sum.",
+    "sessions": [
+      {
+        "name": "Say the running totals",
+        "task": "Read the four numbers one at a time and call out the total after each step. Order the checkpoints, then work backwards from the last one to verify the previous total.",
+        "min": 3,
+        "slug": "ordered-running-sum-trail"
+      },
+      {
+        "name": "Look past the first target",
+        "task": "On the two-row grid, find both ways of reaching three. Follow each path one more square and mark which one can still reach seven under the movement rules.",
+        "min": 5,
+        "slug": "number-trail-same-sum-wrong-turn"
+      },
+      {
+        "name": "Hand over a hidden trail",
+        "task": "Name the start and finish and generate a puzzle for someone else. Ask them to tell you the first square they could rule out, then check the route together.",
+        "min": 5,
+        "slug": "make-a-hidden-number-trail"
+      }
+    ]
+  },
+  {
+    "id": "6820775927",
+    "title": "Find better words for a tense moment",
+    "hook": "Rehearse a first reply you could actually say to a friend or colleague.",
+    "sessions": [
+      {
+        "name": "Hear the request first",
+        "task": "A friend asks to talk after a rough day and explicitly asks you to listen. Choose an opener, read it aloud, then leave space for their next sentence.",
+        "min": 3,
+        "slug": "listen-before-advice-scenario"
+      },
+      {
+        "name": "Clarify a group text",
+        "task": "Picture a colleague writing ‘Can you deal with this today?’ Draft a reply that names what you understood, asks for one missing detail and gives a time you can answer.",
+        "min": 4,
+        "slug": "misread-group-text-reply"
+      },
+      {
+        "name": "Put someone’s credit back",
+        "task": "Imagine a team update leaves out the person who assembled the figures. Draft the apology and include exactly where and when you will correct the record.",
+        "min": 4,
+        "slug": "forgot-to-give-credit-apology"
+      }
+    ]
+  }
+]
