@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#162723">
+<title>Chord Progression Key Finder and Transposer | GrimeBloom</title>
+<meta name="description" content="Find possible keys from guitar or piano chord names. Compare major and minor, read the Roman numerals, hear the progression and transpose it to a new key.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/chord-progression-key-finder/"><meta property="og:title" content="What key are these chords in?"><meta property="og:description" content="Enter a chord progression, compare possible keys and hear the difference. Includes Roman numerals and a transposer."><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/chord-progression-key-finder/">
+<meta name="apple-itunes-app" content="app-id=6832183767">
+<style>
+:root{--ink:#162723;--dim:#425855;--cream:#faf7ec;--white:#fffdf5;--orange:#b74329;--copper:#fdac83;--mint:#d0edc6;--edge:#c6cab8;--gold:#f7d681;color-scheme:light;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.52}a{color:#244b43;text-underline-offset:.2em}:focus-visible{outline:3px solid #ab432d;outline-offset:3px}.wrap{width:min(1150px,calc(100% - 54px));margin:auto}.skip{position:absolute;left:-150vw}.skip:focus{left:12px;top:12px;background:white;padding:7px;z-index:2}.mast{background:var(--ink);color:white}.mast .wrap{display:flex;justify-content:space-between;gap:15px;align-items:center;min-height:61px}.mast a{color:#f1f6df;font-size:.88rem}.wordmark{font:600 1.25rem/1 Georgia,serif;display:inline-flex;align-items:center;gap:10px}.mark{display:inline-block;transform:rotate(-8deg);background:repeating-linear-gradient(to right,var(--copper) 0 4px,transparent 4px 8px);width:31px;height:22px}
+h1,h2,h3,p{margin:0}.hero{display:grid;grid-template-columns:1.18fr .82fr;gap:7%;padding:49px 0 33px;align-items:center}.hero h1{font:500 clamp(2.9rem,6.3vw,5.4rem)/.99 Georgia,serif;letter-spacing:-.06em;max-width:11ch}.hero p{margin-top:17px;max-width:57ch;font-size:1.08rem}.score{background:#efe9d5;border:1px solid #c3baa2;border-radius:10px;padding:19px 26px 17px;color:var(--ink)}.score em{font:italic 1.1rem Georgia,serif}.score svg{width:100%;height:auto;display:block;margin:9px auto 6px}.score small{font-size:.84rem;color:var(--dim)}
+.studio{display:grid;grid-template-columns:1.05fr .95fr;gap:17px;align-items:start}.editor,.analysis,.guide,.app{border:1px solid var(--edge);border-radius:12px;padding:24px;background:var(--white)}.analysis{background:var(--ink);color:var(--cream);border-color:var(--ink)}h2{font:500 clamp(1.6rem,3.2vw,2.2rem)/1.12 Georgia,serif;letter-spacing:-.045em}h3{font-size:1.05rem;line-height:1.23}.desc,.hint,.method p,.guide p,.app p{color:var(--dim)}.desc,.guide p,.app p{margin-top:9px}.hint{font-size:.87rem;margin:8px 0 0}.label{display:block;font-size:.9rem;font-weight:700;margin:18px 0 6px}.typed,.manual{width:100%;background:white;color:var(--ink);padding:10px 12px;border:1px solid #7f938b;border-radius:6px}.typed{font:600 1.15rem/1.35 ui-monospace,Consolas,monospace;letter-spacing:.015em}.typed[aria-invalid=true]{border:2px solid #a53020}.error{color:#a32d1d;font-weight:650;min-height:0;font-size:.9rem;margin:7px 0}.error:empty{display:none}
+.keys,.actions,.samples{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.keys{margin:13px 0 8px}.key,.small,.play,.candidate,select{border:1px solid #839087;border-radius:5px;background:white;color:var(--ink);padding:7px 11px}.key{font:650 1rem/1.35 ui-monospace,Consolas,monospace;min-height:37px;min-width:38px;box-shadow:0 2px 0 #c8c6b6}.key:active{transform:translateY(1px)}.actions{margin:16px 0 12px}.play,.small{font-size:.92rem;font-weight:650}.play{background:var(--ink);color:white;border-color:var(--ink);padding:8px 17px}.samples{gap:9px 13px}.samples button,.textbtn{background:none;border:0;color:#2c5347;text-decoration:underline;text-underline-offset:3px;padding:4px 0;font-size:.87rem}.analysis h2{color:var(--mint);font-size:2rem}.analysis .hint,.analysis .desc{color:#dbe4da}.ranked{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}.candidate{font-size:.85rem;font-weight:650;color:#f4f4e9;border:1px solid #83978a;background:transparent}.candidate[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:var(--ink)}.analysis h3{color:var(--gold);margin:15px 0 5px}.numerals{font:600 clamp(1.2rem,2.8vw,1.65rem)/1.4 ui-monospace,Consolas,monospace;overflow-wrap:break-word}.breakdown{list-style:none;margin:12px 0 0;padding:0}.breakdown li{padding:8px 0;border-top:1px solid #516259;display:grid;grid-template-columns:minmax(4.2rem,auto) 1fr;gap:10px}.breakdown strong{font-family:ui-monospace,Consolas,monospace;color:#fff}.breakdown span{font-size:.9rem;color:#e3e8df}.transpose{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--edge)}.transpose output{display:block;margin:10px 0;font:600 1.09rem/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.transpose select{font-size:.94rem;max-width:100%}.transpose label{font-weight:680;margin-right:6px}.manual{font-size:.86rem;margin-top:8px}.lower{display:grid;grid-template-columns:1.3fr .8fr;gap:17px;margin:24px 0 33px}.app{background:#eaeedb}.app a{display:inline-block;background:var(--ink);color:white;text-decoration:none;border-radius:5px;font-weight:650;padding:10px 14px;margin-top:15px}.guide details{border-top:1px solid var(--edge);margin-top:15px;padding-top:12px}.guide summary{font-weight:670;cursor:pointer}.guide code{font-size:.94em}.footer{border-top:1px solid var(--edge);padding:15px 0 28px;font-size:.85rem;color:var(--dim)}
+.js{display:none}.enhanced .js{display:block}.enhanced .actions.js,.enhanced .samples.js{display:flex}[hidden]{display:none!important}
+@media(max-width:800px){.wrap{width:calc(100% - 32px)}.hero{padding:29px 0 20px;gap:17px}.hero h1{font-size:clamp(2.7rem,8vw,4.4rem)}.hero p{font-size:1rem}.score{padding:14px}.studio,.lower{grid-template-columns:1fr}.editor,.analysis,.guide,.app{padding:18px}}
+@media(max-width:580px){.hero{grid-template-columns:1fr}.score{display:flex;align-items:center;gap:14px;padding:8px 13px}.score em{max-width:72px;font-size:.94rem}.score svg{flex:1;max-width:240px;margin:0;min-width:0}.score small{display:none}.mast .wrap{min-height:50px}.hero h1{max-width:14ch}.keys{gap:5px}.key{font-size:.9rem;padding:6px 8px}.mast a{font-size:.75rem}}
+</style>
+</head>
+<body><a class="skip" href="#enter">Skip to chord entry</a><header class="mast"><div class="wrap"><span class="wordmark"><i class="mark" aria-hidden="true"></i>GrimeBloom</span><a href="../">Pocket Field Tools</a></div></header>
+<main class="wrap"><section class="hero"><div><h1>Chord progression key finder</h1><p>Enter the chords on your music stand. Compare possible keys, see how each chord fits and move the whole progression into a comfortable range.</p></div>
+<div class="score"><em>A four-chord turnaround</em><svg viewBox="0 0 340 92" aria-label="Chord chart showing C, Am, F, G in four measures" role="img"><title>C, Am, F and G in four measures</title><g stroke="#8e9a82" stroke-width="1"><path d="M4 43H335M4 52H335M4 61H335M4 70H335M4 79H335"/></g><g stroke="#25483c" stroke-width="2"><path d="M5 43V79M86 43V79M171 43V79M254 43V79M333 43V79"/></g><g fill="#973c22" font-family="Georgia,serif" font-size="26"><text x="22" y="32">C</text><text x="102" y="32">Am</text><text x="187" y="32">F</text><text x="271" y="32">G</text></g><g fill="#253e32"><path d="M28 71l12-20h6L34 71zm82 0 12-20h6l-12 20zm85 0 12-20h6l-12 20zm82 0 12-20h6l-12 20z"/></g></svg><small>C major and A minor share the same seven notes.</small></div></section>
+<div class="studio"><section class="editor"><h2 id="enter">Your progression</h2><p class="desc">Type up to 16 chords, or add one from the row below. Spaces, commas and bar lines separate chords.</p>
+<div class="js"><label class="label" for="chords">Chord symbols</label><input class="typed" id="chords" type="text" maxlength="400" value="C Am F G" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="help error"><p class="hint" id="help">Try Dm7, G7, Cmaj7. Sharps (#, ♯) and flats (b, ♭) both work.</p><p class="error" id="error" role="status"></p>
+<div class="keys" id="keys" aria-label="Append a chord"></div><div class="actions"><button type="button" class="play" id="play">Play chords</button><button type="button" class="small" id="stop" disabled>Stop</button><button type="button" class="textbtn" id="undo">Remove last</button><button type="button" class="textbtn" id="clear">Clear</button></div><p id="sound-note" class="hint" role="status"></p>
+<div class="samples"><span class="hint" style="margin:0">Examples</span><button type="button" id="major-loop">C – Am – F – G</button><button type="button" id="minor-loop">Am – Dm – E7 – Am</button></div>
+<div class="transpose"><label for="shift">Transpose</label><select id="shift"></select><output id="shifted" for="chords shift"></output><button type="button" class="small" id="copy">Copy transposed chords</button><p id="copied" class="hint" role="status"></p><input class="manual" id="manual" readonly aria-label="Transposed chords to copy" hidden></div></div>
+<noscript><p class="desc">Turn on JavaScript to enter your own chords. The examples below explain the two common readings.</p></noscript></section>
+<section class="analysis" aria-labelledby="read"><h2 id="read">Possible keys</h2><p class="desc" id="rank-note" role="status">C major and A minor both contain C, Am, F and G. Beginning on C gives C major the first tie-break.</p><div id="ranked" class="ranked" aria-label="Inspect a possible key"></div><div id="details"><h3 id="key-title">C major</h3><p id="roman" class="numerals">I · vi · IV · V</p><p id="why" class="hint">These four chords fit the C major scale.</p><ul id="breakdown" class="breakdown"></ul>
+<div class="js"><h3>Which ending sounds like home?</h3><p class="hint" id="landing-help">Hear the same chords twice. Each button adds a different tonic chord at the end. Listen for the landing that makes the whole phrase feel settled.</p><div id="landings" class="ranked" aria-label="Audition possible resolutions"></div><p id="landing-status" class="hint" role="status"></p><button type="button" id="stop-ending" class="candidate" disabled>Stop audio</button></div>
+</div></section></div>
+<div class="lower"><section class="guide"><h2>What makes a chord point home?</h2><p><strong>C Am F G</strong> fits both C major and A minor. A melody landing on C could settle one way. A melody landing on A could settle the other. Chords alone leave that question open.</p><p><strong>Am Dm E7 Am</strong> has a stronger signal. E7 contains G♯, a half step below A. Moving from E7 to Am at the end helps make A sound like home.</p>
+<details><summary>How are the keys ranked?</summary><p>All 12 major and 12 minor tonics are compared. Whole chords that fit earn first priority, followed by the fewest outside chord tones. On a tie, a closing V–I or V–i ranks ahead, then a tonic chord at the end, then a tonic chord at the beginning. Remaining ties are shown in a fixed order. A minor key can also use its major V or V7 with a raised seventh. Those chords are labeled explicitly.</p><p>Each chord occurrence counts. The finder does not hear the melody or rhythm and does not model modulations, modes or secondary dominants as separate keys.</p></details>
+<details><summary>Which chord symbols work?</summary><p>Major <code>C</code>, minor <code>Cm</code>, diminished <code>Cdim</code> or <code>C°</code>, dominant seventh <code>C7</code>, minor seventh <code>Cm7</code>, major seventh <code>Cmaj7</code> or <code>CM7</code>, and suspended fourth <code>Csus4</code>. An unqualified seventh has a major triad and a minor seventh. A sus4 replaces the third with the fourth. Slash-bass chords, extensions and alterations need a different analysis.</p></details>
+</section><aside class="app"><h2>Try a melody on the island</h2><p>GrimeBloom: Island Songs is an iPhone music puzzle game. Place chord stones on a grid and listen to the melody they make.</p><a href="https://apps.apple.com/app/id6832183767?pt=129123876&amp;ct=chord-key-lab&amp;mt=8">See GrimeBloom on the App Store</a></aside></div></main><footer class="wrap footer">Honest Little Apps · <a href="../">Pocket Field Tools</a></footer>
+<script>
+(() => {
+  'use strict';
+  const el=id=>document.getElementById(id);
+  const letters=['C','D','E','F','G','A','B'], natural=[0,2,4,5,7,9,11];
+  const majorNames=['C','D♭','D','E♭','E','F','F♯','G','A♭','A','B♭','B'];
+  const minorNames=['C','C♯','D','E♭','E','F','F♯','G','G♯','A','B♭','B'];
+  const sharpNames=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+  const flatNames=['C','D♭','D','E♭','E','F','G♭','G','A♭','A','B♭','B'];
+  const scales={major:[0,2,4,5,7,9,11],minor:[0,2,3,5,7,8,10]};
+  const kinds={
+    '':{tones:[0,4,7],steps:[0,2,4],word:'major triad'},
+    m:{tones:[0,3,7],steps:[0,2,4],word:'minor triad'},
+    dim:{tones:[0,3,6],steps:[0,2,4],word:'diminished triad'},
+    '7':{tones:[0,4,7,10],steps:[0,2,4,6],word:'dominant seventh'},
+    m7:{tones:[0,3,7,10],steps:[0,2,4,6],word:'minor seventh'},
+    maj7:{tones:[0,4,7,11],steps:[0,2,4,6],word:'major seventh'},
+    sus4:{tones:[0,5,7],steps:[0,3,4],word:'suspended fourth'}
+  };
+  const aliases={'':'',maj:'',major:'',M:'',m:'m',min:'m',minor:'m','-':'m',dim:'dim','°':'dim','º':'dim','7':'7',m7:'m7',min7:'m7',minor7:'m7','-7':'m7',maj7:'maj7',major7:'maj7',M7:'maj7','Δ7':'maj7',sus4:'sus4',sus:'sus4'};
+  const mod=x=>(x%12+12)%12;
+  function tokenize(raw) {
+    return raw.trim().replace(/\b([a-g])(?:-|\s)+(sharp|flat)\b/gi,(_,n,acc)=>n+(acc.toLowerCase()==='flat'?'b':'#'))
+      .replace(/\b([A-Ga-g](?:[#b♯♭])?)\s+(major|minor|dim|sus4)\b/gi,(_,r,q)=>r+q.toLowerCase())
+      .split(/[\s,|;–—]+/u).filter(Boolean);
+  }
+  function parse(token) {
+    const m=/^([a-gA-G])([#b♯♭]?)(.*)$/u.exec(token);
+    if(!m || !Object.hasOwn(aliases,m[3]))return null;
+    const ix=letters.indexOf(m[1].toUpperCase()), acc=m[2].replace('#','♯').replace('b','♭');
+    const root=mod(natural[ix]+(acc==='♯'?1:acc==='♭'?-1:0)), q=aliases[m[3]],symbol=letters[ix]+acc+q;
+    return {root,q,ix,acc,symbol,pitches:kinds[q].tones.map(n=>mod(n+root))};
+  }
+  function spell(pc,index) {
+    let diff=mod(pc-natural[index]);if(diff>6)diff-=12;
+    return letters[index]+(diff>0?'♯'.repeat(diff):'♭'.repeat(-diff));
+  }
+  function spelledChord(c) {return c.pitches.map((n,i)=>spell(n,(c.ix+kinds[c.q].steps[i])%7));}
+  function roman(c,k) {
+    const rel=mod(c.root-k.tonic),steps=scales[k.mode];
+    let degree=steps.indexOf(rel),alter='';
+    if(degree===-1){
+      degree=(c.ix-letters.indexOf(k.name.charAt(0))+7)%7;
+      let delta=mod(rel-steps[degree]);if(delta>6)delta-=12;
+      alter=delta>0?'♯'.repeat(delta):'♭'.repeat(-delta);
+    }
+    let n=['I','II','III','IV','V','VI','VII'][degree];
+    if(['m','m7','dim'].includes(c.q))n=n.toLowerCase();
+    return alter+n+({m7:'7',maj7:'maj7','7':'7',dim:'°',sus4:'sus4'}[c.q]||'');
+  }
+  function isTonic(c,k){return c.root===k.tonic && (k.mode==='major'?['','maj7']:['m','m7']).includes(c.q);}
+  function isDominant(c,k){return c.root===mod(k.tonic+7)&&['','7'].includes(c.q);}
+  function chooseName(tonic,mode,chords) {
+    const base=(mode==='major'?majorNames:minorNames)[tonic], altNames=tonic===1?['D♭','C♯']:tonic===6?['F♯','G♭']:tonic===3?['E♭','D♯']:tonic===8?['A♭','G♯']:tonic===10?['B♭','A♯']:[base];
+    const tonicChord=chords.find(c=>c.root===tonic&&isTonic(c,{tonic,mode}));
+    const input=tonicChord?letters[tonicChord.ix]+tonicChord.acc:null;
+    return input&&altNames.includes(input)?input:base;
+  }
+  function analyze(chords) {
+    const candidates=[];
+    for(const mode of ['major','minor'])for(let tonic=0;tonic<12;tonic++){
+      const name=chooseName(tonic,mode,chords),k={mode,tonic,name},scale=scales[mode].map(n=>mod(tonic+n));
+      const lines=chords.map(c=>{
+        const outside=c.pitches.map((p,i)=>scale.includes(p)?-1:i).filter(i=>i!==-1);
+        const raised=mode==='minor'&&isDominant(c,k)&&outside.length===1&&c.pitches[outside[0]]===mod(tonic+11);
+        return {c,outside,raised,fit:outside.length===0||raised};
+      });
+      const last=chords.at(-1);
+      const cadence=chords.length>1&&isDominant(chords.at(-2),k)&&isTonic(last,k);
+      const scores=[lines.filter(l=>l.fit).length,-lines.reduce((n,l)=>n+(l.raised?0:l.outside.length),0),Number(cadence),Number(isTonic(last,k)),Number(isTonic(chords[0],k))];
+      candidates.push({...k,lines,scores,cadence});
+    }
+    candidates.sort((a,b)=>{for(let i=0;i<a.scores.length;i++)if(a.scores[i]!==b.scores[i])return b.scores[i]-a.scores[i];return 0;});
+    return candidates;
+  }
+  function make(tag,text){const n=document.createElement(tag);n.textContent=text;return n;}
+  let chords=[],rank=[],selected=0,toneCtx=null,voices=[],stopTimer,playRequest=0;
+  const prefersFlat=()=>chords.filter(c=>c.acc==='♭').length>chords.filter(c=>c.acc==='♯').length;
+  function transpose() {
+    if(!chords.length)return '';
+    const amount=Number(el('shift').value);if(amount===0)return chords.map(c=>c.symbol).join(' ');
+    const names=prefersFlat()||(!chords.some(c=>c.acc)&&amount<0)?flatNames:sharpNames;
+    return chords.map(c=>names[mod(c.root+amount)]+c.q).join(' ');
+  }
+  function showShift(){el('shifted').textContent=transpose();el('copied').textContent='';el('manual').hidden=true;}
+  function renderCandidate(i){
+    selected=i;const k=rank[i];if(!k)return;
+    el('ranked').querySelectorAll('button').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+    el('key-title').textContent=k.name+' '+k.mode;
+    el('roman').textContent=chords.map(c=>roman(c,k)).join(' · ');
+    const fits=k.scores[0],raised=k.lines.filter(l=>l.raised).length;
+    let count=fits+' of '+chords.length+' '+(chords.length===1?'chord':'chords')+' supported in this key.';
+    if(raised)count+=' The dominant uses the raised seventh of minor.';
+    if(k.cadence)count+=' The closing dominant resolves to the tonic.';
+    el('why').textContent=count;
+    el('breakdown').replaceChildren();
+    k.lines.forEach(l=>{
+      const li=make('li',''),notes=spelledChord(l.c);
+      let annotation=l.raised?'Raised leading tone '+notes[l.outside[0]]+' in minor.':l.outside.length?'Outside the scale: '+l.outside.map(o=>notes[o]).join(', ')+'.':'In the scale.';
+      li.append(make('strong',l.c.symbol),make('span',notes.join(' · ')+' — '+kinds[l.c.q].word+'. '+annotation));el('breakdown').append(li);
+    });
+    const relativeMode=k.mode==='major'?'minor':'major',relativeTonic=mod(k.tonic+(k.mode==='major'?-3:3));
+    const relative=rank.find(other=>other.mode===relativeMode&&other.tonic===relativeTonic);
+    el('landings').replaceChildren();el('landing-status').textContent='';
+    el('landing-help').textContent='Hear the same progression with two possible resolutions. Each button adds one final tonic chord. '+(relative.scores[0]===k.scores[0]?'These keys support the same number of entered chords.':relative.name+' '+relative.mode+' supports '+relative.scores[0]+' of '+chords.length+' entered chords.');
+    for(const ending of [k,relative]){const b=make('button','End on '+ending.name+' '+ending.mode);b.className='candidate';b.type='button';b.addEventListener('click',()=>playProgression(ending));el('landings').append(b);}
+  }
+  function silence(){playRequest++;clearTimeout(stopTimer);voices.forEach(o=>{try{o.stop();}catch{}});voices=[];el('stop').disabled=true;el('stop-ending').disabled=true;}
+  function render(){
+    silence();el('sound-note').textContent='';el('landing-status').textContent='';
+    const tokens=tokenize(el('chords').value);let message='';
+    if(!tokens.length)message='Enter a chord or choose an example.';
+    else if(tokens.length>16)message='Use up to 16 chords in one progression.';
+    const parsed=tokens.map(parse), invalid=tokens.filter((_,i)=>!parsed[i]);
+    if(!message&&invalid.length)message='Unrecognized chord'+(invalid.length>1?'s':'')+': '+[...new Set(invalid)].join(', ')+'. See supported chord symbols below.';
+    chords=message?[]:parsed;el('chords').setAttribute('aria-invalid',String(Boolean(message&&tokens.length)));
+    el('error').textContent=message;el('play').disabled=!chords.length;el('copy').disabled=!chords.length;el('undo').disabled=!tokens.length;showShift();
+    el('ranked').replaceChildren();el('details').hidden=!chords.length;
+    if(!chords.length){rank=[];el('rank-note').textContent='Add valid chord symbols to compare keys.';return;}
+    rank=analyze(chords);const top=rank[0],equiv=rank.filter(k=>k.scores[0]===top.scores[0]&&k.scores[1]===top.scores[1]);
+    el('rank-note').textContent=equiv.length===1?'Best chord fit: '+top.name+' '+top.mode+'. Compare the next closest readings below.':equiv.length+' keys tie on chord fit. The beginning and ending can help suggest a tonic. Compare the closest readings below.';
+    rank.slice(0,4).forEach((k,i)=>{const b=make('button',k.name+' '+k.mode);b.type='button';b.className='candidate';b.addEventListener('click',()=>renderCandidate(i));el('ranked').append(b);});renderCandidate(0);
+  }
+  function setValue(s){el('chords').value=s;render();}
+  ['C','Dm','Em','F','G','Am','D7','E7','G7','Bdim'].forEach(s=>{
+    const b=make('button',s);b.type='button';b.className='key';b.setAttribute('aria-label','Add '+s);
+    b.addEventListener('click',()=>{if(tokenize(el('chords').value).length>=16){el('error').textContent='Remove a chord before adding another.';return;}setValue((el('chords').value.trim()+' '+s).trim());});el('keys').append(b);
+  });
+  for(let i=-11;i<=11;i++){
+    const opt=make('option',i===0?'Original pitch':(i>0?'+':'−')+Math.abs(i)+' semitone'+(Math.abs(i)===1?'':'s'));opt.value=i;el('shift').append(opt);
+  }
+  el('shift').value='0';el('shift').addEventListener('change',showShift);
+  el('major-loop').addEventListener('click',()=>setValue('C Am F G'));el('minor-loop').addEventListener('click',()=>setValue('Am Dm E7 Am'));
+  el('clear').addEventListener('click',()=>{setValue('');el('chords').focus();});el('undo').addEventListener('click',()=>setValue(tokenize(el('chords').value).slice(0,-1).join(' ')));
+  el('chords').addEventListener('input',render);for(const id of ['stop','stop-ending'])el(id).addEventListener('click',()=>{silence();el('sound-note').textContent='Playback stopped.';el('landing-status').textContent='';});
+  el('copy').addEventListener('click',async()=>{const out=transpose();if(!out)return;try{await navigator.clipboard.writeText(out);el('copied').textContent='Chords copied.';}catch{el('manual').hidden=false;el('manual').value=out;el('manual').focus();el('manual').select();el('copied').textContent='Copy the selected chords.';}});
+  async function playProgression(ending=null){
+    silence();el('sound-note').textContent='';el('landing-status').textContent='';
+    const request=playRequest,steps=chords.slice(),Audio=window.AudioContext||window.webkitAudioContext;
+    const status=el(ending?'landing-status':'sound-note');
+    if(!Audio){status.textContent='Audio is unavailable in this browser. The notes for each chord are listed under Possible keys.';return;}
+    if(ending)steps.push(parse(ending.name+(ending.mode==='minor'?'m':'')));
+    try{
+      toneCtx ||=new Audio();await toneCtx.resume();
+      if(!steps.length||request!==playRequest)return;
+      let prior=null;const start=toneCtx.currentTime+.035,speed=.77;
+      steps.forEach((ch,i)=>{
+        const pitches=ch.pitches.map(pc=>48+pc);
+        let options=[];for(let j=0;j<pitches.length;j++){const mid=pitches.map((p,n)=>p+(n<j?12:0)).sort((a,b)=>a-b);for(const oct of [-12,0,12]){const notes=mid.map(n=>n+oct);if(notes[0]>=45&&notes.at(-1)<=79)options.push(notes);}}
+        const cost=notes=>prior?notes.reduce((sum,n)=>sum+Math.min(...prior.map(m=>Math.abs(m-n))),0)+prior.reduce((sum,n)=>sum+Math.min(...notes.map(m=>Math.abs(m-n))),0):Math.abs(notes[0]-52);
+        options.sort((a,b)=>cost(a)-cost(b));const voice=options[0]||pitches;prior=voice;
+        if(ending&&i===steps.length-1)voice.unshift(36+ending.tonic);
+        voice.forEach((m,n)=>{const osc=toneCtx.createOscillator(),gain=toneCtx.createGain();const at=start+i*speed+n*.013;osc.type='triangle';osc.frequency.value=440*2**((m-69)/12);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(.075,at+.026);gain.gain.exponentialRampToValueAtTime(.0001,at+.68);osc.connect(gain);gain.connect(toneCtx.destination);osc.start(at);osc.stop(at+.7);osc.onended=()=>{osc.disconnect();gain.disconnect();};voices.push(osc);});
+      });el('stop').disabled=false;el('stop-ending').disabled=false;status.textContent=ending?'Playing your progression, then '+ending.name+' '+ending.mode+'.':'Playing the entered progression.';stopTimer=setTimeout(()=>{silence();status.textContent='Playback finished.';},(steps.length*speed+.11)*1000);
+    }catch{silence();status.textContent='Audio is unavailable on this device. The chord tones are listed under Possible keys.';}
+  }
+  el('play').addEventListener('click',()=>playProgression());document.documentElement.classList.add('enhanced');render();
+})();
+</script></body></html>
