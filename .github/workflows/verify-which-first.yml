@@ -54,7 +54,7 @@ jobs:
                   if tag == 'a' and 'href' in a:
                       self.hrefs.append(a['href'])
                       if 'data-store' in a: self.stores.append(a['href'])
-          uris = [x.text for x in ET.fromstring(raw).findall('.//{*}loc')]
+          uris = [x.text for x in ET.fromstring(raw).findall('{*}url/{*}loc')]
           guides = [u for u in uris if u != base]
           assert len(set(guides)) == 21 and all('embed-' not in g for g in guides)
           hub = Links()
@@ -63,6 +63,9 @@ jobs:
           slides = next(h for h in hub.hrefs if 'docs.google.com/presentation/' in h)
           assert b'Which iPhone App Fits Today?' in fetch(slides)
           def test_guide(url):
+              card = base+'cards/'+url.rsplit('/',1)[-1].removesuffix('.html')+'.jpg'
+              with Image.open(io.BytesIO(fetch(card))) as art:
+                  assert art.size == (1000,1500) and art.format == 'JPEG'
               filename = url.rsplit('/', 1)[-1]
               ids = []
               for dst,tag in [(url,'which-guide'),(base + 'embed-' + filename,'which-embed')]:
