@@ -1,0 +1,402 @@
+[
+  {
+    "id": "6796910918",
+    "title": "Write a clearer caregiver handoff",
+    "hook": "The phone shows a reminder. What can the next caregiver actually know?",
+    "sessions": [
+      {
+        "name": "Read the reminder history",
+        "task": "Read the two timestamps and choose the one sentence a second caregiver could verify. Underline the word that keeps the outcome open.",
+        "min": 3,
+        "slug": "reminder-seen-or-action-confirmed"
+      },
+      {
+        "name": "Put the call and the note in order",
+        "task": "Arrange the four events from the call through the later read. Point to the timestamp that belongs to the conversation itself.",
+        "min": 4,
+        "slug": "care-log-entry-versus-event-time"
+      },
+      {
+        "name": "Draft the evening handoff",
+        "task": "Imagine a caller at 7:15 says they saw the reminder and gives no further update. Write a handoff that preserves both what the caller said and what remains unknown.",
+        "min": 4,
+        "slug": "caregiver-reminder-handoff-note"
+      }
+    ]
+  },
+  {
+    "id": "6796299594",
+    "title": "Close the laptop with tomorrow already started",
+    "hook": "What would you leave on the desk if someone else had to finish your work in the morning?",
+    "sessions": [
+      {
+        "name": "Leave a bookmark in the work",
+        "task": "Picture a half-finished presentation. Record the last slide you completed and the first edit you would make after breakfast.",
+        "min": 4,
+        "slug": "evening-work-shutdown-note"
+      },
+      {
+        "name": "Pack the bag backwards",
+        "task": "Start with tomorrow’s bag zipped. Arrange the form, signature and packing steps in the order they need to happen tonight.",
+        "min": 3,
+        "slug": "bedtime-checklist-departure-order"
+      },
+      {
+        "name": "Give three priorities a finish line",
+        "task": "Identify the three checkable priorities in the exercise. Replace one entry with a task from your own morning and say exactly how you’ll know it’s done.",
+        "min": 5,
+        "slug": "tomorrows-three-priorities"
+      }
+    ]
+  },
+  {
+    "id": "6795311726",
+    "title": "Give a focus score a fair rematch",
+    "hook": "A better score is hard to interpret if the target, timer and room all changed.",
+    "sessions": [
+      {
+        "name": "Catch the swapped letters",
+        "task": "Scan the three labels against TRACES and choose the one with C and E reversed. Say the two changed positions before revealing the answer.",
+        "min": 3,
+        "slug": "find-the-odd-letter-pair-visual-scan"
+      },
+      {
+        "name": "Separate a miss from a false alarm",
+        "task": "Sort each sample tap by what was on screen and what the player did. Explain why an extra tap and a missed target belong in separate columns.",
+        "min": 4,
+        "slug": "target-counting-drill-hits-misses-and-false-alarms"
+      },
+      {
+        "name": "Set up the rematch",
+        "task": "Compare the three setups with Friday’s silent, 30-second round. Choose the repeat you would accept and write down both settings for next time.",
+        "min": 3,
+        "slug": "compare-focus-test-scores-with-the-same-rules"
+      }
+    ]
+  },
+  {
+    "id": "6795713307",
+    "title": "Run a three-event skills meet",
+    "hook": "A quick hand helps, but reading the rule decides who wins a tied race.",
+    "sessions": [
+      {
+        "name": "Call the arrow switch",
+        "task": "On odd turns call the arrow as shown. On even turns call its opposite. Choose the three-call sequence before checking it.",
+        "min": 3,
+        "slug": "alternating-arrow-rule-switch-challenge"
+      },
+      {
+        "name": "Score the signal pairs",
+        "task": "Give a dot one point and a dash three. Score each pair and explain which single substitution would increase a total by two.",
+        "min": 4,
+        "slug": "symbol-code-matching-practice"
+      },
+      {
+        "name": "Judge the tied sprint",
+        "task": "Rank the three runners under the posted rules. Announce first place and name the number that broke the tie.",
+        "min": 3,
+        "slug": "sort-sprint-times-with-tiebreaks"
+      }
+    ]
+  },
+  {
+    "id": "6794488304",
+    "title": "Restart the task you keep putting off",
+    "hook": "Getting back to work is easier when the next move is small enough to point at.",
+    "sessions": [
+      {
+        "name": "Start with the envelope",
+        "task": "There’s one sealed envelope on the desk. Choose an action you could take in ten seconds and describe what the desk would look like afterward.",
+        "min": 2,
+        "slug": "turn-a-vague-task-into-a-first-action"
+      },
+      {
+        "name": "Write the missing first line",
+        "task": "Choose an overdue email. Draft only the greeting and the one question the recipient can answer, then save those two lines.",
+        "min": 5,
+        "slug": "first-step-for-an-overdue-email"
+      },
+      {
+        "name": "Leave yourself a restart note",
+        "task": "Pretend the phone rings halfway through your reply. Leave the file location, last finished line and next edit for the person returning to the desk: you.",
+        "min": 3,
+        "slug": "restart-note-for-an-interrupted-task"
+      }
+    ]
+  },
+  {
+    "id": "6795610975",
+    "title": "Finish the phone errand you opened the app for",
+    "hook": "Opening the group chat takes a second. Decide what will count as the end of the visit.",
+    "sessions": [
+      {
+        "name": "Name the errand",
+        "task": "Pick a phone app you open for several reasons. Write down today’s one job and a finish you could see on screen.",
+        "min": 3,
+        "slug": "app-access-intention-note"
+      },
+      {
+        "name": "Find the gate-number exit",
+        "task": "You opened a group chat to send a gate number. Pick a stopping point you can reach even if nobody replies.",
+        "min": 2,
+        "slug": "choose-an-exit-cue-for-a-phone-app"
+      },
+      {
+        "name": "Read the pass history",
+        "task": "Put the four access events in order. Work out how long elapsed between the first pass expiring and the next request.",
+        "min": 4,
+        "slug": "find-when-a-timed-app-pass-ended"
+      }
+    ]
+  },
+  {
+    "id": "6794421070",
+    "title": "Try that conversation opener again",
+    "hook": "A late reply is a timestamp. The story attached to it can change the entire conversation.",
+    "sessions": [
+      {
+        "name": "Start with the message thread",
+        "task": "Read the two message times. Choose an opening line both people could check just by looking at the thread.",
+        "min": 3,
+        "slug": "observation-or-assumption-text"
+      },
+      {
+        "name": "Make one answerable request",
+        "task": "Imagine the kitchen table is covered with yesterday’s boxes. Draft a request that names the problem, one action and a time the other person can accept or change.",
+        "min": 5,
+        "slug": "rewrite-household-request"
+      },
+      {
+        "name": "Give back an interrupted turn",
+        "task": "You interrupted a story about a hard commute. Write two lines that acknowledge the interruption and leave room for the speaker to finish when ready.",
+        "min": 4,
+        "slug": "repair-text-after-interrupting"
+      }
+    ]
+  },
+  {
+    "id": "6792827344",
+    "title": "Save an ordinary detail before it disappears",
+    "hook": "A future letter can take you back to a chipped mug or a half-unpacked room in a single line.",
+    "sessions": [
+      {
+        "name": "Bottle a Sunday moment",
+        "task": "Choose one object on the table, a line someone said and the next thing that happened. Read the short letter back and swap any vague word for a detail you remember.",
+        "min": 6,
+        "slug": "ordinary-sunday-memory-letter"
+      },
+      {
+        "name": "Write from the half-unpacked room",
+        "task": "Imagine only one moving box is open. Name an object and a sound in the room, then ask your settled-in self what happened to that object.",
+        "min": 5,
+        "slug": "letter-to-future-self-moving-day"
+      },
+      {
+        "name": "Leave an answerable question",
+        "task": "Compare three questions for someone finishing a pottery class. Pick the one you could answer after a wonderful class or a messy one, then adapt it to a date on your calendar.",
+        "min": 4,
+        "slug": "future-self-question-writing-game"
+      }
+    ]
+  },
+  {
+    "id": "6794772046",
+    "title": "Take a men’s Bible study into the week",
+    "hook": "Turn a detail from the reading into one action you can remember when the workday gets busy.",
+    "sessions": [
+      {
+        "name": "Read the scene in Mark 2",
+        "task": "Read Mark 2:1–5, then sort the three lines in the exercise. Identify which describes the scene, which addresses God and which names something the writer will do.",
+        "min": 8,
+        "slug": "devotional-prayer-observation-action"
+      },
+      {
+        "name": "Choose one appointment for the action",
+        "task": "Pick a passage and a moment already on your calendar, such as the walk to work. Write one small response you could carry out at that time.",
+        "min": 5,
+        "slug": "mens-devotional-one-action-card"
+      },
+      {
+        "name": "Ask about the follow-through",
+        "task": "Picture meeting a friend a week after the study. Choose a question that invites an honest example, including what happened if the plan went badly.",
+        "min": 3,
+        "slug": "small-group-follow-through-question"
+      }
+    ]
+  },
+  {
+    "id": "6792393696",
+    "title": "See where the extra screen minutes go",
+    "hook": "Ten more minutes can look free until you put the next thing on the same clock.",
+    "sessions": [
+      {
+        "name": "Find the hidden overlap",
+        "task": "Compare the phone window with the bag-packing window. Mark the start and finish of the five minutes claimed by both.",
+        "min": 3,
+        "slug": "find-an-overlap-in-a-screen-time-plan"
+      },
+      {
+        "name": "Balance a borrowed-minute ledger",
+        "task": "Follow the two borrow entries and the one return. Put the balances in order and work out what remains to be returned.",
+        "min": 4,
+        "slug": "screen-time-borrowing-ledger-example"
+      },
+      {
+        "name": "Price one real trade-off in minutes",
+        "task": "Pick an activity you’re tempted to extend tonight. Record the extra minutes and the specific next plan that would move if you used them.",
+        "min": 3,
+        "slug": "screen-time-tradeoff-note"
+      }
+    ]
+  },
+  {
+    "id": "6792019825",
+    "title": "Give the household contact card a rehearsal",
+    "hook": "If two versions of a household plan are in the drawer, which one should everyone reach for?",
+    "sessions": [
+      {
+        "name": "Pick the currently verified card",
+        "task": "Compare the three sample revisions. Choose the one the household last checked and explain why a freshly printed draft can still be old.",
+        "min": 3,
+        "slug": "find-the-current-family-contact-card"
+      },
+      {
+        "name": "Name the person behind each role",
+        "task": "Match the three fictional contact roles with their descriptions. Check privately that your own household would use the same words for each role.",
+        "min": 4,
+        "slug": "label-household-backup-contacts"
+      },
+      {
+        "name": "Describe the agreed meeting place",
+        "task": "Using a fictional station or your household’s existing plan, name one entrance, a fixed landmark and the agreed alternate. Read the description to a partner and see whether you picture the same spot.",
+        "min": 6,
+        "slug": "family-meeting-place-description"
+      }
+    ]
+  },
+  {
+    "id": "6787609925",
+    "title": "Choose the upgrade that actually moves output",
+    "hook": "Your fastest printer can fill the room while the slow sorter holds up every finished token.",
+    "sessions": [
+      {
+        "name": "Read the workshop counters",
+        "task": "Match the fictional workshop’s three readings to balance, rate and capacity. Point out which one would tell you that storage is almost full when compared with the balance.",
+        "min": 3,
+        "slug": "idle-game-resource-labels"
+      },
+      {
+        "name": "Find the limiting machine",
+        "task": "Trace a token from the printer to the packer and choose one upgrade. Predict the new finished tokens per minute before opening the explanation.",
+        "min": 4,
+        "slug": "idle-game-bottleneck-puzzle"
+      },
+      {
+        "name": "Set an upgrade test",
+        "task": "Pick one upgrade and two equal-length test runs. Write down which setting stays fixed and leave room to compare output made during each run.",
+        "min": 5,
+        "slug": "idle-game-upgrade-test-log"
+      }
+    ]
+  },
+  {
+    "id": "6787641780",
+    "title": "Read the obstacle before you flip",
+    "hook": "One repeated barrier is enough to catch a runner who changes lanes on every beat.",
+    "sessions": [
+      {
+        "name": "Call the four safe lanes",
+        "task": "Read the floor and ceiling barriers aloud. Choose the four lanes that clear them and find the two gates where the runner can stay put.",
+        "min": 3,
+        "slug": "gravity-runner-lane-switch-puzzle"
+      },
+      {
+        "name": "Diagnose a failed replay",
+        "task": "Trace each runner’s flips until the first floor barrier. Match each replay with the mistake and say why an early second flip can undo a good first one.",
+        "min": 4,
+        "slug": "runner-replay-error-diagnosis"
+      },
+      {
+        "name": "Build a caller’s course",
+        "task": "Name your two obstacles and build a short course. Give a partner the spoken callout while keeping the answer key out of sight.",
+        "min": 5,
+        "slug": "gravity-runner-callout-card"
+      }
+    ]
+  },
+  {
+    "id": "6788619891",
+    "title": "Run a ten-minute after-school learning circuit",
+    "hook": "A word ladder, a pencil puzzle and a missing mitten give a reader three small wins with very little setup.",
+    "sessions": [
+      {
+        "name": "Walk from CAT to DOG",
+        "task": "Say each word as you put the ladder in order. Point to the one letter that changes at every step.",
+        "min": 3,
+        "slug": "short-vowel-word-ladder"
+      },
+      {
+        "name": "Share the pencil box",
+        "task": "Find the trays that divide all 18 pencils equally among three tables. Have the learner explain how they checked both the total and the equal groups.",
+        "min": 3,
+        "slug": "pencil-box-equal-groups"
+      },
+      {
+        "name": "Follow the missing mitten",
+        "task": "Read Ava’s two-sentence story together. Match each clue, then point to the words that distinguish where the mitten was found from where it was taken.",
+        "min": 4,
+        "slug": "story-clues-read-and-match"
+      }
+    ]
+  },
+  {
+    "id": "6787461078",
+    "title": "Read a trigger log without filling in the gaps",
+    "hook": "Two notes at the bus stop tell you something about two moments. What else can you honestly say?",
+    "sessions": [
+      {
+        "name": "Label one recorded break",
+        "task": "Read the fictional log and separate the setting, the cue and the next action. Point to the exact change the person noticed.",
+        "min": 3,
+        "slug": "trigger-versus-next-action"
+      },
+      {
+        "name": "Check the two-entry claim",
+        "task": "Read the Tuesday and Friday entries. Choose the summary those two entries support, then name one question the diary leaves open.",
+        "min": 3,
+        "slug": "read-a-craving-log-without-guessing"
+      },
+      {
+        "name": "Draft an alternative break",
+        "task": "Pick a time and place for a short break and choose something you would actually like to do. Turn those details into a low-pressure invitation you can keep or share.",
+        "min": 4,
+        "slug": "vape-break-alternative-invitation"
+      }
+    ]
+  },
+  {
+    "id": "6787559121",
+    "title": "Catch the renewal before the next charge",
+    "hook": "A receipt can show three different dates. Only one tells you when the next charge is due.",
+    "sessions": [
+      {
+        "name": "Read the next-charge line",
+        "task": "Read the sample receipt and identify its next automatic charge date. Pick an earlier day when you would have time to review the service.",
+        "min": 3,
+        "slug": "recognize-a-renewal-date-on-a-receipt"
+      },
+      {
+        "name": "Untangle the trial notices",
+        "task": "Put the May notices in date order. Mark the final trial day and the planned first charge as two separate events.",
+        "min": 4,
+        "slug": "put-subscription-trial-notices-in-order"
+      },
+      {
+        "name": "Write a keep-or-cancel test",
+        "task": "Choose a subscription, a review date and one concrete thing you expect to use before then. Save the note so you can compare it with what actually happened.",
+        "min": 5,
+        "slug": "subscription-renewal-decision-note"
+      }
+    ]
+  }
+]
