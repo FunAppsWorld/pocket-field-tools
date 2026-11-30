@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Read a changing marble track one hazard ahead",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Read a changing marble track one hazard ahead",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Read beyond the switch",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/f8/5c/07f85c0c-37b5-958f-8268-4d425582aff4/01_weather_dial_gameplay.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open RushOrb on iPhone",
+      "url": "https://apps.apple.com/app/id6819697945?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/94/40/93944062-13ce-3468-8fc7-2cc521f69b2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

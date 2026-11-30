@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Build a ten-minute devotional around one concrete action",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Build a ten-minute devotional around one concrete action",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Three minutes for prayer and action",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/61/a5/6e61a5fb-5478-e565-e110-85dceda822af/01_today_hero_day_1.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open FORGED on iPhone",
+      "url": "https://apps.apple.com/app/id6794772046?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/c9/0c/22c90c50-191d-7288-ce0a-f55d769c9e2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

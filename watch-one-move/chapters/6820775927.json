@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Turn a proverb into a calmer first sentence",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Turn a proverb into a calmer first sentence",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Ask for the other side",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/fd/25/43fd2518-7396-cdde-27ec-54cb9a344ec3/01_hero_what_would_you_do.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Lampstep on iPhone",
+      "url": "https://apps.apple.com/app/id6820775927?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/55/04/13550496-067c-3216-ad42-f3d45db68405/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

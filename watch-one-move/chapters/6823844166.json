@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Predict the second consequence of a game decision",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Predict the second consequence of a game decision",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Move the second pickup too",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/07/30/b807307b-86f4-02a2-55bf-0ed590b41b45/01_meet_the_neighbours.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Oopsville on iPhone",
+      "url": "https://apps.apple.com/app/id6823844166?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/ab/33/d9ab3387-543d-7b2a-8f77-7dba049dbf8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}
