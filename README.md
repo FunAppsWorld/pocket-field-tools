@@ -1,5 +1,7 @@
 # Pocket Field Tools
 
+[Open Pocket Diagram Studio](https://funappsworld.github.io/pocket-field-tools/diagram-studio/?via=profile) to edit 200 worked examples and export a PNG or SVG. [Browse the verified app directory](https://funappsworld.github.io/pocket-field-tools/diagram-studio/app-directory.html).
+
 Free browser projects by Honest Little Apps. The original four tools can also run as standalone HTML files. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
 
 - [Everyday Rehearsals](https://funappsworld.github.io/pocket-field-tools/rehearsals/) — Search 200 practical activities. [Teacher imports](https://funappsworld.github.io/pocket-field-tools/rehearsals/teaching.html) include Anki, Quizlet and Canvas QTI files.
