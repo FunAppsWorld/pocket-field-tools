@@ -1,0 +1,19 @@
+name: Verify published field guides
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'field-guides/**'
+      - 'scripts/verify-field-guides.py'
+      - '.github/workflows/verify-field-guides.yml'
+permissions:
+  contents: read
+jobs:
+  public-routes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public activities, App Store listings and Apple Smart App Banners
+        run: python3 scripts/verify-field-guides.py
