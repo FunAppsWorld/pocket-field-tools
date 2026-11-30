@@ -1,0 +1,253 @@
+name: Verify Language Room routes and mobile funnels
+on:
+  pull_request:
+    paths: ['language-room/**', '.github/workflows/verify-language-room.yml']
+  push:
+    branches: [main]
+    paths: ['language-room/**', '.github/workflows/verify-language-room.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * 2'
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    env:
+      CHECK_PUBLIC: ${{ github.event_name != 'push' || contains(github.event.head_commit.message, '[live-check]') }}
+      PUBLIC_ROOM: https://funappsworld.github.io/pocket-field-tools/language-room/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check sitemap, discoverability, app coverage and storefront attribution
+        shell: bash
+        run: |
+          python - <<'PY'
+          import csv, json, os, re, time
+          import xml.etree.ElementTree as ET
+          from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
+          from io import StringIO
+          from pathlib import Path
+          from urllib.parse import parse_qs, urlsplit
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+
+          room = os.environ["PUBLIC_ROOM"]
+          root = Path("language-room")
+          live = (os.environ["GITHUB_EVENT_NAME"] != "pull_request" and os.environ["CHECK_PUBLIC"] == "true")
+          markets = {"fr","ca","mx","es","us"}
+          def read_public(url):
+              for attempt in range(3):
+                  try:
+                      request = Request(url,headers={"User-Agent":"LanguageRoomQA/1.0"})
+                      with urlopen(request,timeout=15) as response:
+                          assert response.status == 200, url
+                          return response.read().decode("utf-8-sig")
+                  except (HTTPError,URLError,TimeoutError) as error:
+                      if attempt == 2 or isinstance(error,HTTPError) and error.code not in {429,500,502,503,504}:
+                          raise
+                      time.sleep(1+attempt)
+
+          def routes(xml):
+              urls = [e.text for e in ET.fromstring(xml).findall("{*}url/{*}loc")]
+              assert len(urls) >= 51 and len(urls) == len(set(urls)), "Missing or duplicate routes"
+              assert all(u.startswith(room) and "?" not in u and "#" not in u for u in urls)
+              return set(urls)
+          urls = routes((root/"sitemap.xml").read_text(encoding="utf-8"))
+          files = {room+p.relative_to(root).as_posix().removesuffix("index.html") for p in root.rglob("*.html")}
+          assert urls == files, ("sitemap drift",urls ^ files)
+          if live:
+              assert urls == routes(read_public(room+"sitemap.xml")), "Published sitemap differs from source"
+
+          class Page(HTMLParser):
+              def __init__(self,body):
+                  super().__init__()
+                  self.tags = []
+                  self.feed(body)
+              def handle_starttag(self,tag,attrs):
+                  self.tags.append((tag,dict(attrs)))
+              def matches(self,tag,key=None,value=None):
+                  return [a for t,a in self.tags if t == tag and (key is None or key in a and (value is None or a[key] == value))]
+
+          def store(href,market,app,tag=None):
+              u = urlsplit(href)
+              assert u.scheme == "https" and u.hostname == "apps.apple.com", href
+              assert u.path.startswith("/"+market+"/app/") and u.path.endswith("/id"+app), href
+              if tag:
+                  q = parse_qs(u.query)
+                  assert q.get("ct") == [tag] and q.get("pt") == ["129123876"] and q.get("mt") == ["8"], href
+
+          def inspect(url,body):
+              doc = Page(body)
+              lang = url[len(room):].split("/")[0] or "en"
+              assert doc.matches("html")[0].get("lang") == lang, url
+              assert len(doc.matches("h1")) == len(doc.matches("title")) == 1, url
+              assert [a["href"] for a in doc.matches("link","rel","canonical")] == [url], url
+              assert doc.matches("meta","name","description")[0]["content"].strip(), url
+              assert not any("noindex" in a.get("content","").lower() for a in doc.matches("meta","name","robots")), url
+              alt, ids, paid = {}, set(), {}
+              if lang == "en":
+                  return alt, ids, paid
+              alt = {a["hreflang"]:a["href"] for a in doc.matches("link","rel","alternate") if a.get("hreflang") in {"fr","es"}}
+              assert set(alt) == {"fr","es"} and alt[lang] == url and set(alt.values()) <= urls, url
+              products = doc.matches("article","data-product")
+              if products:
+                  native = json.loads(re.search(r'<script>window\.marketData=(.*?);</script>',body,re.S)[1])
+                  ids = {a["data-product"] for a in products}
+                  assert ids == set(native) == {a["data-id"] for a in doc.matches("a","data-scenario")}, url
+                  anchors = doc.matches("a","data-out")
+                  assert len(products) == len(anchors), url
+                  for product,anchor in zip(products,anchors):
+                      app = product["data-product"]
+                      store(anchor["href"],"fr" if lang == "fr" else "mx",app,"lr-"+lang+"-web")
+                      data = native[app]
+                      for market in markets:
+                          record = data[market]
+                          store(record["url"],market,app)
+                          assert record["price"] >= 0 and record["title"] and re.fullmatch("[A-Z]{3}",record["currency"]), (url,app)
+                      if data["ca"]["price"] > 0 and data["us"]["price"] > 0:
+                          paid[app] = url
+              elif url.endswith(("parking.html","call.html","gate.html")):
+                  name = url.rsplit("/",1)[1].split(".")[0]
+                  app = {"parking":"6830919010","call":"6830901901","gate":"6824098747"}[name]
+                  anchors = doc.matches("a","data-market")
+                  assert {a["data-market"] for a in anchors} >= ({"fr","ca"} if lang == "fr" else {"mx","es"}), url
+                  for anchor in anchors:
+                      store(anchor["href"],anchor["data-market"],app,"lr-"+lang+"-tool")
+              return alt, ids, paid
+
+          def check(url):
+              path = url[len(room):]
+              source = inspect(url,(root/(path+"index.html" if not path or path.endswith("/") else path)).read_text(encoding="utf-8"))
+              if live:
+                  assert inspect(url,read_public(url)) == source, "Public routing differs from source at "+url
+              return url,source
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              checked = dict(pool.map(check,sorted(urls)))
+          rows = list(csv.DictReader(StringIO((root/"storefront-routes.csv").read_text(encoding="utf-8-sig"))))
+          catalog = {r["app_id"] for r in rows}
+          assert len(catalog) == len(rows) >= 49
+          cases = {}
+          for lang,col in [("fr","french_guide"),("es","spanish_guide")]:
+              found, paid = set(), {}
+              for url,(alt,ids,choices) in checked.items():
+                  if url.startswith(room+lang+"/"):
+                      found |= ids
+                      paid.update(choices)
+                      for dest in alt.values():
+                          assert checked[dest][0].get(lang) == url, (url,dest)
+              assert found == catalog and paid, lang
+              for row in rows:
+                  url,anchor = row[col].split("#")
+                  assert row["app_id"] in checked[url][1] and anchor == "app-"+row["app_id"], row[col]
+              app,url = next(iter(sorted(paid.items())))
+              cases[lang] = {"app":app,"guide":url.removeprefix(room)}
+          Path(os.environ["RUNNER_TEMP"],"room_cases.json").write_text(json.dumps(cases),encoding="utf-8")
+          print(f"Verified {len(urls)} routes, {len(catalog)} apps in both languages and five storefronts; live={live}.")
+          PY
+      - name: Install Chromium
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Exercise mobile filters, pricing, organic campaigns and browser tools
+        shell: bash
+        run: |
+          folder="$RUNNER_TEMP/room-server"
+          mkdir -p "$folder"
+          ln -s "$GITHUB_WORKSPACE" "$folder/pocket-field-tools"
+          python -m http.server 8042 --bind 127.0.0.1 --directory "$folder" > "$RUNNER_TEMP/room-http.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" || true' EXIT
+          curl --silent --show-error --fail --retry 5 --retry-connrefused http://127.0.0.1:8042/pocket-field-tools/language-room/ >/dev/null
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from urllib.parse import parse_qs, urlsplit
+          from playwright.sync_api import sync_playwright, expect
+
+          tests = json.loads(Path(os.environ["RUNNER_TEMP"],"room_cases.json").read_text())
+          origins = ["http://127.0.0.1:8042/pocket-field-tools/language-room/"]
+          if (os.environ["GITHUB_EVENT_NAME"] != "pull_request" and os.environ["CHECK_PUBLIC"] == "true"):
+              origins.append(os.environ["PUBLIC_ROOM"])
+          def tracking(href,market,tag,app):
+              u = urlsplit(href)
+              assert u.hostname == "apps.apple.com" and u.path.startswith("/"+market+"/app/") and u.path.endswith("/id"+app), href
+              q = parse_qs(u.query)
+              assert q.get("ct") == [tag] and q.get("pt") == ["129123876"] and q.get("mt") == ["8"], href
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for base in origins:
+                  for lang in ("fr","es"):
+                      context = browser.new_context(viewport={"width":390,"height":844}, device_scale_factor=2, is_mobile=True, has_touch=True)
+                      page = context.new_page()
+                      errors = []
+                      page.on("pageerror",lambda e: errors.append(str(e)))
+                      def visit(path):
+                          response = page.goto(base+path,wait_until="domcontentloaded")
+                          assert response and response.ok, path
+                          assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), "Mobile overflow at "+path
+                      source = "directory" if lang == "fr" else "social"
+                      visit(lang+"/?via="+source)
+                      query = page.locator("[data-query]")
+                      query.fill("AheadSignal")
+                      expect(page.locator("[data-search]:visible").first).to_be_visible()
+                      page.locator("[data-native]").check()
+                      assert page.locator('[data-local="no"]:visible').count() == 0
+                      query.fill("zzzzzzzzzz")
+                      expect(page.locator("[data-search]:visible")).to_have_count(0)
+                      query.fill("")
+                      page.locator("[data-native]").uncheck()
+                      assert page.locator("[data-search]:visible").count() >= 21
+                      page.locator("select[data-market]").select_option("ca")
+                      carry = parse_qs(urlsplit(page.locator("[data-search]:visible").first.get_attribute("href")).query)
+                      assert carry["via"] == [source] and carry["store"] == ["ca"]
+                      case = tests[lang]
+                      visit(case["guide"]+"?via="+source)
+                      app = case["app"]
+                      market = page.locator("select[data-market]")
+                      expect(market).to_have_value("ca")
+                      product = page.locator('[data-product="'+app+'"]')
+                      for country in ("ca","us"):
+                          market.select_option(country)
+                          expected = page.evaluate("""([id,country]) => {
+                            const row = window.marketData[id][country];
+                            return {title: row.title, price: new Intl.NumberFormat(document.documentElement.lang === 'fr' ? 'fr-FR' : 'es-MX', {style:'currency',currency:row.currency,currencyDisplay:'code'}).format(row.price)};
+                          }""",[app,country])
+                          expect(product.locator("[data-official]")).to_have_text(expected["title"])
+                          expect(product.locator("[data-price]")).to_contain_text(expected["price"])
+                          tracking(product.locator("[data-out]").get_attribute("href"),country,"lr-"+lang+"-"+source,app)
+                      page.locator('[data-scenario][data-id="'+app+'"]').click()
+                      result = page.locator("[data-result]")
+                      expect(result).to_be_visible()
+                      tracking(result.locator("a").first.get_attribute("href"),"us","lr-"+lang+"-"+source,app)
+                      assert result.locator("[data-details]").get_attribute("href") == "#app-"+app
+                      visit(lang+"/parking.html")
+                      expect(page.locator("#leave")).to_contain_text("00:20")
+                      page.locator("#walk").fill("70")
+                      expect(page.locator("#deadline")).to_contain_text("13 min")
+                      visit(lang+"/call.html")
+                      expect(page.locator("#clocks li strong")).to_have_text(["16:00","20:00","07:00"])
+                      page.locator("#date").fill("2027-04-03")
+                      expect(page.locator("#clocks li strong").nth(1)).to_have_text("21:00")
+                      visit(lang+"/gate.html")
+                      page.locator("#transcript summary").click()
+                      expect(page.locator("#words")).to_contain_text("B fourteen")
+                      page.locator('input[name="pick"][value="B14"]').check()
+                      page.locator("#answer button").first.click()
+                      expect(page.locator("#response")).to_contain_text("B14")
+                      page.locator("#kind").select_option("seat")
+                      page.locator("#drill summary").click()
+                      page.locator("#correction").fill("14c")
+                      page.locator("#fix button").click()
+                      expect(page.locator("#fixresult")).to_have_text("Carte corrigée." if lang == "fr" else "Tarjeta corregida.")
+                      assert not errors, errors
+                      context.close()
+              browser.close()
+          PY
