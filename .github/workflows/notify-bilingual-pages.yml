@@ -32,6 +32,7 @@ on:
       - 'second-turn/*.html'
       - 'second-turn/sitemap.xml'
       - 'diagram-studio/*.html'
+      - 'iphone-setups/*.html'
       - 'publisher-relay/*.html'
       - 'publisher-relay/sitemap.xml'
       - '.github/workflows/notify-bilingual-pages.yml'
@@ -67,6 +68,7 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if path == "iphone-setups/" or re.fullmatch(r"iphone-setups/[a-z0-9-]+\.html", path): return True
               if re.fullmatch(r"diagram-studio/[a-z0-9-]+\.html", path): return True
               if path == "publisher-relay/": return True
               if path.startswith("publisher-relay/"): return path != "publisher-relay/card.html" and bool(re.fullmatch(r"publisher-relay/[a-z0-9-]+\.html", path))
@@ -83,6 +85,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "iphone-setups/index.html": return base + "iphone-setups/"
               if path == "publisher-relay/index.html": return base + "publisher-relay/"
               if path == "which-first/index.html": return base + "which-first/"
               if path == "second-turn/index.html": return base + "second-turn/"
