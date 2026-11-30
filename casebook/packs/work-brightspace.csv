@@ -1,0 +1,24 @@
+NewQuestion,MC
+Title,Read decimal hours on a timesheet
+QuestionText,A line shows 7.25 hours. How many minutes does the decimal part represent?
+Points,1
+Option,0,25 minutes
+Option,100,15 minutes
+Feedback,"<p>A quarter of sixty minutes is fifteen.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/shift-pay-breaks-and-decimal-hours.html?from=brightspace#read-decimal-hours-on-a-timesheet"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the margin on a completed quote
+QuestionText,A job sells for 200 and its direct cost is 150. Which gross margin percentage uses sales as the denominator?
+Points,1
+Option,100,25%
+Option,0,33.3%
+Feedback,"<p>Gross profit is 50. Divide 50 by sales of 200 for a 25% gross margin.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/quote-material-costs-margins-and-change-orders.html?from=brightspace#find-the-margin-on-a-completed-quote"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Read the difference between a trial end and a reminder
+QuestionText,Your trial says it renews Friday. You set a reminder Wednesday. Which date did the provider state for renewal?
+Points,1
+Option,0,Wednesday
+Option,100,Friday
+Feedback,"<p>Your personal reminder does not alter the provider&#39;s billing date.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/recurring-bill-costs-and-cancellation-records.html?from=brightspace#read-the-difference-between-a-trial-end-and-a-reminder"">Replay the exercise</a></p>",HTML
+
