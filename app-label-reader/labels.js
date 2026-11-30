@@ -1,6 +1,6 @@
 'use strict';
 const query = new URLSearchParams(location.search);
-const sources = new Set(['parent-blog','trade-blog','pin','github','sites','catalog','edu']);
+const sources = new Set(['parent-blog','trade-blog','buying-blog','pin','github','sites','catalog','edu']);
 const originSource = location.hostname.endsWith('.chatgpt.site') ? 'sites' : '';
 const source = sources.has(query.get('from')) ? query.get('from') : originSource;
 if (source) {
