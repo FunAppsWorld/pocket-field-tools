@@ -26,5 +26,5 @@
  const via=new URLSearchParams(location.search).get('via');
  const tag={friend:'pass-peer26',rss:'pass-feed26',workshop:'pass-workshop26',bookcart:'pass-book26'}[via];
  if(tag){for(const a of document.querySelectorAll('.stores a')){const u=new URL(a.href);u.searchParams.set('ct',tag);a.href=u.href;}}
- const search=document.querySelector('#filter');if(search){search.addEventListener('input',()=>{const term=search.value.toLowerCase().trim();let n=0;for(const el of document.querySelectorAll('[data-search]')){el.hidden=!el.dataset.search.toLowerCase().includes(term);if(!el.hidden)n++;}document.querySelector('#found').textContent=n+' matches';});}
+ const search=document.querySelector('#filter');if(search){search.addEventListener('input',()=>{const term=search.value.toLowerCase().trim();document.querySelector('#browse').hidden=!!term;let n=0;for(const el of document.querySelectorAll('[data-search]')){el.hidden=!el.dataset.search.toLowerCase().includes(term);if(!el.hidden)n++;}document.querySelector('#found').textContent=n+' matches';});}
 })();
