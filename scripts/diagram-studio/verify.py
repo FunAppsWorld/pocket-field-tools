@@ -39,6 +39,8 @@ for image in preview:
     totals[str(model["app"])] += 1
     tags = Tags()
     tags.feed(html)
+    banners = [a.get("content") for tag, a in tags.tags if tag == "meta" and a.get("name") == "apple-itunes-app"]
+    assert banners == [f"app-id={app['id']}, affiliate-data=pt=129123876&ct=ds-safari"]
     canonical = model["link"].split("?")[0]
     assert model["slug"] == png.stem and model["qr"]["path"]
     assert any(a.get("href") == canonical and a.get("rel") == "canonical" for _,a in tags.tags)
@@ -52,3 +54,7 @@ for image in preview:
             assert (folder / a["href"]).is_file()
 assert all(totals[a["id"]] == (6 if i<12 else 4 if i<29 else 3) for i,a in enumerate(apps))
 print("Validated 202 HTML pages, 200 illustrated editors, 49 apps and 98 storefront links.")
+
+for general in ("index.html","app-directory.html"):
+    assert 'name="apple-itunes-app"' not in (folder / general).read_text(encoding="utf8")
+print("Verified the app-specific Smart App Banner metadata on all 200 editor pages.")
