@@ -89,6 +89,7 @@
       <div class="actions">
         <button class="primary" id="build" type="button">Build my first sentence</button>
         <button class="secondary" id="copy" type="button" hidden>Copy the wording</button>
+        <button class="secondary" id="share" type="button">Share the private exercise</button>
       </div>
       <div class="result" id="result" hidden aria-live="polite">
         <div class="label">Try opening with</div>
@@ -143,7 +144,11 @@
       direct:(s)=>`I want to address something clearly: when ${s.fact}, ${s.impact}.`,
       brief:(s)=>`When ${s.fact}, ${s.impact}. Can we talk about it?`
     };
-    const result=document.querySelector("#result"),sentence=document.querySelector("#sentence"),follow=document.querySelector("#follow"),copy=document.querySelector("#copy");
+    const result=document.querySelector("#result"),sentence=document.querySelector("#sentence"),follow=document.querySelector("#follow"),copy=document.querySelector("#copy"),share=document.querySelector("#share");
+    const peerURL="https://funappsworld.github.io/pocket-field-tools/hard-conversation-first-sentence.html?via=friend";
+    if(new URLSearchParams(location.search).get("via")==="friend"){
+      document.querySelectorAll('a[href*="id6794421070"]').forEach(a=>a.href=a.href.replace("ct=unfight-first-sentence","ct=unfight-first-sentence-peer"));
+    }
     function build(){
       const s=situations[document.querySelector("#situation").value];
       const g=goals[document.querySelector("#goal").value];
@@ -158,6 +163,14 @@
       const text=[sentence.textContent,...[...follow.children].map(x=>x.textContent)].join("\n");
       try{await navigator.clipboard.writeText(text);copy.textContent="Copied";}catch{copy.textContent="Select and copy the wording";}
       setTimeout(()=>copy.textContent="Copy the wording",1800);
+    });
+    share.addEventListener("click",async()=>{
+      const data={title:"The first sentence matters",text:"A private 60-second tool for starting a difficult conversation more calmly.",url:peerURL};
+      try{
+        if(navigator.share){await navigator.share(data);share.textContent="Shared";}
+        else{await navigator.clipboard.writeText(peerURL);share.textContent="Link copied";}
+      }catch(e){if(e.name!=="AbortError")share.textContent="Copy the page link";}
+      setTimeout(()=>share.textContent="Share the private exercise",1800);
     });
   </script>
 </body>
