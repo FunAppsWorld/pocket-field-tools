@@ -82,6 +82,7 @@ feat=[next(r for r in rows if r['app']==a) for a in ("MazeFang","GrimeBloom","Ah
 first=next(r for r in feat if r["app"]=="AheadSignal")
 body=f'<section class="hero"><div><h1>Three slips.<br>One order.</h1><p>A parking receipt, a wrong note, a gate that opens once. Each puzzle gives you three pieces and enough evidence to put them back in order.</p><a class="action" data-route href="{first["slug"]}.html">Play the parking puzzle</a> {link("puzzles.html","Browse all 200")}</div><a data-route href="{first["slug"]}.html" aria-label="Play the opening puzzle"><img class="cover" src="cover.png" width="1200" height="720" style="height:auto" alt="Three parking receipts, with their start times and lengths"></a></section>'
 body+='<section class="block"><h2>From the latest apps</h2><ul class="indexlist">'+''.join(li(r) for r in feat)+'</ul></section><section class="block"><h2>Pick a subject</h2>'+collection_links()+'</section>'
+body += "<section class=\"block\"><h2>Play together on one screen</h2><p><a data-route href=\"relay.html\">Start a Three Slips Relay match</a> for two to four teams. Take turns with 24 music, logic and number puzzles and a shared scoreboard.</p><a href=\"relay-press.html\">Game artwork and rules</a></section>"
 put("index.html",shell("","Three Slips sequencing and logic puzzles","Play 200 original ordering puzzles in your browser, including gate logic, musical patterns, time zones and money math.",body))
 for a in cat: assert a["id"] in byapp
 ordered=sorted(cat,key=lambda a:(str(snap["first"].get(a["id"],"")),a["name"]),reverse=True)
@@ -103,7 +104,7 @@ for r in rows:
     item=ET.SubElement(channel,"item")
     for k,v in [("title",r["title"]),("link",r["siteurl"]+"?via=feed"),("guid",r["siteurl"]),("description",r["prompt"]),("category",r["group"])]:xe(item,k,v)
 (out/"feed.xml").write_bytes(ET.tostring(rss,encoding="utf-8",xml_declaration=True))
-allurls=[base]+[base+p for p in ("puzzles.html","apps.html","editions.html")]+[base+g+".html" for g in groups]+[r["siteurl"] for r in rows]
+allurls=[base]+[base+p for p in ("puzzles.html","apps.html","editions.html","relay.html","relay-press.html")]+[base+g+".html" for g in groups]+[r["siteurl"] for r in rows]
 sm=ET.Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
 for url in allurls:xe(ET.SubElement(sm,"url"),"loc",url)
 (out/"sitemap.xml").write_bytes(ET.tostring(sm,encoding="utf-8",xml_declaration=True))

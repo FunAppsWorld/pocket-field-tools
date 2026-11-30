@@ -1,6 +1,6 @@
 (() => {
   const params = new URLSearchParams(location.search);
-  const allowed = new Set(['web','offline','reader','friend','slowden','openplayer','everygame','blog','books','feed','directory','guassia']);
+  const allowed = new Set(['web','offline','reader','friend','slowden','openplayer','everygame','blog','books','feed','directory','guassia','party','opg']);
   const source = allowed.has(params.get('via')) ? params.get('via') : 'web';
   for (const link of document.querySelectorAll('[data-apple],[data-route]')) {
     const url = new URL(link.href);
