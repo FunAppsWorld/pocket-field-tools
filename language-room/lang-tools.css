@@ -72,3 +72,5 @@ legend{margin-bottom:.5rem}
 #fix button{justify-self:start;margin-top:.2rem}
 @media(max-width:730px){.spread{grid-template-columns:1fr}.intro{padding-top:2.1rem}nav{gap:.5rem;font-size:.84rem}.brand{white-space:normal}.panel,.story,.app{border-radius:.75rem}}
 @media(max-width:440px){.grid{grid-template-columns:1fr}nav div{gap:.2rem .8rem;justify-content:flex-end}.intro>p{margin-top:.7rem}.clocklist strong{font-size:1.3rem}}
+
+.purchase-options{margin-top:1.25rem;border-top:1px solid var(--line);padding-top:1rem}.purchase-options summary{cursor:pointer;font-weight:700}.purchase-options dl{margin:.85rem 0}.purchase-options dt{font-weight:750;margin-top:.85rem}.purchase-options dd{margin:.2rem 0 .8rem;line-height:1.55}.purchase-options .local-listings{display:flex;flex-wrap:wrap;gap:.4rem .85rem}.local-listings a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:.18em}
