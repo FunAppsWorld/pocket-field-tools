@@ -65,6 +65,18 @@ jobs:
           assert urls == files, ("sitemap drift",urls ^ files)
           if live:
               assert urls == routes(read_public(room+"sitemap.xml")), "Published sitemap differs from source"
+              # Pages deploys independently of the source workflow. Wait for the tested asset.
+              wanted = (root / "ticket-times.js").read_text(encoding="utf-8-sig").strip()
+              for attempt in range(24):
+                  try:
+                      observed = read_public(room+"ticket-times.js?release="+os.environ["GITHUB_SHA"][:12])
+                      if observed.strip() == wanted:
+                          break
+                  except HTTPError as error:
+                      if error.code != 404: raise
+                  time.sleep(5)
+              else:
+                  raise RuntimeError("The tested parking calculator version has not reached Pages")
 
           class Page(HTMLParser):
               def __init__(self,body):
@@ -236,6 +248,16 @@ jobs:
                       expect(page.locator("#leave")).to_contain_text("00:20")
                       page.locator("#walk").fill("70")
                       expect(page.locator("#deadline")).to_contain_text("13 min")
+                      page.locator("#ticket-times summary").click()
+                      page.locator("#meter-end").fill("2026-12-01T18:40")
+                      page.locator("#sign-end").fill("2026-12-01T18:15")
+                      expect(page.locator("#ticket-leave")).to_contain_text("18:00")
+                      page.locator("#meter-end").fill("2026-12-02T00:05")
+                      page.locator("#sign-end").fill("")
+                      expect(page.locator("#ticket-leave")).to_contain_text("23:50")
+                      assert "1" in page.locator("#ticket-leave").inner_text().split("·")[1]
+                      page.locator("#time-buffer").fill("-1")
+                      expect(page.locator("#ticket-leave")).to_have_text("—")
                       visit(lang+"/call.html")
                       expect(page.locator("#clocks li strong")).to_have_text(["16:00","20:00","07:00"])
                       page.locator("#date").fill("2027-04-03")
