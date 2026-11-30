@@ -83,6 +83,6 @@
   byId('share').addEventListener('click',e=>e.preventDefault());
   const via=new URLSearchParams(location.search).get('via');
   const campaign={friend:'cross-friend',embed:'cross-embed',workshop:'cross-workshop',github:'cross-github',ipuz:'cross-ipuz',video:'cross-video',slowden:'cross-slowden'}[via]||'cross-play';
-  for(const a of document.querySelectorAll('[data-store]')){const url=new URL(a.href);url.searchParams.set('ct',campaign);a.href=url.href;}
+  for(const a of document.querySelectorAll('[data-store]')){const url=new URL(a.href);url.searchParams.set('ct',campaign);a.href=url.href;if(window.self!==window.top){a.target='_blank';a.rel='noopener';}}
   select(0);status();
 })();

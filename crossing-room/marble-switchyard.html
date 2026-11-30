@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://funappsworld.github.io/pocket-field-tools/crossing-room/marble-switchyard-cover.png"></head>
 <body>
 <div class="shell"><header class="mast"><a href="index.html">Crossing Room</a><span class="share-note" id="share-note" role="status"></span><a class="share" id="share" href="https://funappsworld.github.io/pocket-field-tools/crossing-room/marble-switchyard.html?via=friend">Share game</a></header>
-<main><section class="intro"><h1>Marble Switchyard</h1><p>Can you call the exit before the marble drops? Set three switches, roll through the brass seal, then watch your prediction play out.</p></section>
+<main><section class="intro"><h1>Marble Switchyard</h1><p>Can you call the exit before the marble drops? Set three switches, roll through the brass seal, then watch your prediction play out.</p><p id="channel-app" hidden><a href="https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945?pt=129123876&amp;ct=gate-orb&amp;mt=8">Go directly to RushOrb on the App Store</a></p></section>
 <div class="game">
 <section class="machine" aria-label="Live marble run"><div class="machinehead"><b>Switchyard</b><span id="plate">Track 1 / 5</span></div>
 <svg id="board" class="board" viewBox="0 0 360 330" role="img" aria-labelledby="svg-title svg-desc" xmlns="http://www.w3.org/2000/svg">
@@ -176,13 +176,17 @@ $('share').addEventListener('click',async event=>{
   catch(e){if(e.name!=='AbortError'){$('share-note').textContent='Copy the link from Share game.';}}
 });
 const sourceTag = new URLSearchParams(location.search).get('via');
-if (['youtube','friend','workshop','github','slowden'].includes(sourceTag)) {
-  for (const link of document.querySelectorAll('.app-links a')) {
+if (['youtube','yt-profile','friend','workshop','github','slowden'].includes(sourceTag)) {
+  for (const link of document.querySelectorAll('a[href*="apps.apple.com"]')) {
     const url = new URL(link.href);
     url.searchParams.set('ct', url.searchParams.get('ct')+'-'+sourceTag);
     link.href=url.href;
   }
 }
+if (window.self !== window.top) {
+  for (const link of document.querySelectorAll('a[href*="apps.apple.com"]')) {link.target='_blank';link.rel='noopener';}
+}
+if (sourceTag === 'yt-profile') document.getElementById('channel-app').hidden=false;
 changeTrack(0);
 </script>
 </body>
