@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Spot an accidental input in a reaction drill,,,,,,,,,,,,
+task,Record each result in the order it happened.,,4,1,,,,,,,,,
+task,Mark the trial where the finger slipped.,,4,1,,,,,,,,,
+task,Keep the reason attached to that trial.,,4,1,,,,,,,,,
+task,Compare a fresh clean set under the same conditions.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#spot-an-accidental-input-in-a-reaction-drill,4,1,,,,,,,,,

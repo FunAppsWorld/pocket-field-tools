@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Review a recurring call after clocks change,,,,,,,,,,,,
+task,Open the first meeting after either city changes clocks.,,4,1,,,,,,,,,
+task,Read the start time in the other person’s city.,,4,1,,,,,,,,,
+task,Ask whether that local time still works.,,4,1,,,,,,,,,
+task,Change the series only after both sides agree.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/people.html?via=todoist#review-a-recurring-call-after-clocks-change,4,1,,,,,,,,,

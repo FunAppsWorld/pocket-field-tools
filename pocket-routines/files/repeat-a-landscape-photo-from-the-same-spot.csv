@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Repeat a landscape photo from the same spot,,,,,,,,,,,,
+task,Find two fixed objects that line up in the frame.,,4,1,,,,,,,,,
+task,Record where your feet and camera were placed.,,4,1,,,,,,,,,
+task,Save the lens setting used for the first frame.,,4,1,,,,,,,,,
+task,"On return, match the alignment before shooting.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#repeat-a-landscape-photo-from-the-same-spot,4,1,,,,,,,,,

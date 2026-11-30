@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Map a return path before a gecko jump,,,,,,,,,,,,
+task,Mark the tile you need to get back to.,,4,1,,,,,,,,,
+task,Trace the outward hop with your finger.,,4,1,,,,,,,,,
+task,Check whether the return landing will still be open.,,4,1,,,,,,,,,
+task,Try the round and compare both landings.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#map-a-return-path-before-a-gecko-jump,4,1,,,,,,,,,

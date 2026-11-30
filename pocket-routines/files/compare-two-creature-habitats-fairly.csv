@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Compare two creature habitats fairly,,,,,,,,,,,,
+task,Choose two corners of the same habitat.,,4,1,,,,,,,,,
+task,Write down one visible difference between them.,,4,1,,,,,,,,,
+task,Watch both for the same number of turns.,,4,1,,,,,,,,,
+task,Compare visits before changing the layout.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#compare-two-creature-habitats-fairly,4,1,,,,,,,,,

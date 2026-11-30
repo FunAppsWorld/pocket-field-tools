@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Compare bottle markings with a measuring cup,,,,,,,,,,,,
+task,Read the unit printed beside the bottle scale.,,4,1,,,,,,,,,
+task,Pour a measured amount from the cup into the empty bottle.,,4,1,,,,,,,,,
+task,Find the marking nearest the water line.,,4,1,,,,,,,,,
+task,Use the same unit the next time you record a refill.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#compare-bottle-markings-with-a-measuring-cup,4,1,,,,,,,,,

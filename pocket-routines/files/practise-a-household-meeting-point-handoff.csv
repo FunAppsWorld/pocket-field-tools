@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Practise a household meeting-point handoff,,,,,,,,,,,,
+task,Name the household’s primary and backup meeting places.,,4,1,,,,,,,,,
+task,Ask another person to describe both without looking.,,4,1,,,,,,,,,
+task,Check that everyone has the same contact information.,,4,1,,,,,,,,,
+task,Revise the card wherever the descriptions differed.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/home.html?via=todoist#practise-a-household-meeting-point-handoff,4,1,,,,,,,,,

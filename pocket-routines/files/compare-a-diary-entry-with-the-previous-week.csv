@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Compare a diary entry with the previous week,,,,,,,,,,,,
+task,Choose the same day or time window in both weeks.,,4,1,,,,,,,,,
+task,Read the observations exactly as written.,,4,1,,,,,,,,,
+task,Mark one similarity and one difference.,,4,1,,,,,,,,,
+task,Write a question without guessing the cause.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#compare-a-diary-entry-with-the-previous-week,4,1,,,,,,,,,

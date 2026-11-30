@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Read a verse with the surrounding paragraph,,,,,,,,,,,,
+task,Choose a verse that raised a question.,,4,1,,,,,,,,,
+task,Read the sentence before and after it.,,4,1,,,,,,,,,
+task,Identify the speaker and the person addressed.,,4,1,,,,,,,,,
+task,Write one observation the surrounding text supports.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#read-a-verse-with-the-surrounding-paragraph,4,1,,,,,,,,,

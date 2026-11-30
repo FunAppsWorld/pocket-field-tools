@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Keep a short creature field record,,,,,,,,,,,,
+task,Give the visitor a temporary visual nickname.,,4,1,,,,,,,,,
+task,Note where it first appeared.,,4,1,,,,,,,,,
+task,Watch one complete movement before recording it.,,4,1,,,,,,,,,
+task,Compare your note with the next sighting.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#keep-a-short-creature-field-record,4,1,,,,,,,,,

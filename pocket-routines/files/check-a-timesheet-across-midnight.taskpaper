@@ -1,0 +1,6 @@
+Check a timesheet across midnight:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=taskpaper#check-a-timesheet-across-midnight
+	- Record the exact start and finish dates.
+	- Split the worked interval at midnight.
+	- Assign each unpaid break to the interval when it occurred.
+	- Match the two net intervals with the timesheet entries.

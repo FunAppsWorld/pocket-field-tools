@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Put a scrambled Bible story back in order,,,,,,,,,,,,
+task,Choose four events from the same passage.,,4,1,,,,,,,,,
+task,Write each on a separate line and mix them.,,4,1,,,,,,,,,
+task,Ask a partner to put the four in order.,,4,1,,,,,,,,,
+task,Reread the passage and move any misplaced event.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#put-a-scrambled-bible-story-back-in-order,4,1,,,,,,,,,

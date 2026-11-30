@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Rehearse a melody without its middle,,,,,,,,,,,,
+task,Choose a four-note phrase you can hum.,,4,1,,,,,,,,,
+task,Play the first and last notes aloud.,,4,1,,,,,,,,,
+task,Hum the middle notes through the gap.,,4,1,,,,,,,,,
+task,Play all four and compare your landing pitch.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#rehearse-a-melody-without-its-middle,4,1,,,,,,,,,

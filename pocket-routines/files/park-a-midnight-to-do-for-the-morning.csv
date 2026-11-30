@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Park a midnight to-do for the morning,,,,,,,,,,,,
+task,Name the unfinished task in a few words.,,4,1,,,,,,,,,
+task,Pick the first physical action it needs.,,4,1,,,,,,,,,
+task,Leave that action in one familiar morning spot.,,4,1,,,,,,,,,
+task,Turn the screen away once the note is saved.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#park-a-midnight-to-do-for-the-morning,4,1,,,,,,,,,

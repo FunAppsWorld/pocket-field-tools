@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Plan two dinners around one ingredient,,,,,,,,,,,,
+task,Pick one ingredient already in the kitchen.,,4,1,,,,,,,,,
+task,Choose two dishes that use it differently.,,4,1,,,,,,,,,
+task,Divide the available amount between the dishes.,,4,1,,,,,,,,,
+task,Add only the missing items to your shopping list.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/home.html?via=todoist#plan-two-dinners-around-one-ingredient,4,1,,,,,,,,,

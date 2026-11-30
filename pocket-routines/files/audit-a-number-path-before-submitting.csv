@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Audit a number path before submitting,,,,,,,,,,,,
+task,Trace the path from its first cell.,,4,1,,,,,,,,,
+task,Check that each connection obeys the board’s move rule.,,4,1,,,,,,,,,
+task,Add the visited values in sequence.,,4,1,,,,,,,,,
+task,Compare the sum and the final cell with the target.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#audit-a-number-path-before-submitting,4,1,,,,,,,,,

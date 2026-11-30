@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Move an appointment without double-booking,,,,,,,,,,,,
+task,Keep the old booking visible while checking alternatives.,,4,1,,,,,,,,,
+task,Choose a slot that also leaves the required buffer.,,4,1,,,,,,,,,
+task,Confirm the replacement time with the client.,,4,1,,,,,,,,,
+task,Move the booking and release the old slot.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#move-an-appointment-without-double-booking,4,1,,,,,,,,,

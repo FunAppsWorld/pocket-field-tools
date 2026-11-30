@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Set up a fair reaction-time rematch,,,,,,,,,,,,
+task,Use the same device and input method for both players.,,4,1,,,,,,,,,
+task,Give each player one practice round.,,4,1,,,,,,,,,
+task,Agree on the number of scored trials before starting.,,4,1,,,,,,,,,
+task,Compare the middle result for each player.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#set-up-a-fair-reaction-time-rematch,4,1,,,,,,,,,

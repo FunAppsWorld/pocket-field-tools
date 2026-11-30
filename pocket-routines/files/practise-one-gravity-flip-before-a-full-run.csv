@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Practise one gravity flip before a full run,,,,,,,,,,,,
+task,Choose the gate where the previous run ended.,,4,1,,,,,,,,,
+task,Find a fixed stripe or edge just before it.,,4,1,,,,,,,,,
+task,Flip at that marker on the next attempt.,,4,1,,,,,,,,,
+task,Keep the marker only if the landing clears the gate.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#practise-one-gravity-flip-before-a-full-run,4,1,,,,,,,,,

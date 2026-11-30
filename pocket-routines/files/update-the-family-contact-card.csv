@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Update the family contact card,,,,,,,,,,,,
+task,Choose one copy of the current contact card.,,4,1,,,,,,,,,
+task,Verify numbers directly with the people listed.,,4,1,,,,,,,,,
+task,Replace outdated entries in the household copies.,,4,1,,,,,,,,,
+task,Tell everyone where the updated card is kept.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/home.html?via=todoist#update-the-family-contact-card,4,1,,,,,,,,,

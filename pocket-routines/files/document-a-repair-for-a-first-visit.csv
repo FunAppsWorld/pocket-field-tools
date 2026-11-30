@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Document a repair for a first visit,,,,,,,,,,,,
+task,Take a wide photo showing the room and fixture.,,4,1,,,,,,,,,
+task,Take a close photo of the visible defect.,,4,1,,,,,,,,,
+task,Write when you first noticed it.,,4,1,,,,,,,,,
+task,Send the two photos with the exact room location.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/home.html?via=todoist#document-a-repair-for-a-first-visit,4,1,,,,,,,,,

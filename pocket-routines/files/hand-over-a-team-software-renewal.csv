@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Hand over a team software renewal,,,,,,,,,,,,
+task,Identify the owner of the billing account.,,4,1,,,,,,,,,
+task,Compare the renewal quote with the seats actually in use.,,4,1,,,,,,,,,
+task,"Give the decision-maker the price, deadline and seat count.",,4,1,,,,,,,,,
+task,Record who will confirm the final change with the vendor.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#hand-over-a-team-software-renewal,4,1,,,,,,,,,

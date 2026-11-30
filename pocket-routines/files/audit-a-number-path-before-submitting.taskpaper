@@ -1,0 +1,6 @@
+Audit a number path before submitting:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=taskpaper#audit-a-number-path-before-submitting
+	- Trace the path from its first cell.
+	- Check that each connection obeys the board’s move rule.
+	- Add the visited values in sequence.
+	- Compare the sum and the final cell with the target.

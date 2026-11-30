@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Lead a short men’s Bible check-in,,,,,,,,,,,,
+task,Pick a passage short enough to read aloud twice.,,4,1,,,,,,,,,
+task,Ask one question about a concrete choice in the passage.,,4,1,,,,,,,,,
+task,Give each person time to share or pass.,,4,1,,,,,,,,,
+task,Agree on one practice to revisit next time.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#lead-a-short-mens-bible-check-in,4,1,,,,,,,,,

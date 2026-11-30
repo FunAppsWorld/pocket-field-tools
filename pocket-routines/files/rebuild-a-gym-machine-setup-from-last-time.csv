@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Rebuild a gym machine setup from last time,,,,,,,,,,,,
+task,Find your previous seat and pin notes.,,4,1,,,,,,,,,
+task,Match the machine model before copying the settings.,,4,1,,,,,,,,,
+task,Check the handle attachment against your notes.,,4,1,,,,,,,,,
+task,Record any difference beside today’s set.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#rebuild-a-gym-machine-setup-from-last-time,4,1,,,,,,,,,

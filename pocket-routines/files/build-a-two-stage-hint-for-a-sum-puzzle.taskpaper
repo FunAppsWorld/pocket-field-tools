@@ -1,0 +1,6 @@
+Build a two-stage hint for a sum puzzle:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=taskpaper#build-a-two-stage-hint-for-a-sum-puzzle
+	- Solve the path privately first.
+	- Choose a starting clue that preserves the rest of the puzzle.
+	- Choose a second clue about the next partial sum.
+	- Give the second clue only if the player asks.

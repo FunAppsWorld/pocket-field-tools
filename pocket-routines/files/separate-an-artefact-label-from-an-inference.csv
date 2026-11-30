@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Separate an artefact label from an inference,,,,,,,,,,,,
+task,Copy the words actually printed on the object.,,4,1,,,,,,,,,
+task,List one feature you can see directly.,,4,1,,,,,,,,,
+task,Write one interpretation on a separate line.,,4,1,,,,,,,,,
+task,Name the source that could confirm or challenge it.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#separate-an-artefact-label-from-an-inference,4,1,,,,,,,,,

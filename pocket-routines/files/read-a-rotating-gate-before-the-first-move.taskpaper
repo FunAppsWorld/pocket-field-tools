@@ -1,0 +1,6 @@
+Read a rotating gate before the first move:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=taskpaper#read-a-rotating-gate-before-the-first-move
+	- Find the first gate that blocks the exit route.
+	- Mark the side that is open now.
+	- Predict which side opens after one turn.
+	- Turn once and compare the gate with your prediction.

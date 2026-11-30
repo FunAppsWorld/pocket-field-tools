@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Build a two-stage hint for a sum puzzle,,,,,,,,,,,,
+task,Solve the path privately first.,,4,1,,,,,,,,,
+task,Choose a starting clue that preserves the rest of the puzzle.,,4,1,,,,,,,,,
+task,Choose a second clue about the next partial sum.,,4,1,,,,,,,,,
+task,Give the second clue only if the player asks.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#build-a-two-stage-hint-for-a-sum-puzzle,4,1,,,,,,,,,

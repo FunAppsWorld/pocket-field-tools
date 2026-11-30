@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Check a timesheet across midnight,,,,,,,,,,,,
+task,Record the exact start and finish dates.,,4,1,,,,,,,,,
+task,Split the worked interval at midnight.,,4,1,,,,,,,,,
+task,Assign each unpaid break to the interval when it occurred.,,4,1,,,,,,,,,
+task,Match the two net intervals with the timesheet entries.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#check-a-timesheet-across-midnight,4,1,,,,,,,,,

@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Prepare a symptom timeline for a visit,,,,,,,,,,,,
+task,Choose the dates you want to discuss.,,4,1,,,,,,,,,
+task,List the time and duration of each observation you recorded.,,4,1,,,,,,,,,
+task,Mark gaps as unknown.,,4,1,,,,,,,,,
+task,Bring the timeline and your main question to the visit.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#prepare-a-symptom-timeline-for-a-visit,4,1,,,,,,,,,

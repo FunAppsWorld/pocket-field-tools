@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Log a distraction during a timed task,,,,,,,,,,,,
+task,Agree what counts as an interruption before starting.,,4,1,,,,,,,,,
+task,Run one short timed task.,,4,1,,,,,,,,,
+task,"At the end, record when attention shifted if you remember.",,4,1,,,,,,,,,
+task,Repeat with the same rules and change only the distraction.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#log-a-distraction-during-a-timed-task,4,1,,,,,,,,,

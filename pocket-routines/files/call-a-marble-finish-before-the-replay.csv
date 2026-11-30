@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Call a marble finish before the replay,,,,,,,,,,,,
+task,Pick one fork with both lanes in view.,,4,1,,,,,,,,,
+task,Name the lane you think will win.,,4,1,,,,,,,,,
+task,Watch the moment each orb crosses the same marker.,,4,1,,,,,,,,,
+task,Replay at the fork to see where the lead changed.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#call-a-marble-finish-before-the-replay,4,1,,,,,,,,,

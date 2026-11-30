@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Protect a focus block around a real appointment,,,,,,,,,,,,
+task,Check the appointment time and travel allowance.,,4,1,,,,,,,,,
+task,Choose a block that ends before you must leave.,,4,1,,,,,,,,,
+task,Silence optional distractions for that block.,,4,1,,,,,,,,,
+task,Restore your usual settings before heading out.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#protect-a-focus-block-around-a-real-appointment,4,1,,,,,,,,,

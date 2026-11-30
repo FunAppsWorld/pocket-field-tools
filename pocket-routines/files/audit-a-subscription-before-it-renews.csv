@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Audit a subscription before it renews,,,,,,,,,,,,
+task,Open the last receipt and identify who bills you.,,4,1,,,,,,,,,
+task,Read the next charge date and any separate cancel-by date.,,4,1,,,,,,,,,
+task,"Choose keep, cancel or review with a specific date.",,4,1,,,,,,,,,
+task,Save the decision and any cancellation confirmation.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#audit-a-subscription-before-it-renews,4,1,,,,,,,,,

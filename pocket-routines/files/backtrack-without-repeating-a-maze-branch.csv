@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Backtrack without repeating a maze branch,,,,,,,,,,,,
+task,Return to the last junction you remember.,,4,1,,,,,,,,,
+task,Name the branch you already tested.,,4,1,,,,,,,,,
+task,Choose a different exit from that junction.,,4,1,,,,,,,,,
+task,Keep the junction as your restart point until the route opens.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#backtrack-without-repeating-a-maze-branch,4,1,,,,,,,,,

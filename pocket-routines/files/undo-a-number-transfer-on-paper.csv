@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Undo a number transfer on paper,,,,,,,,,,,,
+task,Write down the two totals after the move.,,4,1,,,,,,,,,
+task,Return the moved amount to the sending island.,,4,1,,,,,,,,,
+task,Subtract the same amount from the receiving island.,,4,1,,,,,,,,,
+task,Compare the restored pair with the starting position.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#undo-a-number-transfer-on-paper,4,1,,,,,,,,,

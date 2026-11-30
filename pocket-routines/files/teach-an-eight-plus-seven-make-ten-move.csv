@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Teach an eight-plus-seven make-ten move,,,,,,,,,,,,
+task,Lay out eight counters and a separate group of seven.,,4,1,,,,,,,,,
+task,Move two from the seven to complete ten.,,4,1,,,,,,,,,
+task,Count the five counters still outside the ten.,,4,1,,,,,,,,,
+task,Say the whole calculation as ten plus five.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#teach-an-eight-plus-seven-make-ten-move,4,1,,,,,,,,,

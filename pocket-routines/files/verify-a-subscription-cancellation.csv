@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Verify a subscription cancellation,,,,,,,,,,,,
+task,Open the confirmation from the service that billed you.,,4,1,,,,,,,,,
+task,Match the account and plan with the one you meant to cancel.,,4,1,,,,,,,,,
+task,Record the paid-through date shown on the confirmation.,,4,1,,,,,,,,,
+task,Set a follow-up to check the next expected billing date.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#verify-a-subscription-cancellation,4,1,,,,,,,,,

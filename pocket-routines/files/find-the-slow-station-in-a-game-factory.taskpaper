@@ -1,0 +1,6 @@
+Find the slow station in a game factory:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=taskpaper#find-the-slow-station-in-a-game-factory
+	- Watch a complete production cycle.
+	- Identify the first place finished goods pile up.
+	- Change only the station immediately after that queue.
+	- Watch another cycle to see whether the queue shrinks.

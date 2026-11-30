@@ -1,0 +1,6 @@
+Undo a number transfer on paper:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=taskpaper#undo-a-number-transfer-on-paper
+	- Write down the two totals after the move.
+	- Return the moved amount to the sending island.
+	- Subtract the same amount from the receiving island.
+	- Compare the restored pair with the starting position.

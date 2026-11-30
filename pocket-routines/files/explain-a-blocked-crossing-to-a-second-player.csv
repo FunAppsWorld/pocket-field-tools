@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Explain a blocked crossing to a second player,,,,,,,,,,,,
+task,Point to the piece that cannot move.,,4,1,,,,,,,,,
+task,Trace its route until the first occupied tile.,,4,1,,,,,,,,,
+task,Ask the other player to move just that blocker.,,4,1,,,,,,,,,
+task,Replay the original move and check the far end.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#explain-a-blocked-crossing-to-a-second-player,4,1,,,,,,,,,

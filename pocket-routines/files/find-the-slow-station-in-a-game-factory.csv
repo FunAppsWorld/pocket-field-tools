@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Find the slow station in a game factory,,,,,,,,,,,,
+task,Watch a complete production cycle.,,4,1,,,,,,,,,
+task,Identify the first place finished goods pile up.,,4,1,,,,,,,,,
+task,Change only the station immediately after that queue.,,4,1,,,,,,,,,
+task,Watch another cycle to see whether the queue shrinks.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#find-the-slow-station-in-a-game-factory,4,1,,,,,,,,,

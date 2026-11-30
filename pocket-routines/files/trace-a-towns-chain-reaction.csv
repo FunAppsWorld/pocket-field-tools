@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Trace a town’s chain reaction,,,,,,,,,,,,
+task,Choose the first visible event in the scene.,,4,1,,,,,,,,,
+task,Name the object or character it affected first.,,4,1,,,,,,,,,
+task,Follow one more consequence without skipping a step.,,4,1,,,,,,,,,
+task,Tell the chain back in chronological order.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#trace-a-towns-chain-reaction,4,1,,,,,,,,,

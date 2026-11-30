@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Pack a travel version of a bedtime routine,,,,,,,,,,,,
+task,Choose one quiet part of your usual routine.,,4,1,,,,,,,,,
+task,Put its small item in the overnight bag.,,4,1,,,,,,,,,
+task,Pick a local-time cue to start winding down.,,4,1,,,,,,,,,
+task,Try the short version on the first night.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#pack-a-travel-version-of-a-bedtime-routine,4,1,,,,,,,,,

@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Prepare a supportive check-in message,,,,,,,,,,,,
+task,Choose a time when a friendly check-in would help.,,4,1,,,,,,,,,
+task,Ask someone if they are willing to check in then.,,4,1,,,,,,,,,
+task,Give them one question you would welcome.,,4,1,,,,,,,,,
+task,Agree whether a text or a call suits both people.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#prepare-a-supportive-check-in-message,4,1,,,,,,,,,

@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Lead a three-person parable retelling,,,,,,,,,,,,
+task,Choose one short parable and read it aloud.,,4,1,,,,,,,,,
+task,Give one person the beginning and another the turning point.,,4,1,,,,,,,,,
+task,Ask the third person to tell the ending.,,4,1,,,,,,,,,
+task,Check the order against the passage together.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#lead-a-three-person-parable-retelling,4,1,,,,,,,,,

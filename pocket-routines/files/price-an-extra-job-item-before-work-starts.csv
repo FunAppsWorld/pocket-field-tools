@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Price an extra job item before work starts,,,,,,,,,,,,
+task,Read the agreed scope and identify the extra item.,,4,1,,,,,,,,,
+task,"List the added labour, materials and time.",,4,1,,,,,,,,,
+task,Write the extra price and its effect on the schedule.,,4,1,,,,,,,,,
+task,Get the customer’s decision before starting the extra work.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#price-an-extra-job-item-before-work-starts,4,1,,,,,,,,,

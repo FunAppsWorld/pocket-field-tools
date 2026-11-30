@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Compare two look-alike anatomy terms,,,,,,,,,,,,
+task,Pick two terms from the same diagram.,,4,1,,,,,,,,,
+task,Find both structures on the labelled image.,,4,1,,,,,,,,,
+task,Give one visible or structural distinction for each.,,4,1,,,,,,,,,
+task,Point to them on an unlabelled copy in reverse order.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#compare-two-look-alike-anatomy-terms,4,1,,,,,,,,,
