@@ -11,7 +11,7 @@
   const output = document.querySelector('output');
   const choices = Array.from(document.querySelectorAll('.choice'));
   const embedded = params.get('mode') === 'embed';
-  const campaign = embedded ? 'switch-embed' : params.get('via') === 'peer' ? 'switch-peer' : params.get('via') === 'class' ? 'switch-class' : 'switch-web';
+  const campaign = embedded ? 'switch-embed' : params.get('via') === 'peer' ? 'switch-peer' : params.get('via') === 'class' ? 'switch-class' : params.get('via') === 'b3' && location.pathname.endsWith('/which-note-changes-a-c-major-chord-to-minor.html') ? 'grime-b3' : 'switch-web';
   document.body.classList.toggle('embedded', embedded);
   document.querySelectorAll('[data-store]').forEach(a => {
     const u = new URL(a.href);
