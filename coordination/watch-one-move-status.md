@@ -1,1 +1,1 @@
-SUBMITTED for manual indexing, November 30, 2026. The native intake returned a failure and requested email. The requested feed was sent once. No public listing verified at close. Do not resubmit. https://funappsworld.github.io/pocket-field-tools/watch-one-move/video-feed.xml
+CLOSED — declined by the directory on November 30, 2026, because it does not index content hosted on this platform. Do not resubmit this feed or treat this as a pending placement. The separate Pocket Casts listing remains public.
