@@ -82,7 +82,7 @@
   function apple(region){
     const url=new URL(scene[region]);
     const via=new URLSearchParams(location.search).get('via');
-    const tag=data.standalone?'map-bth':via==='pair'?'map-peer':via==='teacher'?'map-teacher':'map-pairs';
+    const tag=data.standalone?'map-offline':via==='pair'?'map-peer':via==='teacher'?'map-teacher':'map-pairs';
     url.search=new URLSearchParams({pt:'129123876',ct:tag,mt:'8'});return url.href;
   }
   function check(){
