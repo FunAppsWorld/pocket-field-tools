@@ -1,0 +1,36 @@
+name: Check the public worked example CSV
+on:
+  push:
+    branches:
+      - qa/worked-example-bank-public-catalog
+    paths:
+      - '.github/workflows/worked-example-bank-public-catalog.yml'
+permissions: {}
+jobs:
+  compare-published-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Download the public CSV and check all 49 App Store identifiers
+        shell: python
+        run: |
+          import csv
+          import hashlib
+          import io
+          import re
+          from urllib.request import urlopen
+
+          url = "https://funappsworld.github.io/pocket-field-tools/worked-example-bank/app-download-paths.csv"
+          with urlopen(url, timeout=20) as response:
+              assert response.status == 200
+              data = response.read()
+              print(f"HTTP {response.status}, {response.headers.get('Content-Type')}, {len(data)} bytes")
+          digest = hashlib.sha256(data).hexdigest()
+          assert digest == "a6e2477c155764b249bb4377de23824ea8641edb6bea2ceaa0e4869109934cd3", digest
+          rows = list(csv.DictReader(io.StringIO(data.decode("utf-8-sig"))))
+          assert len(rows) == len({row["Apple ID"] for row in rows}) == 49
+          for row in rows:
+              apple_id = row["Apple ID"]
+              assert re.fullmatch(r"[0-9]{10}", apple_id)
+              assert all(row[store].endswith("/id" + apple_id) for store in ("US App Store", "Canadian App Store"))
+          print(f"Verified {len(rows)} unique IDs and 98 official product URLs, SHA-256 {digest}")
