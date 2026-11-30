@@ -44,6 +44,15 @@ if not set(urls)<=listed:
         listed={el.text for el in ElementTree.fromstring(get(base+'sitemap.xml')[1]).findall('{*}url/{*}loc')}
         if set(urls)<=listed:break
 assert set(urls)<=listed
+from wave import open as open_wave
+wix_audio_root="https://headless-bobwwxwemvf-simpletonfacts-140e.wix-site-host.com/library-listening/"
+for name,checksum in {"book-hold.wav":"9c6c39bebe3e5bfc548b2168d78a07573fd553a748c2c48e0f04f263a1891e4e","history-talk.wav":"12684735842f206977f8bdabb74e0cf29a9079b777b2b1b448f515edfffd5ece","reading-group.wav":"ba121e8aeab3966ee52b9dcaf00ef2e88dd9f5ade417a2a509dd744d3dc4a7cf","return-slot.wav":"e37b8fc906ce3fdc75087a3ad404026b7b41db0f88941876787808f1b2c0bbf7"}.items():
+    raw=get(wix_audio_root+name)[1]
+    assert hashlib.sha256(raw).hexdigest()==checksum,name
+    with open_wave(io.BytesIO(raw),'rb') as audio:
+        assert audio.getframerate()==16000 and 6 < audio.getnframes()/audio.getframerate() < 10
+print("Four public Wix recordings match their source audio and decode as 16 kHz WAV.")
+
 key='22951b62ae5d49c39eaec1f664625328'
 assert get(base+key+'.txt')[1].decode().strip()==key
 status,_=get('https://api.indexnow.org/indexnow',json.dumps({'host':'funappsworld.github.io','key':key,'keyLocation':base+key+'.txt','urlList':urls}).encode())
