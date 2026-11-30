@@ -1,5 +1,7 @@
 # Pocket Field Tools
 
+[Show of Hands group warm-ups](https://funappsworld.github.io/pocket-field-tools/show-of-hands/) · Project a two-choice question, take a vote and scan the same round onto a phone. [Download all seven offline sets](https://funappsworld.github.io/pocket-field-tools/show-of-hands/show-of-hands-offline.zip).
+
 [Open Pocket Diagram Studio](https://funappsworld.github.io/pocket-field-tools/diagram-studio/?via=profile) to edit 200 worked examples and export a PNG or SVG. [Browse the verified app directory](https://funappsworld.github.io/pocket-field-tools/diagram-studio/app-directory.html).
 
 Free browser projects by Honest Little Apps. The original four tools can also run as standalone HTML files. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
