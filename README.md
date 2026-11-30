@@ -107,3 +107,7 @@ Six browser tools with worked examples, from a birthday message time-zone calcul
 [Try five browser tools](https://funappsworld.github.io/pocket-field-tools/one-clean-try/) for parking, time-zone calls, music, a growing gecko, and English listening. Each works directly in a browser.
 
 [Three Slips sequencing puzzles](https://funappsworld.github.io/pocket-field-tools/three-slips/) offers 200 playable ordering problems, seven offline games and seven EPUB editions, with matching iPhone apps.
+
+## The Pattern Book
+
+[Open 200 interactive activities](https://funappsworld.github.io/pocket-field-tools/pattern-book/?via=release) or [browse the Apple-verified app directory](https://funappsworld.github.io/pocket-field-tools/pattern-book/apps.html). [Download the group round](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/pattern-book-2026-11-29) to play offline.
