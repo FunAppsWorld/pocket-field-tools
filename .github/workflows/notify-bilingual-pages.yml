@@ -31,6 +31,7 @@ on:
       - 'pick-a-case/sitemap.xml'
       - 'second-turn/*.html'
       - 'second-turn/sitemap.xml'
+      - 'diagram-studio/*.html'
       - 'publisher-relay/*.html'
       - 'publisher-relay/sitemap.xml'
       - '.github/workflows/notify-bilingual-pages.yml'
@@ -66,6 +67,7 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           def page(path):
+              if re.fullmatch(r"diagram-studio/[a-z0-9-]+\.html", path): return True
               if path == "publisher-relay/": return True
               if path.startswith("publisher-relay/"): return path != "publisher-relay/card.html" and bool(re.fullmatch(r"publisher-relay/[a-z0-9-]+\.html", path))
               if path in ("which-first/", "which-first/index.html"): return True
