@@ -28,7 +28,7 @@
     filter();
   }
   const visitor = new URLSearchParams(location.search).get('via');
-  const tags = {blog:'which-blog', slides:'which-deck', partner:'which-partner'};
+  const tags = {blog:'which-blog', slides:'which-deck', partner:'which-partner',pin:'which-pin'};
   if (Object.hasOwn(tags,visitor)) {
     document.querySelectorAll('a[data-store]').forEach(a => {
       const url = new URL(a.href); url.searchParams.set('ct',tags[visitor]); a.href=url.href;
