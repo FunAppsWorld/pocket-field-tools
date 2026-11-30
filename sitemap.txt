@@ -400,3 +400,9 @@ https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-earliest-
 https://funappsworld.github.io/pocket-field-tools/three-slips/which-anatomy-study-page-was-revisited-most-often.html
 https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-quick-note-timeline-around-a-bus-ride.html
 https://funappsworld.github.io/pocket-field-tools/three-slips/which-check-in-log-has-the-longest-gap.html
+https://funappsworld.github.io/pocket-field-tools/second-turn/
+https://funappsworld.github.io/pocket-field-tools/second-turn/hiking-carpool-seat-planner.html
+https://funappsworld.github.io/pocket-field-tools/second-turn/two-gate-switch-maze-game.html
+https://funappsworld.github.io/pocket-field-tools/second-turn/clockwork-parade-finishing-order-game.html
+https://funappsworld.github.io/pocket-field-tools/second-turn/neighborhood-event-consequence-simulator.html
+https://funappsworld.github.io/pocket-field-tools/second-turn/shift-swap-pay-comparison-calculator.html
