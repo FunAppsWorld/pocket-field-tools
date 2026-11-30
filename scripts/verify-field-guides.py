@@ -87,6 +87,22 @@ def check_store(country, ids):
     print(f"Apple {country.upper()}: confirmed all {len(ids)} listings. Additional IDs: {sorted(live - ids)}", flush=True)
 
 
+def check_card(group):
+    url, rows = group
+    for attempt in range(12):
+        page = Page(read_url(url))
+        actual = {apple_link_key(link) for link in page.hrefs}
+        expected = {(market, row["app_id"], ("fieldguide-card",), ("129123876",), ("8",))
+                    for row in rows for market in ("us", "ca")}
+        if expected <= actual:
+            break
+        if attempt == 11:
+            raise AssertionError((url, "missing direct app links", expected - actual))
+        time.sleep(15)
+    assert all(urldefrag(row["activity_url"])[0] in page.hrefs for row in rows)
+    print(f"Public illustrated exercise: {len(expected)} direct store destinations at {url}", flush=True)
+
+
 def check_banner(url):
     relative = url.removeprefix(HOME)
     expected = Page(Path(relative).read_text(encoding="utf8")).banner
@@ -108,6 +124,12 @@ def main():
     assert len(ids) == len(rows) == 49 and len(guides) == 8
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(check_guide, guides.items()))
+    cards = defaultdict(list)
+    for row in rows:
+        cards[row["illustrated_example"]].append(row)
+    assert len(cards) == len({row["pinterest_pin"] for row in rows}) == 8
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(check_card, cards.items()))
     for country in ("us", "ca"):
         check_store(country, ids)
 
