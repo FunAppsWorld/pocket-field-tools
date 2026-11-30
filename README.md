@@ -111,3 +111,7 @@ Six browser tools with worked examples, from a birthday message time-zone calcul
 ## The Pattern Book
 
 [Open 200 interactive activities](https://funappsworld.github.io/pocket-field-tools/pattern-book/?via=release) or [browse the Apple-verified app directory](https://funappsworld.github.io/pocket-field-tools/pattern-book/apps.html). [Download the group round](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/pattern-book-2026-11-29) to play offline.
+
+## Answer Lab
+
+[Try 49 browser activities](https://funappsworld.github.io/pocket-field-tools/answer-lab/) in eight topic collections. Each has a worked answer, and selected tools accept your own numbers. The directory links to the activity for each app.
