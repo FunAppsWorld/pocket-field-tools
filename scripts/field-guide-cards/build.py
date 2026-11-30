@@ -1,4 +1,5 @@
 """Lay out the verified reference diagrams and their matching activities for visual search."""
+import csv
 import json
 from html import escape
 from pathlib import Path
@@ -26,6 +27,26 @@ def lines(draw, text, face, width):
         else:
             result.append(word)
     return result
+
+
+def store_destinations(card):
+    with (ROOT / "field-guides" / "activity-links.csv").open(encoding="utf8", newline="") as source:
+        rows = [row for row in csv.DictReader(source) if row["activity_url"].split("#")[0] == card["guide"]]
+    featured = next(row for row in rows if row["app_id"] == card["featured_app_id"])
+
+    def store_pair(row):
+        buttons = []
+        for market, label in (("us", "U.S."), ("ca", "Canada")):
+            href = escape(row[market + "_store"].replace("ct=fieldguide-blog", "ct=fieldguide-card"), quote=True)
+            full_label = escape(row["app"] + " on the " + label + " App Store", quote=True)
+            buttons.append(f'<a data-store href="{href}" aria-label="{full_label}">{label} App Store</a>')
+        return ' <span aria-hidden="true">·</span> '.join(buttons)
+
+    title = escape(featured["app"])
+    rest = ''.join('<li><strong>' + escape(row["app"]) + '</strong><br>' + store_pair(row) + '</li>'
+                   for row in rows if row != featured)
+    return (f'<section class="apps"><h2>Try {title}</h2><p>{store_pair(featured)}</p>'
+            f'<details><summary>More apps in this guide ({len(rows) - 1})</summary><ul>{rest}</ul></details></section>')
 
 
 def create(card, accent):
@@ -60,7 +81,8 @@ def create(card, accent):
     meta.add_text("Description", card["exercise"])
     canvas.save(OUT / filename, pnginfo=meta, optimize=True)
     title, exercise, cta, guide = [escape(card[field], quote=True) for field in ("title", "exercise", "cta", "guide")]
-    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Honest Little Apps</title><meta name="description" content="{exercise}"><meta property="og:title" content="{title}"><meta property="og:description" content="{exercise}"><meta property="og:image" content="{BASE}{filename}"><meta property="og:image:width" content="1000"><meta property="og:image:height" content="1500"><link rel="canonical" href="{BASE}{card['key']}.html"><style>body{{margin:0;background:#fffbef;color:#14352f;font:1.1rem/1.55 system-ui,sans-serif}}main{{max-width:42rem;margin:auto;padding:1.5rem}}h1{{font:700 clamp(2rem,8vw,3.8rem)/1.08 Georgia,serif}}img{{width:100%;height:auto;display:block;margin:1rem 0}}a{{color:#18574a;text-underline-offset:.2em}}.button{{display:inline-block;background:#14352f;color:#fff;padding:.7rem 1rem;border-radius:.45rem}}a:focus-visible{{outline:3px solid #b95331;outline-offset:3px}}</style></head><body><main><a href="../">Honest Little Apps field guides</a><h1>{title}</h1><p>{exercise}</p><a class="button" href="{guide}">{cta}</a><a href="{guide}" aria-label="{cta}"><img src="{filename}" width="1000" height="1500" alt="{title} {exercise}" data-pin-url="{guide}" data-pin-description="{title} {exercise}"></a><a href="{guide}">Open the full guide</a></main></body></html>"""
+    stores = store_destinations(card)
+    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Honest Little Apps</title><meta name="description" content="{exercise}"><meta property="og:title" content="{title}"><meta property="og:description" content="{exercise}"><meta property="og:image" content="{BASE}{filename}"><meta property="og:image:width" content="1000"><meta property="og:image:height" content="1500"><link rel="canonical" href="{BASE}{card['key']}.html"><style>body{{margin:0;background:#fffbef;color:#14352f;font:1.1rem/1.55 system-ui,sans-serif}}main{{max-width:42rem;margin:auto;padding:1.5rem}}h1{{font:700 clamp(2rem,8vw,3.8rem)/1.08 Georgia,serif}}img{{width:100%;height:auto;display:block;margin:1rem 0}}a{{color:#18574a;text-underline-offset:.2em}}.button{{display:inline-block;background:#14352f;color:#fff;padding:.7rem 1rem;border-radius:.45rem}}.apps{{border-block:1px solid #bfcbbd;margin:1.1rem 0;padding:.4rem 0 1rem}}.apps h2{{font:700 1.45rem/1.25 Georgia,serif}}summary{{cursor:pointer}}li{{margin:.7rem 0}}a:focus-visible{{outline:3px solid #b95331;outline-offset:3px}}</style></head><body><main><a href="../">Honest Little Apps field guides</a><h1>{title}</h1><p>{exercise}</p><a class="button" href="{guide}">{cta}</a>{stores}<a href="{guide}" aria-label="{cta}"><img src="{filename}" width="1000" height="1500" alt="{title} {exercise}" data-pin-url="{guide}" data-pin-description="{title} {exercise}"></a><a href="{guide}">Open the full guide</a></main><script>if((new URLSearchParams(location.search).get("utm_source")||"").toLowerCase()==="pinterest"){{for(const link of document.querySelectorAll("a[data-store]")){{const url=new URL(link.href);url.searchParams.set("ct","fieldguide-pin");link.href=url.href;}}}}</script></body></html>"""
     (OUT / (card["key"] + ".html")).write_text(page + "\n", encoding="utf8")
 
 
