@@ -1,4 +1,4 @@
-const sources = { journal: 'journal', catalog: 'catalog', share: 'share', launchpad: 'launchpad', pinterest: 'pinterest' };
+const sources = { journal: 'journal', catalog: 'catalog', share: 'share', launchpad: 'launchpad', pinterest: 'pinterest', picker: 'picker' };
 const sourceParameter = new URL(location.href).searchParams.get('src');
 const source = Object.hasOwn(sources, sourceParameter) ? sources[sourceParameter] : undefined;
 if (source) {
