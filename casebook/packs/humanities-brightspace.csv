@@ -1,0 +1,96 @@
+NewQuestion,MC
+Title,Locate Bethlehem in Ruth's return journey
+QuestionText,"In Ruth 1:22, Naomi and Ruth arrive in which town at the start of the barley harvest?"
+Points,1
+Option,0,Jericho
+Option,100,Bethlehem
+Feedback,"<p>Ruth 1:22 places their arrival in Bethlehem.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-geography-and-ruths-family-tree.html?from=brightspace#locate-bethlehem-in-ruths-return-journey"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Which river appears in Joshua 3?
+QuestionText,"In Joshua 3:14–17, which river do the priests enter while carrying the ark?"
+Points,1
+Option,100,Jordan
+Option,0,Nile
+Feedback,"<p>Joshua 3 identifies the crossing as the Jordan.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-geography-and-ruths-family-tree.html?from=brightspace#which-river-appears-in-joshua-3"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Match a Bible word to its scene
+QuestionText,"In the Good Samaritan story in Luke 10, which setting frames the encounter?"
+Points,1
+Option,0,A boat on the Sea of Galilee
+Option,100,A road between Jerusalem and Jericho
+Feedback,"<p>Luke 10:30 sets the journey on the road down to Jericho.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-word-games-and-story-sequences.html?from=brightspace#match-a-bible-word-to-its-scene"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Solve the Bible word scramble
+QuestionText,Rearrange the letters Z–B–A–O into the name found in Ruth 2.
+Points,1
+Option,100,Boaz
+Option,0,Obad
+Feedback,"<p>Boaz is named in Ruth 2 and uses all four letters once.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-word-games-and-story-sequences.html?from=brightspace#solve-the-bible-word-scramble"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Separate observation from interpretation
+QuestionText,Which note records something visible in Luke 15:20?
+Points,1
+Option,0,The father had rehearsed this conversation
+Option,100,The father runs to meet him
+Feedback,"<p>The verse describes the running. It does not tell us that he rehearsed.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-observation-and-reflection-prompts.html?from=brightspace#separate-observation-from-interpretation"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Identify a letter before reading it
+QuestionText,Which opening is stronger evidence that a text is a letter?
+Points,1
+Option,100,A named sender greets named recipients
+Option,0,A landscape is described at sunset
+Feedback,"<p>Sender and recipient information helps establish a letter&#39;s setting.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-chapter-context-and-reading-order.html?from=brightspace#identify-a-letter-before-reading-it"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the passage before the chapter number
+QuestionText,In Mark 2:5–7 which number identifies the chapter?
+Points,1
+Option,0,5
+Option,100,2
+Feedback,"<p>The number before the colon marks the chapter. The range after it lists the verses.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/bible-chapter-context-and-reading-order.html?from=brightspace#find-the-passage-before-the-chapter-number"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Which source witnessed the event?
+QuestionText,A diary entry was written at a parade. A textbook retells it fifty years later. Which is firsthand for the parade?
+Points,1
+Option,100,The diary entry
+Option,0,The textbook retelling
+Feedback,"<p>The diary records a participant&#39;s perspective. Its claims still deserve checking.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/primary-source-detective-exercises.html?from=brightspace#which-source-witnessed-the-event"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Separate the stamp date from the photo date
+QuestionText,A photo printed in 1930 was mailed in 1936. Which event does a legible 1936 postmark date?
+Points,1
+Option,0,Taking the photograph
+Option,100,Mailing the envelope
+Feedback,"<p>A postmark concerns mailing. It cannot by itself date when the shutter opened.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/primary-source-detective-exercises.html?from=brightspace#separate-the-stamp-date-from-the-photo-date"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Which response illustrates patience?
+QuestionText,A friend pauses to find the right words. Which response gives them room?
+Points,1
+Option,100,Wait for them to finish
+Option,0,Finish every sentence for them
+Feedback,"<p>In this scenario waiting makes patience visible through an action.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/fruit-of-the-spirit-reflection-exercises.html?from=brightspace#which-response-illustrates-patience"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the fruit named in Galatians 5
+QuestionText,Which word appears in the list in Galatians 5:22–23 in many English translations?
+Points,1
+Option,0,Fame
+Option,100,Gentleness
+Feedback,"<p>Gentleness is included in the passage. Wording can vary by translation.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/fruit-of-the-spirit-reflection-exercises.html?from=brightspace#find-the-fruit-named-in-galatians-5"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Recognize the setting for a short study
+QuestionText,Which reference is in the New Testament letter of James?
+Points,1
+Option,100,James 1:22
+Option,0,Genesis 1:22
+Feedback,"<p>They share a chapter and verse number, but the book name points to different texts.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/mens-bible-group-questions-and-partner-check-ins.html?from=brightspace#recognize-the-setting-for-a-short-study"">Replay the exercise</a></p>",HTML
+
