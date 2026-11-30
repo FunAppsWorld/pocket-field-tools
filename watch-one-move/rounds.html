@@ -13,7 +13,7 @@ function show(i){
  video.pause();video.replaceChildren();video.poster=c.thumbnail;video.src=c.mp4;const tr=document.createElement('track');tr.kind='captions';tr.label='English';tr.srclang='en';tr.src=c.vtt;tr.default=true;video.append(tr);video.load();
  document.getElementById('hint').textContent=c.intro;document.getElementById('script').href=c.watch_page;
  const store=document.getElementById('store');store.replaceChildren(document.createTextNode(c.app+' · '));
- [['US App Store',c.us],['Canadian App Store',c.ca]].forEach(([name,url],n)=>{if(n)store.append(' / ');const a=document.createElement('a');a.textContent=name;const link=new URL(url);if(new URLSearchParams(location.search).get('from')==='bsky')link.searchParams.set('ct','wom-round-social');a.href=link.href;store.append(a)});
+ [['US App Store',c.us],['Canadian App Store',c.ca]].forEach(([name,url],n)=>{if(n)store.append(' / ');const a=document.createElement('a');a.textContent=name;const link=new URL(url);const source=new URLSearchParams(location.search).get('from');if(source==='bsky')link.searchParams.set('ct','wom-round-social');if(source==='homeschooled')link.searchParams.set('ct','wom-home-math');a.href=link.href;store.append(a)});
  document.getElementById('next').textContent=i===group.clips.length-1?'Back to this round':'Next challenge';
  viewer.hidden=false;label.focus({preventScroll:true});viewer.scrollIntoView({block:'start'});video.play().catch(()=>{});
 }
