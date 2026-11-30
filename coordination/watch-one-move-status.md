@@ -1,0 +1,1 @@
+LIVE. The directory accepted Watch One Move. Reopened logged out, verified 49 episode addresses and played one video. Avoid another submission. https://pocketcasts.com/podcast/watch-one-move/c8a032f0-cef9-013f-8429-0afff6cc8737
