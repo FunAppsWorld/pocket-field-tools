@@ -1,0 +1,563 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>Watch One Move</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    <language>en</language>
+    <description>A 28-second video challenge. Pause when the question appears, make your choice, then watch the answer. Try a logic puzzle, hear a changed message or check a real-world calculation. Each episode includes English captions and links to its companion iPhone app.</description>
+    <copyright>Honest Little Apps</copyright>
+    <itunes:author>Honest Little Apps</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:image href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg" />
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/video-feed.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>dd1480af-c506-5db3-8654-cfd3619a8478</podcast:guid>
+    <image>
+      <url>https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg</url>
+      <title>Watch One Move</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    </image>
+    <item>
+      <title>Hear the difference between a rising and falling melody</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.html</link>
+      <guid isPermaLink="false">urn:uuid:81ab7e0b-03ef-508f-99e7-cbfffc30f5ed</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Hum C, D, E, D. Which way does the last note go? The fourth note drops. Now hear the same opening end on G. A single note changes the direction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: GrimeBloom: Island Songs. &lt;a href="https://apps.apple.com/us/app/grimebloom-island-songs/id6832183767?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/grimebloom-island-songs/id6832183767?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.mp4" length="169324" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Calculate when to walk back to a parking meter</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.html</link>
+      <guid isPermaLink="false">urn:uuid:ea95b405-d06d-52c5-800e-65120f9e296b</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;It is 2:10. You pay for 50 minutes. The walk back takes 12 minutes. When do you leave? Leave at 2:48. Subtract the walk from expiry, then set the reminder for when you need to move.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: AheadSignal: Parking Timer. &lt;a href="https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/aheadsignal-parking-timer/id6830919010?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.mp4" length="121563" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Write a family call invitation across midnight</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.html</link>
+      <guid isPermaLink="false">urn:uuid:14caba17-c028-51d8-ba90-b4ab6438a9df</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;One clock says Sunday 11:40 pm. The other is two hours ahead. What date goes on the invitation? Write both days as well as both times. The people on this call see different calendar dates.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Blip: Family Time Zone Clock. &lt;a href="https://apps.apple.com/us/app/blip-family-time-zone-clock/id6830901901?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/blip-family-time-zone-clock/id6830901901?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.mp4" length="121061" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Pick a weeknight dinner by cleanup time</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.html</link>
+      <guid isPermaLink="false">urn:uuid:1de7ca6b-20e7-5579-b867-83481642e027</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;There are 25 minutes until you leave. Which dinner fits if cleanup counts too? The pasta leaves two minutes to spare. A 20-minute cook can still run late if nine minutes of washing up follow.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: DinnerHandy: Easy Dinner Ideas. &lt;a href="https://apps.apple.com/us/app/dinnerhandy-easy-dinner-ideas/id6826415429?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/dinnerhandy-easy-dinner-ideas/id6826415429?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.mp4" length="123080" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/pick-a-weeknight-dinner-by-cleanup-time.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Turn a middle-of-the-night thought into a morning note</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.html</link>
+      <guid isPermaLink="false">urn:uuid:5273061f-e4d9-53bb-ba27-3d626a891b0c</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;An unfinished task keeps coming back at night. Can you leave yourself one specific line? Try writing “After breakfast, find the receipt for the form.” It gives tomorrow a starting point.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: DozeFold: Fall Back Asleep. &lt;a href="https://apps.apple.com/us/app/dozefold-fall-back-asleep/id6830896466?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/dozefold-fall-back-asleep/id6830896466?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.mp4" length="121997" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Plan a platform jump using a return ledge</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.html</link>
+      <guid isPermaLink="false">urn:uuid:87e3e253-5557-56a0-a55d-19c023cd4224</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A jump reaches two tiles. The next ledge is three away. Where would an extra step help? A step on tile two splits a three-tile gap into two shorter jumps. Look for landing places before jumping.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Gecko Gulp: Eat &amp;amp; Grow. &lt;a href="https://apps.apple.com/us/app/gecko-gulp-eat-grow/id6825758988?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/gecko-gulp-eat-grow/id6825758988?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.mp4" length="118085" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Write a hiking return note someone can use</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html</link>
+      <guid isPermaLink="false">urn:uuid:f2b59e88-0e81-5ed3-8c12-1aac61503cb4</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Two routes share the same trailhead. What would a person at home need to tell them apart? Give the named route as well as the parking place and expected return. Make sure the person receives the note.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Leaveword: Hiking Trip Planner. &lt;a href="https://apps.apple.com/us/app/leaveword-hiking-trip-planner/id6819138224?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/leaveword-hiking-trip-planner/id6819138224?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.mp4" length="124065" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Solve a turning-gate maze by tracing the exit</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.html</link>
+      <guid isPermaLink="false">urn:uuid:77492784-d12d-52ff-a6ac-14597822b412</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A junction has one gate. One side goes to a wall. The other reaches the pen. Which side must stay open? Trace backward from the pen to the junction. Keep that connection open before moving the piece.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: MazeFang: Gate Logic Puzzle. &lt;a href="https://apps.apple.com/us/app/mazefang-gate-logic-puzzle/id6819705249?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/mazefang-gate-logic-puzzle/id6819705249?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.mp4" length="115881" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Choose who crosses a rotating bridge first</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.html</link>
+      <guid isPermaLink="false">urn:uuid:2386255c-57ac-5d87-a573-b3853e047b75</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The bridge faces west now and east next. Two marchers are waiting. Who can cross on this turn? Match the bridge to the waiting marcher before advancing. The eastern marcher gets the next opening.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Moteparade. &lt;a href="https://apps.apple.com/us/app/moteparade/id6826991814?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/moteparade/id6826991814?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.mp4" length="124274" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Trace the four stops in Acts 16 in order</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.html</link>
+      <guid isPermaLink="false">urn:uuid:8e8f6973-eaaa-5c90-92ac-e199469380e7</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;In Acts 16:11–12, which stop comes between Samothrace and Philippi? Neapolis is the third stop. Read the place names in travel order before placing them on a map.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: VerseInView: Bible Atlas. &lt;a href="https://apps.apple.com/us/app/verseinview-bible-atlas/id6826941663?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/verseinview-bible-atlas/id6826941663?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.mp4" length="116704" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/trace-the-four-stops-in-acts-16-in-order.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Hear the correction in an English pickup message</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.html</link>
+      <guid isPermaLink="false">urn:uuid:728820ec-b9b4-55c6-9b59-caf75442280b</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Read the message aloud. “Meet me at gate fourteen. Sorry, forty, near the lift.” Which gate is it? Use gate forty. The speaker replaces the earlier number and keeps the landmark.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: EchoMallow: English Listening. &lt;a href="https://apps.apple.com/us/app/echomallow-english-listening/id6824098747?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/echomallow-english-listening/id6824098747?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.mp4" length="120175" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Predict the second consequence of a game decision</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html</link>
+      <guid isPermaLink="false">urn:uuid:c62cd69f-3634-50ac-87ca-4bd8473532be</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The street closes for a party. The bus takes a detour. What changes for someone waiting one stop later? The later passenger also needs a new pickup spot. Follow the effect one step past the first visible change.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Oopsville: Big Consequences. &lt;a href="https://apps.apple.com/us/app/oopsville-big-consequences/id6823844166?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/oopsville-big-consequences/id6823844166?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.mp4" length="124687" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Test one change in a virtual pet habitat</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.html</link>
+      <guid isPermaLink="false">urn:uuid:4937110e-e91b-5855-8c25-faabb49131cd</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You move both the shelter and food bowl. The creature changes its route. Which change mattered? Put one item back, observe another round, then compare. A one-change test gives you a clearer clue.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Puffgrove: Grove Creatures. &lt;a href="https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/puffgrove-grove-creatures/id6823566932?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.mp4" length="122058" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Retell the Good Samaritan story in three actions</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.html</link>
+      <guid isPermaLink="false">urn:uuid:91099391-6fa4-5730-83e8-8a2965220905</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;In Luke 10:33–35, what happened between seeing the injured traveller and arranging care at the inn? The Samaritan tended the wounds before the care at the inn. Recall the action, then check the passage.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Scrollway: Bible Study Game. &lt;a href="https://apps.apple.com/us/app/scrollway-bible-study-game/id6821770165?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/scrollway-bible-study-game/id6821770165?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.mp4" length="126682" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/retell-the-good-samaritan-story-in-three-actions.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Log the water you actually drank from a bottle</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.html</link>
+      <guid isPermaLink="false">urn:uuid:6a1dd535-1515-5e29-a9ca-af3d8931526e</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A bottle starts with 750 mL. There are 280 mL left. How much did you drink? Log 470 mL if you drank the difference. The bottle’s capacity is only the starting amount.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Dropkin: Water Reminder. &lt;a href="https://apps.apple.com/us/app/dropkin-water-reminder/id6806471522?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/dropkin-water-reminder/id6806471522?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.mp4" length="115504" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/log-the-water-you-actually-drank-from-a-bottle.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Set an exit condition before opening a distracting app</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.html</link>
+      <guid isPermaLink="false">urn:uuid:2cc8f6c2-659b-5f35-9d18-225ee240d215</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“Check messages” has no finish line. What would count as done when you open the app? Choose the one reply first. A timed pass and a clear stopping point give the session a defined end.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: FocusPass: App Blocker. &lt;a href="https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/focuspass-app-blocker/id6795610975?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.mp4" length="119765" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Balance two target sums with one number move</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html</link>
+      <guid isPermaLink="false">urn:uuid:69b0bdb4-f79e-5abd-951a-256c049f8a95</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Island A has 12 and needs 9. Island B has 5 and needs 8. Which number should cross? Move 3 from A to B. The same move must cover the surplus on one side and the shortage on the other.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Number Puzzles: Sumbriska. &lt;a href="https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/number-puzzles-sumbriska/id6829238551?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.mp4" length="119770" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Find the next number on a target-sum path</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.html</link>
+      <guid isPermaLink="false">urn:uuid:5b2ad020-a625-5094-8d6d-cab9e7933f32</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your path must hit 5 and then 9. You have already collected 2 and 3. What value comes next? Choose 4 if it is adjacent and legal. The next target is cumulative, so subtract the sum you already have.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Sumthread: Number Path Puzzle. &lt;a href="https://apps.apple.com/us/app/sumthread-number-path-puzzle/id6829816144?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/id6829816144?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.mp4" length="123061" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Turn a proverb into a calmer first sentence</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.html</link>
+      <guid isPermaLink="false">urn:uuid:22813db8-eb87-5c24-aed9-01e7b7896e5e</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Proverbs 15:1 describes a gentle answer. How could a group member open a tense conversation? One possible opener is “Can you tell me what happened from your side?” Give the other person room to answer.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Lampstep: Bible for Real Life. &lt;a href="https://apps.apple.com/us/app/lampstep-bible-for-real-life/id6820775927?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/lampstep-bible-for-real-life/id6820775927?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.mp4" length="128833" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-proverb-into-a-calmer-first-sentence.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Use one verse to support a Bible study observation</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.html</link>
+      <guid isPermaLink="false">urn:uuid:4ea5595c-16be-5c9c-8f0d-374c5bf34118</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A group says the father in Luke 15 welcomed his son before the speech was finished. Where would you look? Verse 20 describes the father running and embracing his son. Verse 21 contains the son&amp;#x27;s speech.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Wayfold: Understand the Bible. &lt;a href="https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/wayfold-understand-the-bible/id6820304462?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.mp4" length="126467" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-one-verse-to-support-a-bible-study-observation.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Use a number bond to carry the leftover into the next ten</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.html</link>
+      <guid isPermaLink="false">urn:uuid:fb83d6b0-db67-5036-b4d6-49246af06b44</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You have 8 and add 7. How much of that 7 fills the first ten? Use two first and carry five. Making ten turns the last addition into a much smaller one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Number Beasts: Bond Lab. &lt;a href="https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/number-beasts-bond-lab/id6817125699?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.mp4" length="114670" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Read a changing marble track one hazard ahead</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html</link>
+      <guid isPermaLink="false">urn:uuid:d8b65bec-62e5-5532-a669-cbf90170c6d3</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A practice track changes after the marked switch. Which part should you read before the orb reaches it? Read past the switch first. In RushOrb, changing the weather alters the course under the orb.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: RushOrb: Storm Atlas. &lt;a href="https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/rushorb-storm-atlas/id6819697945?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.mp4" length="124997" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Read a sunset compass bearing before choosing a viewpoint</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html</link>
+      <guid isPermaLink="false">urn:uuid:78acd1ea-92c0-5736-a9e4-b47446da8178</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your example sunset bearing is 285 degrees. Is that left or right of west when you face west? Turn 15 degrees toward north from west. The actual bearing depends on your date and place.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Asterfold: Sunset Planner. &lt;a href="https://apps.apple.com/us/app/asterfold-sunset-planner/id6806044403?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/asterfold-sunset-planner/id6806044403?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.mp4" length="119273" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Follow air from the windpipe to the air sacs</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.html</link>
+      <guid isPermaLink="false">urn:uuid:2aa19151-d4d0-5319-8ca1-64bfdf36524c</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Air has reached the trachea. What comes before the tiny air sacs in the lungs? The bronchi branch into smaller bronchioles, which lead toward the alveoli. Say the route once from memory.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Body Unpacked: Health Atlas. &lt;a href="https://apps.apple.com/us/app/body-unpacked-health-atlas/id6819135509?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/body-unpacked-health-atlas/id6819135509?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.mp4" length="121295" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Date a historical photograph using the clues inside it</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.html</link>
+      <guid isPermaLink="false">urn:uuid:024993f6-b7e6-5216-aa4b-90ea9cd2045a</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A photo shows a shop sign first used in 1924. A family note calls it a 1920 picture. What can you conclude? Assuming the sign is correctly identified, 1924 is the earliest possible year. The exact year is still open.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: PastRush: History Detective. &lt;a href="https://apps.apple.com/us/app/pastrush-history-detective/id6818795908?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/pastrush-history-detective/id6818795908?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.mp4" length="125672" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Label a home repair photo so someone else can find it</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.html</link>
+      <guid isPermaLink="false">urn:uuid:67cacd9c-2b47-5b1c-88e4-17caa190eae1</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“Loose rug” matches three rooms. What would help the next person find the right one? Pair a fixed landmark with the detail in the photo. “Hall by back door, corner nearest hinge” points to one place.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: RoomMend: Safer Home Plans. &lt;a href="https://apps.apple.com/us/app/roommend-safer-home-plans/id6820106548?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/roommend-safer-home-plans/id6820106548?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.mp4" length="122890" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/label-a-home-repair-photo-so-someone-else-can-find-it.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Make patience observable in a small-group challenge</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.html</link>
+      <guid isPermaLink="false">urn:uuid:a41174c4-3dbc-5cbf-bff1-de0c54fba544</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your group chooses patience for the week. What could a person actually try at dinner? Choose a moment and an action you can recognize. Let one person finish their story before asking a question.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Ninefruit: Fruit of the Spirit. &lt;a href="https://apps.apple.com/us/app/ninefruit-fruit-of-the-spirit/id6820778195?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/ninefruit-fruit-of-the-spirit/id6820778195?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.mp4" length="122267" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/make-patience-observable-in-a-small-group-challenge.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Write a useful symptom note for your next appointment</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.html</link>
+      <guid isPermaLink="false">urn:uuid:8619d7f6-ca83-5d0c-8bdd-552b36fb52c6</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want to remember a warm spell later. Which details will tell you more than a one-word label? A dated observation and your question give you something specific to discuss at your next appointment.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: My Midlife Story: Menopause. &lt;a href="https://apps.apple.com/us/app/my-midlife-story-menopause/id6814637835?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/my-midlife-story-menopause/id6814637835?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.mp4" length="126331" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-useful-symptom-note-for-your-next-appointment.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Remember six items by grouping them into three pairs</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html</link>
+      <guid isPermaLink="false">urn:uuid:3ed86fdc-5f14-506e-ae64-5ffb38877ae8</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Try to remember key, lock, cup, saucer, pen, paper. Which words can you pair before recalling them? Picture three pairs, look away, then recall both items in each. Compare your recall with the original six.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Cognilo: Brain Training Games. &lt;a href="https://apps.apple.com/us/app/cognilo-brain-training-games/id6808798253?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/cognilo-brain-training-games/id6808798253?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.mp4" length="132952" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Record a strength session so you can compare it later</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.html</link>
+      <guid isPermaLink="false">urn:uuid:eb6e77a4-f59e-5744-9dd9-baa0642c57f2</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Last week&amp;#x27;s entry says “rows.” Which three details make a later comparison possible? Record the same variation, load and reps. Two sets of eight is a record of this example session.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Sturdy: Strength on GLP-1. &lt;a href="https://apps.apple.com/us/app/sturdy-strength-on-glp-1/id6800233450?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/sturdy-strength-on-glp-1/id6800233450?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.mp4" length="114995" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-a-strength-session-so-you-can-compare-it-later.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Turn a vague second-date text into a choice</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.html</link>
+      <guid isPermaLink="false">urn:uuid:e198bbe9-45dd-5877-a1c5-b038eba180d9</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“We should do something” gets no plan on the calendar. Can you make it easy to answer? Try “Thursday after work: lake walk or noodles?” A day and two real choices leave room for a counteroffer.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: SecondYes: Second Date Planner. &lt;a href="https://apps.apple.com/us/app/secondyes-second-date-planner/id6806461390?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/secondyes-second-date-planner/id6806461390?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.mp4" length="121645" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-vague-second-date-text-into-a-choice.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Turn a client text into an appointment with setup time</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.html</link>
+      <guid isPermaLink="false">urn:uuid:5eeab463-537f-5c73-be84-3253392668cf</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A 60-minute service begins at 2:00. Setup takes 15 minutes. When should your calendar block start? Reserve 1:45 through 3:00. Tell the client which time is arrival and which time is the service.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: BookingSolved: Client Booking. &lt;a href="https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.mp4" length="123964" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Check paid shift hours after an unpaid break</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html</link>
+      <guid isPermaLink="false">urn:uuid:ffd4fdf6-1822-5e64-b9ce-446e50577413</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Clock in at 9:10 and leave at 5:40. Subtract a 30-minute unpaid break. How much time remains? Eight hours remain for this example. Compare like-for-like hours on the shift record and pay statement.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: EarnCheck: Shift &amp;amp; Pay Tracker. &lt;a href="https://apps.apple.com/us/app/earncheck-shift-pay-tracker/id6798048163?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/earncheck-shift-pay-tracker/id6798048163?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.mp4" length="127130" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Calculate gross margin on a contractor quote</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.html</link>
+      <guid isPermaLink="false">urn:uuid:5890600b-b159-5685-a856-ad7ae4349848</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The quoted price is $600 and direct job costs are $420. What share of the price remains? Gross margin is 30% before overhead and other expenses. Dividing by cost would answer a different question.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: ScopeBid: Estimate &amp;amp; Invoice. &lt;a href="https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.mp4" length="130979" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Record an uncertain medication entry during a handoff</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.html</link>
+      <guid isPermaLink="false">urn:uuid:b449b794-3f46-5422-aeff-dbbbe153180b</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A handoff note says “maybe taken.” Which entry preserves what is actually known? Keep the uncertainty visible. A missing or uncertain entry alone cannot establish whether a dose was taken.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: DoseBeacon: Pill Reminder. &lt;a href="https://apps.apple.com/us/app/dosebeacon-pill-reminder/id6796910918?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/dosebeacon-pill-reminder/id6796910918?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.mp4" length="123040" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/record-an-uncertain-medication-entry-during-a-handoff.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Choose one first action for tomorrow before bed</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.html</link>
+      <guid isPermaLink="false">urn:uuid:c9dd04af-b5b8-52cf-9db4-903cb9096aac</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Tomorrow&amp;#x27;s list says “prepare lesson.” What could you put on the list that has an obvious finish? Name the opening action before bed. Tomorrow you can start with one slide, then decide what comes next.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Sleepward: Bedtime Routine. &lt;a href="https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/sleepward-bedtime-routine/id6796299594?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.mp4" length="124882" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Compare focus scores without losing the baseline</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.html</link>
+      <guid isPermaLink="false">urn:uuid:ce93714c-c688-548d-b82d-5a28b4c7d3c5</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You found 18 targets last week and 21 this week on the same timed task. What changed? You found three more targets on this task. Keep timing and difficulty alike for a useful comparison.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Attention Age: Focus Test. &lt;a href="https://apps.apple.com/us/app/attention-age-focus-test/id6795311726?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/attention-age-focus-test/id6795311726?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.mp4" length="122596" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Compare two reaction rounds using the middle result</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.html</link>
+      <guid isPermaLink="false">urn:uuid:5f464de2-c36c-571f-8dfa-1d7f3353c453</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Three practice times are 360, 280 and 300 milliseconds. Which is the middle time once sorted? The median is 300 milliseconds. Sort the three times before taking the middle result.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: SkillArena: Focus Training. &lt;a href="https://apps.apple.com/us/app/skillarena-focus-training/id6795713307?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/skillarena-focus-training/id6795713307?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.mp4" length="116849" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Shrink an avoided task to a two-minute first step</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html</link>
+      <guid isPermaLink="false">urn:uuid:f2578c0b-607d-52dc-9795-885cb6ed51e3</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“Finish the report” feels too big to start. What action leaves a visible trace within two minutes? Choose a step you can see afterward. One saved heading gives you a specific place to resume.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Now: ADHD Task Starter. &lt;a href="https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/now-adhd-task-starter/id6794488304?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.mp4" length="118494" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Write a restart message after an argument</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.html</link>
+      <guid isPermaLink="false">urn:uuid:00f9bd6a-4f25-5a8f-82cc-c5e237ded3cd</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A conversation ended badly. Can you suggest a time and own one specific thing you did? Try “I interrupted you. Could we try again after dinner? I want to hear the rest.”&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: UnFight: Couples &amp;amp; Marriage. &lt;a href="https://apps.apple.com/us/app/unfight-couples-marriage/id6794421070?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/unfight-couples-marriage/id6794421070?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.mp4" length="115892" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-restart-message-after-an-argument.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Give a letter to your future self a meaningful opening date</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.html</link>
+      <guid isPermaLink="false">urn:uuid:9f3fa607-f61e-510a-bc64-28b22c4b6cbd</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want to remember the first rehearsal when the concert is over. When would the letter mean the most? Tie the opening date to the event. Include one detail the future reader might otherwise forget.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Dear You: Daily Letters. &lt;a href="https://apps.apple.com/us/app/dear-you-daily-letters/id6792827344?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/dear-you-daily-letters/id6792827344?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.mp4" length="125645" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/give-a-letter-to-your-future-self-a-meaningful-opening-date.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Build a ten-minute devotional around one concrete action</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.html</link>
+      <guid isPermaLink="false">urn:uuid:2dd435cb-2623-543d-a5ea-04bb17e42e09</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You have ten minutes with a passage. How could you reserve time to decide what you will do? This example leaves three minutes for a prayer and a specific action. Choose a small action for today.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: FORGED: Daily Bible for Men. &lt;a href="https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.mp4" length="126615" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/build-a-ten-minute-devotional-around-one-concrete-action.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Calculate the weekly cost of one more scroll</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.html</link>
+      <guid isPermaLink="false">urn:uuid:95ca13e7-bcd3-5fd7-b35e-9c3f29849fa6</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You add ten minutes after your planned stop on five evenings. What does that add up to? Five small extensions add up to 50 minutes. Compare the weekly total with the activity you wanted time for.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Time Debt: Screen Time Limit. &lt;a href="https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/time-debt-screen-time/id6792393696?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.mp4" length="121492" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Write a family meeting-point description that is unambiguous</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.html</link>
+      <guid isPermaLink="false">urn:uuid:3f1c52df-915b-543b-9804-4373ea5ae576</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“Meet at the library” leaves three entrances. What wording makes the meeting point identifiable? Use a named entrance and a fixed landmark. Confirm everyone recognizes the same place.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Family Ready: Emergency Plan. &lt;a href="https://apps.apple.com/us/app/family-ready-emergency-plan/id6792019825?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/family-ready-emergency-plan/id6792019825?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.mp4" length="118574" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-meeting-point-description-that-is-unambiguous.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Calculate when a game upgrade pays for itself</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html</link>
+      <guid isPermaLink="false">urn:uuid:57d8fe8c-b1ed-5d27-a5ea-b00203b43abc</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;An upgrade costs 120 coins and adds 6 coins per second. How long until the extra earnings cover it? The extra income covers the upgrade in 20 seconds if the rate stays constant.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Cash Empire Clicker. &lt;a href="https://apps.apple.com/us/app/cash-empire-clicker/id6787609925?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/cash-empire-clicker/id6787609925?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.mp4" length="119379" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>When should you flip gravity in a two-lane runner?</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html</link>
+      <guid isPermaLink="false">urn:uuid:f52c4b7e-0d91-5bae-b165-ee9d5a32b0ac</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The floor is blocked first. The ceiling is blocked next. Can you time both flips? Pass the first gate on the ceiling. Once clear, return to the floor before the ceiling gate. Watch the two passes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Fluxo: Gravity Runner. &lt;a href="https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.mp4" length="132432" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Find the vowel sound that changes between two words</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.html</link>
+      <guid isPermaLink="false">urn:uuid:04ef3977-883f-508a-81f3-b73260ac0241</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Say cap, then cape. What changes when you add the silent e in this pair? The final e changes the vowel sound in this pair. Try tap and tape to hear the pattern again.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Brainy Bucks: Math &amp;amp; Reading. &lt;a href="https://apps.apple.com/us/app/brainy-bucks-math-reading/id6788619891?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/brainy-bucks-math-reading/id6788619891?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.mp4" length="113487" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Map a craving trigger to a planned response</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.html</link>
+      <guid isPermaLink="false">urn:uuid:df1c5517-356f-5eaf-b30c-d39572432957</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your example trigger is finishing lunch. What is one small action you can decide on beforehand? Write one possible response in advance and record how it went. You can change the response next time.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: CraveBreaker: Quit Vaping. &lt;a href="https://apps.apple.com/us/app/cravebreaker-quit-vaping/id6787461078?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/cravebreaker-quit-vaping/id6787461078?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.mp4" length="121499" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/map-a-craving-trigger-to-a-planned-response.vtt" type="text/vtt" language="en" />
+    </item>
+    <item>
+      <title>Compare subscription renewals with your next payday</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html</link>
+      <guid isPermaLink="false">urn:uuid:83403816-3085-53bf-89a0-231ca71cb594</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Payday is Friday the 12th. One renewal is on the 10th and another on the 14th. Which comes first? The 10th comes before payday. List the amount and exact date before deciding what to keep.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: MoneyShield: Sub Tracker. &lt;a href="https://apps.apple.com/us/app/moneyshield-sub-tracker/id6787559121?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/moneyshield-sub-tracker/id6787559121?pt=129123876&amp;amp;ct=wom-videofeed&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.mp4" length="122627" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.vtt" type="text/vtt" language="en" />
+    </item>
+  </channel>
+</rss>
