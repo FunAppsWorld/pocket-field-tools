@@ -1,7 +1,7 @@
 name: Build and validate Pocket Diagram Studio
 on:
   push:
-    branches: [main, diagram-studio-launch, diagram-studio-quality]
+    branches: [main, diagram-studio-launch, diagram-studio-quality, guided-app-trials]
     paths: ['scripts/diagram-studio/**', '.github/workflows/build-diagram-studio.yml']
   workflow_dispatch:
 permissions:
