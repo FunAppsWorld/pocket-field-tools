@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/diagram-studio-offline.yml']
+    paths: ['.github/workflows/diagram-studio-offline.yml', 'diagram-studio/art.js']
 permissions:
   contents: write
 concurrency:
@@ -20,6 +20,7 @@ jobs:
       - run: python -m pip install pillow zxing-cpp
       - name: Decode exported examples and pack the standalone studio
         run: |
+          python scripts/diagram-studio/validate_codes.py diagram-studio
           python - <<'PY'
           import json
           from pathlib import Path
@@ -28,14 +29,6 @@ jobs:
           import zxingcpp
 
           src = Path("diagram-studio")
-          pngs = list(src.glob("*.png"))
-          assert len(pngs) == 200
-          for png in pngs:
-              page = png.with_suffix(".html").read_text()
-              template = json.loads(page.split('id="model">', 1)[1].split("</script>",1)[0])
-              with Image.open(png) as image:
-                  hits = zxingcpp.read_barcodes(image.crop((800,600,985,730)).resize((740,520)))
-              assert any(hit.text == template["link"] for hit in hits), png.name
           allowed = {".html",".png",".svg",".js",".css",".csv",".xml"}
           with ZipFile("pocket-diagram-studio.zip","w",ZIP_DEFLATED) as archive:
               for file in sorted(src.iterdir()):

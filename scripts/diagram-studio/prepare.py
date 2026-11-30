@@ -2,23 +2,26 @@
 import argparse, csv, json, re, unicodedata
 from collections import Counter
 from pathlib import Path
-from reportlab.graphics.barcode import qrencoder
+import qrcode
 
 def slug(text):
     s = unicodedata.normalize("NFKD",text).encode("ascii","ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+","-",s).strip("-")
 def qr(url):
-    q=qrencoder.QRCode(None,qrencoder.QRErrorCorrectLevel.M); q.addData(url); q.make()
-    n=q.getModuleCount()
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0)
+    q.add_data(url, optimize=0)
+    q.make(fit=True)
+    matrix = q.get_matrix()
+    n = len(matrix)
     parts=[]
     for y in range(n):
         x=0
         while x<n:
-            if not q.isDark(y,x):
+            if not matrix[y][x]:
                 x+=1
                 continue
             start=x
-            while x<n and q.isDark(y,x):x+=1
+            while x<n and matrix[y][x]:x+=1
             w=x-start
             parts.append(f"M{start} {y}h{w}v1h-{w}z")
     return dict(size=n,path="".join(parts))
