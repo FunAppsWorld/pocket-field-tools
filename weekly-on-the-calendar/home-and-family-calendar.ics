@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Home and family
+BEGIN:VEVENT
+UID:home-and-family-calendar-6826415429@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:Put three dishes in order on one burner
+DESCRIPTION:Start with the longest task and compare finishing times before 
+ you cook.\nOpen the free activity and related iPhone app:\nhttps://funapps
+ world.github.io/pocket-field-tools/weekly-on-the-calendar/home-and-family-
+ calendar.html?via=ics#app-6826415429
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/home-and-family-calendar.html?via=ics#app-6826415429
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:home-and-family-calendar-6792827344@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Choose when to open a letter to yourself
+DESCRIPTION:Give it an opening date and decide what one detail you’ll wan
+ t to remember.\nOpen the free activity and related iPhone app:\nhttps://fu
+ nappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/home-and-fa
+ mily-calendar.html?via=ics#app-6792827344
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/home-and-family-calendar.html?via=ics#app-6792827344
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:home-and-family-calendar-6806461390@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Sketch a second date with one open slot
+DESCRIPTION:Put the walk and one stop on a map. Leave time for the part you
+  both want to extend.\nOpen the free activity and related iPhone app:\nhtt
+ ps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/home
+ -and-family-calendar.html?via=ics#app-6806461390
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/home-and-family-calendar.html?via=ics#app-6806461390
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:home-and-family-calendar-6794421070@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:Give a difficult conversation a clean restart
+DESCRIPTION:Write a sentence you would say and remove the part that guesses
+  the other person’s intent.\nOpen the free activity and related iPhone a
+ pp:\nhttps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calen
+ dar/home-and-family-calendar.html?via=ics#app-6794421070
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/home-and-family-calendar.html?via=ics#app-6794421070
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:home-and-family-calendar-6792019825@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Give a household contact list a known home
+DESCRIPTION:Choose a place someone else could find the record and note when
+  it was last checked.\nOpen the free activity and related iPhone app:\nhtt
+ ps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/home
+ -and-family-calendar.html?via=ics#app-6792019825
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/home-and-family-calendar.html?via=ics#app-6792019825
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:home-and-family-calendar-6820106548@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Turn a room photo into a short fix list
+DESCRIPTION:Pick a visible detail and write what could be changed\, where\,
+  and by whom.\nOpen the free activity and related iPhone app:\nhttps://fun
+ appsworld.github.io/pocket-field-tools/weekly-on-the-calendar/home-and-fam
+ ily-calendar.html?via=ics#app-6820106548
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/home-and-family-calendar.html?via=ics#app-6820106548
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+END:VCALENDAR

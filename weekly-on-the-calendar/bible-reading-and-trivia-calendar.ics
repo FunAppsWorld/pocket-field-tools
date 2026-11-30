@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Bible reading
+BEGIN:VEVENT
+UID:bible-reading-and-trivia-calendar-6826941663@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:Trace where Paul travelled in Acts 13–14
+DESCRIPTION:Try the journey quiz and check the order of the places you pick
+ ed.\nOpen the free activity and related iPhone app:\nhttps://funappsworld.
+ github.io/pocket-field-tools/weekly-on-the-calendar/bible-reading-and-triv
+ ia-calendar.html?via=ics#app-6826941663
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/bible-reading-and-trivia-calendar.html?via=ics#app-6826941663
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:bible-reading-and-trivia-calendar-6794772046@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Fit a reading\, prayer and action into ten minutes
+DESCRIPTION:Choose how long each part can take before you start. Try the sp
+ lit once.\nOpen the free activity and related iPhone app:\nhttps://funapps
+ world.github.io/pocket-field-tools/weekly-on-the-calendar/bible-reading-an
+ d-trivia-calendar.html?via=ics#app-6794772046
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/bible-reading-and-trivia-calendar.html?via=ics#app-6794772046
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:bible-reading-and-trivia-calendar-6820775927@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Practise listening before answering
+DESCRIPTION:Write the other person’s main point in a sentence before you 
+ draft your reply.\nOpen the free activity and related iPhone app:\nhttps:/
+ /funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/bible-re
+ ading-and-trivia-calendar.html?via=ics#app-6820775927
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/bible-reading-and-trivia-calendar.html?via=ics#app-6820775927
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:bible-reading-and-trivia-calendar-6820778195@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261227
+SUMMARY:Pick one place to practise patience or kindness
+DESCRIPTION:Choose a cue from the list and connect it to a real moment in y
+ our week.\nOpen the free activity and related iPhone app:\nhttps://funapps
+ world.github.io/pocket-field-tools/weekly-on-the-calendar/bible-reading-an
+ d-trivia-calendar.html?via=ics#app-6820778195
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/bible-reading-and-trivia-calendar.html?via=ics#app-6820778195
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:bible-reading-and-trivia-calendar-6821770165@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:Recall one Bible scene before checking the passage
+DESCRIPTION:Name the people\, the place\, and what changed\, then compare i
+ t with the reading.\nOpen the free activity and related iPhone app:\nhttps
+ ://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/bible-
+ reading-and-trivia-calendar.html?via=ics#app-6821770165
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/bible-reading-and-trivia-calendar.html?via=ics#app-6821770165
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+BEGIN:VEVENT
+UID:bible-reading-and-trivia-calendar-6820304462@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:Compare two moments in Luke 15
+DESCRIPTION:Make a reading map and notice what happens each time something 
+ is found.\nOpen the free activity and related iPhone app:\nhttps://funapps
+ world.github.io/pocket-field-tools/weekly-on-the-calendar/bible-reading-an
+ d-trivia-calendar.html?via=ics#app-6820304462
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/bible-reading-and-trivia-calendar.html?via=ics#app-6820304462
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=6
+END:VEVENT
+END:VCALENDAR
