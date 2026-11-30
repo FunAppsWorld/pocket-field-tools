@@ -55,20 +55,27 @@ def tile(item,topic):
     name=item["file"]
     return f'<article class="tile" data-topic="{topic}"><a href="{name}.html"><img alt="" width="960" height="540" loading="lazy" src="{name}.jpg"><span>{esc(BY_ID[item["id"]]["title"])}</span><strong>{esc(item["title"])}</strong></a></article>'
 GAME='<details class="practice" open><summary>Play the two-gate runner</summary><p>Start on the floor. Flip once for each gate. Use the button or tap the track.</p><canvas width="480" height="180" id="run" aria-label="The first orange gate blocks the floor. The second blocks the ceiling."></canvas><div class="links"><button id="start" type="button">Start run</button><button id="flip" type="button" disabled>Flip gravity</button></div><p role="status" aria-live="polite" id="run-status"></p></details><script defer src="runner.js"></script>'
+RECALL="<section class=\"practice recall\" id=\"recall-practice\"><h2>Play the free daily memory game</h2><p>Study three pairs. Hide them, then find the six original words among ten choices. Everyone who opens the daily challenge gets the same first set.</p><div data-words hidden></div><fieldset data-answers hidden aria-label=\"Choose six words\"></fieldset><div class=\"links\"><button type=\"button\" data-start>Start the memory game</button><button type=\"button\" data-hide hidden>Hide the words</button><button type=\"button\" data-grade hidden>Check my six words</button><button type=\"button\" data-copy>Copy daily challenge</button></div><p role=\"status\" aria-live=\"polite\"></p><p data-copy-status></p></section><script defer src=\"recall.js\"></script>"
 def build():
     assert len(SCRIPTS)==len(ALL)==49 and {s["id"] for s in SCRIPTS}==set(BY_ID)
     OUT.mkdir(exist_ok=True)
-    for f in ("style.css","runner.js"):shutil.copyfile(SRC/f,OUT/f)
+    for f in ("style.css","runner.js","recall.js"):shutil.copyfile(SRC/f,OUT/f)
     with (ROOT/"field-guides/activity-links.csv").open(encoding="utf8") as fh: topics={r["app_id"]:Path(r["illustrated_example"]).stem for r in csv.DictReader(fh)}
     pics=get_photos()
     examples={s["id"]:s for s in SCRIPTS}
     for item in SCRIPTS:item["file"]=slug(item["title"])
     assert len({s["file"] for s in SCRIPTS})==49
+    fingerprints_file=OUT/".render-digests.json"
+    prior=json.loads(fingerprints_file.read_text()) if fingerprints_file.exists() else {}
+    fingerprints={}
+    renderer_digest=sha256((SRC/"render.py").read_bytes()).hexdigest()
     def produce(item):
         app=BY_ID[item["id"]]; file=item["file"]; out=OUT/file
         src,source_page=pics.get(app["id"],(app["icon"],None))
         video=out.with_suffix(".mp4"); poster=out.with_suffix(".jpg")
-        if not video.exists() or not poster.exists():
+        fingerprint=sha256(json.dumps([item,app["title"],app["description"],src,renderer_digest],sort_keys=True).encode()).hexdigest()
+        fingerprints[app["id"]]=fingerprint
+        if prior.get(app["id"])!=fingerprint or not video.exists() or not poster.exists():
             for i in range(3):
                 try:render(out,item,app,src,store_url(app,"us","wom-qr"));break
                 except OSError:
@@ -86,11 +93,12 @@ def build():
         src_link=('<a href="../through-the-screen/'+source_page+'">Explore the app screenshots</a>' if source_page else '<a href="'+esc(app["us"])+'">View the app listing</a>')
         offer='<p>'+esc(app["offer"])+'</p>' if app.get("offer") else ''
         page=head(item["title"],item["question"]+" "+item["answer"],url,image,extra)+f'<main id="main"><h1>{esc(item["title"])}</h1><p class="intro">{esc(item["question"])}</p><div class="player"><video controls playsinline preload="metadata" width="960" height="540" poster="{file}.jpg" aria-label="{esc(item["title"])}"><source src="{file}.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="{file}.vtt"><a href="{file}.mp4">Download this video</a></video><aside class="side"><h2>{esc(app["title"])}</h2><p>{esc(app["description"])}</p><div class="links">{links}</div>{offer}<p>{src_link}</p></aside></div>'
-        page+=GAME if item["kind"]=="gravity" else ""
+        page+=GAME if item["kind"]=="gravity" else RECALL if item["title"].startswith("Remember six items") else ""
         page+=f'<section class="story"><h2>Watch it in three parts</h2><p><a data-seek="0" href="?t=0">0:00 · Try it</a> &nbsp; <a data-seek="9.5" href="?t=9.5">0:09.5 · Answer</a> &nbsp; <a data-seek="21" href="?t=21">0:21 · In the app</a></p><h2>Read the example</h2><p>{esc(item["question"])}</p><p>{" · ".join(esc(m) for m in item["marks"])}</p><p>{esc(item["answer"])}</p><p><a href="{file}.mp4" download>Save video</a> · <a href="{file}.vtt" download>Download English captions</a></p><h2>Another lesson</h2><a href="{more["file"]}.html">{esc(more["title"])}</a></section></main><footer>Made by Honest Little Apps, publisher of the featured app. <a href="./">Browse every lesson</a></footer><script defer src="watch.js"></script></body></html>'
         out.with_suffix(".html").write_text(page,encoding="utf8")
         return (item["id"],app["title"],url,store_url(app,"us","wom-watch"),store_url(app,"ca","wom-watch"),vid_url,image,src)
     with ThreadPoolExecutor(max_workers=2) as pool: records=list(pool.map(produce,SCRIPTS))
+    fingerprints_file.write_text(json.dumps(fingerprints,sort_keys=True),encoding="utf8")
     with (OUT/"all-app-links.csv").open("w",newline="",encoding="utf8") as fh:
         writer=csv.writer(fh);writer.writerow(["app_id","app","watch_page","us_app_store","canadian_app_store","mp4","thumbnail","artwork_source"]);writer.writerows(records)
     featured=[45,28,0,33,1,2]
