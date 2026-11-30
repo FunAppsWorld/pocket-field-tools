@@ -66,17 +66,17 @@ jobs:
           if live:
               assert urls == routes(read_public(room+"sitemap.xml")), "Published sitemap differs from source"
               # Pages deploys independently of the source workflow. Wait for the tested asset.
-              wanted = (root / "ticket-times.js").read_text(encoding="utf-8-sig").strip()
+              wanted = (root / "city-routes.js").read_text(encoding="utf-8-sig").strip()
               for attempt in range(24):
                   try:
-                      observed = read_public(room+"ticket-times.js?release="+os.environ["GITHUB_SHA"][:12])
+                      observed = read_public(room+"city-routes.js?release="+os.environ["GITHUB_SHA"][:12])
                       if observed.strip() == wanted:
                           break
                   except HTTPError as error:
                       if error.code != 404: raise
                   time.sleep(5)
               else:
-                  raise RuntimeError("The tested parking calculator version has not reached Pages")
+                  raise RuntimeError("The tested city planner version has not reached Pages")
 
           class Page(HTMLParser):
               def __init__(self,body):
@@ -262,6 +262,12 @@ jobs:
                       expect(page.locator("#clocks li strong")).to_have_text(["16:00","20:00","07:00"])
                       page.locator("#date").fill("2027-04-03")
                       expect(page.locator("#clocks li strong").nth(1)).to_have_text("21:00")
+                      preset = "antilles" if lang == "fr" else "colombia-argentina-espana"
+                      visit(lang+"/call.html?via=pin#"+preset)
+                      expect(page.locator("#clocks li strong")).to_have_text(["19:00","14:00","14:00"] if lang == "fr" else ["13:00","15:00","19:00"])
+                      page.locator("#date").fill("2027-04-03")
+                      expect(page.locator("#clocks li strong")).to_have_text(["20:00","14:00","14:00"] if lang == "fr" else ["13:00","15:00","20:00"])
+                      tracking(page.locator('[data-plan-market="ca"]').get_attribute("href"),"ca","lr-"+lang+"-pin-plans","6830901901")
                       visit(lang+"/gate.html")
                       page.locator("#transcript summary").click()
                       expect(page.locator("#words")).to_contain_text("B fourteen")
