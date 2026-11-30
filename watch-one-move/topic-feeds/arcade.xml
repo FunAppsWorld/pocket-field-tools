@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
+  <channel>
+    <title>Watch One Move — Games</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    <language>en</language>
+    <description>Follow the games lessons from Honest Little Apps. Each short video presents a question, a worked answer and its companion iPhone app.</description>
+    <copyright>Honest Little Apps</copyright>
+    <itunes:author>Honest Little Apps</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:image href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg" />
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/topic-feeds/arcade.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>4eed0c49-1364-5deb-aafa-80d936fe1457</podcast:guid>
+    <image>
+      <url>https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg</url>
+      <title>Watch One Move — Games</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    </image>
+    <item>
+      <title>Hear the difference between a rising and falling melody</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.html</link>
+      <guid isPermaLink="false">urn:uuid:81ab7e0b-03ef-508f-99e7-cbfffc30f5ed</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Hum C, D, E, D. Which way does the last note go? The fourth note drops. Now hear the same opening end on G. A single note changes the direction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: GrimeBloom: Island Songs. &lt;a href="https://apps.apple.com/us/app/grimebloom-island-songs/id6832183767?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/grimebloom-island-songs/id6832183767?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.mp4" length="169324" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6832183767.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Hear the difference between a rising and falling melody" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.jpg" />
+        <psc:chapter start="9.5" title="Hear the fourth note drop" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/f4/d7/43f4d778-ec81-01c8-44a4-5ec9067e442b/01-perform-the-island.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-difference-between-a-rising-and-falling-melody.html?t=9.5" />
+        <psc:chapter start="21" title="Open GrimeBloom on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/cf/cd/afcfcdc4-ea19-0198-7612-e5e453ef1154/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6832183767?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Plan a platform jump using a return ledge</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.html</link>
+      <guid isPermaLink="false">urn:uuid:87e3e253-5557-56a0-a55d-19c023cd4224</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A jump reaches two tiles. The next ledge is three away. Where would an extra step help? A step on tile two splits a three-tile gap into two shorter jumps. Look for landing places before jumping.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Gecko Gulp: Eat &amp;amp; Grow. &lt;a href="https://apps.apple.com/us/app/gecko-gulp-eat-grow/id6825758988?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/gecko-gulp-eat-grow/id6825758988?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.mp4" length="118085" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6825758988.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Plan a platform jump using a return ledge" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.jpg" />
+        <psc:chapter start="9.5" title="Split the gap with a shed skin" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/41/ee/5e41eec4-e8b9-b4e2-37ce-da14cd42302f/03_adaptations.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/plan-a-platform-jump-using-a-return-ledge.html?t=9.5" />
+        <psc:chapter start="21" title="Open Gecko Gulp on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/d0/f4/67d0f4f1-4a89-d7c6-35d1-ae03b370dc6e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6825758988?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Solve a turning-gate maze by tracing the exit</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.html</link>
+      <guid isPermaLink="false">urn:uuid:77492784-d12d-52ff-a6ac-14597822b412</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A junction has one gate. One side goes to a wall. The other reaches the pen. Which side must stay open? Trace backward from the pen to the junction. Keep that connection open before moving the piece.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: MazeFang: Gate Logic Puzzle. &lt;a href="https://apps.apple.com/us/app/mazefang-gate-logic-puzzle/id6819705249?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/mazefang-gate-logic-puzzle/id6819705249?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.mp4" length="115881" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819705249.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Solve a turning-gate maze by tracing the exit" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.jpg" />
+        <psc:chapter start="9.5" title="Work backward from the pen" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/18/60/d5186098-2623-6a6e-19ed-f591b06a43a0/01_swing_the_gates.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/solve-a-turning-gate-maze-by-tracing-the-exit.html?t=9.5" />
+        <psc:chapter start="21" title="Open MazeFang on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/f0/7c/47f07c2a-5a88-f0cf-4469-e9c9d38f11ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819705249?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Choose who crosses a rotating bridge first</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.html</link>
+      <guid isPermaLink="false">urn:uuid:2386255c-57ac-5d87-a573-b3853e047b75</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The bridge faces west now and east next. Two marchers are waiting. Who can cross on this turn? Match the bridge to the waiting marcher before advancing. The eastern marcher gets the next opening.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Moteparade. &lt;a href="https://apps.apple.com/us/app/moteparade/id6826991814?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/moteparade/id6826991814?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.mp4" length="124274" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6826991814.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Choose who crosses a rotating bridge first" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.jpg" />
+        <psc:chapter start="9.5" title="Match the bridge to the marcher" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/ad/8b/6fad8b32-e31c-3c97-4205-663a06743d09/01_song_in_progress.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-who-crosses-a-rotating-bridge-first.html?t=9.5" />
+        <psc:chapter start="21" title="Open Moteparade on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/39/84/153984ff-f1ff-0ada-c85d-c0b736fff7e2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6826991814?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Predict the second consequence of a game decision</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html</link>
+      <guid isPermaLink="false">urn:uuid:c62cd69f-3634-50ac-87ca-4bd8473532be</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The street closes for a party. The bus takes a detour. What changes for someone waiting one stop later? The later passenger also needs a new pickup spot. Follow the effect one step past the first visible change.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Oopsville: Big Consequences. &lt;a href="https://apps.apple.com/us/app/oopsville-big-consequences/id6823844166?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/oopsville-big-consequences/id6823844166?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.mp4" length="124687" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6823844166.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Predict the second consequence of a game decision" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.jpg" />
+        <psc:chapter start="9.5" title="Move the second pickup too" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/07/30/b807307b-86f4-02a2-55bf-0ed590b41b45/01_meet_the_neighbours.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/predict-the-second-consequence-of-a-game-decision.html?t=9.5" />
+        <psc:chapter start="21" title="Open Oopsville on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/ab/33/d9ab3387-543d-7b2a-8f77-7dba049dbf8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6823844166?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Test one change in a virtual pet habitat</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.html</link>
+      <guid isPermaLink="false">urn:uuid:4937110e-e91b-5855-8c25-faabb49131cd</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You move both the shelter and food bowl. The creature changes its route. Which change mattered? Put one item back, observe another round, then compare. A one-change test gives you a clearer clue.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Puffgrove: Grove Creatures. &lt;a href="https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/puffgrove-grove-creatures/id6823566932?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.mp4" length="122058" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6823566932.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Test one change in a virtual pet habitat" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.jpg" />
+        <psc:chapter start="9.5" title="Change one item and observe" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/b8/91/55b891b8-2434-37f9-0d48-f301faefce90/01_your_grove.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/test-one-change-in-a-virtual-pet-habitat.html?t=9.5" />
+        <psc:chapter start="21" title="Open Puffgrove on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/19/df/7d19df94-6f99-4f8a-251a-8aa0d5e6cc39/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6823566932?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Read a changing marble track one hazard ahead</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html</link>
+      <guid isPermaLink="false">urn:uuid:d8b65bec-62e5-5532-a669-cbf90170c6d3</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A practice track changes after the marked switch. Which part should you read before the orb reaches it? Read past the switch first. In RushOrb, changing the weather alters the course under the orb.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: RushOrb: Storm Atlas. &lt;a href="https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/rushorb-storm-atlas/id6819697945?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.mp4" length="124997" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819697945.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Read a changing marble track one hazard ahead" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.jpg" />
+        <psc:chapter start="9.5" title="Read beyond the switch" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/f8/5c/07f85c0c-37b5-958f-8268-4d425582aff4/01_weather_dial_gameplay.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-changing-marble-track-one-hazard-ahead.html?t=9.5" />
+        <psc:chapter start="21" title="Open RushOrb on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/94/40/93944062-13ce-3468-8fc7-2cc521f69b2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819697945?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Calculate when a game upgrade pays for itself</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html</link>
+      <guid isPermaLink="false">urn:uuid:57d8fe8c-b1ed-5d27-a5ea-b00203b43abc</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;An upgrade costs 120 coins and adds 6 coins per second. How long until the extra earnings cover it? The extra income covers the upgrade in 20 seconds if the rate stays constant.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Cash Empire Clicker. &lt;a href="https://apps.apple.com/us/app/cash-empire-clicker/id6787609925?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/cash-empire-clicker/id6787609925?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.mp4" length="119379" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787609925.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate when a game upgrade pays for itself" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.jpg" />
+        <psc:chapter start="9.5" title="The upgrade pays back in 20 seconds" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/6a/06/8e6a065c-d96b-112c-3215-80c4f8cef575/01_tap_to_print.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html?t=9.5" />
+        <psc:chapter start="21" title="Open Cash Empire Clicker on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/f0/e5/a8f0e527-4ee1-6eeb-c50e-db83bb0e3969/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787609925?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>When should you flip gravity in a two-lane runner?</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html</link>
+      <guid isPermaLink="false">urn:uuid:f52c4b7e-0d91-5bae-b165-ee9d5a32b0ac</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The floor is blocked first. The ceiling is blocked next. Can you time both flips? Pass the first gate on the ceiling. Once clear, return to the floor before the ceiling gate. Watch the two passes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Fluxo: Gravity Runner. &lt;a href="https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;amp;ct=wom-rss-arcade&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.mp4" length="132432" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787641780.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="When should you flip gravity in a two-lane runner?" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.jpg" />
+        <psc:chapter start="9.5" title="Clear the first gate on the ceiling" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/9c/5c/939c5c67-9edc-0a25-5a0f-4bd1fb20cfd3/01_gameplay.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html?t=9.5" />
+        <psc:chapter start="21" title="Open Fluxo on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/ba/ea/8ebaea47-03e7-d74e-2c77-062f33b996dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787641780?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    </channel>
+</rss>

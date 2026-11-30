@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
+  <channel>
+    <title>Watch One Move — Learning</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    <language>en</language>
+    <description>Follow the learning lessons from Honest Little Apps. Each short video presents a question, a worked answer and its companion iPhone app.</description>
+    <copyright>Honest Little Apps</copyright>
+    <itunes:author>Honest Little Apps</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:image href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg" />
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/topic-feeds/learn.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>4b7e8d7c-e87d-5656-9e3b-7137629a1ea4</podcast:guid>
+    <image>
+      <url>https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg</url>
+      <title>Watch One Move — Learning</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    </image>
+    <item>
+      <title>Hear the correction in an English pickup message</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.html</link>
+      <guid isPermaLink="false">urn:uuid:728820ec-b9b4-55c6-9b59-caf75442280b</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Read the message aloud. “Meet me at gate fourteen. Sorry, forty, near the lift.” Which gate is it? Use gate forty. The speaker replaces the earlier number and keeps the landmark.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: EchoMallow: English Listening. &lt;a href="https://apps.apple.com/us/app/echomallow-english-listening/id6824098747?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/echomallow-english-listening/id6824098747?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.mp4" length="120175" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6824098747.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Hear the correction in an English pickup message" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.jpg" />
+        <psc:chapter start="9.5" title="Listen for gate forty" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/86/6f/fb866f23-b66f-15d4-465e-33032c27ed45/01_01_case_brief.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/hear-the-correction-in-an-english-pickup-message.html?t=9.5" />
+        <psc:chapter start="21" title="Open EchoMallow on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/c4/01/68c4012c-3e5a-7cfc-8259-f9afd5a411a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6824098747?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Balance two target sums with one number move</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html</link>
+      <guid isPermaLink="false">urn:uuid:69b0bdb4-f79e-5abd-951a-256c049f8a95</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Island A has 12 and needs 9. Island B has 5 and needs 8. Which number should cross? Move 3 from A to B. The same move must cover the surplus on one side and the shortage on the other.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Number Puzzles: Sumbriska. &lt;a href="https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/number-puzzles-sumbriska/id6829238551?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.mp4" length="119770" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6829238551.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Balance two target sums with one number move" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.jpg" />
+        <psc:chapter start="9.5" title="Move three across the bridge" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/3c/90/3e3c901f-3ced-f1f8-3526-947a2363eac1/01_flip_bridges.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html?t=9.5" />
+        <psc:chapter start="21" title="Open Sumbriska on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/a5/b1/dda5b1cb-04bd-3fd2-84e5-e0fd5e5f137c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6829238551?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Find the next number on a target-sum path</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.html</link>
+      <guid isPermaLink="false">urn:uuid:5b2ad020-a625-5094-8d6d-cab9e7933f32</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your path must hit 5 and then 9. You have already collected 2 and 3. What value comes next? Choose 4 if it is adjacent and legal. The next target is cumulative, so subtract the sum you already have.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Sumthread: Number Path Puzzle. &lt;a href="https://apps.apple.com/us/app/sumthread-number-path-puzzle/id6829816144?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/id6829816144?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.mp4" length="123061" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6829816144.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Find the next number on a target-sum path" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.jpg" />
+        <psc:chapter start="9.5" title="Check that four is adjacent" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/95/10/3595104f-9a8c-3130-2fac-e231eeb92441/01_a_clever_little_break.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-next-number-on-a-target-sum-path.html?t=9.5" />
+        <psc:chapter start="21" title="Open Sumthread on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/7d/4e/427d4e81-1c3a-7d13-18e9-9af84ebac5d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6829816144?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Use a number bond to carry the leftover into the next ten</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.html</link>
+      <guid isPermaLink="false">urn:uuid:fb83d6b0-db67-5036-b4d6-49246af06b44</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You have 8 and add 7. How much of that 7 fills the first ten? Use two first and carry five. Making ten turns the last addition into a much smaller one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Number Beasts: Bond Lab. &lt;a href="https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/number-beasts-bond-lab/id6817125699?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.mp4" length="114670" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6817125699.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Use a number bond to carry the leftover into the next ten" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.jpg" />
+        <psc:chapter start="9.5" title="Use two and carry five" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/e1/82/c1e182ce-cbe6-818a-d5bc-6c1f86a01108/01_hero_aim.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/use-a-number-bond-to-carry-the-leftover-into-the-next-ten.html?t=9.5" />
+        <psc:chapter start="21" title="Open Number Beasts on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/df/b6/7fdfb680-5821-a66f-f03d-77ecc2cf4c6c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6817125699?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Follow air from the windpipe to the air sacs</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.html</link>
+      <guid isPermaLink="false">urn:uuid:2aa19151-d4d0-5319-8ca1-64bfdf36524c</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Air has reached the trachea. What comes before the tiny air sacs in the lungs? The bronchi branch into smaller bronchioles, which lead toward the alveoli. Say the route once from memory.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Body Unpacked: Health Atlas. &lt;a href="https://apps.apple.com/us/app/body-unpacked-health-atlas/id6819135509?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/body-unpacked-health-atlas/id6819135509?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.mp4" length="121295" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819135509.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Follow air from the windpipe to the air sacs" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.jpg" />
+        <psc:chapter start="9.5" title="Follow the smaller branches" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/48/b3/5948b388-7724-3a5b-b388-583387bfb0a0/01_body_atlas.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/follow-air-from-the-windpipe-to-the-air-sacs.html?t=9.5" />
+        <psc:chapter start="21" title="Open Body Unpacked on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/59/87/0159878a-a9f9-b47d-53b4-c0f47e9164e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819135509?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Date a historical photograph using the clues inside it</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.html</link>
+      <guid isPermaLink="false">urn:uuid:024993f6-b7e6-5216-aa4b-90ea9cd2045a</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A photo shows a shop sign first used in 1924. A family note calls it a 1920 picture. What can you conclude? Assuming the sign is correctly identified, 1924 is the earliest possible year. The exact year is still open.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: PastRush: History Detective. &lt;a href="https://apps.apple.com/us/app/pastrush-history-detective/id6818795908?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/pastrush-history-detective/id6818795908?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.mp4" length="125672" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6818795908.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Date a historical photograph using the clues inside it" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.jpg" />
+        <psc:chapter start="9.5" title="Use 1924 as the earliest year" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/6d/c2/716dc2c4-ef35-c2c3-4a89-234dd4f239b9/01_case_files.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/date-a-historical-photograph-using-the-clues-inside-it.html?t=9.5" />
+        <psc:chapter start="21" title="Open PastRush on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/1c/73/751c7305-1c09-6a76-65ca-0a0dbeeb0554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6818795908?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Remember six items by grouping them into three pairs</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html</link>
+      <guid isPermaLink="false">urn:uuid:3ed86fdc-5f14-506e-ae64-5ffb38877ae8</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Try to remember key, lock, cup, saucer, pen, paper. Which words can you pair before recalling them? Picture three pairs, look away, then recall both items in each. Compare your recall with the original six.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Cognilo: Brain Training Games. &lt;a href="https://apps.apple.com/us/app/cognilo-brain-training-games/id6808798253?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/cognilo-brain-training-games/id6808798253?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.mp4" length="132952" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6808798253.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Remember six items by grouping them into three pairs" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.jpg" />
+        <psc:chapter start="9.5" title="Recall the items in pairs" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/25/92/e32592fe-c6e8-1469-2f9e-2f243ca6910d/01_five_puzzles.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html?t=9.5" />
+        <psc:chapter start="21" title="Open Cognilo on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/0f/85/0a0f85d7-7d6c-3967-37c1-c66b8dc3330c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6808798253?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Compare two reaction rounds using the middle result</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.html</link>
+      <guid isPermaLink="false">urn:uuid:5f464de2-c36c-571f-8dfa-1d7f3353c453</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Three practice times are 360, 280 and 300 milliseconds. Which is the middle time once sorted? The median is 300 milliseconds. Sort the three times before taking the middle result.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: SkillArena: Focus Training. &lt;a href="https://apps.apple.com/us/app/skillarena-focus-training/id6795713307?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/skillarena-focus-training/id6795713307?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.mp4" length="116849" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6795713307.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Compare two reaction rounds using the middle result" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.jpg" />
+        <psc:chapter start="9.5" title="Find the middle time of 300 ms" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/00/d8/e900d83f-3bb7-f794-9794-edc9c1d5f7d8/01_today_s_arena.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-two-reaction-rounds-using-the-middle-result.html?t=9.5" />
+        <psc:chapter start="21" title="Open SkillArena on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/f9/21/b5f92112-764b-e0fa-128a-24ff70be0787/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6795713307?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Find the vowel sound that changes between two words</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.html</link>
+      <guid isPermaLink="false">urn:uuid:04ef3977-883f-508a-81f3-b73260ac0241</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Say cap, then cape. What changes when you add the silent e in this pair? The final e changes the vowel sound in this pair. Try tap and tape to hear the pattern again.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Brainy Bucks: Math &amp;amp; Reading. &lt;a href="https://apps.apple.com/us/app/brainy-bucks-math-reading/id6788619891?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/brainy-bucks-math-reading/id6788619891?pt=129123876&amp;amp;ct=wom-rss-learn&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.mp4" length="113487" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6788619891.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Find the vowel sound that changes between two words" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.jpg" />
+        <psc:chapter start="9.5" title="The final e changes the vowel" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/ec/45/72ec4588-f6e6-a937-7eff-0c6ee7c85505/01_quest_hub.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/find-the-vowel-sound-that-changes-between-two-words.html?t=9.5" />
+        <psc:chapter start="21" title="Open Brainy Bucks on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/a2/d6/1ca2d6f5-fdcb-f21a-110f-c55f9d815ec0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6788619891?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    </channel>
+</rss>

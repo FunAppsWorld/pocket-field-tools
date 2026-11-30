@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
+  <channel>
+    <title>Watch One Move — Work</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    <language>en</language>
+    <description>Follow the work lessons from Honest Little Apps. Each short video presents a question, a worked answer and its companion iPhone app.</description>
+    <copyright>Honest Little Apps</copyright>
+    <itunes:author>Honest Little Apps</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:image href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg" />
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/topic-feeds/work.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>400b1707-e5df-5a5c-a4b8-838e7b5c420a</podcast:guid>
+    <image>
+      <url>https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg</url>
+      <title>Watch One Move — Work</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    </image>
+    <item>
+      <title>Turn a client text into an appointment with setup time</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.html</link>
+      <guid isPermaLink="false">urn:uuid:5eeab463-537f-5c73-be84-3253392668cf</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A 60-minute service begins at 2:00. Setup takes 15 minutes. When should your calendar block start? Reserve 1:45 through 3:00. Tell the client which time is arrival and which time is the service.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: BookingSolved: Client Booking. &lt;a href="https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.mp4" length="123964" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6800187784.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Turn a client text into an appointment with setup time" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.jpg" />
+        <psc:chapter start="9.5" title="Block 1:45 to 3:00" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/aa/27/b6aa27ee-2a46-5d16-dc5b-b5b340e81823/01_booking_result.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-client-text-into-an-appointment-with-setup-time.html?t=9.5" />
+        <psc:chapter start="21" title="Open BookingSolved on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/f0/ad/3bf0ad32-9cfe-86b1-af77-40167315c06c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6800187784?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Check paid shift hours after an unpaid break</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html</link>
+      <guid isPermaLink="false">urn:uuid:ffd4fdf6-1822-5e64-b9ce-446e50577413</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Clock in at 9:10 and leave at 5:40. Subtract a 30-minute unpaid break. How much time remains? Eight hours remain for this example. Compare like-for-like hours on the shift record and pay statement.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: EarnCheck: Shift &amp;amp; Pay Tracker. &lt;a href="https://apps.apple.com/us/app/earncheck-shift-pay-tracker/id6798048163?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/earncheck-shift-pay-tracker/id6798048163?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.mp4" length="127130" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6798048163.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Check paid shift hours after an unpaid break" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.jpg" />
+        <psc:chapter start="9.5" title="Eight hours after the break" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/bc/be/67bcbee1-60e5-1569-2cd2-1e9e3ffc3fb1/01_payday_check.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html?t=9.5" />
+        <psc:chapter start="21" title="Open EarnCheck on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/2f/0a/322f0ad7-8fea-b83d-ee11-51f47c0879a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6798048163?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Calculate gross margin on a contractor quote</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.html</link>
+      <guid isPermaLink="false">urn:uuid:5890600b-b159-5685-a856-ad7ae4349848</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The quoted price is $600 and direct job costs are $420. What share of the price remains? Gross margin is 30% before overhead and other expenses. Dividing by cost would answer a different question.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: ScopeBid: Estimate &amp;amp; Invoice. &lt;a href="https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/scopebid-estimate-invoice/id6796729890?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.mp4" length="130979" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6796729890.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate gross margin on a contractor quote" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.jpg" />
+        <psc:chapter start="9.5" title="A 30% gross margin before overhead" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/30/73/c330730c-f3df-6fcf-5761-da0df1b2653e/01_hero_price_reveal.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-gross-margin-on-a-contractor-quote.html?t=9.5" />
+        <psc:chapter start="21" title="Open ScopeBid on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/3b/6e/303b6ef9-fa27-d18c-dfa0-7cf16a8558c6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6796729890?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Compare subscription renewals with your next payday</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html</link>
+      <guid isPermaLink="false">urn:uuid:83403816-3085-53bf-89a0-231ca71cb594</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Payday is Friday the 12th. One renewal is on the 10th and another on the 14th. Which comes first? The 10th comes before payday. List the amount and exact date before deciding what to keep.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: MoneyShield: Sub Tracker. &lt;a href="https://apps.apple.com/us/app/moneyshield-sub-tracker/id6787559121?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/moneyshield-sub-tracker/id6787559121?pt=129123876&amp;amp;ct=wom-rss-work&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.mp4" length="122627" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6787559121.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Compare subscription renewals with your next payday" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.jpg" />
+        <psc:chapter start="9.5" title="The renewal falls before payday" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/63/a5/8163a5a6-3074-b906-9ca6-44d73cdf72ba/111.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html?t=9.5" />
+        <psc:chapter start="21" title="Open MoneyShield on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/93/cb/9793cb1c-380e-8c82-44eb-e4ba7a0206ec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6787559121?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+  </channel>
+</rss>
