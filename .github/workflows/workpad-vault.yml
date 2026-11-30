@@ -1,0 +1,23 @@
+name: Publish Pocket Workpad vault
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/workpad-vault.yml']
+permissions:
+  contents: write
+concurrency: pocket-workpad-v1
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the downloadable Markdown vault
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag=pocket-workpad-v1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          unzip -tq workpad/pocket-workpad.zip
+          gh release create "$tag" workpad/pocket-workpad.zip --target "$GITHUB_SHA" --latest=false --title "Pocket Workpad · 100 editable notes" --notes "A free, plugin-free Markdown vault for Obsidian. Choose a client message, call invitation, rehearsal cue or game note. Unzip the folder and open START HERE. [Use the workpad in a browser](https://funappsworld.github.io/pocket-field-tools/workpad/?via=vault)."
