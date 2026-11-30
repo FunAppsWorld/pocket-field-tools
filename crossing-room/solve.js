@@ -11,6 +11,42 @@
     const saved=JSON.parse(localStorage.getItem(saveKey)||'{}');
     for(const pos of nodes.keys())if(/^[A-Z]$/.test(saved?.[pos]||''))letters[pos]=saved[pos];
   } catch {}
+  const via=new URLSearchParams(location.search).get('via');
+  const originalDownload=document.querySelector('.utility a[download]');
+  if(originalDownload){
+    const file=new URL('puz/'+puzzle.slug+'.puz',originalDownload.href);
+    const download=originalDownload.cloneNode(false);
+    download.href=file.href;
+    download.textContent='Download .puz';
+    const room=new URL(location.href);
+    room.search='?via=nexus';
+    room.hash='';
+    const solver=document.createElement('a');
+    solver.className='chip';
+    solver.href=room.href;
+    solver.textContent='Play with Crossword Nexus';
+    originalDownload.after(download,solver);
+    if(via==='nexus'){
+      const external=new URL('https://crosswordnexus.github.io/html5-crossword-solver/index.html');
+      external.searchParams.set('file',file.href);
+      const frame=document.createElement('iframe');
+      frame.title='Crossword Nexus — '+document.querySelector('h1').textContent;
+      frame.src=external.href;
+      frame.allowFullscreen=true;
+      frame.style.cssText='display:block;width:100%;height:74vh;min-height:360px;border:1px solid #a7b7a9;border-radius:.4rem';
+      const local=document.querySelector('.solve');
+      local.style.display='none';
+      local.before(frame);
+      solver.href=external.href;
+      solver.target='_blank';
+      solver.rel='noopener';
+      solver.textContent='Open solver in a new tab';
+      const share=byId('share');
+      share.href=room.href;
+      const embed=document.querySelector('textarea[aria-label="Puzzle embed code"]');
+      if(embed)embed.value=embed.value.replace(/\?via=embed/, '?via=nexus');
+    }
+  }
   let selected=0,cursor=0;
   function draw(){
     for(const [pos,el] of nodes){
@@ -81,8 +117,7 @@
     catch(err){if(err.name!=='AbortError'){byId('sharetext').hidden=false;byId('sharetext').value=url;byId('sharetext').focus();byId('sharetext').select();}}
   };
   byId('share').addEventListener('click',e=>e.preventDefault());
-  const via=new URLSearchParams(location.search).get('via');
-  const campaign={friend:'cross-friend',embed:'cross-embed',workshop:'cross-workshop',github:'cross-github',ipuz:'cross-ipuz',video:'cross-video',slowden:'cross-slowden'}[via]||'cross-play';
+  const campaign={friend:'cross-friend',embed:'cross-embed',workshop:'cross-workshop',github:'cross-github',ipuz:'cross-ipuz',puz:'cross-puz',nexus:'cross-nexus',video:'cross-video',slowden:'cross-slowden'}[via]||'cross-play';
   for(const a of document.querySelectorAll('[data-store]')){const url=new URL(a.href);url.searchParams.set('ct',campaign);a.href=url.href;if(window.self!==window.top){a.target='_blank';a.rel='noopener';}}
   select(0);status();
 })();

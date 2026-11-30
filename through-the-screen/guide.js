@@ -11,22 +11,66 @@
   if (find) {
     const cards = [...document.querySelectorAll('.card')];
     const status = document.querySelector('[data-count]');
-    find.parentElement.hidden = false;
-    find.addEventListener('input', () => {
-      const words = find.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const form = find.closest('form');
+    const norm = text => text.normalize('NFKD').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    function filter() {
+      const words = norm(find.value).split(/ +/).filter(Boolean);
       let shown = 0;
-      cards.forEach(card => {
-        card.hidden = !words.every(word => card.dataset.match.includes(word));
+      for (const card of cards) {
+        const value = norm(card.dataset.match);
+        card.hidden = !words.every(word => value.includes(word));
         if (!card.hidden) shown++;
+      }
+      status.textContent = shown === 0 ? 'No matching apps. Try one word, such as parking, music or sleep.' : shown + (shown === 1 ? ' app' : ' apps');
+      if (!form) return;
+      const share = form.querySelector('[data-share-search]');
+      const url = new URL(document.querySelector('link[rel="canonical"]').href);
+      url.searchParams.set('q', find.value.trim());
+      url.searchParams.set('from', 'search-share');
+      url.hash = 'find';
+      share.href = url.href;
+      share.hidden = !words.length;
+    }
+    if (form) {
+      form.hidden = false;
+      function loadQuery() {
+        find.value = (new URLSearchParams(location.search).get('q') || '').slice(0, 160);
+        filter();
+      }
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const url = new URL(location.href);
+        const term = find.value.trim();
+        if (term) url.searchParams.set('q', term);
+        else url.searchParams.delete('q');
+        url.hash = 'find';
+        if (url.href !== location.href) history.pushState(null, '', url);
+        filter();
       });
-      status.textContent = shown === 0 ? 'No matching apps. Try a different word.' : shown + (shown === 1 ? ' app' : ' apps');
-    });
+      window.addEventListener('popstate', loadQuery);
+      loadQuery();
+      const source = params.get('from');
+      if (['mycroft', 'browser-search', 'search-share'].includes(source)) {
+        for (const card of cards) {
+          for (const link of card.querySelectorAll('a[href]')) {
+            const target = new URL(link.href);
+            if (target.origin !== location.origin) continue;
+            target.searchParams.set('from', source);
+            link.href = target.href;
+          }
+        }
+      }
+      if (location.hash === '#find') requestAnimationFrame(() => form.scrollIntoView());
+    } else {
+      find.parentElement.hidden = false;
+    }
+    find.addEventListener('input', filter);
   }
   const doc = document.querySelector('[data-app-guide]');
   if (!doc) return;
   const embed = params.get('embed') === '1';
   if (embed) document.body.classList.add('embed');
-  const tracked = {share:'sg-share', embed:'sg-embed', catalog:'sg-catalog', topic:'sg-topic', github:'sg-github', compare:'sg-compare-guide'};
+  const tracked = {share:'sg-share', embed:'sg-embed', catalog:'sg-catalog', topic:'sg-topic', github:'sg-github', compare:'sg-compare-guide', mycroft:'sg-mycroft', 'browser-search':'sg-browser', 'search-share':'sg-search-share'};
   const sharedScreen = /^#screen-([1-3])$/.exec(location.hash);
   const peer = params.get('from') === 'screen-share' && sharedScreen;
   const campaign = peer ? 'sg-screen-peer' : embed ? 'sg-embed' : tracked[params.get('from')] || 'sg-guide';
