@@ -1,0 +1,47 @@
+name: Publish Three Sessions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/three-sessions/**', '.github/workflows/three-sessions.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: publish-three-sessions
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate the plans and social artwork
+        run: |
+          set -euo pipefail
+          node scripts/three-sessions/build.cjs three-sessions
+          node --check three-sessions/planner.js
+          python -m pip install --quiet Pillow
+          python scripts/three-sessions/cards.py three-sessions
+          test "$(find three-sessions/cards -name '*.png' | wc -l)" -eq 50
+          node scripts/three-sessions/integrate.cjs
+      - name: Publish and verify the public planner
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- three-sessions through-the-screen README.md index.html sitemap.xml sitemap.txt
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish 49 three-session practice plans and connect existing guides'
+            for n in 1 2 3 4 5; do
+              if git push origin HEAD:main; then break; fi
+              if [ "$n" = 5 ]; then exit 1; fi
+              git pull --rebase origin main
+            done
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          python scripts/three-sessions/live-check.py
