@@ -18,10 +18,11 @@
   </details>
 </section>
 <script>
-  if (new URLSearchParams(location.search).get('via') === 'octe') {
+  const outlet = new URLSearchParams(location.search).get('via');
+  if (outlet === 'octe' || outlet === 'ann') {
     for (const link of document.querySelectorAll('a[data-market]')) {
       const destination = new URL(link.href);
-      destination.searchParams.set('ct', 'scope-octe');
+      destination.searchParams.set('ct', 'scope-' + outlet);
       link.href = destination.href;
     }
   }
