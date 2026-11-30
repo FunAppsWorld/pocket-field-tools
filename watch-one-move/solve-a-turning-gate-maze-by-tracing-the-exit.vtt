@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A junction has one gate. One side goes to a wall. The other reaches the pen. Which side must stay open?
+
+00:00:06.000 --> 00:00:09.500
+Entry / Right turn
+
+00:00:09.500 --> 00:00:15.500
+Trace backward from the pen to the junction.
+
+00:00:15.500 --> 00:00:21.000
+Keep that connection open before moving the piece.
+
+00:00:21.000 --> 00:00:28.000
+MazeFang: Gate Logic Puzzle. Turn a gate to move a sleeping Fang into its pen.

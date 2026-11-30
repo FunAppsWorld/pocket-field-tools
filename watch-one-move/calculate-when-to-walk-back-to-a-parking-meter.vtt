@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+It is 2:10. You pay for 50 minutes. The walk back takes 12 minutes. When do you leave?
+
+00:00:06.000 --> 00:00:09.500
+2:10 · Park / 3:00 · Expires
+
+00:00:09.500 --> 00:00:15.500
+Leave at 2:48.
+
+00:00:15.500 --> 00:00:21.000
+Subtract the walk from expiry, then set the reminder for when you need to move.
+
+00:00:21.000 --> 00:00:28.000
+AheadSignal: Parking Timer. Find the parking bay again before the meter runs out.

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A bottle starts with 750 mL. There are 280 mL left. How much did you drink?
+
+00:00:06.000 --> 00:00:09.500
+750 mL / − 280 mL
+
+00:00:09.500 --> 00:00:15.500
+Log 470 mL if you drank the difference.
+
+00:00:15.500 --> 00:00:21.000
+The bottle’s capacity is only the starting amount.
+
+00:00:21.000 --> 00:00:28.000
+Dropkin: Water Reminder. Log the bottle you actually finished in ounces or millilitres.
