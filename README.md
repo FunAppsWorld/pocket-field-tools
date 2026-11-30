@@ -112,6 +112,8 @@ Six browser tools with worked examples, from a birthday message time-zone calcul
 
 ## The Pattern Book
 
+[Pick a classroom warm-up](https://pattern-book-classroom.simpletonfacts.workers.dev/). Listen for a changed train platform, play three notes or put a logic puzzle on the shared screen.
+
 [Open 200 interactive activities](https://funappsworld.github.io/pocket-field-tools/pattern-book/?via=release) or [browse the Apple-verified app directory](https://funappsworld.github.io/pocket-field-tools/pattern-book/apps.html). [Download the group round](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/pattern-book-2026-11-29) to play offline.
 
 ## Answer Lab
