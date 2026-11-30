@@ -133,3 +133,7 @@ Six browser tools with worked examples, from a birthday message time-zone calcul
 ## Answer Lab
 
 [Try 49 browser activities](https://funappsworld.github.io/pocket-field-tools/answer-lab/) in eight topic collections. Each has a worked answer, and selected tools accept your own numbers. The directory links to the activity for each app.
+
+## Open Cell workbooks
+
+[Try 100 editable calculators](https://funappsworld.github.io/pocket-field-tools/open-cell/?via=github) for crew quotes, bookings, photography, puzzles and more. [Download the nine Excel workbooks](https://funappsworld.github.io/pocket-field-tools/open-cell/open-cell-excel.zip).
