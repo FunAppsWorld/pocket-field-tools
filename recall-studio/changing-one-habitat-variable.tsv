@@ -1,0 +1,4 @@
+A virtual pet visits the pond on 2 of 6 rounds before a new path opens and 4 of 6 after. By how many visits did its count change over the same number of rounds?	Two more visits. The later count is four and the earlier count is two.
+A grove log records nest, pond, nest, berry bush, nest, pond. Which place was visited most often, and how many times?	The nest, three times. The pond appears twice and the berry bush once.
+Two virtual groves run for different lengths. A creature drinks on 4 of 8 rounds in Grove A and 6 of 12 in Grove B. Which has the larger share of drinking rounds?	Neither. Each share simplifies to one half.
+A pet can reach only places linked by paths. The links are den–tree, tree–pond and pond–fern. The tree–pond link closes. Starting at the den, which named places can it still reach without crossing the closed link?	The den and tree. Reaching the pond or fern would require the missing tree–pond connection.

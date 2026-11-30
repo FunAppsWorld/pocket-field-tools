@@ -1,0 +1,4 @@
+An island holds 2, 4 and 7. Its target is 9. Which single tile must leave so the island reaches its target?	The 4. The island totals 13, and removing 4 leaves 9.
+Two islands hold 8 and 11 in total. Their targets are 10 and 10. Can moving tiles between them reach both targets without creating or discarding a tile?	No. The starting total is 19 and the targets sum to 20; transfers preserve the total.
+Island A has a 6-tile and island B has a 2-tile. You swap these two tiles. By how much do the islands' totals change?	A drops by 4; B rises by 4. A gives up 6 and receives 2, while B does the reverse.
+Island A must send exactly 7 across a bridge in two tiles. Its available tiles are 2, 3, 4 and 6, with one of each. Which pair works?	3 and 4. They total 7; there is no 1 to pair with 6 and no 5 to pair with 2.

@@ -1,0 +1,4 @@
+In a parade puzzle, the bridge takes one creature per beat. Finch must cross after Mouse, and Beetle must cross after Finch. Who crosses second?	Finch. The only order that satisfies both clues is Mouse, Finch, Beetle.
+A practice bridge opens on beats 2, 5 and 8. If that spacing continues, what is the next open beat after 8?	Beat 11. Each opening is three beats after the previous one.
+Two clockwork toys each take a step on beat 1. The hare steps every two beats thereafter; the snail steps every three. What is the next beat when both step?	Beat 7. The hare steps on 3, 5 and 7; the snail steps on 4 and 7.
+Three marchers need 1, 3 and 2 beats respectively to cross a single-file bridge. Nobody may enter until the last marcher is off. How many beats does the crossing occupy?	Six beats. Their crossing times add because the bridge cannot serve two marchers together.

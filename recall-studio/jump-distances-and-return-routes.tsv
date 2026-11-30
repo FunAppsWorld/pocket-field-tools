@@ -1,0 +1,4 @@
+In a practice platformer, landing on a berry adds one segment and landing on an empty tile adds none. You start at length two and land berry, empty, berry, berry. What is your length?	Five segments. Three berries add three to the starting length of two.
+A gecko puzzle starts you facing right. The controls are move one tile forward, turn around, move two forward. Starting on tile 5, which tile do you finish on?	Tile 4. Step to 6, reverse direction, then pass 5 and finish on 4.
+In this practice level a shed shell holds a floor switch only while the shell stays on it. You need the gate open as you walk through. Where must the shell stay?	On the switch. Putting it beside the gate leaves the switch unpressed once you walk away.
+A test level spends one stored berry for each shed. You start with two berries, shed once, collect two and shed twice more. How many berries remain?	One. The sequence is 2 − 1 + 2 − 2 = 1.
