@@ -12,9 +12,11 @@
 <section class="get" aria-label="Cash Empire Clicker App Store"><strong>Cash Empire Clicker</strong><p>Want a longer upgrade loop? Cash Empire Clicker takes that reinvest-or-save decision into a full idle game.</p><a class="store-main" data-store="fw-factory-us" href="https://apps.apple.com/us/app/apple-store/id6787609925?pt=129123876&amp;ct=fw-factory-us-web&amp;mt=8">Play Cash Empire Clicker on iPhone</a><small><a data-store="fw-factory-ca" href="https://apps.apple.com/ca/app/apple-store/id6787609925?pt=129123876&amp;ct=fw-factory-ca-web&amp;mt=8">Canadian App Store</a></small></section><article class="read"><h2>How to play Tiny Factory</h2><p>Each press makes three boxes and each packing station ships three. You get $5 in game cash per box shipped. Buy at most one upgrade before each shift or save your cash. A shift ships only what both sides can handle.</p><p>Finish eight shifts with at least 48 boxes shipped. Build the other side when your factory has a bottleneck and replay to find a faster opening.</p></article><section class="related"><h2>More free browser tools</h2><ul><li><a href="overnight-shift-midnight-split-calculator.html">Overnight shift calculator</a></li><li><a href="subscription-renewal-calendar-ics.html">Subscription renewal calendar</a></li><li><a href="pause-text-with-return-time.html">Pause text builder</a></li><li><a href="antikythera-mechanism-evidence-quiz.html">Antikythera mechanism evidence quiz</a></li><li><a href="share-a-browser-tool.html">Get an embed or share link</a></li></ul></section></main>
 <footer>Made by <a href="https://github.com/FunAppsWorld">Honest Little Apps</a> · <a href="apps.html">App catalog</a></footer>
 <script>const form=document.querySelector('form'),out=document.querySelector('.results');
-const via=new URLSearchParams(location.search).get('via');
+const entryParams=new URLSearchParams(location.search);
+const via=entryParams.get('via');
 if(via==='embed') document.body.classList.add('embedded');
-const source=['blog','portal','directory','embed','share'].includes(via)?via:'web';
+const source=entryParams.get('from')==='joystumble'?'joystumble':
+  ['blog','portal','directory','embed','share'].includes(via)?via:'web';
 document.querySelectorAll('[data-store]').forEach(a=>{
  const url=new URL(a.href);
  url.searchParams.set('ct',a.dataset.store+'-'+source);

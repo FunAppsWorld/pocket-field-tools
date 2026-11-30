@@ -7,3 +7,8 @@
 .share-box{margin-top:1.1rem;padding-top:.85rem;border-top:1px dashed #8a9b7b}.share-box button{padding:.52rem .65rem;background:#fffdf5;border:1px solid var(--pine);border-radius:.38rem;color:var(--pine);font-weight:700;cursor:pointer}.share-box button:hover{background:#f7fbe8}.share-box p{font-size:.875rem;line-height:1.45;margin:.5rem 0}.share-box #share-status:empty{display:none}.share-box label{display:block;margin-top:.5rem}.formhead #shared-note{border-left:3px solid var(--pine);padding:.5rem .65rem;background:#edf2dd;font-size:.92rem}
 @media(max-width:355px){.lead h1{font-size:2.75rem}.shelf{display:none}.currency{max-width:none}nav span{max-width:8rem;text-align:right}footer{flex-wrap:wrap}}
 @media(prefers-reduced-motion:no-preference){.bag{animation:bagIn .45s ease-out both}.bag.large{animation-delay:.08s}@keyframes bagIn{from{opacity:0;translate:0 5px}to{opacity:1;translate:0}}}
+
+#classroom{margin:2.5rem 0;padding:1.5rem 0;border-block:1px solid var(--line)}
+#classroom ol{max-width:45rem;padding-left:1.45rem;line-height:1.5}
+#classroom li+li{margin-top:.7rem}
+#classroom a{color:inherit;text-underline-offset:.18em}

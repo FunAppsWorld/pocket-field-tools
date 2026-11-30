@@ -7,7 +7,11 @@
   let list = '';
   let sharedPlan = '';
   const appLink = document.querySelector('.app a');
-  const defaultLink = appLink.href;
+  const classroomEntry = new URLSearchParams(location.search).get('from') === 'fcs-classroom';
+  const initialStore = new URL(appLink.href);
+  if (classroomEntry) initialStore.searchParams.set('ct', 'dh-fcs-classroom');
+  const defaultLink = initialStore.href;
+  appLink.href = defaultLink;
   const canonical = document.querySelector('link[rel="canonical"]');
   const pageURL = new URL(canonical ? canonical.href : window.location.href);
   pageURL.hash = '';
@@ -136,7 +140,7 @@
       form.elements.food.value = '';
       priority = data.priority;
       const link = new URL(defaultLink);
-      link.searchParams.set('ct','encore-basket-share'); appLink.href = link.href;
+      if (!classroomEntry) link.searchParams.set('ct','encore-basket-share'); appLink.href = link.href;
       note.textContent = 'Shared shelf comparison. Add an ingredient name or edit either pack to make it yours.';
     } else {
       form.reset();
@@ -149,6 +153,15 @@
   // Ignore navigation to ordinary section anchors so the visitor's edits persist.
   window.addEventListener('hashchange', () => {
     if (window.location.hash.startsWith('#basket-')) loadShared();
+  });
+  document.querySelectorAll('[data-round]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.replaceState(null, '', link.hash);
+      loadShared();
+      byId('cheapest').focus();
+    });
   });
   loadShared();
 })();
