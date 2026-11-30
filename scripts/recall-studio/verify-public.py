@@ -35,6 +35,10 @@ for country in ['us','ca']:
     results=json.loads(get('https://itunes.apple.com/lookup?'+q)[1])['results']
     found={x.get('trackId') for x in results if x.get('wrapperType')=='software'}
     assert expected==found,(country,expected-found)
+    catalog_query=urlencode({'id':'6787461080','country':country,'entity':'software','limit':200})
+    artist_rows=json.loads(get('https://itunes.apple.com/lookup?'+catalog_query)[1])['results']
+    current={a['trackId'] for a in artist_rows if a.get('wrapperType')=='software' and a.get('artistId')==6787461080}
+    assert current==expected,(country,'new',current-expected,'absent',expected-current)
 assert all(r['practice_url'] in urls for r in rows)
 sitemap=ElementTree.fromstring(get(base+'sitemap.xml')[1])
 listed={el.text for el in sitemap.findall('{*}url/{*}loc')}
