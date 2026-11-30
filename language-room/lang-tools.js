@@ -201,3 +201,10 @@
   if (typeof module !== "undefined" && module.exports) module.exports = {parkingResult, clockTime, utcInstant, localClock, correction, bank, labels};
   if (typeof document !== "undefined") attach();
 })();
+
+// Open the price comparison when a buyer follows its link from an app guide.
+function openLinkedPlanOptions() {
+  if (location.hash === '#plans') document.querySelector('details#plans').open = true;
+}
+openLinkedPlanOptions();
+window.addEventListener('hashchange', openLinkedPlanOptions);
