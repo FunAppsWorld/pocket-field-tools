@@ -64,7 +64,7 @@ if(preview) {
     if(!preview.reportValidity()) return;
     const price = Math.round(Number(amount.value)*100), expense=Math.round(Number(cost.value)*100);
     const money=value=>(value/100).toLocaleString('en-US',{style:'currency',currency:'USD'});
-    document.getElementById('client-line').textContent=(label.value.trim()||'Service')+' � '+money(price);
+    document.getElementById('client-line').textContent=(label.value.trim()||'Service')+' - '+money(price);
     document.getElementById('private-line').textContent='Direct cost '+money(expense)+'. Amount left before overhead and tax '+money(price-expense)+'.';
     document.getElementById('quote-result').hidden=false;
   });
