@@ -1,0 +1,36 @@
+name: Build Watch One Move video lessons
+on:
+  push:
+    branches: [watch-one-move]
+    paths: ['scripts/watch-one-move/**', '.github/workflows/watch-one-move.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: one-move-render-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow numpy imageio-ffmpeg beautifulsoup4 qrcode
+      - name: Render original films and captions
+        run: python scripts/watch-one-move/build.py
+      - name: Decode every film and check every storefront link
+        run: python scripts/watch-one-move/verify.py
+      - name: Save verified films
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- watch-one-move
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish 49 verified short films and their watch pages"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
