@@ -197,7 +197,13 @@ async function shareTrack(event) {
 }
 $('share').addEventListener('click',shareTrack);
 $('win-share').addEventListener('click',shareTrack);
-const sourceTag = new URLSearchParams(location.search).get('via');
+let sourceTag = new URLSearchParams(location.search).get('via');
+if (!sourceTag && document.referrer) {
+  try {
+    const referringHost = new URL(document.referrer).hostname;
+    if (['openplayer.one','www.openplayer.one'].includes(referringHost)) sourceTag = 'openplayer';
+  } catch {}
+}
 if (['youtube','yt-profile','friend','workshop','github','slowden','openplayer'].includes(sourceTag)) {
   for (const link of document.querySelectorAll('a[href*="apps.apple.com"]')) {
     const url = new URL(link.href);
