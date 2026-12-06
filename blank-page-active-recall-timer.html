@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blank Page Active Recall Timer | Study From Memory</title>
+<meta name="description" content="Close your notes. Write what you remember in 2, 3 or 5 minutes, then check one gap. A free blank-page study tool with no sign-up or uploads.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/blank-page-active-recall-timer.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Blank Page Active Recall Timer">
+<meta property="og:description" content="Close your notes. What could you write without looking?">
+<meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/blank-page-active-recall-timer.html">
+<style>
+:root{color-scheme:light;--paper:#f7f2e7;--ink:#263631;--muted:#486057;--edge:#8c9b90;--white:#fffcf5;--green:#193f36}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main,header,footer{max-width:61rem;padding:0 1.1rem;margin:auto}
+header,footer{padding-block:1.15rem;font-size:.9rem}a{color:var(--green);text-underline-offset:.2em}header a{font-weight:700}
+h1,h2{font-family:Georgia,serif;line-height:1.05;margin:.28em 0 .45em}h1{max-width:17ch;font-size:clamp(2.4rem,7.5vw,4.6rem);letter-spacing:-.045em}h2{font-size:1.7rem}
+.hero{padding:1.75rem 0 1rem}.hero p{max-width:49ch}.eyebrow{font-size:.76rem;font-weight:780;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+section{scroll-margin:1.4rem}.desk{background:var(--white);border:1px solid var(--edge);border-radius:1rem;padding:clamp(1rem,4vw,2.15rem);box-shadow:0 9px 0 #35564910}
+.row{display:flex;align-items:end;justify-content:space-between;gap:.7rem;flex-wrap:wrap}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-top:.85rem}
+.timer{font:700 clamp(1.5rem,6vw,2.65rem)/1.1 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--green);margin:.4rem 0}
+button,select,textarea,input,.cta{font:inherit}button,select,.cta{min-height:44px;border:1px solid var(--green);border-radius:.55rem;padding:.48em .8em;background:var(--white);color:var(--green);cursor:pointer}button:disabled{opacity:.58;cursor:default}
+.primary,.cta{background:var(--green);color:#fffdf6;font-weight:700}.cta{display:inline-flex;align-items:center;text-decoration:none}
+label{display:block;font-weight:660;margin-top:.75rem}textarea,input{width:100%;padding:.65rem;border:1px solid var(--edge);border-radius:.45rem;background:#fffef9;color:var(--ink)}textarea{min-height:8rem;resize:vertical}textarea[readonly]{background:#f3f4ee}
+:focus-visible{outline:3px solid #326f91;outline-offset:3px}[hidden]{display:none!important}
+.status{min-height:1.6em;color:var(--muted);margin:.7rem 0 0;font-size:.94rem}.small{font-size:.9rem;color:var(--muted)}aside{margin:1.7rem 0;padding:1.2rem;border-left:4px solid #8eae99;background:#edf0e5}aside p{max-width:63ch}article{max-width:65ch;padding:1.3rem 0}
+@media(max-width:400px){.actions button{flex:1 1 auto}.hero{padding-top:1rem}}
+</style>
+</head>
+<body>
+<header><a href="./">Pocket Field Tools</a> / Study</header>
+<main>
+<section class="hero">
+<p class="eyebrow">Blank-page active recall</p>
+<h1>Close your notes. What can you write?</h1>
+<p>Pick a topic. Write what you remember without looking, then reopen your notes and find one thing you missed.</p>
+</section>
+<section class="desk" aria-labelledby="round-heading">
+<h2 id="round-heading" tabindex="-1">1. Start with a blank page</h2>
+<div class="row">
+<div><label for="duration">Recall time</label><select id="duration"><option value="2">2 minutes</option><option value="3" selected>3 minutes</option><option value="5">5 minutes</option></select></div>
+<p class="timer" id="clock" role="timer" aria-label="Time remaining">03:00</p>
+</div>
+<label for="notes">What do you remember?</label>
+<textarea id="notes" maxlength="8000" placeholder="Start with one detail. Then add what caused it, what came next, or an example."></textarea>
+<div class="actions"><button class="primary" id="start" type="button">Start timer</button><button id="pause" type="button" disabled>Pause</button><button id="review" type="button">Check my notes</button></div>
+<p id="status" class="status" role="status"></p>
+<div id="compare" hidden>
+<h2 id="compare-heading" tabindex="-1">2. Reopen your notes</h2>
+<p>Keep your first answer above. Look for one detail you skipped or got wrong, then turn it into a question for your next round.</p>
+<label for="gap">One question to retry</label>
+<input id="gap" type="text" maxlength="250" placeholder="Example: What causes water vapor to condense?">
+<div class="actions"><button class="primary" id="copy" type="button">Copy retry question</button><button id="reset" type="button">Clear and start over</button></div>
+<div id="fallback" hidden><label for="copy-text">Select and copy this question</label><input id="copy-text" type="text" readonly></div>
+<p id="copy-status" class="status" role="status"></p>
+</div>
+<p class="small">No sign-up or uploads. Your text stays in this tab. This tool doesn’t store it. Copy only the retry question you want to keep.</p>
+<noscript><p>For a no-script round, use a separate timer and the text box above, then compare what you wrote with your notes.</p></noscript>
+</section>
+<aside aria-labelledby="photo">
+<p class="eyebrow">For a diagram or labeled page</p>
+<h2 id="photo">Try it with two labels</h2>
+<p>Take a photo in Camera, then choose it from Photos in Quiz My Page. Cover two labels and try to name them before you reveal them. The first six pages are free; more pages are optional and paid.</p>
+<p><a class="cta" href="https://apps.apple.com/us/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=fw-blank-recall-us&amp;mt=8">Get Quiz My Page for iPhone</a> · <a href="https://apps.apple.com/ca/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=fw-blank-recall-ca&amp;mt=8">Canada App Store</a></p>
+</aside>
+<article>
+<h2>What is the blank-page method?</h2>
+<p>Instead of rereading the same page, set it aside and reconstruct what you remember. Then compare your first answer with the original. This is free recall, a form of retrieval practice. The timer is a starting point, not a test score. If time runs out while you’re mid-sentence, you can finish.</p>
+<p>Example: “Water evaporates, forms clouds, then falls as rain.” Open the lesson and see if you can add one missing step, such as runoff. The point is to find what to practice next, not to copy the whole lesson.</p>
+<p><a href="https://honest-practice-tools.rubberducked.chatgpt.site/water-cycle-label-quiz/">Try a water-cycle label quiz</a> · <a href="https://learninglab.psych.purdue.edu/downloads/2016/2016_Smith_Blunt_Whiffen_Karpicke_ACP.pdf">Read the retrieval practice research</a></p>
+</article>
+</main>
+<footer>Made by Honest Little Apps · <a href="./">See the other free tools</a></footer>
+<script>
+(() => {
+const $=id=>document.getElementById(id);
+const ui=Object.fromEntries(['duration','clock','notes','status','start','pause','review','compare','compare-heading','gap','copy','reset','copy-status','fallback','copy-text','round-heading'].map(id=>[id,$(id)]));
+let mode='idle',left=180000,deadline=0,tick=null,copyVersion=0;
+function paint(){
+const s=Math.ceil(left/1000);
+ui.clock.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+}
+function stop(){if(tick!==null)clearInterval(tick);tick=null}
+function refresh(){
+left=Math.max(0,deadline-Date.now());paint();
+if(left===0&&mode==='running'){
+stop();mode='done';ui.pause.disabled=true;
+ui.status.textContent='Time is up. Finish your thought, then check your notes.';
+}
+}
+function run(){
+deadline=Date.now()+left;mode='running';ui.duration.disabled=true;
+ui.start.disabled=true;ui.pause.disabled=false;ui.pause.textContent='Pause';
+ui.status.textContent='Timer running.';
+refresh();if(mode==='running')tick=setInterval(refresh,200);
+}
+ui.duration.addEventListener('change',()=>{if(mode==='idle'){left=Number(ui.duration.value)*60000;paint()}});
+ui.start.addEventListener('click',()=>{if(mode!=='idle')return;run();ui.notes.focus()});
+ui.pause.addEventListener('click',()=>{
+if(mode==='paused'){run();return}
+if(mode!=='running')return;
+refresh();if(mode!=='running')return;stop();mode='paused';ui.pause.textContent='Resume';ui.status.textContent='Timer paused.';
+});
+ui.review.addEventListener('click',()=>{
+if(mode==='review')return;
+if(mode==='running')refresh();
+stop();mode='review';ui.start.disabled=true;ui.pause.disabled=true;ui.duration.disabled=true;
+ui.review.disabled=true;ui.notes.readOnly=true;ui.compare.hidden=false;
+ui.status.textContent='Recall round ended. Compare what you wrote with your notes.';
+ui['compare-heading'].focus();
+});
+ui.gap.addEventListener('input',()=>{
+copyVersion++;ui.fallback.hidden=true;ui['copy-status'].textContent='';
+});
+ui.copy.addEventListener('click',async()=>{
+const q=ui.gap.value.trim(),v=++copyVersion;ui.fallback.hidden=true;
+if(!q){ui['copy-status'].textContent='Write a retry question first.';ui.gap.focus();return}
+try{await navigator.clipboard.writeText(q);if(v===copyVersion)ui['copy-status'].textContent='Retry question copied.'}
+catch{if(v!==copyVersion)return;ui['copy-text'].value=q;ui.fallback.hidden=false;ui['copy-status'].textContent='Automatic copy is unavailable. Copy the selected question.';ui['copy-text'].focus();ui['copy-text'].select()}
+});
+ui.reset.addEventListener('click',()=>{
+if((ui.notes.value.trim()||ui.gap.value.trim())&&!window.confirm('Clear this recall round and retry question?'))return;
+stop();copyVersion++;mode='idle';left=Number(ui.duration.value)*60000;
+ui.notes.value='';ui.gap.value='';ui['copy-text'].value='';ui.notes.readOnly=false;
+ui.start.disabled=false;ui.review.disabled=false;ui.duration.disabled=false;
+ui.pause.disabled=true;ui.pause.textContent='Pause';ui.compare.hidden=true;ui.fallback.hidden=true;
+ui.status.textContent='';ui['copy-status'].textContent='';paint();ui['round-heading'].focus();
+});
+paint();
+})();
+</script>
+</body>
+</html>
