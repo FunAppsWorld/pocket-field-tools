@@ -1,5 +1,29 @@
 [
   {
+    "id": "6814637835",
+    "name": "My Midlife Story: Menopause",
+    "group": "routine",
+    "task": "Put two journal details back together",
+    "path": "half-the-clues/two-lines-from-a-journal.html",
+    "key": "v-6814637835-1.1.1",
+    "kind": "Version update",
+    "date": "2026-12-06T09:13:03.000Z",
+    "version": "1.1.1",
+    "notes": "Make it yours: add your first name for a personal greeting and choose from five palettes that repaint the whole app.\nTouch and hold a quick tile to note how strong a symptom felt.\nThe story garden now grows through twelve chapters, with eight new milestones to reach.\nA new display typeface, a clearer Premium screen and bug fixes."
+  },
+  {
+    "id": "6843106693",
+    "name": "Quiz My Page",
+    "group": "other",
+    "task": "",
+    "path": "",
+    "key": "first-6843106693",
+    "kind": "First release",
+    "date": "2026-12-05T08:00:00.000Z",
+    "version": "",
+    "notes": ""
+  },
+  {
     "id": "6830901901",
     "name": "Blip: Family Time Zone Clock",
     "group": "admin",
