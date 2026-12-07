@@ -1,0 +1,3 @@
+# Oopsville · Switchboard editorial reply
+
+CLAIMED December 7. Respond to the editor’s questions on the existing November submission. Preserve `oops-switchboard-editorial`. Audience: UK indie simulation readers. Baseline traffic, first downloads and paid results unknown. Verify receipt December 9, traffic December 14 and first downloads December 21–January 4 if published. Five attributable first downloads in the first 28 days would warrant one replication.
