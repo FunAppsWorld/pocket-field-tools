@@ -17,7 +17,6 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | GrimeBloom: Island Songs | 6832183767 | 2026-11-28 | Get Indie Apps |
 | MazeFang: Gate Logic Puzzle | 6819705249 | 2026-11-28 | Get Indie Apps |
 | Moteparade | 6826991814 | 2026-11-28 | Get Indie Apps |
-| VerseInView: Bible Atlas | 6826941663 | 2026-11-28 | Get Indie Apps |
 | Cognilo: Brain Training Games | 6808798253 | 2026-11-30 | StartupBuffer |
 | Dropkin: Water Reminder | 6806471522 | 2026-11-30 | StartupBuffer |
 | FocusPass: App Blocker | 6795610975 | 2026-11-30 | StartupBuffer |
@@ -48,6 +47,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Sturdy: Strength on GLP-1 | 6800233450 | 2026-12-01 | StartupBuffer |
 | Time Debt: Screen Time Limit | 6792393696 | 2026-12-01 | StartupBuffer |
 | UnFight: Couples & Marriage | 6794421070 | 2026-12-01 | StartupBuffer |
+| VerseInView: Bible Atlas | 6826941663 | 2026-12-03 | [Dramatix Christmas script](https://dramatix.org.nz/scripts/christmas-and-new-year/two-names-on-a-map), dated placement. Rechecked December 7. Script credits the publisher and displays the rehearsal URL in plain text. |
 | Lampstep: Bible for Real Life | 6820775927 | 2026-12-04 | StartupBuffer |
 | Wayfold: Understand the Bible | 6820304462 | 2026-12-04 | StartupBuffer |
 | Oopsville: Big Consequences | 6823844166 | 2026-12-07 | [Groupfinder — The Village Almanac](https://groupfinder.gg/library/the-village-almanac), verified on the seven-day review. Publication date unknown. |
