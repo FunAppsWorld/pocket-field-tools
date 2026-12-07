@@ -39,6 +39,11 @@ on:
       - 'iphone-setups/*.html'
       - 'publisher-relay/*.html'
       - 'publisher-relay/sitemap.xml'
+      - 'contour-interval-practice.html'
+      - 'pause-text-with-return-time.html'
+      - 'chords-in-c-major.html'
+      - 'rotating-family-call-planner.html'
+      - 'next-step/material-cost-quote-contingency-calculator.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
   contents: read
@@ -55,7 +60,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          import json, os, re, time
+          import hashlib, json, os, re, time
+          from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
           from pathlib import Path
           from urllib.request import Request, urlopen
           from urllib.error import HTTPError, URLError
@@ -71,7 +78,9 @@ jobs:
               with urlopen(Request(url, headers=headers), timeout=15) as r:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          focused = ["contour-interval-practice.html","pause-text-with-return-time.html","chords-in-c-major.html","rotating-family-call-planner.html","next-step/material-cost-quote-contingency-calculator.html"]
           def page(path):
+              if path in focused: return True
               if path == "oficina-br/" or re.fullmatch(r"oficina-br/[a-z0-9-]+\.html", path): return True
               if path == "weekly-on-the-calendar/" or re.fullmatch(r"weekly-on-the-calendar/[a-z0-9-]+\.html", path): return True
               if path in ("language-room/", "language-room/fr/", "language-room/es/"): return True
@@ -107,6 +116,7 @@ jobs:
               return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "rehearsals/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []
+          focus_changes = {}
           if previous and set(previous) != {"0"}:
               compare = json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/compare/" + previous + "..." + os.environ["GITHUB_SHA"]))
               for f in compare.get("files", []):
@@ -143,12 +153,54 @@ jobs:
                               relay_url = loc.text or ""
                               if relay_url.startswith(base + "publisher-relay/") and page(relay_url[len(base):]):
                                   urls.append(relay_url)
-                      if page(name): urls.append(public_url(name))
-          if not urls:
+                      if name in focused:
+                          if name == f.get("filename") and f.get("status") in ("added","modified","renamed"):
+                              focus_changes[name] = f["sha"]
+                      elif page(name): urls.append(public_url(name))
+          if not urls and not focus_changes and os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
-              urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):])]
+              urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
+          class HtmlSignals(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.canonicals, self.robots = [], []
+              def handle_starttag(self, tag, attrs):
+                  fields = dict(attrs)
+                  if tag == "link" and "canonical" in fields.get("rel","").lower().split():
+                      self.canonicals.append(fields.get("href"))
+                  if tag == "meta" and fields.get("name","").lower() in ("robots","bingbot"):
+                      self.robots.append(fields.get("content",""))
+          def verify_focus(entry):
+              path, expected = entry
+              url = public_url(path)
+              for attempt in range(8):
+                  try:
+                      req = Request(url + "?deployment=" + os.environ["GITHUB_SHA"], headers={"User-Agent":"FunAppsWorld-publisher"})
+                      with urlopen(req, timeout=12) as result:
+                          if result.status != 200 or result.geturl() != req.full_url:
+                              raise ValueError("not a direct public page")
+                          body = result.read()
+                          header = result.headers.get("X-Robots-Tag","")
+                      digest = hashlib.sha1(b"blob " + str(len(body)).encode() + bytes(1) + body).hexdigest()
+                      if digest != expected:
+                          raise ValueError("live page differs from the pushed version")
+                      signals = HtmlSignals()
+                      signals.feed(body.decode("utf-8"))
+                      if signals.canonicals != [url] or any("noindex" in r.lower() for r in signals.robots + [header]):
+                          print("Not submitting non-canonical or noindex page: " + path)
+                          return None
+                      return url
+                  except (HTTPError, URLError, TimeoutError, ValueError):
+                      if attempt < 7: time.sleep(12)
+              print("::warning::IndexNow skipped a page not yet verified live: " + path)
+              return None
+          if focus_changes:
+              with ThreadPoolExecutor(max_workers=5) as pool:
+                  urls.extend(url for url in pool.map(verify_focus, focus_changes.items()) if url)
           urls = sorted(set(urls))
-          if not urls: raise RuntimeError("No matching published URLs")
+          if not urls:
+              print("No matching, verified changes; nothing sent to IndexNow.")
+              raise SystemExit(0)
           for attempt in range(8):
               try:
                   if fetch(key_url).decode().strip() == key:
