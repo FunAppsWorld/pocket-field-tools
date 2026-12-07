@@ -1,0 +1,3 @@
+# Quiz My Page at The Useful Apps
+
+Active December 7, 2026. Check the publisher’s [free native form](https://theusefulmedia.com/apps/submit/) for app 6843106693. The shared Quiz My Page receipts and publisher mailbox contain no earlier submission for this pair. Leaveword’s public listing is a different app. The free option is editorial consideration only. Audience is iPhone and iPad owners comparing picture-based study tools. Keep the paid, newsletter and award options unselected. Use the existing review windows December 9, December 14 and December 21–January 4. No placement counted until a public listing is verified.
