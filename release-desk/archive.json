@@ -14,9 +14,9 @@
   {
     "id": "6843106693",
     "name": "Quiz My Page",
-    "group": "other",
-    "task": "",
-    "path": "",
+    "group": "learning",
+    "task": "Name five parts of a circle",
+    "path": "recall-studio/parts-of-a-circle-quiz.html",
     "key": "first-6843106693",
     "kind": "First release",
     "date": "2026-12-05T08:00:00.000Z",
