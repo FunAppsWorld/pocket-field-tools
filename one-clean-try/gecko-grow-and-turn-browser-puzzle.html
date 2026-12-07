@@ -15,6 +15,7 @@ button,.store{display:inline-flex;align-items:center;justify-content:center;padd
    const board=document.querySelector("#garden"), result=document.querySelector("#result");
    const undoButton=document.querySelector("#undo");
    let current=0, layout, tail, food, finished, collided, history;
+   const remaining=()=>food.size===1?'One bite left.':food.size+' bites left.';
    function redraw(note){
      board.replaceChildren(...Array.from({length:25},(_,i)=>{
        const tile=document.createElement("span");
@@ -51,7 +52,7 @@ button,.store{display:inline-flex;align-items:center;justify-content:center;padd
      if(eating)food.delete(next);
      else tail.pop();
      finished=food.size===0;
-     redraw(finished?"Cleared. All three bites collected.":food.size+" bites left.");
+     redraw(finished?"Cleared. All three bites collected.":remaining());
    }
    function undo(){
      if(collided){collided=false;}
