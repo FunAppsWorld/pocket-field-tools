@@ -1,16 +1,22 @@
 # FocusPass — Time Debt extension exercise handoff
 
-- **Status:** ACTIVE
+- **Status:** LIVE
 - **Claimed:** 2026-12-07 11:47 EST
+- **Published and verified:** 2026-12-07 11:46 EST
 - **App:** FocusPass: App Blocker
 - **Apple ID:** 6795610975
 - **Developer ID:** 6787461080
 - **Route:** authorized contextual cross-link after a completed first-party exercise
-- **Source:** `practice-shelf/activities/time-debt/what-happens-after-two-small-extensions.html`
+- **Public source:** https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/time-debt/what-happens-after-two-small-extensions.html
 - **Audience:** people deciding what should happen after they extend screen time twice
 - **User decision:** borrow time from tomorrow with Time Debt, or use a brief timed Pass that automatically relocks with FocusPass
-- **Planned attribution:** provider 129123876; campaigns `td-extensions-focuspass-us` and `td-extensions-focuspass-ca`; media type 8
+- **US destination:** https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975?pt=129123876&ct=td-extensions-focuspass-us&mt=8
+- **Canada destination:** https://apps.apple.com/ca/app/focuspass-app-blocker/id6795610975?pt=129123876&ct=td-extensions-focuspass-ca&mt=8
+- **Attribution:** provider 129123876; campaigns `td-extensions-focuspass-us` and `td-extensions-focuspass-ca`; media type 8
 - **Rights/account:** source page and app are owned by Honest Little Apps in the authorized FunAppsWorld repository
 - **Official validation:** US and Canadian Apple lookups returned FocusPass, developer 6787461080, price 0. Official listing says timed Passes and automatic relocking are free forever; Pro adds more Wallets/Zones, history, custom Pass lengths and unlimited Deep Focus.
-- **Duplicate check:** no FocusPass active claim exists in the December 7 claims directory. This is a new cross-app decision path, not a repeat publisher pitch.
-- **Success condition:** public exercise remains useful on its own; both regional tracked links resolve to FocusPass numeric ID 6795610975 without losing provider/campaign parameters.
+- **Duplicate check:** no FocusPass active claim existed in the December 7 claims directory. This is a new cross-app decision path, not a repeat publisher pitch.
+- **Verification:** public source returned HTTP 200 and displayed the explanatory handoff. Both Apple destinations returned HTTP 200 to numeric ID 6795610975 while retaining provider and regional campaign parameters.
+- **Source commit:** `081098bfa6dabebfc4c4c73acb95d35131816191`
+- **Provable result at publication:** one useful public referral route and two working tracked regional destinations. Human visits, App Store visits, first-time downloads and paid results are unknown; verification fetches are excluded.
+- **Review windows:** delivery/availability 2026-12-09; qualified traffic 2026-12-14; downloads and paid results separately 2026-12-21 through 2027-01-04.
