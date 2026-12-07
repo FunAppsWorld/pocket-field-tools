@@ -6,6 +6,7 @@ const folder = path.join(root, 'release-desk');
 const base = 'https://funappsworld.github.io/pocket-field-tools/';
 const page = base + 'release-desk/';
 const topics = { admin:'Work, money & planning', focus:'Focus & attention', learning:'Learning & logic', games:'Games & music', reflect:'Faith & reflection', home:'Home & relationships', routine:'Personal routines', other:'Other releases' };
+const genreTopics = { Education: 'learning', Games: 'games', Music: 'games' };
 const xml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json = name => JSON.parse(fs.readFileSync(name,'utf8'));
 const output = (name, content) => fs.writeFileSync(path.join(folder,name),content);
@@ -21,14 +22,14 @@ function collect(rows, catalog, previous, demos) {
   if(artists.size!==1) throw Error('Cannot establish one publisher from the known app IDs');
   const publisher = [...artists][0];
   const events = new Map(previous.map(x=>[x.key,x]));
-  const present = new Set();
+  const present = new Map();
   for(const r of rows){
     const id = String(r.trackId);
     if(!r.trackName || !/^\d+$/.test(id) || r.artistId!==publisher || r.wrapperType!=='software') continue;
     const launched = timestamp(r.releaseDate), revised = timestamp(r.currentVersionReleaseDate);
     if(!launched) continue;
-    present.add(id);
-    const meta = { id, name:r.trackName, group:listed.get(id)?.g || 'other', task:demos[id]?.task || '', path:demos[id]?.path || '' };
+    const meta = { id, name:r.trackName, group:listed.get(id)?.g || genreTopics[r.primaryGenreName] || 'other', task:demos[id]?.task || '', path:demos[id]?.path || '' };
+    present.set(id, meta);
     const first = { ...meta, key:'first-'+id, kind:'First release', date:launched, version:'', notes:'' };
     events.set(first.key,first);
     if(revised && r.version && (new Date(revised)-new Date(launched)>86400000 || (revised>launched && !/^1(?:\.0)*$/.test(r.version)))){
@@ -38,7 +39,7 @@ function collect(rows, catalog, previous, demos) {
   }
   const missing = catalog.filter(r=>!present.has(String(r.id)));
   if(missing.length) throw Error('Incomplete official response for '+missing.map(x=>x.name).join(', '));
-  return [...events.values()].filter(e=>present.has(e.id)).sort((a,b)=>b.date.localeCompare(a.date)||a.key.localeCompare(b.key));
+  return [...events.values()].filter(e=>present.has(e.id)).map(e=>({...e,...present.get(e.id)})).sort((a,b)=>b.date.localeCompare(a.date)||a.key.localeCompare(b.key));
 }
 function action(e,origin){
   const trial=e.path?'<a href="'+xml(base+e.path+'?via=release')+'">'+xml(e.task)+'</a>':'';
@@ -71,7 +72,7 @@ function render(events){
   const feeds=menu.map(([g,n])=>'<li><a type="application/rss+xml" href="'+rssFile(g)+'">'+xml(n)+'</a></li>').join('');
   const title='iPhone app releases and version notes | Honest Little Apps';
   output('index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+'</title><meta name="description" content="See when Honest Little Apps launched on iPhone, read what changed and follow only the app releases you care about."><link rel="canonical" href="'+page+'"><link rel="alternate" type="application/rss+xml" title="Honest Little Apps releases" href="'+page+'feed.xml"><link rel="stylesheet" href="desk.css"><script src="desk.js" defer></script></head><body><header><a href="../">Pocket Field Tools</a><a href="../apps.html">App directory</a></header><main><section class="intro"><div><p class="eyebrow">Honest Little Apps</p><h1>Release desk</h1><p>See what changed before you install. Browse publisher notes and first release dates for '+distinct+' iPhone apps, or follow a single topic.</p></div><aside><h2>Follow releases</h2><p>Paste a feed into your RSS reader. Choose your topics individually or <a href="subscriptions.opml" download>import the topic feeds together</a>.</p><details><summary>Choose a feed</summary><ul>'+feeds+'</ul></details></aside></section><form id="filters" hidden><label>Topic<select id="topic">'+options+'</select></label><label>Show<select id="kind"><option value="all">All releases</option><option value="first">First releases</option><option value="update">Version updates</option></select></label><p><a id="active-feed" href="feed.xml">Follow every topic via RSS</a></p></form><p id="count" role="status"></p><div id="timeline">'+cards+'</div><p id="empty" hidden>No entries match this combination. Choose another topic or release type.</p></main><footer><p>Dates and version notes come from Apple’s U.S. listing. The archive begins with each app’s first release and the latest version Apple supplied when monitoring began. It adds later versions as they are observed.</p><a href="feed.xml">All releases RSS</a></footer></body></html>');
-  for(const [g,n] of menu)output(rssFile(g),feed(g==='all'?events:events.filter(e=>e.group===g),g,n));
+  for(const [g,n] of [['all','Every topic'],...Object.entries(topics)])output(rssFile(g),feed(g==='all'?events:events.filter(e=>e.group===g),g,n));
   output('subscriptions.opml','<?xml version="1.0" encoding="UTF-8"?><opml version="2.0"><head><title>Honest Little Apps topic feeds</title></head><body>'+menu.filter(([g])=>g!=='all').map(([g,n])=>'<outline text="'+xml(n)+'" title="'+xml(n)+'" type="rss" xmlUrl="'+page+rssFile(g)+'" htmlUrl="'+page+'?topic='+g+'"/>').join('')+'</body></opml>\n');
   output('archive.json',JSON.stringify(events,null,2)+'\n');
 }

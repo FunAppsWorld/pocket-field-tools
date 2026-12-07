@@ -641,6 +641,22 @@
       "languages": [
         "English"
       ]
+    },
+    {
+      "id": "6843106693",
+      "title": "Quiz My Page",
+      "us": "https://apps.apple.com/us/app/quiz-my-page/id6843106693",
+      "ca": "https://apps.apple.com/ca/app/quiz-my-page/id6843106693",
+      "sizeMB": 4.7,
+      "minIOS": "17.0",
+      "minIPadOS": "17.0",
+      "minWatchOS": null,
+      "languages": [
+        "English"
+      ],
+      "checked": "2026-12-06",
+      "activityPath": "../recall-studio/parts-of-a-circle-quiz.html?via=fit",
+      "activityLabel": "Try the five-question circle quiz"
     }
   ]
 }
