@@ -1,3 +1,7 @@
 # Sumthread · Send an exact 4×4 board
 
-Reserved December 7 at 21:00 UTC. Existing 4×4 path challenge copies the first-board URL from every board; share should send the same puzzle without sharing the solution. Distinct from the 3×3 daily and directory reviews. No outreach.
+**Live December 7 at the 21:00 UTC checkpoint.** The [4×4 web game](https://funappsworld.github.io/pocket-field-tools/number-path-4x4-puzzle.html) now shares the exact puzzle rather than always reopening board one. A [board-three challenge](https://funappsworld.github.io/pocket-field-tools/number-path-4x4-puzzle.html?via=share&board=3) reopens at the original first tile without revealing the sender’s moves. The share flow preserves the three existing boards, original visuals and optional App Store handoff. No sign-in, tracking addition or external messages.
+
+[Pages run](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47918199805) succeeded; deployed HTML matched `660fd5628c5e65576927defbdbdf82c3354210ea`. In Chrome a two-tile path on board three reopened at one tile from the expected shared URL, Copy confirmed puzzle three, Hint worked, and the shared campaign was present. Offline fixture separately verified exact clipboard payload, denied clipboard fallback, resets and older links without a board parameter. Both tagged Apple links `fw-numberpath-us-share` / `fw-numberpath-ca-share` returned HTTP 200 for free Sumthread ID `6829816144`.
+
+Owned peer-sharing route, separate from the 3×3 daily and pending directory reviews. No attributed installs, traffic or revenue. No new directory submission. Checker reverified 50 matching U.S./CA catalog IDs, with Quiz My Page newest.
