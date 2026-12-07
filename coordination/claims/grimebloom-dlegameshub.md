@@ -1,0 +1,3 @@
+# The Daily Island · DleGamesHub
+
+CLAIMED December 7, 2026. Submit the hosted four-beat browser puzzle to the [daily-game suggestion form](https://dlegameshub.com/submit/). Distinct from Daily Game Hub, Just1More and JoyStumble. Primary measure is qualified visits from this outlet. Apple exits share the daily campaign unless a dedicated campaign can be verified. Baseline and denominator unknown. Review December 9, December 14 and December 21–January 4. Expand after attributable first downloads or a repeated qualified traffic signal.
