@@ -1,0 +1,5 @@
+# Quiz My Page · anatomy direction card
+
+ACTIVE · December 7, 2026 (Toronto). The existing [Anatomy direction word reference card](https://funappsworld.github.io/pocket-field-tools/diagram-studio/anatomy-direction-word-reference-card.html) exports a labelled PNG and already points to the Body Unpacked atlas. Test an additional study path for a learner who wants to hide the labels on the exported card. This source differs from the geometry warm-up, catalog translations and flashcard-export claim. Owned source and original example. Quiz My Page ID 6843106693. The four labels are anterior, posterior, medial and lateral.
+
+Baseline qualified exports, visits, first-time downloads and purchases are unavailable. Compare the first 28 days against the preceding equal window where data permit. Expand to another diagram only after five first-time downloads attributed to this path, or repeated export-to-store exits with a known export denominator. Use the existing growth reviews on December 9, December 14 and December 21–January 4. Spend $0.
