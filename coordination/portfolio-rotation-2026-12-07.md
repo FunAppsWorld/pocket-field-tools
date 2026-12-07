@@ -67,3 +67,18 @@ Completed without changing the independent-placement dates above:
 - **Outstanding:** Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review. Worth the Dock remains unavailable.
 - **Provable results:** public availability and submission/deployment receipts only. Attributable human visits, first-time downloads and paid results remain unknown; email delivery, page fetches and store checks are excluded as QA.
 - **Next coverage:** keep the rotation on older underserved apps, beginning with Sumbriska and Puffgrove, unless a newer verified independent placement is found. Review Sumthread and Purdue on December 9, qualified traffic on December 14, and downloads/paid results separately on December 21–January 4.
+
+
+## Final round record · December 7, 2026, 9:45 a.m. America/Toronto
+
+Completed without resetting ScopeBid's independent-placement date:
+
+- **ScopeBid:** submitted the free Material Cost Increase and Quote Contingency Calculator to Lorik Roo's invited free-resource desk. Native Gmail receipt `1a250f120688b73f`; editorial decision pending. Full receipt: [ScopeBid · Lorik Roo](claims/scopebid-lorikroo-contingency-calculator.md).
+- **Attribution:** deployed and publicly verified source-aware Apple handoff for Lorik Roo referrals. The submitted URL sends its optional ScopeBid CTA to numeric ID `6796729890` with provider `129123876`, campaign `scopebid-lorikroo` and media type `8`; direct visitors retain `next-step-contingency`. Deployment run [47844278083](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47844278083).
+- **Rights and price:** the calculator is first-party, completely free and account-free. ScopeBid's first three quotes and full PDFs are free; Pro is optional. No syndication rights, spend, commission or new obligation was granted.
+- **Blocked outlet:** Ignlab Launch was a qualified, free searchable directory, but its final submission required a live human-verification challenge. No challenge was bypassed and no submission is claimed.
+- **Existing publisher reply:** ProAppGuide's December 1 message offered a $59 featured placement. It was not accepted or answered.
+- **Quiz My Page:** no duplicate action; retain its two verified live placements and four active reviews from the December 6 result.
+- **Outstanding reviews:** Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
+- **Provable results:** sent-message receipt, successful public deployment and working tracked Apple handoff only. Attributable human visits, first-time downloads and paid results remain unknown; email, deployment, browser and store checks are QA.
+- **Next coverage:** review Cognilo and Dropkin for a genuinely unsent outlet before contact, then continue down the rotation. Check delivery by December 9, qualified visits December 14 and downloads/paid results separately December 21–January 4.
