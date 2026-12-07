@@ -1,17 +1,23 @@
 # Dropkin — bottle-log lesson to refill calculator handoff
 
-- **Status:** ACTIVE
+- **Status:** LIVE AND VERIFIED
 - **Claimed:** 2026-12-07 10:43 EST
-- **Owner:** autonomous HLA distribution round
+- **Published:** 2026-12-07 10:47 EST
 - **App:** Dropkin: Water Reminder
 - **Apple ID:** 6806471522
 - **Developer ID:** 6787461080
 - **Route:** authorized contextual cross-link
-- **Source:** `casebook/water-bottle-logs-and-volume-conversion.html`
-- **Destination:** `water-bottle-refills-left-calculator.html?via=casebook`
 - **Audience:** people calculating bottle refills or using the water-log teaching activities
-- **Planned attribution:** existing provider 129123876; source-specific campaign suffix `-casebook`
-- **Rights/account:** both pages are owned in FunAppsWorld/pocket-field-tools
-- **Validation:** US and Canadian Apple lookup APIs returned Dropkin, developer 6787461080, price 0; optional Pro is disclosed in the official listing
-- **Duplicate check:** no matching Gmail submission or active claim found; this is a new internal contextual path, not an outlet pitch
-- **Success condition:** public source link, working calculator, and Apple CTA with preserved provider/campaign parameters
+- **Source:** https://funappsworld.github.io/pocket-field-tools/casebook/water-bottle-logs-and-volume-conversion.html
+- **Destination:** https://funappsworld.github.io/pocket-field-tools/water-bottle-refills-left-calculator.html?via=casebook
+- **App Store (US):** https://apps.apple.com/us/app/apple-store/id6806471522?pt=129123876&ct=fw-refills-us-casebook&mt=8
+- **App Store (Canada):** https://apps.apple.com/ca/app/apple-store/id6806471522?pt=129123876&ct=fw-refills-ca-casebook&mt=8
+- **Attribution:** provider 129123876; campaigns `fw-refills-us-casebook` and `fw-refills-ca-casebook`; media type 8 is preserved at the generated link
+- **Rights/account:** both public pages are owned in FunAppsWorld/pocket-field-tools
+- **Official validation:** US and Canadian Apple lookup APIs returned Dropkin, developer 6787461080, price 0. Official listing says the full tracker is free and optional Pro adds additional worlds, styles, saved Looks and longer history.
+- **Duplicate check:** no matching Gmail submission or active claim was found. This is a new internal contextual path, not an outlet pitch.
+- **Evidence:** source link and calculator were public by 10:47 EST. Both tracked Apple URLs returned HTTP 200 and resolved to Dropkin numeric ID 6806471522 without losing provider or campaign.
+- **Commits:** casebook link `8a539e706b92c60186be8f19f385114a22fc8e8b`; calculator attribution `f01e812478ded79de65c8fe1ad1c5ae5cf293f09`
+- **Metrics at publication:** public availability only. Attributable human visits, downloads and paid results are unknown; verification fetches are excluded.
+- **Review dates:** delivery/route health 2026-12-09; qualified visits 2026-12-14; downloads and paid results separately 2026-12-21 to 2027-01-04.
+- **Next work:** preserve this path, measure by the campaign IDs above, and rotate to Cognilo or the next app with the oldest verified independent placement.
