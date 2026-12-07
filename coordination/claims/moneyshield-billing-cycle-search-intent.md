@@ -1,18 +1,23 @@
 # MoneyShield — subscription billing-cycle search intent
 
-Status: ACTIVE — precise search-intent attribution update in progress  
+Status: LIVE — public route and precise Apple campaign tracking verified  
 Claimed: 2026-12-07 17:49 EST  
+Published/verified: 2026-12-07 17:55 EST  
 Owner: current HLA growth run  
 App: MoneyShield: Sub Tracker (Apple ID 6787559121)  
 Route: existing useful Open Cell search tool with independent discovery intent
 
-## Opportunity
+## Live placement
 
 - Public tool: https://funappsworld.github.io/pocket-field-tools/open-cell/subscription-billing-cycle-comparison.html
 - The calculator compares monthly charges against a fixed-term offer, which matches MoneyShield's official subscription-cost and renewal use case.
-- The current destination is valid but uses the broad `oc-web` Apple campaign token, making this individual search intent impossible to evaluate separately.
-- Planned change: use one precise campaign family for this calculator and replace the generic app blurb with a factual, intent-matched bridge to recording the next renewal date.
-- Apple provider `129123876`, media type `8`, storefront, numeric app ID and free-download wording remain intact.
+- The generic app bridge was replaced with a concise intent-matched bridge: compare real subscription cost, then record the renewal date before the next charge.
+- Live storefront exits now use separate campaign tokens:
+  - US: `moneyshield-billing-cycle`
+  - Canada: `moneyshield-billing-cycle-ca`
+  - UK: `moneyshield-billing-cycle-gb`
+- Browser verification confirmed the new public copy and all three campaign values after deployment.
+- Apple provider `129123876`, media type `8`, storefront, numeric app ID `6787559121` and free-download wording remain intact.
 
 ## Official product validation
 
@@ -23,10 +28,8 @@ Route: existing useful Open Cell search tool with independent discovery intent
 
 ## Measurement
 
-- Baseline: 0 separately attributable visits/downloads and $0 paid result for the new campaign because the precise campaign has not yet existed.
-- Planned US campaign: `moneyshield-billing-cycle`
-- Planned Canadian campaign: `moneyshield-billing-cycle-ca`
-- Planned UK campaign: `moneyshield-billing-cycle-gb`
+- Baseline at publication: 0 separately attributable visits, 0 first-time downloads and $0 paid result for the new campaign family.
+- No QA interaction is counted.
 - Success threshold: at least 10 non-QA tool visits, two tracked store exits and one attributable first-time download within 28 days.
 - Review windows: 48 hours 2026-12-09; 7 days 2026-12-14; 14–28 days 2026-12-21 through 2027-01-04.
 - Cost $0. No commission, affiliate obligation, paid API, paid placement or new account.
