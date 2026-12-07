@@ -97,3 +97,17 @@ Completed without resetting Dropkin's independent-placement date:
 - **Outstanding reviews:** Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
 - **Provable results:** public route and working tracked store destinations only. Attributable human visits, first-time downloads and paid results remain unknown; verification fetches are excluded.
 - **Next coverage:** rotate to Cognilo or the next app with the oldest verified independent placement. Review this route December 9, qualified visits December 14, and downloads/paid results separately December 21–January 4.
+
+
+## Final round record · December 7, 2026, 11:05 a.m. America/Toronto
+
+Completed without resetting Cognilo's independent-placement date:
+
+- **Cognilo:** submitted the official free three-puzzle daily browser game to Krillionverse's invited creator/community review route. Native Gmail receipt `1a25127a361c7346`; editorial decision pending. Full receipt: [Cognilo · Krillionverse](claims/cognilo-krillionverse-daily-puzzle.md).
+- **Audience and fit:** Krillionverse serves people actively browsing free daily browser games and explicitly accepts no-login logic games. Cognilo's page has one number pattern, one logic chain and one spatial-rotation puzzle; the same date-seeded set appears for everyone that day, resets at local midnight, explains answers and requires no account.
+- **Rights and cost:** permission was limited to listing the name, description and official URL; embedding and redistribution were not granted. The outlet states listing is free. No account, spend, commission or obligation was created.
+- **Catalog and tiers:** US and Canadian Apple lookups returned Cognilo ID `6808798253`, developer `6787461080`, price 0 and optional in-app Pro. The submitted browser daily is completely free. Apple campaign tracking was not changed because the submission targets the official browser game rather than a direct store link.
+- **Duplicate control:** Gmail contained no earlier Krillionverse contact. Existing Cognilo routes—StartupBuffer, NextRankHQ, IndieDB, DLEs.io, The Runway, Daily Game Index and other pending directories—were not repitched.
+- **Outstanding reviews:** Krillionverse, Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
+- **Provable results:** one sent-message receipt only. Qualified human visits, App Store visits, first-time downloads and paid results remain unknown; site and store verification are excluded.
+- **Next coverage:** do not duplicate Cognilo while Krillionverse reviews it. Continue down the oldest independent-placement rotation with FocusPass or FORGED unless a newer verified placement is found. Check editorial delivery by December 9, qualified visits December 14 and downloads/paid results separately December 21–January 4.
