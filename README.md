@@ -18,6 +18,17 @@
 
 [Open Pocket Diagram Studio](https://funappsworld.github.io/pocket-field-tools/diagram-studio/?via=profile) to edit 200 worked examples and export a PNG or SVG. [Browse the verified app directory](https://funappsworld.github.io/pocket-field-tools/diagram-studio/app-directory.html).
 
+<details>
+<summary><strong>Quick anatomy check</strong> · The breastbone sits in front of the spine. Which direction term fits?</summary>
+
+**Anterior.** Reverse the comparison and the spine is **posterior** to the breastbone.
+
+[Open the four-word anatomy card](diagram-studio/anatomy-direction-word-reference-card.png). Cover the labels and name each one. To do this on your phone, save the image to Photos and open it in Quiz My Page. The free tier holds six pages.
+
+[Quiz My Page for iPhone and iPad, US](https://apps.apple.com/us/app/id6843106693?pt=129123876&ct=qmp-github-direction&mt=8) · [Canada](https://apps.apple.com/ca/app/id6843106693?pt=129123876&ct=qmp-github-direction&mt=8)
+
+</details>
+
 Free browser projects by Honest Little Apps. The original four tools can also run as standalone HTML files. Sound starts on interaction. The apps directory includes the U.S. and Canadian storefronts.
 
 - [Everyday Rehearsals](https://funappsworld.github.io/pocket-field-tools/rehearsals/) — Search 200 practical activities. [Teacher imports](https://funappsworld.github.io/pocket-field-tools/rehearsals/teaching.html) include Anki, Quizlet and Canvas QTI files.
