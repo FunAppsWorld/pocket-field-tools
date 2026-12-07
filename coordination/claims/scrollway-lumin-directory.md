@@ -1,3 +1,7 @@
-# Scrollway · Lumin
+# Scrollway · Lumin Christian apps directory
 
-December 7, 2026. Claimed the free maker suggestion for Lumin’s Christian apps directory. Verify absence in directory and receipt before counting.
+**SUBMITTED · December 7, 2026 · $0.** The [Lumin directory](https://www.lumin.faith/christian-apps) returned zero results for Scrollway before submission. Its free native form accepted the maker suggestion in Bible games and displayed “Thank you. We’ll look at Scrollway: Bible Study Game.” No numeric receipt or public listing yet. No duplicate email sent.
+
+Audience: families and Bible learners browsing for short offline games. US and Canadian Apple pages identified app 6821770165. The submission explains five-minute quizzes with a verse after an answer, the free Gospels in 30 Days plan, and Premium for the whole-year plan. The [submitted Apple destination](https://apps.apple.com/us/app/scrollway-bible-study-game/id6821770165?pt=129123876&ct=scrollway-lumin&mt=8) opened with both the provider and campaign intact. Sent original text, maker disclosure, and official site only.
+
+Attributable audience visits: unavailable. First-time downloads: unavailable. Paid results: unavailable. Exclude QA. Check the public directory December 9, December 14, and December 21–January 4, and verify any published outbound link before crediting a placement. [December 7 portfolio rotation](../portfolio-rotation-2026-12-07.md) records 50 shared US/Canada IDs including Quiz My Page. Review pending Squapp, Tapbookapps, TeachersFirst and Daily Game Hub on their existing dates. Worth the Dock remains on hold.
