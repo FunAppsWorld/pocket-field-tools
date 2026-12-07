@@ -23,6 +23,11 @@
 <dt>Chord</dt><dd>A straight segment joining two points on the circle. It can miss the centre.</dd>
 <dt>Tangent</dt><dd>A straight line that touches the circle at exactly one point. The radius to that point meets it at a right angle.</dd>
 <dt>Arc</dt><dd>A portion of the circle’s curved boundary between two points.</dd></dl></details>
+<details class="reference" id="classroom"><summary>Use this as a three-minute class warm-up</summary>
+<p><strong>1 minute · Draw.</strong> Draw a circle with two points on its edge. Join them without crossing the centre. Ask a partner to move just one endpoint until the segment becomes a diameter.</p>
+<p><strong>1 minute · Test.</strong> Play the first diagram together. Before anyone taps, ask which detail rules out their second choice. Replay with rotated diagrams if the class is using direction as a clue.</p>
+<p><strong>1 minute · Explain.</strong> Can a diameter stop being horizontal and still be a diameter? Can it stop passing through the centre? Have each student sketch a counterexample to one of those ideas.</p>
+<details><summary>Teacher key</summary><p>Rotating the diameter keeps both endpoints on the circle and the centre on the segment. Slide one endpoint so the segment misses the centre and it is still a chord. Every diameter is a chord, but only chords through the centre are diameters.</p></details></details>
 <section class="transfer"><h2>Try it with the labels covered</h2><p>Save the five labelled diagrams as one image. Open the image in Quiz My Page on iPhone or iPad, cover the names, then see which ones you can place from memory.</p>
 <div class="links"><button class="secondary" id="save" type="button" hidden aria-expanded="false" aria-controls="sheet-preview">Open labelled diagrams</button><a class="cta" href="https://apps.apple.com/us/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=qmp-circle-recall&amp;mt=8">Get Quiz My Page</a><a href="https://apps.apple.com/ca/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=qmp-circle-recall&amp;mt=8">Canadian App Store</a></div><div id="sheet-preview" hidden><p>On iPhone or iPad, touch and hold the image to save it to Photos. On a computer, <a id="save-png" download="parts-of-a-circle-labelled.png">download the PNG</a>.</p><img id="sheet-image" width="1000" height="1180" style="display:block;width:100%;max-width:34rem;height:auto;border:1px solid #c2cedb;border-radius:.7rem" alt="Five labelled diagrams illustrating radius, diameter, chord, tangent and arc."></div><p class="muted">Free includes six saved pages and every quiz mode. Plus adds unlimited pages and mixed review.</p></section></main>
 <footer class="wrap">Original diagrams by Honest Little Apps · <a href="./">More practice rounds</a></footer>
@@ -36,6 +41,15 @@ const parts = {
 };
 const names = Object.keys(parts);
 const options = ['Arc','Chord','Diameter','Radius','Tangent'];
+const campaignSource = new URLSearchParams(location.search).get('via');
+if (campaignSource === 'teachersfirst') {
+  for (const link of document.querySelectorAll('.transfer a[href*="apps.apple.com/"]')) {
+    const destination = new URL(link.href);
+    if (destination.hostname !== 'apps.apple.com' || !destination.pathname.endsWith('/id6843106693')) continue;
+    destination.searchParams.set('ct', 'qmp-teachersfirst');
+    link.href = destination.href;
+  }
+}
 const el = id => document.getElementById(id);
 const quiz = el('quiz'), canvas = el('diagram'), choices = el('choices'), next = el('next');
 const initialAngles = [-.47, .35, -.75, -1.15, .65];
