@@ -1,3 +1,19 @@
 # Moteparade and VerseInView · December 7, 2026
 
-Claimed: The Brass Bridge Music Box for Yokily Arcade’s free link-only submission queue, and the Three Stops in Luke’s Christmas Geography activity for a rehearsal link. No prior Yokily submission or claim located. Use only previously published HLA material. Preserve existing store campaigns. Baseline qualified visits, eligible exposures and attributed first downloads unknown. Check December 9, 14, and December 21–January 4. Expand a route after five attributable first downloads or repeated qualified traffic that supports a better handoff.
+## Moteparade · SUBMITTED
+
+Yokily Arcade invites free submissions by form or email, plays games before listing them, supports link-only entries and prepares English and Chinese listings for accepted games. Sent The Brass Bridge Music Box through its [invited email route](https://yokily.com/en/submit/), using the connected publisher mailbox. Gmail Sent receipt 1a25084709afffcf. No acknowledgement or public listing at check. No earlier matching correspondence, claim or indexed title found. Do not resubmit.
+
+[Submitted game](https://youneedthisapp.github.io/moteparade-music-box-game.html?utm_source=yokily&utm_medium=referral). Credit Honest Little Apps. Requested a text listing linking to the hosted game, without rehosting, embedding or image reuse. A visitor can send a wind-up player, turn bridges and solve four music puzzles, including in silence. The destination returned 200 and both store buttons point to 6826991814 with provider 129123876, media type 8 and existing campaign mote-bridge-demo. The web referral tag identifies the outlet if retained. The Apple campaign is shared. US and Canada confirm the first 20 boards, Songbook Volume I and Workshop are free. More boards and songbooks are one-time purchases.
+
+## VerseInView · LIVE owned cross-link
+
+The [Luke 2 geography activity](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/verseinview/three-stops-in-luke-s-christmas-geography.html) now offers an immediate group exercise with two chairs and links to the [four-to-eight-reader rehearsal](https://youneedthisapp.github.io/bible-study-tools/small-cast-nativity-script.html). Its store button identifies the free Nativity journey and retains ps-941663-c1. The rehearsal's existing readingroom-script link reaches the same app. US and Canada confirm ID 6826941663, nine free journeys and five more via one purchase. [Deployment](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47822338325) succeeded. Public readback showed the exercise and both destinations.
+
+The independent [Dramatix entry](https://dramatix.org.nz/scripts/christmas-and-new-year/two-names-on-a-map) dates to December 3. It displays the rehearsal URL as plain text. This is a previously documented placement, not new distribution from the editor today. No additional pitch. Corrected the [portfolio queue](../portfolio-rotation-2026-12-07.md) to the dated placement. The owned activity's traffic denominator is unknown.
+
+## Measurement and coverage
+
+Spend $0. Attributable qualified visits unknown. Attributable first-time downloads unknown. Paid outcomes unknown. QA excluded. Review delivery December 9, traffic December 14, and outcomes December 21–January 4. Anchor new publisher performance windows to actual publication. Five attributable first downloads merit one replication. Tagged visits alone cannot prove installs.
+
+December 7 catalog reconciliation covers 50 matching US and Canadian IDs. Moteparade Music Box Maker remains in Web Apps Directory's existing free queue, with review set to start December 29. Don't duplicate JoyStumble, Music Box Fun, IndieGames.gg or the four December 6 submissions. Quiz My Page already has December 7 independent coverage and pending outlets. Hold Worth the Dock. Next compare the oldest independent placements for Sumbriska, Puffgrove and Scrollway with their existing claims, then consider an unserved audience for the oldest app with a genuinely distinct opportunity. Keep existing December 14 and 28 Groupfinder and educator checks.
