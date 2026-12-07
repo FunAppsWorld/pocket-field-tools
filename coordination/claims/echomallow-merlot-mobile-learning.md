@@ -1,6 +1,6 @@
 # EchoMallow · MERLOT mobile learning collection
 
-**CLAIMED · December 7, 2026 · $0.** MERLOT explicitly invites creators and teachers to catalog free mobile learning apps through its member contribution workflow. No matching EchoMallow submission, MERLOT receipt, public record, or active shared claim was found.
+**BLOCKED · December 7, 2026 · $0. No submission.** MERLOT explicitly invites creators and teachers to catalog free mobile learning apps through its member contribution workflow. No matching EchoMallow submission, MERLOT receipt, public record, or active shared claim was found. MERLOT redirected the native contribution URL to a member login. Creating a new member identity could not be completed in this unattended round, so the claim is released. Do not count this as an attempt or placement.
 
 Target audience: instructors and learners seeking listening-comprehension practice. Official US and Canadian Apple listings identify app 6824098747. The free tier includes all nine Casebook cases, daily practice, corrections and explanations, free missions in every world, saving and accessibility settings. Optional EchoMallow Plus adds extended missions, Conversation Labs, full Phrase Studio tools and progress trends. No ads or required account. Validate the eventual public record and destination before calling this a placement.
 
