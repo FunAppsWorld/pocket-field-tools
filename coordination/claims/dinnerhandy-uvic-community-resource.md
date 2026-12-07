@@ -1,3 +1,7 @@
-# DinnerHandy · UVic Community Resource Hub
+# DinnerHandy · University of Victoria Community Resource Hub
 
-December 7, 2026. Claimed the invited editorial contribution on hands-on cooking time for the disability resources section. No prior matching correspondence found.
+**SUBMITTED for editorial consideration · December 7, 2026 · $0.** The [disability resources section](https://onlineacademiccommunity.uvic.ca/communityresourcehub/disability/) expressly invites contributions by email. Gmail Sent ID 1a24fe1fb31eea71. The connected HLA mailbox had no earlier message to the hub. Its homepage showed older entries; current editorial turnaround is unknown. No public placement confirmed.
+
+The [free standing-time activity](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/dinnerhandy/which-dinner-fits-a-ten-minute-standing-budget.html) asks which dinner fits a 40-minute window and ten minutes of active cooking. It works without an account. The pitch disclosed the maker and optional app. Official Apple listings in both regions identify 12 free dinners and 18 further dinners with Premium. The separate Canadian [Apple link](https://apps.apple.com/ca/app/id6826415429?pt=129123876&ct=dinner-uvic-resource&mt=8) resolved to ID 6826415429 and retained the campaign and provider; the published activity retains ps-415429-q1. No third-party material transferred.
+
+No verified audience visits, first-time downloads or paid outcomes. QA excluded. Check December 9 and 14 and December 21–January 4. Only advance the independent placement date after publication. November 30 and December 5 mailbox cohorts had no matching decision for either selected app. Worth the Dock remains unavailable. A creator’s invitation had no agreed zero-cost terms; no commitment. [50-app queue](../portfolio-rotation-2026-12-07.md) includes Quiz My Page. Next inspect MazeFang’s independent play links and Gecko Gulp’s pending editorials before pitching either again.
