@@ -20,7 +20,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Cognilo: Brain Training Games | 6808798253 | 2026-11-30 | StartupBuffer |
 | Dropkin: Water Reminder | 6806471522 | 2026-11-30 | StartupBuffer |
 | FocusPass: App Blocker | 6795610975 | 2026-11-30 | StartupBuffer |
-| FORGED: Daily Bible for Men | 6794772046 | 2026-11-30 | StartupBuffer |
+| FORGED: Daily Bible for Men | 6794772046 | 2026-12-07 | [Plinth issue 141](https://www.ontheplinth.com/pick/141-forged), verified December 7. |
 | Attention Age: Focus Test | 6795311726 | 2026-12-01 | StartupBuffer |
 | Body Unpacked: Health Atlas | 6819135509 | 2026-12-01 | StartupBuffer |
 | BookingSolved: Client Booking | 6800187784 | 2026-12-01 | StartupBuffer |
@@ -111,3 +111,16 @@ Completed without resetting Cognilo's independent-placement date:
 - **Outstanding reviews:** Krillionverse, Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
 - **Provable results:** one sent-message receipt only. Qualified human visits, App Store visits, first-time downloads and paid results remain unknown; site and store verification are excluded.
 - **Next coverage:** do not duplicate Cognilo while Krillionverse reviews it. Continue down the oldest independent-placement rotation with FocusPass or FORGED unless a newer verified placement is found. Check editorial delivery by December 9, qualified visits December 14 and downloads/paid results separately December 21–January 4.
+
+
+## Final round record · December 7, 2026, 11:47 a.m. America/Toronto
+
+- **FocusPass:** published and verified a new contextual decision path from the [Time Debt two-extension exercise](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/time-debt/what-happens-after-two-small-extensions.html). The page now explains the honest alternative: use a brief timed Pass that automatically relocks instead of borrowing from tomorrow.
+- **Attribution:** the US and Canadian handoffs resolve HTTP 200 to FocusPass numeric ID `6795610975`, developer `6787461080`, with provider `129123876`, media type `8`, and campaigns `td-extensions-focuspass-us` / `td-extensions-focuspass-ca`. Full receipt: [FocusPass · Time Debt handoff](claims/focuspass-time-debt-extension-handoff.md). Source commit `081098bfa6dabebfc4c4c73acb95d35131816191`.
+- **Rights and tiers:** the source and app are first-party. Apple lists the app as free in the US and Canada. Timed Passes and automatic relocking are in the free tier; optional Pro adds expanded controls and history. No spend, commission, account, outreach or metadata change was used.
+- **FORGED:** recorded a distinct fresh publisher outcome: [Plinth issue 141](https://www.ontheplinth.com/pick/141-forged) featured FORGED on December 7 and links to numeric ID `6794772046`. Native publisher notice: Gmail message `1a25096a0bdbf6f2`. The rotation date is updated to December 7; no duplicate pitch was sent.
+- **Daily catalog:** the existing December 7 reconciliation remains authoritative: 50 numeric IDs matched in the US and Canada. It was not repeated.
+- **Quiz My Page:** no duplicate action; retain its two verified live placements and four active reviews from the December 6 result.
+- **Outstanding reviews:** Krillionverse, Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
+- **Provable results:** one live owned referral path, two working tracked regional store destinations and one verified independent publisher feature. Attributable human visits, App Store visits, first-time downloads and paid results remain unknown; email, page and store checks are excluded as QA.
+- **Next coverage:** continue with Attention Age or the next app having the oldest verified independent placement; do not repeat saturated generic FocusPass directory outreach. Review availability December 9, qualified traffic December 14, and downloads/paid results separately December 21–January 4.
