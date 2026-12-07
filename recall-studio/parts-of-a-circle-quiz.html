@@ -24,7 +24,7 @@
 <dt>Tangent</dt><dd>A straight line that touches the circle at exactly one point. The radius to that point meets it at a right angle.</dd>
 <dt>Arc</dt><dd>A portion of the circle’s curved boundary between two points.</dd></dl></details>
 <section class="transfer"><h2>Try it with the labels covered</h2><p>Save the five labelled diagrams as one image. Open the image in Quiz My Page on iPhone or iPad, cover the names, then see which ones you can place from memory.</p>
-<div class="links"><button class="secondary" id="save" type="button" hidden>Save labelled diagrams</button><a class="cta" href="https://apps.apple.com/us/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=qmp-circle-recall&amp;mt=8">Get Quiz My Page</a><a href="https://apps.apple.com/ca/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=qmp-circle-recall&amp;mt=8">Canadian App Store</a></div><p class="muted">Free includes six saved pages and every quiz mode. Plus adds unlimited pages and mixed review.</p></section></main>
+<div class="links"><button class="secondary" id="save" type="button" hidden aria-expanded="false" aria-controls="sheet-preview">Open labelled diagrams</button><a class="cta" href="https://apps.apple.com/us/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=qmp-circle-recall&amp;mt=8">Get Quiz My Page</a><a href="https://apps.apple.com/ca/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=qmp-circle-recall&amp;mt=8">Canadian App Store</a></div><div id="sheet-preview" hidden><p>On iPhone or iPad, touch and hold the image to save it to Photos. On a computer, <a id="save-png" download="parts-of-a-circle-labelled.png">download the PNG</a>.</p><img id="sheet-image" width="1000" height="1180" style="display:block;width:100%;max-width:34rem;height:auto;border:1px solid #c2cedb;border-radius:.7rem" alt="Five labelled diagrams illustrating radius, diameter, chord, tangent and arc."></div><p class="muted">Free includes six saved pages and every quiz mode. Plus adds unlimited pages and mixed review.</p></section></main>
 <footer class="wrap">Original diagrams by Honest Little Apps · <a href="./">More practice rounds</a></footer>
 <script>
 const parts = {
@@ -94,7 +94,7 @@ el('save').addEventListener('click',()=>{
   const labels=['Radius','Diameter','Chord','Tangent','Arc'];const slots=[[255,285],[745,285],[255,615],[745,615],[255,945]];
   labels.forEach((name,i)=>{const [x,y]=slots[i];draw(ctx,name,initialAngles[i],x,y,92,true);ctx.fillStyle='#14293f';ctx.font='bold 34px system-ui';ctx.textAlign='center';ctx.fillText(name,x,y+148);});
   ctx.textAlign='left';ctx.font='22px system-ui';ctx.fillStyle='#3b526b';ctx.fillText('O marks the centre of each circle.',495,935);ctx.fillText('Honest Little Apps · Recall Studio',495,978);
-  const link=document.createElement('a');link.download='parts-of-a-circle-labelled.png';link.href=page.toDataURL('image/png');document.body.append(link);link.click();link.remove();
+  const png=page.toDataURL('image/png');el('sheet-image').src=png;el('save-png').href=png;el('sheet-preview').hidden=false;el('save').setAttribute('aria-expanded','true');el('sheet-preview').scrollIntoView({block:'start'});
 });
 quiz.hidden=false;el('save').hidden=false;start(false);
 </script></body></html>
