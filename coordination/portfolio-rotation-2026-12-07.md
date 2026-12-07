@@ -54,3 +54,16 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Leaveword: Hiking Trip Planner | 6819138224 | 2026-12-07 | [The Usefuls finalist page](https://theusefulmedia.com/apps/usefuls/2026/leaveword/?ref=leaveword) |
 | Asterfold: Sunset Planner | 6806044403 | 2026-12-07 | Plinth |
 | Quiz My Page | 6843106693 | 2026-12-07 | Get Indie Apps |
+
+## Final round record · December 7, 2026, 9:00 a.m. America/Toronto
+
+Completed without changing the independent-placement dates above:
+
+- **Sumthread:** submitted the free browser daily to All Daily Games through its invited maker-email route. Native Gmail receipt `1a250bfbfe867c1a`; status pending editorial review. Full receipt: [Sumthread · All Daily Games](claims/sumthread-all-daily-games.md).
+- **DinnerHandy:** deployed and publicly verified a distinct contextual Practice Shelf handoff to the accepted grocery pack-use calculator. Campaign `dinnerhandy-pack-use`; deployment run [47834403478](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47834403478). Purdue's December 1 acceptance is still awaiting external publication. Full receipt: [DinnerHandy · Purdue handoff](claims/dinnerhandy-purdue-resource-handoff.md).
+- **EchoMallow:** MERLOT was qualified but required a new member account before contribution. No account was created, no form was submitted and the claim was released. Receipt: [EchoMallow · MERLOT](claims/echomallow-merlot-mobile-learning.md).
+- **Review evidence:** fresh public checks returned HTTP 200 for EchoMallow on iApp4Me, Scrollway on Faithful Kids and Sumthread on NoAdsGames. Scrollway's live listing still carries Apple campaign `hla-faithful-kids`.
+- **Quiz My Page:** no duplicate action. It already had two live placements and four active reviews in the December 6 shared result.
+- **Outstanding:** Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review. Worth the Dock remains unavailable.
+- **Provable results:** public availability and submission/deployment receipts only. Attributable human visits, first-time downloads and paid results remain unknown; email delivery, page fetches and store checks are excluded as QA.
+- **Next coverage:** keep the rotation on older underserved apps, beginning with Sumbriska and Puffgrove, unless a newer verified independent placement is found. Review Sumthread and Purdue on December 9, qualified traffic on December 14, and downloads/paid results separately on December 21–January 4.
