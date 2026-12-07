@@ -1,3 +1,7 @@
 # Puffgrove · Cozy Game Reviews
 
-Claimed December 7, 2026. Checking the publisher’s mobile coverage and submitting Puffgrove for editorial consideration through its invited contact. No parallel pitch to this outlet.
+December 7, 2026. **Submitted for editorial consideration.** Gmail Sent receipt `1a24f6b81ced8d3a`. No acceptance or article verified. The [publisher invites review requests](https://cozygamereviews.com/contact/) and has an [existing mobile games guide](https://cozygamereviews.com/mobile-games/best-cozy-mobile-games/). The guide had no Puffgrove mention and the connected HLA mailbox had no previous message for this editor. This is a different publisher from CozyGames, whose earlier decline still stands.
+
+Audience: readers choosing a virtual pet game for iPhone or iPad. The short pitch describes a shy pet learning from a friend at the pond, the free Grove and two mini-games, and optional Plus. HLA sent original text and the [tracked Apple link](https://apps.apple.com/us/app/id6823566932?pt=129123876&ct=puffgrove-cozyreviews&mt=8). US and Canadian Apple pages opened for ID 6823566932 under developer 6787461080. The US redirect retained the provider and campaign. No assets or rights offered. Cost $0.
+
+No attributable visits, downloads, or paid results have been verified. QA excluded. Check for a reply or public article December 9 and 14, then December 21–January 4. If published, verify the outbound link and check Apple campaign results separately. Review the inbox without sending a reminder. Submission does not advance the independent-placement date. [50-app rotation](../portfolio-rotation-2026-12-07.md).
