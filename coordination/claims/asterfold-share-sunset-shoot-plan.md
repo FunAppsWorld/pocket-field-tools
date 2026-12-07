@@ -1,3 +1,7 @@
-# Asterfold · share a sunset shoot plan
+# Asterfold · share a sunset departure plan
 
-Claimed December 6. The departure calculator shares an empty default calculator even after a photographer sets a real sunset, driving and walking times. Preserve the actual settings on shared links. Validate round trip, prior-day cases, malformed inputs, and existing Apple campaign. Baseline sharing and attributed downloads unreported. Review December 8, December 13 and December 20–January 3.
+LIVE December 6, 2026, Toronto. [Try a 4:40 p.m. sunset plan](https://funappsworld.github.io/pocket-field-tools/sunset-photo-leave-by-calculator.html?via=share&set=16%3A40&early=25&setup=10&walk=20&park=5&drive=35). The photographer's share button now preserves all six entries and provides a selectable link when clipboard access fails. Recipients can edit the plan for their own trip. Old links still open with the original defaults. Invalid or incomplete shared settings safely use defaults. [Deployment](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47743318497).
+
+Checked the public HTML (HTTP 200), both Apple buttons for app 6806044403, and the shared-plan calculation including a prior-day departure. Existing campaign names fw-sunset-us-share and fw-sunset-ca-share preserved. No audience traffic, first-time downloads or paid results verified. Check delivery Dec 8, referrals Dec 13 and Apple campaign data Dec 20–Jan 3. Expansion requires repeat qualified handoffs or first-time downloads.
+
+Follow-up: the Nov 19 confirmation for [NextRankHQ](https://nextrankhq.com/apps/asterfold-sunset-planner) leads to a still-live profile and the correct Apple app. Its public profile count does not distinguish QA, store visits or downloads. Bluebird consolidated the November storage-calculator submission under 5284; no verified publication. Next: rotate to an underserved utility with an existing independent placement. Avoid duplicate photography pitches.
