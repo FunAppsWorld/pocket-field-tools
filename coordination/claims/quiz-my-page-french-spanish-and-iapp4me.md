@@ -1,0 +1,3 @@
+# Quiz My Page · French and Spanish guides and iApp4Me
+
+Claimed December 6, Toronto. Both regional learning guides omit the newest app. Verify the supported regional destinations, explain in the local language that the app runs in English, and add a usable prompt and store buttons. The iApp4Me reading and learning editors accept developer requests, and published the EchoMallow browser example on November 27. No earlier Quiz My Page request was found. Offer a testable diagram-label example with publisher relationship disclosed. Follow up December 20 and January 3. Public placements and first-time downloads are separate outcomes.
