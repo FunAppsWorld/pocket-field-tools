@@ -1,0 +1,5 @@
+# Blip · Four calls until the visit
+
+Claimed December 7, 2026 (Toronto). ACTIVE. Loving From A Distance explicitly invites activity ideas on its [couples activities page](https://www.lovingfromadistance.com/thingsforldrcouplestodo/) and specifically requests countdown ideas in activity 75. The shared claims and publisher mailbox showed no earlier submission to this outlet. GRAND already received a similar topic and is excluded. Existing Blip planner share work is complete.
+
+Test one original four-call countdown with the existing [free planner](https://funappsworld.github.io/pocket-field-tools/rotating-family-call-planner.html). Commercial disclosure: Honest Little Apps publishes Blip, Apple ID 6830901901. Baseline qualified visits, store exits, first-time downloads and paid results are unknown. Minimum for a replication: a live editorial link and five campaign-attributed first-time downloads within 28 days. Review delivery December 9, qualified visits December 14 and Apple results December 21–January 4. Spend $0.
