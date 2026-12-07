@@ -1,9 +1,41 @@
 # ScopeBid · Lorik Roo free-resource directory
 
-**CLAIMED · December 7, 2026, 9:45 a.m. America/Toronto · $0.** Lorik Roo explicitly invites suggestions for genuinely free resources through its community-submission/contact routes and operates a searchable Freebie Finder with hundreds of moderated entries. The connected mailbox and shared claims contain no prior Lorik Roo contact.
+**SUBMITTED · December 7, 2026, 9:38 a.m. America/Toronto · $0.** Honest Little Apps sent Lorik Roo one free-resource suggestion through its published contact inbox. Gmail verified the sent message to `lorikroo@hotmail.com`, subject `Free resource suggestion: quote contingency calculator`, native message/thread ID `1a250f120688b73f`. No acknowledgement or public Lorik Roo listing is claimed yet.
 
-Selected resource: [Material Cost Increase and Quote Contingency Calculator](https://funappsworld.github.io/pocket-field-tools/next-step/material-cost-quote-contingency-calculator.html). It is a first-party Honest Little Apps browser calculator for contractors and small service businesses. It models a possible percentage increase in material cost against a cash contingency, shows the updated material total and states what remains or falls outside the buffer. It is completely free, requires no account and processes the calculation locally.
+## Audience and submitted resource
 
-The optional ScopeBid app is disclosed, not required. US and Canadian Apple catalog lookups both resolve numeric ID **6796729890** as ScopeBid: Estimate & Invoice under the reconciled portfolio. The first three quotes and full PDFs are free; ScopeBid Pro unlocks unlimited quoting, Business Memory, job costing and invoicing. No paid directory placement, commission, asset licence or endorsement will be requested or accepted.
+Lorik Roo explicitly invites suggestions for genuinely free resources and operates a searchable Freebie Finder with hundreds of moderated entries. The connected mailbox and shared claims contained no earlier Lorik Roo contact.
 
-Primary outcome: a verified public Lorik Roo entry that sends qualified contractor/calculator users to the free tool. Baseline attributable human visits, first-time downloads and paid results are unknown. Exclude email, page fetches, calculator tests and store checks as QA. Review delivery within 48 hours, qualified visits at seven days and first-time downloads/paid results at 14–28 days. Pending editorial review does not advance ScopeBid's independent-placement date.
+Submitted route:
+
+https://funappsworld.github.io/pocket-field-tools/next-step/material-cost-quote-contingency-calculator.html?utm_source=lorikroo&utm_medium=referral&utm_campaign=scopebid-contingency
+
+Audience: contractors and small service businesses checking whether a materials contingency can absorb a supplier price increase. The first-party Honest Little Apps calculator accepts current material cost, a possible percentage increase and a cash buffer; it shows the added cost, updated material total and what remains or falls outside the buffer. It is completely free, requires no account and processes the calculation locally. Honest Little Apps granted permission to link, but granted no asset, syndication or endorsement rights.
+
+## App, pricing and attribution
+
+The optional ScopeBid app is disclosed, not required. Fresh US and Canadian Apple catalog lookups both resolved numeric ID **6796729890** as ScopeBid: Estimate & Invoice. The first three quotes and full PDFs are free. ScopeBid Pro is optional and unlocks unlimited quoting, Business Memory, job costing and invoicing.
+
+The public calculator now preserves source-specific Apple attribution for Lorik Roo traffic:
+
+- provider: `129123876`
+- campaign: `scopebid-lorikroo`
+- media type: `8`
+- default visitors retain the existing `next-step-contingency` campaign
+
+Deployment commit: `0905524ea27d2a4212d435eff4006757f04dfbee`. [GitHub Pages run 47844278083](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47844278083) completed successfully. A public browser loaded the submitted URL, calculated the worked example and showed the correct Apple ID and `scopebid-lorikroo` campaign.
+
+## Blocked and excluded routes
+
+Ignlab Launch was independently qualified as a free, no-account, searchable web-tool directory, and the calculator was absent from its search. Its final form requires a live human-verification challenge. No challenge was bypassed, no Ignlab form was submitted and no Ignlab placement is claimed.
+
+The existing ProAppGuide reply is a $59 featured-placement upsell. It was not accepted or answered. No spend, commission or new obligation was created.
+
+## Measurement and next work
+
+Attributable human visits: **unknown**. First-time downloads: **unknown**. Paid results: **unknown**. Email delivery, deployment fetches, calculator tests, directory searches and App Store checks are QA and excluded. Pending editorial review does not advance ScopeBid's independent-placement date.
+
+- Delivery/editor acknowledgement: December 9
+- Public listing and qualified visits: December 14
+- First-time downloads and paid results: December 21–January 4
+- Expand only after a verified public entry or attributable qualified traffic; five source-linked first-time downloads within 28 days justify one replication
