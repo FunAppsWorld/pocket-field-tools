@@ -101,4 +101,17 @@ function render() {
   draw(a,b,limit);
 }
 byId('rates').addEventListener('input',render);byId('rates').addEventListener('submit',event=>event.preventDefault());byId('horizon').addEventListener('change',render);render();
-</script><script id="pin-attribution">if((new URLSearchParams(location.search).get('utm_source')||'').toLowerCase()==='pinterest'){for(const a of document.querySelectorAll('a[href*="apps.apple.com"]')){const u=new URL(a.href);const ct=u.searchParams.get('ct');if(ct&&ct.startsWith('fn-')){u.searchParams.set('ct',ct+'-pin');a.href=u.href}}}</script></body></html>
+</script><script id="pin-attribution">
+const referral = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+const sourceSuffix = {pinterest: '-pin', dineshbakshi: '-db'}[referral];
+if (typeof sourceSuffix === 'string') {
+  for (const link of document.querySelectorAll('a[href*="apps.apple.com"]')) {
+    const url = new URL(link.href);
+    const campaign = url.searchParams.get('ct');
+    if (campaign && campaign.startsWith('fn-')) {
+      url.searchParams.set('ct', campaign + sourceSuffix);
+      link.href = url.href;
+    }
+  }
+}
+</script></body></html>
