@@ -18,3 +18,5 @@
 - **Provable results:** one native submission receipt and one independently live AppRater listing with a working correct-store destination. Qualified human visits, App Store visits, first-time downloads and paid results are unknown. Form actions, page fetches and store checks are QA and excluded.
 - **Review windows:** confirm publication or queue status on December 9, qualified traffic on December 14, and first-time downloads and paid results separately from December 21 through January 4.
 - **Next work:** do not resubmit to maetri or AppRater. Verify the Practice Shelf deployment once, then rotate to the next app with the oldest verified independent placement.
+
+**Live owned follow-through, Dec 7 20:01 UTC:** opened the [Practice Shelf](https://funappsworld.github.io/pocket-field-tools/practice-shelf/my-midlife-story.html), clicked the official three-screen guide, verified all three genuine screenshots and both Apple links using `sg-practice-shelf`. Both regional URLs returned HTTP 200 for ID `6814637835`. This verifies the owned route only; maetri remains submitted for review and no attributed visits, downloads or paid results were measured.
