@@ -1,6 +1,6 @@
 # Français · Español
 
-The free French and Spanish editions each cover 49 iPhone apps. Every selection has a short example, a share link and links to its App Store listings.
+The free French and Spanish editions each cover 50 iPhone apps. Every selection has a short example, a share link and links to its App Store listings.
 
 | Edition | App guide | Shift hours and breaks | English listening |
 | --- | --- | --- | --- |
