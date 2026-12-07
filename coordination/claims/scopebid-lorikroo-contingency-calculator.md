@@ -1,0 +1,9 @@
+# ScopeBid · Lorik Roo free-resource directory
+
+**CLAIMED · December 7, 2026, 9:45 a.m. America/Toronto · $0.** Lorik Roo explicitly invites suggestions for genuinely free resources through its community-submission/contact routes and operates a searchable Freebie Finder with hundreds of moderated entries. The connected mailbox and shared claims contain no prior Lorik Roo contact.
+
+Selected resource: [Material Cost Increase and Quote Contingency Calculator](https://funappsworld.github.io/pocket-field-tools/next-step/material-cost-quote-contingency-calculator.html). It is a first-party Honest Little Apps browser calculator for contractors and small service businesses. It models a possible percentage increase in material cost against a cash contingency, shows the updated material total and states what remains or falls outside the buffer. It is completely free, requires no account and processes the calculation locally.
+
+The optional ScopeBid app is disclosed, not required. US and Canadian Apple catalog lookups both resolve numeric ID **6796729890** as ScopeBid: Estimate & Invoice under the reconciled portfolio. The first three quotes and full PDFs are free; ScopeBid Pro unlocks unlimited quoting, Business Memory, job costing and invoicing. No paid directory placement, commission, asset licence or endorsement will be requested or accepted.
+
+Primary outcome: a verified public Lorik Roo entry that sends qualified contractor/calculator users to the free tool. Baseline attributable human visits, first-time downloads and paid results are unknown. Exclude email, page fetches, calculator tests and store checks as QA. Review delivery within 48 hours, qualified visits at seven days and first-time downloads/paid results at 14–28 days. Pending editorial review does not advance ScopeBid's independent-placement date.
