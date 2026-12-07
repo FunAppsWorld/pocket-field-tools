@@ -1,7 +1,8 @@
 # Puffgrove — creature field notes to toy-visit comparison
 
-Status: ACTIVE — authorized contextual handoff and precise search-intent tracking in progress  
+Status: LIVE — public contextual handoff and precise Apple tracking verified  
 Claimed: 2026-12-07 18:43 EST  
+Published/verified: 2026-12-07 18:55 EST  
 Owner: current HLA growth run  
 App: Puffgrove: Grove Creatures (Apple ID 6823566932)  
 Route: Pocket Casebook contextual cross-link → Open Cell comparison tool → tracked App Store exit
@@ -9,20 +10,21 @@ Route: Pocket Casebook contextual cross-link → Open Cell comparison tool → t
 ## Reason for selection
 
 - Puffgrove's latest verified independent publisher notice remains NextRankHQ on 2026-11-19, making it one of the oldest-served apps in the 50-app rotation.
-- Cozy Game Reviews declined on 2026-12-07 and that outlet is closed; it will not be repitched.
-- IndieGames.gg was screened as a free, no-account, editor-reviewed directory and no completed HLA submission was found. Its native final submission could not be completed autonomously in this run, so no submission or placement is claimed.
-- The existing free creature field-note collection and toy-visit comparison calculator are first-party, public and already match the app's cause-and-effect creature behavior.
+- Cozy Game Reviews declined on 2026-12-07 and that outlet is closed; it was not repitched.
+- IndieGames.gg was screened as a free, no-account, editor-reviewed directory and no completed HLA submission was found. Its native form displayed a November 15, 2027 next free catalogue date and could not be completed autonomously in this run. No submission or placement is claimed.
+- The existing creature field-note collection and toy-visit comparison calculator are first-party, public and match the app's cause-and-effect creature behavior.
 
-## Planned live route
+## Live route
 
 - Source: https://funappsworld.github.io/pocket-field-tools/casebook/creature-field-notes-and-memory-games.html
-- Tool: https://funappsworld.github.io/pocket-field-tools/open-cell/compare-virtual-pet-toy-visits.html
-- Add one contextual next step from the field-note collection to the calculator.
-- Replace the calculator's broad `oc-web` Apple campaigns with a measurable Puffgrove toy-visit family:
+- Tool: https://funappsworld.github.io/pocket-field-tools/open-cell/compare-virtual-pet-toy-visits.html?via=creature-casebook
+- The field-note collection now offers a useful next step: compare observation rates before deciding which grove object drew the stronger response.
+- The calculator now bridges naturally from the result to rearranging the habitat in Puffgrove and seeing what a creature chooses next.
+- Live browser verification followed the public source link into the deployed calculator and confirmed these campaigns:
   - US `puffgrove-toy-visits-us`
   - Canada `puffgrove-toy-visits-ca`
   - UK `puffgrove-toy-visits-gb`
-- Preserve provider `129123876`, media type `8`, regional storefronts and numeric app ID `6823566932`.
+- Provider `129123876`, media type `8`, regional storefronts and numeric app ID `6823566932` are preserved.
 
 ## Product and rights validation
 
@@ -33,7 +35,8 @@ Route: Pocket Casebook contextual cross-link → Open Cell comparison tool → t
 
 ## Measurement
 
-- Baseline for the new campaign family: 0 attributable visits, 0 first-time downloads and $0 paid result.
+- Baseline/current result for the new campaign family: 0 attributable visits, 0 first-time downloads and $0 paid result.
+- No QA interaction is counted.
 - Primary outcome: non-QA calculator visitors who continue to the correctly tracked Puffgrove store page.
 - Minimum worthwhile result: 10 qualified tool visits, two tracked store exits and one attributable first-time download within 28 days.
 - Review windows: 48 hours 2026-12-09; 7 days 2026-12-14; 14–28 days 2026-12-21 through 2027-01-04.
