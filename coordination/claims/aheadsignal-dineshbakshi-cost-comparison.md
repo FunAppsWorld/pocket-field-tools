@@ -1,0 +1,3 @@
+# AheadSignal · DineshBakshi business studies
+
+CLAIMED December 6, Toronto. Original 90 vs 91 minute supplier-price comparison for IGCSE business students. Published invitation to send original questions and case activities. No previous pitch in shared claims or connected correspondence. Planned source dineshbakshi; keep existing general and Pinterest links. Primary outcome: attributable first-time downloads in the first 28 days of an actual editorial placement. No baseline numerator or denominator available. Check delivery after 48 h, decision after seven days, visits and Apple results at 14–28 days. Replicate after five attributable first-time downloads.
