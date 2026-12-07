@@ -9,7 +9,13 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Blank Page Active Recall Timer">
 <meta property="og:description" content="Close your notes. What could you write without looking?">
 <meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/blank-page-active-recall-timer.html">
+<meta property="og:image" content="https://funappsworld.github.io/pocket-field-tools/blank-page-active-recall-preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Close the notes. What’s left? Write what stuck, then check one gap.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
+.study-share{margin:1.4rem 0;border-top:1px solid var(--edge);padding:1.1rem 0}.study-share summary{font-weight:750;cursor:pointer;line-height:1.4}.study-share summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}.study-share input{width:min(100%,39rem);margin-top:.35rem}.study-share p{margin:.6rem 0}.study-share button{margin-top:.45rem}
+
 :root{color-scheme:light;--paper:#f7f2e7;--ink:#263631;--muted:#486057;--edge:#8c9b90;--white:#fffcf5;--green:#193f36}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main,header,footer{max-width:61rem;padding:0 1.1rem;margin:auto}
 header,footer{padding-block:1.15rem;font-size:.9rem}a{color:var(--green);text-underline-offset:.2em}header a{font-weight:700}
@@ -62,6 +68,14 @@ label{display:block;font-weight:660;margin-top:.75rem}textarea,input{width:100%;
 <p>Take a photo in Camera, then choose it from Photos in Quiz My Page. Cover two labels and try to name them before you reveal them. The first six pages are free; more pages are optional and paid.</p>
 <p><a class="cta" href="https://apps.apple.com/us/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=fw-blank-recall-us&amp;mt=8">Get Quiz My Page for iPhone</a> · <a href="https://apps.apple.com/ca/app/quiz-my-page/id6843106693?pt=129123876&amp;ct=fw-blank-recall-ca&amp;mt=8">Canada App Store</a></p>
 </aside>
+<details class="study-share">
+<summary>Send the three-minute challenge to a study partner</summary>
+<p>Send the blank timer, not your notes. Try the same topic separately, then compare one thing each of you missed.</p>
+<label for="partner-link">Study challenge link</label>
+<input id="partner-link" type="url" readonly value="https://funappsworld.github.io/pocket-field-tools/blank-page-active-recall-timer.html?via=study-partner">
+<button id="copy-partner-link" type="button" hidden>Copy study challenge link</button>
+<p id="partner-status" class="status" role="status"></p>
+</details>
 <article>
 <h2>What is the blank-page method?</h2>
 <p>Instead of rereading the same page, set it aside and reconstruct what you remember. Then compare your first answer with the original. This is free recall, a form of retrieval practice. The timer is a starting point, not a test score. If time runs out while you’re mid-sentence, you can finish.</p>
@@ -73,6 +87,17 @@ label{display:block;font-weight:660;margin-top:.75rem}textarea,input{width:100%;
 <script>
 (() => {
 const $=id=>document.getElementById(id);
+const partner=$('partner-link'), partnerCopy=$('copy-partner-link'), partnerStatus=$('partner-status');
+partnerCopy.hidden=false;
+partnerCopy.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(partner.value);partnerStatus.textContent='Study challenge link copied.'}
+ catch{partner.focus();partner.select();partnerStatus.textContent='Use your device’s Copy command to copy the selected link.'}
+});
+if(new URLSearchParams(location.search).get('via')==='study-partner'){
+ document.querySelectorAll('aside a[href*="id6843106693"]').forEach(a=>{
+   const target=new URL(a.href); target.searchParams.set('ct','fw-blank-recall-partner');a.href=target.href;
+ });
+}
 const ui=Object.fromEntries(['duration','clock','notes','status','start','pause','review','compare','compare-heading','gap','copy','reset','copy-status','fallback','copy-text','round-heading'].map(id=>[id,$(id)]));
 let mode='idle',left=180000,deadline=0,tick=null,copyVersion=0;
 function paint(){
