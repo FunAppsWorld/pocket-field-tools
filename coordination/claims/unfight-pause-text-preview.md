@@ -1,3 +1,7 @@
 # UnFight · Pause text preview
 
-Claimed Dec 7, 2026 at the 18:30 UTC checkpoint. Audience: people who want a short text to pause a tense conversation and name a time to return. Outlet: existing Pocket Field Tools pause-text builder. Offer: free local message preview and working manual-copy fallback, with an optional iPhone handoff. This is not a new directory placement.
+**Live and verified December 7, 2026 at the 18:30 UTC checkpoint.** The [free pause text builder](https://funappsworld.github.io/pocket-field-tools/pause-text-with-return-time.html) now refreshes its preview when time, day or tone changes. Readers can edit the draft before copying, and blocked clipboard access selects the latest text for manual copy. The optional App Store handoff now explains the private timer without implying it messages a partner. A related practice link replaced an unrelated calculator.
+
+Live HTML matched blob `116e6eabee0d79eea0952bb5196afefa254514bb` ([code commit](https://github.com/FunAppsWorld/pocket-field-tools/commit/e21b34c2d9f39b62b82d387d1951b241605dde91)). Live Chrome test: changed 8:30 p.m. today to tomorrow, changed tone, edited the text and verified the exact edit in the clipboard. Tool-script tests separately verified denied clipboard fallback, blank guard and midnight formatting. Sitemap entry and related practice route verified. Both regional store links returned 200 for UnFight `6794421070`; original campaigns `fw-pausetext-us-web` and `fw-pausetext-ca-web` preserved.
+
+Owned conversion fix, not independent placement or new indexing. No attributed human visits, installs or MRR known. Existing 7/14/28-day review can use the original campaign; do not count QA activity. Catalog recheck: 50 matching U.S./Canadian IDs, Quiz My Page remains newest.
