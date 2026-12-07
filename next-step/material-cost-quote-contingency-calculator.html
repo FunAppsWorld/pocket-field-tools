@@ -20,11 +20,13 @@ footer{padding:1rem 0 1.8rem;border-top:1px solid #cfdad3;color:#45544e;font-siz
   const price=new Intl.NumberFormat("en",{minimumFractionDigits:2,maximumFractionDigits:2});
   function calculate(){
     const v=new FormData(form);
-    const cost=Number(v.get("cost"));
-    const buffer=Number(v.get("buffer"));
-    const extra=Math.round(cost*Number(v.get("rise")))/100;
-    const remainder=Math.round((buffer-extra)*100)/100;
-    const dollar=value=>"$"+price.format(value);
+    const cost=Math.round(Number(v.get("cost"))*100);
+    const buffer=Math.round(Number(v.get("buffer"))*100);
+    const rise=Math.round(Number(v.get("rise"))*100);
+    // Inputs are integer cents and hundredths of a percent. Round a half-cent up.
+    const extra=Math.floor((cost*rise+5000)/10000);
+    const remainder=buffer-extra;
+    const dollar=cents=>"$"+price.format(cents/100);
     const headline=remainder>=0?dollar(remainder)+" remains in the buffer.":dollar(-remainder)+" of the increase falls outside the buffer.";
     result.textContent=headline+" The increase adds "+dollar(extra)+". Updated material cost: "+dollar(cost+extra)+".";
   }
