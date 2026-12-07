@@ -1,0 +1,3 @@
+# Scrollway · Luke 2 family clue round
+
+Claimed December 7, 2026. Add a playable Bible clue and a reveal to the existing Christmas geography exercise. Link to the existing family clue activity, give that activity a usable starter for the next reader, explain Scrollway’s free Daily Challenge and paid Family Battle, and retain the existing campaigns. Audience: parents, catechists and mixed-age Bible study groups. No publisher pitch. Do not count as independent coverage. Prior Faithful Kids placement and Lumin review retained. Verify the live content and both store destinations before marking complete.
