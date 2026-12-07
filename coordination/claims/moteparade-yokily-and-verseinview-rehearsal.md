@@ -1,0 +1,3 @@
+# Moteparade and VerseInView · December 7, 2026
+
+Claimed: The Brass Bridge Music Box for Yokily Arcade’s free link-only submission queue, and the Three Stops in Luke’s Christmas Geography activity for a rehearsal link. No prior Yokily submission or claim located. Use only previously published HLA material. Preserve existing store campaigns. Baseline qualified visits, eligible exposures and attributed first downloads unknown. Check December 9, 14, and December 21–January 4. Expand a route after five attributable first downloads or repeated qualified traffic that supports a better handoff.
