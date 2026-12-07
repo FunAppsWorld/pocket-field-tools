@@ -17,7 +17,6 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | GrimeBloom: Island Songs | 6832183767 | 2026-11-28 | Get Indie Apps |
 | MazeFang: Gate Logic Puzzle | 6819705249 | 2026-11-28 | Get Indie Apps |
 | Moteparade | 6826991814 | 2026-11-28 | Get Indie Apps |
-| Oopsville: Big Consequences | 6823844166 | 2026-11-28 | Get Indie Apps |
 | VerseInView: Bible Atlas | 6826941663 | 2026-11-28 | Get Indie Apps |
 | Cognilo: Brain Training Games | 6808798253 | 2026-11-30 | StartupBuffer |
 | Dropkin: Water Reminder | 6806471522 | 2026-11-30 | StartupBuffer |
@@ -51,6 +50,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | UnFight: Couples & Marriage | 6794421070 | 2026-12-01 | StartupBuffer |
 | Lampstep: Bible for Real Life | 6820775927 | 2026-12-04 | StartupBuffer |
 | Wayfold: Understand the Bible | 6820304462 | 2026-12-04 | StartupBuffer |
+| Oopsville: Big Consequences | 6823844166 | 2026-12-07 | [Groupfinder — The Village Almanac](https://groupfinder.gg/library/the-village-almanac), verified on the seven-day review. Publication date unknown. |
 | Leaveword: Hiking Trip Planner | 6819138224 | 2026-12-07 | [The Usefuls finalist page](https://theusefulmedia.com/apps/usefuls/2026/leaveword/?ref=leaveword) |
 | Asterfold: Sunset Planner | 6806044403 | 2026-12-07 | Plinth |
 | Quiz My Page | 6843106693 | 2026-12-07 | Get Indie Apps |
