@@ -48,7 +48,7 @@ function addCalendar(start,deadline){
  result.append(button,note);
 }
 const via=new URLSearchParams(location.search).get('via');
-if(['blog','directory','social','embed'].includes(via)){
+if(['blog','directory','social','embed','free-tools-directory','casebook'].includes(via)){
  document.querySelectorAll('[data-store]').forEach(a=>{const url=new URL(a.href);url.searchParams.set('ct',url.searchParams.get('ct')+'-'+via);a.href=url.href;});
 }
 const dateText=new Intl.DateTimeFormat(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
