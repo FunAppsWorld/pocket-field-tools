@@ -1,3 +1,5 @@
 # Five-Card Detour · SlowDen
 
 December 6, 2026. Wix reported one SlowDen session on the five-card mixed game for November 27 through December 5. Its end-of-hand links used a shared per-app campaign. Improve the five app choices, retain links to all five browser topics, and recognize SlowDen on each Apple destination. The game has ten app decks. Keep shared hands free of partner attribution. Verify a complete hand and exact app IDs; first-time downloads remain the primary metric.
+
+Published at [Five-Card Detour](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/trials/five-card-detour.html). Played hand 17haino to 5/5 on the live site. Its Moteparade, GrimeBloom, DinnerHandy, EchoMallow and Gecko Gulp buttons each carried the correct numeric ID and publisher campaign. 120 simulated completed hands covered all ten app decks and 600 destination links. Friend-shared URLs omit the publisher source. These are QA checks. Wix reported one prior SlowDen session on the game; first-time downloads remain unreported.
