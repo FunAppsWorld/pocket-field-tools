@@ -1,3 +1,3 @@
-# Get Indie Apps download prices
+# Directory price corrections
 
-December 6, 2026, Toronto. Verify five directory price mismatches on the U.S. store and correct them by the publisher management route or the directory’s designated support channel. The sixth paid app, EarnCheck, already shows US$2.99. Do not send duplicate requests.
+December 6, 2026, Toronto. Checked all six apps with a paid U.S. download against their individual Get Indie Apps pages. EarnCheck already showed US$2.99. PastRush, Brainy Bucks, Number Beasts, DoseBeacon and RushOrb showed Free while the verified U.S. download price was $2.99 each. Sent the directory's support desk one correction thread with all five official listing links. Suggested text for Brainy Bucks now describes its daily quest, clue and second try. Verify the public pages before marking them corrected. [Directory support](https://getindieapps.com/contact) · [U.S. and regional audit](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47737328288).

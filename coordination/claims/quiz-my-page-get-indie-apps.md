@@ -1,3 +1,3 @@
 # Quiz My Page on Get Indie Apps
 
-December 6, Toronto. Check getindieapps.com for an existing entry and use its free native submission if app 6843106693 is absent. This directory is separate from indie-apps.com. Verify the public placement and actual download destination. No featured placement or payment.
+Published December 6, 2026, Toronto. [Public Education listing](https://getindieapps.com/app/quiz-my-page). The directory confirmed publication in its form and email. Verified its public download button links to [Quiz My Page on the U.S. App Store](https://apps.apple.com/us/app/quiz-my-page/id6843106693). The directory strips campaign parameters. Its listing and store button work independently of the portfolio site. Use directory-side outbound clicks when available, and avoid attributing untagged downloads to this page without supporting evidence.
