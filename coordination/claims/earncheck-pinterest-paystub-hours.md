@@ -1,0 +1,3 @@
+# EarnCheck · compare a payslip with recorded hours
+
+CLAIMED December 6, 2026 (Toronto). French and Spanish web shift calculators reached from the two established Pinterest pins. Add a local comparison against the total hours on a payslip for the same period, keeping existing campaign links. These are existing placements. No publisher contacted for this test. Baseline: no attributable download or visitor denominator available. Compare equal 7-day windows before and after release when available. Review delivery at 48 h, referrals at 7 d, first-time downloads and paid results at 14–28 d. Replicate after five attributable first-time downloads within 28 days or repeated qualified handoffs with a known denominator.
