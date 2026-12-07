@@ -7,9 +7,12 @@
   let list = '';
   let sharedPlan = '';
   const appLink = document.querySelector('.app a');
-  const classroomEntry = new URLSearchParams(location.search).get('from') === 'fcs-classroom';
+  const source = new URLSearchParams(location.search).get('from');
+  const classroomEntry = source === 'fcs-classroom';
+  const standingEntry = source === 'standing-budget';
   const initialStore = new URL(appLink.href);
   if (classroomEntry) initialStore.searchParams.set('ct', 'dh-fcs-classroom');
+  if (standingEntry) initialStore.searchParams.set('ct', 'dh-standing-budget-pack');
   const defaultLink = initialStore.href;
   appLink.href = defaultLink;
   const canonical = document.querySelector('link[rel="canonical"]');
@@ -140,7 +143,8 @@
       form.elements.food.value = '';
       priority = data.priority;
       const link = new URL(defaultLink);
-      if (!classroomEntry) link.searchParams.set('ct','encore-basket-share'); appLink.href = link.href;
+      if (!classroomEntry && !standingEntry) link.searchParams.set('ct','encore-basket-share');
+      appLink.href = link.href;
       note.textContent = 'Shared shelf comparison. Add an ingredient name or edit either pack to make it yours.';
     } else {
       form.reset();
