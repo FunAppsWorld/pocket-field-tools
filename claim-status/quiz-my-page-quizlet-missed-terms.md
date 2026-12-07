@@ -1,0 +1,1 @@
+December 7, 2026. Reserved: Quiz My Page / own exported term-definition pairs / missed-terms browser practice and copyable retry list. Target: one direct first-time download attributable to qmp-export-practice or five qualified Apple visits before a matched distribution test. Baseline new route, no exposure yet. Review after seven and 28 complete live days. No duplicate pitch.
