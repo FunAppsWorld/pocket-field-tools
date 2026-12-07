@@ -70,7 +70,7 @@
   if (!doc) return;
   const embed = params.get('embed') === '1';
   if (embed) document.body.classList.add('embed');
-  const tracked = {share:'sg-share', embed:'sg-embed', catalog:'sg-catalog', topic:'sg-topic', github:'sg-github', compare:'sg-compare-guide', mycroft:'sg-mycroft', 'browser-search':'sg-browser', 'search-share':'sg-search-share'};
+  const tracked = {share:'sg-share', embed:'sg-embed', catalog:'sg-catalog', topic:'sg-topic', github:'sg-github', compare:'sg-compare-guide', 'practice-shelf':'sg-practice-shelf', mycroft:'sg-mycroft', 'browser-search':'sg-browser', 'search-share':'sg-search-share'};
   const sharedScreen = /^#screen-([1-3])$/.exec(location.hash);
   const peer = params.get('from') === 'screen-share' && sharedScreen;
   const campaign = peer ? 'sg-screen-peer' : embed ? 'sg-embed' : tracked[params.get('from')] || 'sg-guide';
