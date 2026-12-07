@@ -1,3 +1,5 @@
-# Sumbriska · Dledir
+# Sumbriska · daily puzzle directories
 
-CLAIMED December 7, 2026. Submit the free daily bridge board for Dledir's standard logic-game queue. No prior match in shared claims, publisher mail or indexed listings. No badge, spend or commission. Count only new human referral visits when available. Apple links on the publisher's game are generic. Baseline, eligible exposures and first downloads unknown. Review December 9, 14 and December 21–January 4. Replicate after a verified listing and repeated qualified visits. The pending submission alone does not advance independent placement coverage.
+December 7, 2026. Dledir was qualified but the form was never submitted because the browser disconnected. Released Dledir for a future session; check receipt history before retrying.
+
+CLAIMED: Awesome Daily Minigames (guilyx/awesome-daily-minigames). The maintainer explicitly invites game suggestions by issue. No Sumbriska entry in data/games.yml, prior issue, publisher email or matching shared claim was found. Submit one maker-disclosed suggestion with the clean free daily web URL. No spend or commission. A pending suggestion does not advance the independent placement date. Review December 9, December 14 and December 21–January 4. Audience visits, downloads and paid results currently unavailable.
