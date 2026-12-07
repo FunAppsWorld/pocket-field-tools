@@ -5,7 +5,7 @@
 const $=id=>document.getElementById(id);
 const sourceLink=new URL(location.href);
 const source=sourceLink.searchParams.get('via');
-const channel=['share','blog','directory','profile','portal'].includes(source)?source:'web';
+const channel=['share','blog','directory','profile','portal','casebook'].includes(source)?source:'web';
 for(const a of document.querySelectorAll('[data-store]')){
  const u=new URL(a.href);
  if(channel!=='web')u.searchParams.set('ct',u.searchParams.get('ct')+'-'+channel);
