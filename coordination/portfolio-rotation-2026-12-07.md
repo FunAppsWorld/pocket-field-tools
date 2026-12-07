@@ -82,3 +82,18 @@ Completed without resetting ScopeBid's independent-placement date:
 - **Outstanding reviews:** Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
 - **Provable results:** sent-message receipt, successful public deployment and working tracked Apple handoff only. Attributable human visits, first-time downloads and paid results remain unknown; email, deployment, browser and store checks are QA.
 - **Next coverage:** review Cognilo and Dropkin for a genuinely unsent outlet before contact, then continue down the rotation. Check delivery by December 9, qualified visits December 14 and downloads/paid results separately December 21–January 4.
+
+
+## Final round record · December 7, 2026, 10:50 a.m. America/Toronto
+
+Completed without resetting Dropkin's independent-placement date:
+
+- **Dropkin:** published a new authorized contextual route from the four-activity [water bottle logs and volume conversion collection](https://funappsworld.github.io/pocket-field-tools/casebook/water-bottle-logs-and-volume-conversion.html) into the exact [water bottle refills-left calculator](https://funappsworld.github.io/pocket-field-tools/water-bottle-refills-left-calculator.html?via=casebook), then into the official app.
+- **Attribution:** the calculator recognizes `via=casebook` and generates US/Canada Apple handoffs for numeric ID `6806471522`, provider `129123876`, media type `8`, and campaigns `fw-refills-us-casebook` / `fw-refills-ca-casebook`. Both store destinations resolved HTTP 200 without losing the provider or campaign.
+- **Rights and price:** both web pages are first-party and public. Apple lookup returned developer `6787461080` and price 0 in both countries. The official listing describes a fully usable free tracker with optional Pro for additional worlds, styles, saved Looks and longer history.
+- **Receipt:** [Dropkin · casebook refill handoff](claims/dropkin-casebook-refill-handoff.md). Commits `8a539e706b92c60186be8f19f385114a22fc8e8b` and `f01e812478ded79de65c8fe1ad1c5ae5cf293f09`.
+- **Daily catalog:** the already-completed December 7 reconciliation remains authoritative: 50 numeric IDs matched in the US and Canada. It was not repeated within the same day.
+- **Quiz My Page:** no duplicate action; retain its two verified live placements and four active reviews from the December 6 result.
+- **Outstanding reviews:** Lorik Roo, All Daily Games, Daily Games, Cozy Game Reviews, Lumin, Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Purdue has accepted the DinnerHandy calculator but has not published it. Worth the Dock remains unavailable.
+- **Provable results:** public route and working tracked store destinations only. Attributable human visits, first-time downloads and paid results remain unknown; verification fetches are excluded.
+- **Next coverage:** rotate to Cognilo or the next app with the oldest verified independent placement. Review this route December 9, qualified visits December 14, and downloads/paid results separately December 21–January 4.
