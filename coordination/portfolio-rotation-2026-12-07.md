@@ -1,0 +1,56 @@
+# Portfolio rotation evidence · December 7, 2026
+
+The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47737328288/attempts/2) matched 50 numeric IDs in the US and Canada. This queue starts with the oldest publisher notice located by a search of publication subject lines dated October 1 onward. Dates are receipt dates (UTC). They can differ from publication dates. A notice is a lead to verify, and later placements can have different subject lines. Check shared claims, independently open the listing, and use any newer verified placement before choosing the next app. Pending submissions, page fetches and owned edits do not reset an app’s independent-placement date.
+
+| App | Apple ID | Latest matching notice (UTC) | Publisher |
+| --- | --- | --- | --- |
+| Number Puzzles: Sumbriska | 6829238551 | 2026-11-19 | NextRankHQ |
+| Puffgrove: Grove Creatures | 6823566932 | 2026-11-19 | NextRankHQ |
+| Scrollway: Bible Study Game | 6821770165 | 2026-11-19 | Faithful Kids |
+| Sumthread: Number Path Puzzle | 6829816144 | 2026-11-25 | AppRater |
+| AheadSignal: Parking Timer | 6830919010 | 2026-11-28 | Get Indie Apps |
+| Blip: Family Time Zone Clock | 6830901901 | 2026-11-28 | Get Indie Apps |
+| DinnerHandy: Easy Dinner Ideas | 6826415429 | 2026-11-28 | Get Indie Apps |
+| DozeFold: Fall Back Asleep | 6830896466 | 2026-11-28 | Get Indie Apps |
+| EchoMallow: English Listening | 6824098747 | 2026-11-28 | Get Indie Apps |
+| Gecko Gulp: Eat & Grow | 6825758988 | 2026-11-28 | Get Indie Apps |
+| GrimeBloom: Island Songs | 6832183767 | 2026-11-28 | Get Indie Apps |
+| Leaveword: Hiking Trip Planner | 6819138224 | 2026-11-28 | Get Indie Apps |
+| MazeFang: Gate Logic Puzzle | 6819705249 | 2026-11-28 | Get Indie Apps |
+| Moteparade | 6826991814 | 2026-11-28 | Get Indie Apps |
+| Oopsville: Big Consequences | 6823844166 | 2026-11-28 | Get Indie Apps |
+| VerseInView: Bible Atlas | 6826941663 | 2026-11-28 | Get Indie Apps |
+| Cognilo: Brain Training Games | 6808798253 | 2026-11-30 | StartupBuffer |
+| Dropkin: Water Reminder | 6806471522 | 2026-11-30 | StartupBuffer |
+| FocusPass: App Blocker | 6795610975 | 2026-11-30 | StartupBuffer |
+| FORGED: Daily Bible for Men | 6794772046 | 2026-11-30 | StartupBuffer |
+| Attention Age: Focus Test | 6795311726 | 2026-12-01 | StartupBuffer |
+| Body Unpacked: Health Atlas | 6819135509 | 2026-12-01 | StartupBuffer |
+| BookingSolved: Client Booking | 6800187784 | 2026-12-01 | StartupBuffer |
+| Brainy Bucks: Math & Reading | 6788619891 | 2026-12-01 | StartupBuffer |
+| Cash Empire Clicker | 6787609925 | 2026-12-01 | StartupBuffer |
+| CraveBreaker: Quit Vaping | 6787461078 | 2026-12-01 | StartupBuffer |
+| Dear You: Daily Letters | 6792827344 | 2026-12-01 | StartupBuffer |
+| DoseBeacon: Pill Reminder | 6796910918 | 2026-12-01 | StartupBuffer |
+| EarnCheck: Shift & Pay Tracker | 6798048163 | 2026-12-01 | StartupBuffer |
+| Family Ready: Emergency Plan | 6792019825 | 2026-12-01 | StartupBuffer |
+| Fluxo: Gravity Runner | 6787641780 | 2026-12-01 | StartupBuffer |
+| MoneyShield: Sub Tracker | 6787559121 | 2026-12-01 | StartupBuffer |
+| My Midlife Story: Menopause | 6814637835 | 2026-12-01 | StartupBuffer |
+| Ninefruit: Fruit of the Spirit | 6820778195 | 2026-12-01 | StartupBuffer |
+| Now: ADHD Task Starter | 6794488304 | 2026-12-01 | StartupBuffer |
+| Number Beasts: Bond Lab | 6817125699 | 2026-12-01 | StartupBuffer |
+| PastRush: History Detective | 6818795908 | 2026-12-01 | StartupBuffer |
+| RoomMend: Safer Home Plans | 6820106548 | 2026-12-01 | StartupBuffer |
+| RushOrb: Storm Atlas | 6819697945 | 2026-12-01 | StartupBuffer |
+| ScopeBid: Estimate & Invoice | 6796729890 | 2026-12-01 | StartupBuffer |
+| SecondYes: Second Date Planner | 6806461390 | 2026-12-01 | StartupBuffer |
+| SkillArena: Focus Training | 6795713307 | 2026-12-01 | StartupBuffer |
+| Sleepward: Bedtime Routine | 6796299594 | 2026-12-01 | StartupBuffer |
+| Sturdy: Strength on GLP-1 | 6800233450 | 2026-12-01 | StartupBuffer |
+| Time Debt: Screen Time Limit | 6792393696 | 2026-12-01 | StartupBuffer |
+| UnFight: Couples & Marriage | 6794421070 | 2026-12-01 | StartupBuffer |
+| Lampstep: Bible for Real Life | 6820775927 | 2026-12-04 | StartupBuffer |
+| Wayfold: Understand the Bible | 6820304462 | 2026-12-04 | StartupBuffer |
+| Asterfold: Sunset Planner | 6806044403 | 2026-12-07 | Plinth |
+| Quiz My Page | 6843106693 | 2026-12-07 | Get Indie Apps |
