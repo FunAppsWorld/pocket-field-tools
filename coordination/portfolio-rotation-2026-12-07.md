@@ -55,6 +55,16 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Asterfold: Sunset Planner | 6806044403 | 2026-12-08 | [The Useful Apps](https://theusefulmedia.com/apps/app/asterfold/), independent verdict, pricing/alternatives and correct Apple link verified Dec 8. |
 | Quiz My Page | 6843106693 | 2026-12-08 | [iApp4Me](https://iapp4me.com/apps/quiz-my-page), public editorial referral (UTC). |
 
+## 2026-12-08 10:34–10:42 a.m. EST — Wayfold practice-hub handoff
+
+- **Live route:** the established [Wayfold Practice Shelf](https://funappsworld.github.io/pocket-field-tools/practice-shelf/wayfold.html#continue-in-wayfold) now sends qualified readers from four free Bible-study activities to clearly separated U.S./Canada store choices for ID `6820304462`.
+- **Tier and rights:** Ruth and Jonah, their guides, the complete offline World English Bible reader, 64 mapped places, timeline, four journeys and seven background lessons are free. One optional Lifetime purchase adds four studies, all journeys/lessons, highlights and notes; no subscription. World English Bible is public domain; OpenBible.info place data is CC BY 4.0.
+- **Attribution:** provider `129123876`, media `8`, campaigns `wayfold-practice-hub-us` and `wayfold-practice-hub-ca`. A dedicated workflow verifies the live canonical before IndexNow notification.
+- **External route:** Awesome Bible was unsent and qualified, but GitHub denied the connected integration with a 403 before issue creation. No submission is claimed. Metricool has no connected social account.
+- **Catalog:** reused today's successful [50/50 U.S. and Canada run](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998); Quiz My Page remains present.
+- **Measurement:** baseline 0 provable visits, 0 first-time downloads and $0 paid. The December 4 StartupBuffer notice has no verifiable public page or attributable result found. Review December 10, December 15 and December 22–January 5.
+- **Rotation:** this owned route does not reset Wayfold's December 4 independent-placement date. Full receipt: [Wayfold final round](final-round-2026-12-08-1042-wayfold.md).
+
 ## Final round record · December 7, 2026, 9:00 a.m. America/Toronto
 
 Completed without changing the independent-placement dates above:
