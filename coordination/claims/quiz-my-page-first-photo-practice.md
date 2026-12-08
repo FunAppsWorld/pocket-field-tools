@@ -1,0 +1,2 @@
+# Quiz My Page · first-photo handoff
+Reserved December 8 05:00 UTC. Improve the existing screenshot guide with a real label-tape example and a short gap-free path through the existing circle exercise, Photos and the App Store. Preserve independent publisher routes; no new submission or app edits.
