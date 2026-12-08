@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Screen Time Reality Check — Days per year calculator</title>
+  <meta name="description" content="Turn your daily screen-time average into days per year, then see what reclaiming 15, 30 or 60 minutes a day adds up to. Free, private and no signup.">
+  <link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Screen Time Reality Check">
+  <meta property="og:description" content="See how many days your screen-time average becomes in a year—and what a small daily change gives back.">
+  <meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check.html">
+  <meta name="theme-color" content="#171b2d">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Screen Time Reality Check","url":"https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"A private, no-signup calculator that converts daily screen time into days per year and compares small daily reductions.","creator":{"@type":"Organization","name":"Honest Little Apps"}}</script>
+  <style>
+    :root{--ink:#171b2d;--muted:#60677b;--paper:#f6f3ec;--card:#fffdf8;--line:#d3cec3;--mint:#bdeccf;--coral:#ff927d;--lav:#bbb8ff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+    *{box-sizing:border-box}body{margin:0}button,input{font:inherit}a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #246b55;outline-offset:3px}
+    .shell{width:min(1060px,calc(100% - 32px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);font-size:.92rem}.brand{font-weight:820;text-decoration:none;letter-spacing:-.025em}.source{color:var(--muted)}
+    .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:end;padding:70px 0 42px}.eyebrow,.label{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850}.eyebrow{display:inline-flex;gap:8px;align-items:center}.dot{width:9px;height:9px;border-radius:50%;background:#2aa86d;box-shadow:0 0 0 4px #d7f4e2}h1,h2,p{margin:0}h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(3rem,7vw,6.5rem);line-height:.92;letter-spacing:-.065em;margin-top:18px}h1 span{display:block;color:#5751c7}.intro{font-size:clamp(1.06rem,2vw,1.28rem);line-height:1.55;color:var(--muted);max-width:36ch}.privacy{margin-top:20px;font-size:.88rem;color:#3a5147;font-weight:680}
+    .grid{display:grid;grid-template-columns:.84fr 1.16fr;gap:22px;padding-bottom:26px}.panel{background:var(--card);border:1px solid var(--line);border-radius:25px;padding:clamp(22px,4vw,38px);box-shadow:0 16px 44px rgba(35,31,24,.06)}.panel h2{font:500 clamp(1.75rem,3.3vw,2.55rem)/1.03 Georgia,serif;letter-spacing:-.04em;margin:9px 0 22px}.time-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:7px;font-size:.89rem;font-weight:750}.field input{width:100%;border:1px solid #8c8b87;border-radius:12px;background:white;padding:14px 13px;font-size:1.05rem;color:var(--ink)}.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:23px 0 14px}.choice{border:1px solid #a6a19a;background:white;color:var(--ink);border-radius:12px;padding:12px 8px;cursor:pointer;font-weight:780}.choice[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:white}.primary{width:100%;border:0;background:var(--ink);color:white;border-radius:12px;padding:15px 18px;font-weight:820;cursor:pointer}.primary:hover,.copy:hover{transform:translateY(-1px)}.hint{color:var(--muted);font-size:.83rem;line-height:1.45;margin-top:12px}
+    .result{min-height:100%;display:flex;flex-direction:column;justify-content:space-between;background:var(--ink);color:white;border-color:var(--ink);overflow:hidden;position:relative}.result:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--lav);right:-85px;top:-110px;opacity:.2}.result .label{color:var(--mint);position:relative}.big{font:500 clamp(3.5rem,8vw,7rem)/.86 Georgia,serif;letter-spacing:-.065em;margin:22px 0 12px;position:relative}.big small{font:500 .3em/1 sans-serif;letter-spacing:0;color:#d8d8e5}.plain{font-size:1.07rem;line-height:1.55;color:#d7d8e1;max-width:38ch}.trade{margin-top:30px;padding-top:24px;border-top:1px solid #44495e;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:end}.trade strong{font:500 clamp(1.65rem,4vw,2.6rem)/1 Georgia,serif;letter-spacing:-.035em}.trade p{color:#c9cad5;font-size:.92rem;line-height:1.45;margin-top:8px}.copy{border:1px solid #6c7185;background:transparent;color:white;border-radius:10px;padding:10px 13px;cursor:pointer;font-size:.86rem;font-weight:760;white-space:nowrap}
+    .next{display:none;margin-top:22px;padding:20px;border-radius:16px;background:#292e43;position:relative}.next.show{display:block}.next h2{font:500 1.45rem/1.1 Georgia,serif;margin:0 0 8px;letter-spacing:-.025em}.next p{color:#cfd1da;font-size:.91rem;line-height:1.5}.stores{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.store{display:inline-block;background:var(--mint);color:#122419;text-decoration:none;border-radius:9px;padding:11px 14px;font-weight:820;font-size:.88rem}.store.alt{background:transparent;color:white;border:1px solid #757a8e}.fine{font-size:.76rem!important;margin-top:11px!important;color:#aeb1bf!important}
+    .explain{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:20px 0 56px}.note{border-top:1px solid var(--line);padding-top:17px}.note b{display:block;margin-bottom:7px}.note p{color:var(--muted);font-size:.91rem;line-height:1.5}.footer{border-top:1px solid var(--line);padding:23px 0 34px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.84rem}
+    @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{padding:46px 0 28px;gap:22px}.intro{max-width:none}.explain{grid-template-columns:1fr}.trade{grid-template-columns:1fr}.copy{justify-self:start}.top{align-items:flex-start}.source{text-align:right}}
+    @media(prefers-reduced-motion:no-preference){button,a{transition:transform .16s ease,box-shadow .16s ease}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <nav class="top" aria-label="Site navigation"><a class="brand" href="./">Pocket Field Tools</a><a class="source" href="https://github.com/FunAppsWorld/pocket-field-tools/blob/main/screen-time-reality-check.html">Open source · MIT ↗</a></nav>
+    <header class="hero">
+      <div><div class="eyebrow"><i class="dot"></i> Free · private · no signup</div><h1>Screen Time <span>Reality Check</span></h1></div>
+      <div><p class="intro">Turn a daily average into days per year. Then see what one small change would actually give back.</p><p class="privacy">Everything runs in this page. Nothing is uploaded or saved.</p></div>
+    </header>
+    <main>
+      <div class="grid">
+        <section class="panel" aria-labelledby="your-average"><span class="label">Your average</span><h2 id="your-average">What does a normal day look like?</h2>
+          <div class="time-fields"><label class="field">Hours<input id="hours" inputmode="numeric" type="number" min="0" max="23" step="1" value="4"></label><label class="field">Minutes<input id="minutes" inputmode="numeric" type="number" min="0" max="59" step="1" value="30"></label></div>
+          <div class="choices" aria-label="Minutes to reclaim"><button class="choice" data-cut="15" aria-pressed="false">15 min</button><button class="choice" data-cut="30" aria-pressed="true">30 min</button><button class="choice" data-cut="60" aria-pressed="false">60 min</button></div>
+          <button class="primary" id="calculate">Show the yearly picture</button><p class="hint">Use the daily average reported by your phone. This is arithmetic, not a judgement or medical assessment.</p>
+        </section>
+        <section class="panel result" aria-live="polite" aria-atomic="true">
+          <div><span class="label">At this pace</span><div class="big" id="days">68.4 <small>days / year</small></div><p class="plain" id="context">That is 1,642 hours across a 365-day year.</p></div>
+          <div><div class="trade"><div><strong id="reclaim">7.6 days back</strong><p id="reclaimCopy">Reclaiming 30 minutes a day adds up to 182.5 hours per year.</p></div><button class="copy" id="copy">Copy result</button></div>
+            <aside class="next" id="next"><h2>Want a boundary that acts?</h2><p>Time Debt can block chosen apps, let you borrow controlled minutes from tomorrow, and repay them automatically. The free core includes one full plan, 7-day history and emergency access.</p><div class="stores"><a class="store" href="https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696?pt=129123876&amp;ct=time-debt-reality-us&amp;mt=8" target="_blank" rel="noopener">US App Store ↗</a><a class="store alt" href="https://apps.apple.com/ca/app/time-debt-screen-time-limit/id6792393696?pt=129123876&amp;ct=time-debt-reality-ca&amp;mt=8" target="_blank" rel="noopener">Canada App Store ↗</a></div><p class="fine">Free to download with optional Pro purchases. No account or ads. Apple shows current prices before purchase.</p></aside>
+          </div>
+        </section>
+      </div>
+      <section class="explain" aria-label="How the calculation works"><div class="note"><b>One honest number</b><p>Daily minutes × 365, divided by 24 hours. No invented life-expectancy claim.</p></div><div class="note"><b>Small changes count</b><p>Compare 15, 30 or 60 minutes—not a fantasy of quitting every screen.</p></div><div class="note"><b>Private by design</b><p>No cookies, analytics, account, upload or external script. The calculation stays in your browser.</p></div></section>
+    </main>
+    <footer class="footer"><span>Made by Honest Little Apps</span><span><a href="screen-time-reality-check-license.txt">MIT license</a> · <a href="casebook/screen-time-totals-and-daily-averages.html">More screen-time exercises</a></span></footer>
+  </div>
+  <script>
+    const $=id=>document.getElementById(id);let cut=30;
+    const clamp=(n,min,max)=>Math.min(max,Math.max(min,Number.isFinite(n)?n:min));
+    function fmt(n){return n.toLocaleString(undefined,{maximumFractionDigits:1,minimumFractionDigits:0})}
+    function calculate(){
+      const h=clamp(parseFloat($("hours").value)||0,0,23),m=clamp(parseFloat($("minutes").value)||0,0,59),daily=h*60+m;
+      $("hours").value=h;$("minutes").value=m;
+      const yearlyHours=daily*365/60,yearlyDays=yearlyHours/24,reclaimedHours=Math.min(cut,daily)*365/60,reclaimedDays=reclaimedHours/24;
+      $("days").innerHTML=`${fmt(yearlyDays)} <small>days / year</small>`;
+      $("context").textContent=`That is ${fmt(yearlyHours)} hours across a 365-day year.`;
+      $("reclaim").textContent=`${fmt(reclaimedDays)} days back`;
+      $("reclaimCopy").textContent=`Reclaiming ${Math.min(cut,daily)} minutes a day adds up to ${fmt(reclaimedHours)} hours per year.`;
+      $("next").classList.add("show");
+    }
+    document.querySelectorAll("[data-cut]").forEach(b=>b.addEventListener("click",()=>{cut=Number(b.dataset.cut);document.querySelectorAll("[data-cut]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));calculate()}));
+    $("calculate").addEventListener("click",calculate);
+    $("copy").addEventListener("click",async()=>{const text=`My screen-time reality check: ${$("days").textContent.trim()}. ${$("reclaimCopy").textContent} https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check.html`;try{await navigator.clipboard.writeText(text);$("copy").textContent="Copied";setTimeout(()=>$("copy").textContent="Copy result",1600)}catch{$("copy").textContent="Select address to share"}});
+    calculate();
+  </script>
+</body>
+</html>
