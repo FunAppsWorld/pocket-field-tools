@@ -1,3 +1,5 @@
 # Catalog shortlist · reader feeds
 
-- December 8 18:00 UTC. Reserve source `apps.html` shortlist OPML export only. Reuse existing app release feeds, no new channels or tracking. Preserve product links, price filter and share behavior.
+- Live December 8. The [public catalog shortlist](https://funappsworld.github.io/pocket-field-tools/apps.html#shortlist) now exports only the chosen apps' existing RSS feeds in one OPML file. A reader can follow launches and version notes without signing up with the publisher. This is an opt-in return route, not a new third-party placement.
+- Source coverage: 50 catalog IDs match 50 existing per-app feeds, and all 100 static U.S./Canadian store links are unchanged. Browser keyboard download tested with Quiz My Page and EchoMallow; parsed the saved file and verified just the two exact RSS URLs and catalog anchors, with both RSS feeds readable. Removing both picks disabled download and existing copy actions. No account, extra tracking, or App Store changes.
+- Exact public blob d57738893e2fb174f35d9a7654e1d2bc7b7c9468, source 2d632a4498c311a1d5583066f2a2ddbb8cfe769c, [Pages run 48125474835](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48125474835). Existing canonical unchanged. No third-party RSS import, new discovery, installs, or paid results measured.
