@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 28036)
-Total output lines: 583
-
 # Portfolio rotation evidence · December 7, 2026
 
 The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47737328288/attempts/2) matched 50 numeric IDs in the US and Canada. This queue starts with the oldest publisher notice located by a search of publication subject lines dated October 1 onward. Dates are receipt dates (UTC). They can differ from publication dates. A notice is a lead to verify, and later placements can have different subject lines. Check shared claims, independently open the listing, and use any newer verified placement before choosing the next app. Pending submissions, page fetches and owned edits do not reset an app’s independent-placement date.
@@ -231,7 +228,173 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Baseline:** 0 provable visits; 0 provable downloads; $0 provable paid results; QA excluded.
 - **Measurement:** no new 48-hour, 7-day or 14–28-day window matured in this short round. Review Dec. 9, Dec. 14 and Dec. 21–Jan. 4; report visits, downloads and paid results separately.
 - **Pending reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story. Worth the Dock remains unavailable.
-- **Distinct-channel check:** Metricool had no connected social network. The only other avail…8036 tokens truncated…o the [four-word memory-round builder](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/skillarena/build-a-fair-four-word-memory-round.html?from=thinking-guide). A completed note exposes Apple ID `6795713307`, provider `129123876`, campaign `ps-thinking-guide` and media type `8`.
+- **Distinct-channel check:** Metricool had no connected social network. The only other available social connection was an ambiguously identified YouTube account, so no activity was taken because Little to Big is explicitly excluded. No draft or schedule was counted.
+- **Next coverage:** re-check dedicated-token propagation, then rotate to another unclaimed Dec. 1 app rather than extending this route.
+
+
+## 2026-12-07 20:35–20:42 EST — Body Unpacked food-to-body evidence lab
+
+- **App:** Body Unpacked: Health Atlas (`6819135509`)
+- **Rotation:** excluded the fresh Attention Age, Blip and Sumbriska/Everdle work plus active EchoMallow, Number Beasts, MazeFang and Moteparade claims. Body Unpacked had no active claim; its last verified independent placement was StartupBuffer on Dec. 1.
+- **Catalog:** reused the authoritative Dec. 7 US/Canada reconciliation of **50 matching numeric IDs** for developer `6787461080`; no duplicate same-day pass. Quiz My Page `6843106693` remains covered by recent placements/reviews.
+- **External outlet screened:** [edshelf Add Tool](https://edshelf.com/add-tool/) is free and educator-specific, but the fields were disabled until account creation/sign-in. No account, transmission or submission occurred; it is a blocker, not a placement.
+- **Live placement:** the [One Detail hub](https://funappsworld.github.io/pocket-field-tools/one-detail/) now exposes [Food → nutrient → body: five evidence checks](https://funappsworld.github.io/pocket-field-tools/one-detail/food-nutrient-body-evidence-questions.html), then hands off to the official regional App Store pages.
+- **Audience/value:** secondary biology, health and nutrition-literacy teachers/students, introductory postsecondary learners and curious adults receive five interactive, worked evidence checks before the app recommendation.
+- **Evidence/rights:** iron, calcium, vitamin B12 and vitamin C explanations link to NIH Office of Dietary Supplements sources. HLA owns the page, copy, code and app; facts are paraphrased and cited, with no third-party asset redistribution.
+- **Product/tier:** free with optional Pro IAP/subscription. Free includes Atlas/reference, Explore, Physiology Lab, Evidence Lens, three body systems, five daily reviews, Daily Body Case and three nutrient journeys. No account, ads, analytics or cloud AI. General education only, not diagnosis or personal treatment advice.
+- **Tracking:** US `pt=129123876&ct=body-evidence-lab-us&mt=8`; Canada `pt=129123876&ct=body-evidence-lab-ca&mt=8`; numeric ID `6819135509`.
+- **Verification:** public hub showed 54 questions across nine sets and the new card. A complete 5/5 run updated progress and score; both regional store URLs displayed the expected ID and campaigns. QA is excluded.
+- **Commits:** page `b8a5faa723896bd14c0ec910602bc2d1012084df`; hub `4acb94923dce2c91ccb7c147b5eb8837cf24cd4b`; claim `c208d10fca6ead7e1e6fefe7f5ff94872d605496`; receipt `25fe723255bb7161fb96c6596307733b63ac35db`.
+- **Baseline:** 0 provable visits; 0 provable downloads; $0 provable paid results; $0 spend.
+- **Measurement:** Dec. 1 StartupBuffer reaches seven days Dec. 8. This new route reaches 48 hours Dec. 9, seven days Dec. 14, and 14–28 days Dec. 21–Jan. 4. No mature attributable result was available; missing Apple data remains unknown.
+- **Publisher replies:** no new decision from Squapp, Tapbookapps, TeachersFirst or Daily Game Hub. Guild remains accepted but not yet publicly shared. Worth the Dock remains unavailable.
+- **Outstanding reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story.
+- **Next coverage:** rotate to another unclaimed Dec. 1 app. Do not resubmit Body Unpacked to edshelf or extend this route before its first evidence window.
+
+
+## 2026-12-07 21:36–21:44 EST — Sleepward iPhoneApplicationList editorial submission
+
+- **App:** Sleepward: Bedtime Routine (`6796299594`)
+- **Rotation:** excluded fresh FocusPass, Quiz My Page/iApp4Me, Family Ready, Body Unpacked, Blip and Sumbriska work. Sleepward had no active claim and its latest verified independent placement was StartupBuffer on Dec. 1.
+- **Catalog:** reused the authoritative Dec. 7 U.S./Canada reconciliation of **50 matching numeric IDs** for developer `6787461080`; no duplicate same-day pass.
+- **Invited external route:** [iPhoneApplicationList’s submission page](https://iphoneapplicationlist.com/submit-iwidget/) invites concise app submissions to `contact@iphoneapplicationlist.com`. No indexed Sleepward listing was located before sending.
+- **Native receipt:** sent receipt verified privately at 21:41 EST. Subject: “Sleepward — a private four-minute evening reset for iPhone and iPad.”
+- **Audience:** iPhone and iPad owners using an independent editorial app-discovery site.
+- **Assets/rights:** the email supplied the verified live [Sleepward screenshot guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html) and granted limited editorial reproduction permission for the three publisher-owned App Store screenshots with attribution.
+- **Product/tier:** iPhone/iPad, iOS/iPadOS 18+; free core evening reset, Brain Dump, tomorrow priorities, Your Hour, routines, Minimal Mode, logs, read-only Apple Health, check-ins and base noise; optional Pro adds remaining world chapters and premium sound/mixer content. No account, ads, analytics or tracking SDKs. Not a medical device; no insomnia diagnosis/treatment claim.
+- **Tracking:** U.S./Canada App Store destinations use `pt=129123876&ct=sleepward-iphone-list&mt=8`.
+- **Cost/obligation:** $0; no payment, commission, sponsorship, reciprocal link or favorable-review obligation.
+- **Publication note:** `press/sleepward.html` was committed at `34d417c5b99c0828cb8144e30a1ee5d99399f059`, but Pages still returned 404 after one recheck. It was not supplied or counted; the already-live screenshot guide was used.
+- **Baseline:** 0 provable visits; 0 provable downloads; $0 provable paid results. Submission is awaiting review, not a published placement. QA excluded.
+- **Measurement:** StartupBuffer’s Dec. 1 Sleepward route reaches seven days Dec. 8; no mature attributable Apple result was available. Review this submission Dec. 9, Dec. 14 and Dec. 21–Jan. 4, reporting visits, downloads and paid results separately.
+- **Outstanding reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward. Worth the Dock remains unavailable.
+- **Receipt:** [Sleepward iPhoneApplicationList final round](final-round-2026-12-07-2144-sleepward.md).
+- **Next coverage:** do not duplicate Sleepward editorial outreach while this review is fresh; rotate to another unclaimed Dec. 1 cohort app or a distinct non-editorial route.
+
+
+## 2026-12-07 21:48–21:51 EST — Brainy Bucks educator-starter handoff
+
+- **App:** Brainy Bucks: Math & Reading (`6788619891`)
+- **Distinct route:** after the Sleepward editorial submission, published an owned teaching-resource handoff rather than another directory pitch.
+- **Live placement:** the established [Pocket Casebook educator page](https://funappsworld.github.io/pocket-field-tools/casebook/for-educators.html#brainy-bucks-starter) now links five worked shopping-math cases, four self-checking phonics/reading cards, the existing HLA-created 25-clue JeopardyLabs money-math game and both regional App Store destinations.
+- **Audience:** teachers, tutors and families looking for free browser practice and LMS-ready question banks.
+- **Product/tier:** iPhone/iPad, iOS/iPadOS 18+; free daily adaptive quest plus three extra quests, hints, second tries, spaced review and starter parent features. Optional Plus expands quests, library, reports, activities and profile/features. No ads or accounts.
+- **Rights/cost:** first-party page, copy and internal resources; existing public JeopardyLabs activity linked, not copied. $0; no account, external submission, paid API, commission or obligation.
+- **Tracking:** U.S. `pt=129123876&ct=brainy-educator-starter-us&mt=8`; Canada `pt=129123876&ct=brainy-educator-starter-ca&mt=8`.
+- **Evidence:** commit `ad5a35f85cd590d4c248ad52799446eed6d9c16c`; Pages run `47973259908` completed successfully; live browser verification observed the section and exact regional campaign URLs.
+- **Baseline:** 0 provable human visits; 0 first-time downloads; $0 paid results; $0 spend. QA excluded.
+- **Measurement:** review Dec. 9, Dec. 14 and Dec. 21–Jan. 4; report visits, downloads and paid results separately.
+- **Receipt:** [Brainy Bucks educator-starter handoff](final-round-2026-12-07-2151-brainy-bucks.md).
+- **Next coverage:** preserve and measure this route; rotate to another unclaimed Dec. 1 cohort app rather than extending Brainy Bucks before evidence matures.
+
+
+## 2026-12-07 21:55–21:57 EST — RoomMend free-practice handoff
+
+- **App:** RoomMend: Safer Home Plans (`6820106548`)
+- **Rotation:** skipped heavily covered Fluxo and Dear You after duplicate/outreach checks. RoomMend had no active claim and its last verified independent placement remained StartupBuffer on December 1.
+- **Live route:** the established [family emergency card or home-fix comparison](https://funappsworld.github.io/pocket-field-tools/which-first/household-emergency-card-or-home-fix-list.html#try-room-workflow) now offers four free browser cases before the download decision, links the [RoomMend practice collection](https://funappsworld.github.io/pocket-field-tools/casebook/room-walkthrough-and-maintenance-notes.html?via=home-fix-guide), and exposes exact U.S./Canada store choices.
+- **Audience/value:** adults and families deciding whether a household issue belongs in an emergency plan or a room-specific fix workflow can practice writing a repair request, recalling a doorway detail, labeling before/after photos and choosing a task with a clear follow-up. No account is required.
+- **Product/tier:** Apple U.S. and Canada list RoomMend for iPhone/iPad, free with optional IAP. Every walkthrough, unlimited rooms and notes, fix list, reminders, rechecks, side-by-side compare and room PDFs are free. One-time Plus adds more homes, photos, binder/export tools and the full timeline; no subscription.
+- **Boundary/rights/cost:** first-party pages and app; $0; no account, outreach, commission, sponsorship or third-party redistribution. The page states that RoomMend is not an inspection, certification, fall-risk assessment or medical tool and does not detect hazards in photos.
+- **Tracking:** U.S. `pt=129123876&ct=roommend-home-fix-guide-us&mt=8`; Canada `pt=129123876&ct=roommend-home-fix-guide-ca&mt=8`.
+- **Evidence:** source `c73b1f5912718725dac8b4183cc63a81383fdb50`; Pages run [47974714524](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47974714524) succeeded. Live browser checks observed the new section, all four cases and correct regional Apple ID/developer/free-IAP destinations. Claim: [RoomMend home-fix handoff](claims/roommend-home-fix-guide-handoff.md). Receipt: [final round](final-round-2026-12-07-2157-roommend.md).
+- **Fresh publisher win:** Plinth's public archive and private notice confirm RushOrb is its App of the Day with a written editorial reason and no pay-to-rank. The RushOrb rotation row advances to the December 8 UTC notice date. No new pitch was sent.
+- **Quiz My Page:** iApp4Me and Get Indie Apps supplied fresh live publisher confirmations. No duplicate action.
+- **Catalog:** the authoritative December 7 U.S./Canada reconciliation remains 50 matching numeric IDs for developer `6787461080`; no duplicate same-day pass.
+- **Metrics:** 0 provable human visits; 0 first-time downloads; $0 paid results at publication. QA excluded.
+- **Outstanding:** Guild/GrimeBloom public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward. Worth the Dock remains unavailable.
+- **Review:** December 9, December 14 and December 21–January 4; report qualified visits, first-time downloads and paid results separately. Rotate next to another unclaimed December 1 app rather than extending RoomMend before evidence matures.
+
+
+## 2026-12-07 21:58–21:59 EST — SecondYes Hand Daily editorial submission
+
+- **App:** SecondYes: Second Date Planner (`6806461390`)
+- **Distinct channel:** after the RoomMend owned contextual route, submitted SecondYes to [Hand Daily Reviews](https://reviews.handdaily.com/) through its invited free editorial contact rather than creating another owned page.
+- **Native receipt:** sent receipt verified privately. Status is SUBMITTED, not live.
+- **Audience/fit:** adults browsing independent iPhone/iPad app reviews. SecondYes helps two adults who have already met offer up to three place-and-time options in one invitation; the recipient replies in a browser without an app or account. It is not a matching service.
+- **Catalog/tier:** U.S. and Canada list numeric ID `6806461390`, developer `6787461080`, iPhone/iPad, age 18+, free with optional monthly/yearly Pro. First invitations are free and receiving/replying remains free.
+- **Privacy/rights:** no account, ads or third-party analytics. Invitation details travel in the shared link and should be sent only to the intended recipient. $0; no commission, sponsorship, reciprocal link or favorable-review obligation. Limited editorial screenshot permission only.
+- **Tracking:** `pt=129123876&ct=secondyes-handdaily&mt=8` on both regional store links.
+- **Duplicate control:** no prior Hand Daily contact or indexed SecondYes review was found. Existing dating/editorial contacts were not repeated. The December 1 independent-placement date remains unchanged while editorial review is pending.
+- **Baseline:** 0 provable visits; 0 first-time downloads; $0 paid results. Email transmission is not traffic; QA excluded.
+- **Receipt:** [SecondYes Hand Daily final round](final-round-2026-12-07-2159-secondyes.md); claim [SecondYes Hand Daily review](claims/secondyes-hand-daily-review.md).
+- **Outstanding:** add Hand Daily/SecondYes to the previously recorded review queue. Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review; Worth the Dock remains unavailable.
+- **Review:** delivery December 9, editorial status and qualified traffic December 14, and first-time downloads/paid results separately December 21–January 4. Rotate onward rather than repitching SecondYes while this request is fresh.
+
+
+## 2026-12-07 22:30–22:38 EST — Sturdy workout-log handoff and FocusPass publisher win
+
+- **Sturdy:** published a useful contextual handoff from the established [strength-training-log or water-log comparison](https://funappsworld.github.io/pocket-field-tools/which-first/strength-training-log-or-water-log.html#try-a-workout-log) into [four no-account workout-log cases](https://funappsworld.github.io/pocket-field-tools/casebook/workout-log-arithmetic-and-setup-notes.html?from=guide#count-the-reps-you-logged), then to the correct regional App Store listing.
+- **Audience/value:** adults deciding between a strength/protein log and a simple water log can total reps, write a comparable session note, compare two recorded totals and label equipment setup before downloading. The route gives no load, movement, nutrition-target, medication-schedule, diagnosis or treatment advice.
+- **Catalog/tier:** Apple US and Canada resolve Sturdy numeric ID `6800233450`, developer James Gray / `6787461080`, iPhone/iPad, free with optional IAP. Free includes weekly planning, all three workout types, core movements, sessions up to 30 minutes, protein logging, three saved meals, medication records, check-ins, 30-day summaries and export; Pro adds gym equipment, longer sessions, camera label reading, unlimited meals and longer history/summaries.
+- **Tracking/evidence:** provider `129123876`, media type `8`, campaign `casebook-guide`. Commit `6227867d79b12d7050bba40ceb2bd140956f8824`; successful [Pages run 47979732238](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47979732238). Live browser verification observed the new section, a completed result and the exact tracked Apple link. Claim: [Sturdy workout-log handoff](claims/sturdy-which-first-casebook-handoff.md).
+- **Fresh publisher win:** Plinth published [FocusPass issue 181 / App of the Day](https://www.ontheplinth.com/pick/181-focuspass) for December 8–14. The feature shows the timed-pass / automatic-relock use case, developer James Gray, price Free and a direct Apple link. Native publisher notice verified privately. The rotation row already advances to December 8; no duplicate pitch or badge change was made.
+- **Rights/cost:** first-party Sturdy pages and app; Plinth coverage is independent. $0; no account, paid API, commission, sponsorship, reciprocal obligation, external redistribution or App Store metadata change.
+- **Daily reconciliation:** reused the authoritative December 7 total of 50 matching US/Canada numeric IDs for developer `6787461080`; no duplicate same-day pass.
+- **Metrics:** one live owned contextual path and one live independent editorial placement. Qualified human visits unknown; attributable first-time downloads unknown; paid results unknown. Deployment, exercise and store checks are QA and excluded.
+- **Publisher queue:** no new decision from Squapp, Tapbookapps or TeachersFirst. Daily Game Hub delivery is temporarily delayed by the publisher's mail system and remains unresolved. Worth the Dock remains unavailable.
+- **Outstanding reviews:** Guild/GrimeBloom public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward; Hand Daily/SecondYes.
+- **Review:** December 9, December 14 and December 21–January 4; report visits, first-time downloads and paid results separately.
+- **Receipt:** [Sturdy final round and FocusPass win](final-round-2026-12-07-2238-sturdy.md).
+- **Next coverage:** leave Sturdy and FocusPass to mature; rotate to CraveBreaker, DoseBeacon or the next unclaimed December 1 cohort app through a distinct channel.
+
+
+## Final round record · December 7, 2026, 11:55 p.m. America/Toronto
+
+- **Ninefruit:** published and live-verified a new contextual path from the established [Bible Reading Plan Catch-Up Calendar](https://funappsworld.github.io/pocket-field-tools/bible-reading-plan-catch-up-calendar.html#practice-one-fruit) into [four first-party Fruit of the Spirit reflection exercises](https://funappsworld.github.io/pocket-field-tools/casebook/fruit-of-the-spirit-reflection-exercises.html?from=faith#which-response-illustrates-patience), then to the official app.
+- **Audience/value:** Bible readers who have just made a realistic catch-up schedule can practise patience, quiet generosity, Galatians 5 recognition and kindness before choosing the app. The activities require no account.
+- **Catalog/tier/rights:** US and Canadian Apple pages resolve Ninefruit ID `6820778195`, developer James Gray / `6787461080`, free with optional IAP, iPhone/iPad, Data Not Collected. The official listing confirms the free and Premium boundaries, no account/ads/tracking, offline use, safety language and World English Bible public-domain rights. The web pages are first-party.
+- **Tracking/evidence:** provider `129123876`, campaign `casebook-faith`, media type `8`. Campaign-support commit `6133f75015685f1910c9ebc8e8d7e1c9b10d31e5`; source commit `8a750f78dfc831d8b86018600ce1949b0a8b3796`; successful [Pages run 47988423961](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47988423961). Browser verification completed the path and exposed the exact tracked CTA.
+- **Independent publisher outcomes:** Plinth published [EarnCheck issue 189](https://www.ontheplinth.com/pick/189-earncheck) and [RoomMend issue 182](https://www.ontheplinth.com/pick/182-roommend) for December 8–14. Both pages identify James Gray and link to the correct numeric Apple ID. Plinth lists EarnCheck at $2.99 and RoomMend as Free. Rotation rows advance to December 8.
+- **Daily reconciliation:** reused the authoritative December 7 result of 50 matching US/Canada numeric IDs for developer `6787461080`; no duplicate same-day pass.
+- **Duplicate control:** Quiz My Page already has verified live/pending coverage. No repeat placement was attempted. Ninefruit's owned contextual route does not reset its independent-placement date.
+- **Cost/obligations:** $0; no new account, paid API, spend, commission, sponsorship, mass outreach, redistribution right or App Store metadata change.
+- **Metrics:** one live owned contextual path and two live independent editorial pages. Qualified human visits unknown; App Store visits unknown; attributable first-time downloads unknown; paid results unknown. Browser, deployment and store checks are QA and excluded.
+- **Publisher queue:** Squapp, Tapbookapps and TeachersFirst remain without a new public decision. Daily Game Hub and App-reviews.tech remain delayed. Worth the Dock remains unavailable.
+- **Outstanding reviews:** Guild/GrimeBloom public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward; Hand Daily/SecondYes.
+- **Review:** December 9, December 14 and December 21–January 4; report qualified visits, App Store visits, first-time downloads and paid results separately.
+- **Receipt:** [Ninefruit final round and Plinth wins](final-round-2026-12-07-2355-ninefruit.md).
+- **Next coverage:** leave Ninefruit, EarnCheck and RoomMend to mature; rotate to another unclaimed December 1 cohort app through a distinct qualified outlet or audience.
+
+
+## Final round record · December 8, 2026, 12:38–12:51 a.m. America/Toronto
+
+- **DoseBeacon:** published and live-verified a new contextual path from the [Medication List Revision Timeline Maker](https://funappsworld.github.io/pocket-field-tools/diagram-studio/medication-list-revision-timeline-maker.html#recordkeeping-practice) into [four fictional medication-handoff recordkeeping cards](https://funappsworld.github.io/pocket-field-tools/recall-studio/medication-handoff-recordkeeping.html?from=medication-timeline#practice), then to the correct US/Canada App Store destinations.
+- **Audience/value:** families and caregivers can distinguish reminder time, reported-dose time, blank entries and duplicate reports before choosing the app. The cards request no medication names or doses and state that they are recordkeeping practice, not medical advice.
+- **Tracking/evidence:** provider `129123876`, campaign `dosebeacon-medication-timeline`, media type `8`. Commits `55aaef0f1603fd895b8644889eba3142e7355d0a`, `37e7298afbe4fa7c3ab2c73eeb6ba3031dbf4357` and `0b65a67341aaa35ad7724bcb6797c47748296ea2`; successful [Pages run 47996823910](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996823910). Live verification completed the practice and observed both exact campaign URLs.
+- **Catalog/price:** the [December 8 reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998) found US **50/50** and Canada **50/50**, with no new or missing numeric IDs; Quiz My Page `6843106693` is present in both. DoseBeacon is ID `6796910918`, developer James Gray / `6787461080`, iPhone/iPad, age 13+, Medical, In-App Purchases and Data Not Linked to You. Current storefront buttons charge US $2.99 / CA $3.99 even though the body copy calls the app free; the live referral states the actual upfront prices and does not claim a free download.
+- **Rights/cost:** first-party pages, cards and app; $0; no new account, paid API, commission, sponsorship, outreach, redistribution right or App Store metadata change.
+- **Seven-day review:** DoseBeacon’s December 1 StartupBuffer route reached seven days. No independently verifiable StartupBuffer page or attributable result surfaced in the fresh public check. An older NextRank profile shows 28 profile views, but that is not an attributable download or paid result.
+- **Publisher decision:** Hand Daily Reviews rejected SecondYes because its scope is all-ages apps/games and excludes dating apps. Mark **REJECTED** and do not repitch this pairing.
+- **Metrics:** 0 provable qualified visits, 0 provable App Store visits, 0 provable first-time downloads and $0 provable paid results for the new route at publication. QA is excluded.
+- **Publisher queue:** remove Hand Daily/SecondYes. Squapp, Tapbookapps and TeachersFirst remain awaiting review; Daily Game Hub and App-reviews.tech remain delayed; Worth the Dock remains unavailable. Other previously listed reviews remain outstanding.
+- **Review:** December 10, December 15 and December 22–January 5; report qualified visits, App Store visits, first-time downloads and paid results separately. DoseBeacon’s independent-placement date remains December 1 because this was an owned contextual route.
+- **Receipt:** [DoseBeacon medication-list handoff final round](final-round-2026-12-08-0051-dosebeacon.md); [claim](claims/dosebeacon-medication-timeline-handoff.md).
+- **Next coverage:** leave DoseBeacon to mature and rotate to another unclaimed December 1 app through a distinct qualified outlet or audience.
+
+
+## Final round record · December 8, 2026, 1:32–1:42 a.m. America/Toronto
+
+- **CraveBreaker:** submitted one transparent adult quit-vaping resource suggestion to Wellington-Dufferin-Guelph Public Health’s existing vaping-resource page. Status is **SUBMITTED**, not live; native delivery receipt verified privately. Submitted practice: [craving journal cues and check-in messages](https://funappsworld.github.io/pocket-field-tools/casebook/craving-journal-cues-and-check-in-messages.html?from=wdg#write-a-craving-journal-entry-with-one-cue).
+- **CraveBreaker attribution/evidence:** the completed-case CTA preserves Apple ID `6787461078`, provider `129123876`, campaign `casebook-wdg` and media type `8`. Commits `702f93cd342e12f7b545c4b5edd5c1d4aa644491` and `14d9718b57f5641e070c10e93eecb934a2459d75`; successful [Pages run 48003556574](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48003556574).
+- **CraveBreaker boundary:** Apple US/Canada list the app free with optional IAP, iPhone/iPad, age 18+. The submission asks for independent editorial consideration, not endorsement; it contains no medical outcome, payment, commission, reciprocal link or screenshot/embedding permission. The mailbox’s unrelated generic sender identity may reduce editorial trust; do not send a duplicate correction, and configure a verified HLA send-as identity before another publisher email. An expired Black Friday line on the live App Store body was not repeated.
+- **Cash Empire Clicker:** published and live-verified a distinct owned contextual handoff from the [town/habitat/idle-factory comparison](https://funappsworld.github.io/pocket-field-tools/which-first/town-habitat-or-idle-factory.html) into the [idle upgrade/payback calculator](https://funappsworld.github.io/pocket-field-tools/casebook/idle-game-upgrades-and-payback-maths.html?from=cash-guide#how-long-does-an-idle-upgrade-take-to-repay). A completed case exposes Apple ID `6787609925`, provider `129123876`, campaign `casebook-cash-guide` and media type `8`.
+- **Cash Empire evidence/boundary:** commits `dacafb4913a04fa328ad1c954cb60b40b9065eee`, `5a8c88888120e257b2fd658f0049c9c46e6ac387`, `d653fa2d227fdf7c4fd2d621183385b5cc12711c`; successful [Pages run 48004163610](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48004163610). Official US/Canada pages show free with IAP, iPhone/iPad, age 4+, fictional-money play, no forced ads or launch paywall, no account needed, and optional one-time purchases rather than a subscription. This owned route does not reset the independent-placement date.
+- **Daily catalog:** reused the completed [December 8 reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998): US **50/50**, Canada **50/50**, no new or missing numeric IDs; Quiz My Page `6843106693` is present in both.
+- **Seven-day review:** CraveBreaker’s December 1 StartupBuffer notice reached seven days. Its separate MIND listing is live but predates this round and provides no attributable result for today’s work.
+- **Metrics:** qualified human visits **0**; App Store visits **0**; first-time downloads **0**; paid results **$0** at baseline. Email delivery, page loads, deployments, exercise completion and store checks are QA and excluded.
+- **Outstanding:** add WDG Public Health/CraveBreaker. Squapp, Tapbookapps and TeachersFirst remain awaiting review; Daily Game Hub and App-reviews.tech remain delayed; Worth the Dock remains unavailable. Hand Daily/SecondYes remains rejected and closed.
+- **Review:** December 10, December 15 and December 22–January 5; report visits, first-time downloads and paid results separately.
+- **Receipt:** [CraveBreaker WDG and Cash Empire final round](final-round-2026-12-08-0142-cravebreaker-cash-empire.md). Claims: [CraveBreaker WDG](claims/cravebreaker-wdg-public-health.md) and [Cash Empire upgrade-math handoff](claims/cash-empire-upgrade-math-handoff.md).
+- **Next coverage:** leave both apps to mature. Rotate to another unclaimed December 1 cohort app through a different qualified outlet or audience; do not send publisher email until the sender identity is corrected.
+
+
+## Final round record · December 8, 2026, 2:39–2:46 a.m. America/Toronto
+
+- **Asterfold publisher win:** The Useful Apps confirmed and publicly published [Asterfold](https://theusefulmedia.com/apps/app/asterfold/) with an independent verdict, “get it if”/“skip it if” guidance, screenshots, alternatives, free/paid plan boundaries and the correct Apple ID `6806044403`. This advances Asterfold's latest verified independent placement to December 8.
+- **Asterfold attribution/limits:** the publisher's Apple link omits HLA provider and campaign parameters, so campaign attribution from the listing is unknown. The $249 featured launch, discount-code request, free page claim and reaction solicitation were not accepted or used.
+- **Invited badge:** the publisher expressly invited the live badge. It is now public on the [Sunset Photo Leave-By Calculator](https://funappsworld.github.io/pocket-field-tools/sunset-photo-leave-by-calculator.html). Existing first-party Apple campaigns remain `fw-sunset-us` / `fw-sunset-ca`, provider `129123876`, media type `8`. Commit `ffda0d5fb86d876a3eb703a0d7a27ed9e683d70a`; successful [Pages run 48013236571](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48013236571).
+- **SkillArena:** published and live-verified a distinct contextual path from the [five-minute thinking-break comparison](https://funappsworld.github.io/pocket-field-tools/which-first/attention-check-or-brain-training.html) into the [four-word memory-round builder](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/skillarena/build-a-fair-four-word-memory-round.html?from=thinking-guide). A completed note exposes Apple ID `6795713307`, provider `129123876`, campaign `ps-thinking-guide` and media type `8`.
 - **SkillArena evidence/tier:** commits `7489c5909b67e996803074f9782e05fbf1b4e5e0`, `890b2e91884a7bb2b6e23958e895005d602eaef2`, `0b8780b10d7c1e06da312acf8b693529a04de009`; successful run 48013236571. Official US/Canada pages show the app free without IAP, no account/ads, offline core play and Data Not Collected. Scores are game performance, not IQ or clinical results. This owned route does not reset the December 1 independent-placement date.
 - **Catalog:** reused today's [50/50 US and 50/50 Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998); no new or missing IDs, and Quiz My Page `6843106693` is present in both.
 - **Reviews:** Asterfold's December 6 shared-plan route reached 48 hours with no provable audience or paid result. SkillArena's December 1 StartupBuffer placement reached seven days; public profiles do not prove traffic or downloads from it.
