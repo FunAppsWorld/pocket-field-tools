@@ -57,6 +57,10 @@ The route was verified publicly in a browser. The exercise accepted the correct 
 
 QA activity is excluded. No new 48-hour, 7-day or 14–28-day attribution window matured during this short round; existing measurement tasks remain the correct place to record later visits, downloads and paid results separately.
 
+## Distinct-channel check
+
+A separate native-social route was checked after publication. The connected scheduling brand has no social network attached, and the only other available social connection was a YouTube account whose channel identity could not be verified as outside the prohibited Little to Big channel. No post, draft or schedule was created; this is a blocker, not a placement.
+
 ## Coverage gaps and next work
 
 - Re-check public propagation of `attn-detail-exercise`; keep `detail-web` as the valid fallback until observed.
