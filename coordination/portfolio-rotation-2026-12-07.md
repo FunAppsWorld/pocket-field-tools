@@ -438,3 +438,15 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Provable results:** one new public benchmark and one contextual source link. Qualified human visits, App Store exits, first-time downloads and paid results remain unknown. Deployment, browser, page and store checks are QA and excluded.
 - **Outstanding:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, The Free Tools Directory / AheadSignal, Games For God and AppRater / Scrollway, Krillionverse / Cognilo, Lorik Roo / ScopeBid, All Daily Games / Sumthread, Purdue / DinnerHandy, maetri / My Midlife Story, iPhoneApplicationList / Sleepward, Lumin and the other fresh queues remain open. Socialocca / DozeFold still needs ownership confirmation from a published developer email. Worth the Dock is unavailable; Hand Daily / SecondYes was rejected.
 - **Rotation:** Fluxo's independent-placement date stays December 1 because this is first-party. Check fresh claims and replies, then take an unsent audience for MoneyShield or DoseBeacon.
+
+
+## Final round record · December 8, 2026, 6:52 a.m. America/Toronto
+
+- **Time Debt (6792393696):** published and browser-verified the [Screen Time Reality Check](https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check.html), linked it contextually from the existing screen-time casebook, added it to the sitemap and exposed tool-specific MIT source. It gives the useful calculation before the app handoff and uses separate tracked US/Canada campaigns.
+- **Search distribution:** verified the exact deployed blob, canonical and indexability before sending it through the existing IndexNow route. [Run 48053616393](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48053616393) returned `IndexNow HTTP 200 for 1 URLs`. Initial run 48053429244 failed on malformed YAML, was corrected, and is not counted.
+- **External directory:** NoSignups qualified at 4,661 stars / 272 forks with no matching issue, but the connector returned 403 outside its GitHub installation. No issue or form was created; status **not submitted**.
+- **Catalog:** reused today's completed [US/CA 50/50 reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998); no rerun and no numeric-ID difference. Quiz My Page 6843106693 remains present in both storefronts.
+- **Seven-day review:** the December 1 StartupBuffer notice produced no provable public Time Debt page or attributable result. Older PostLaunchKit and FindUpApp pages remain separate independent placements. This owned route does not reset Time Debt's independent-placement date.
+- **Provable result:** one live useful tool, one live contextual link, two working tracked regional Apple destinations and one IndexNow HTTP 200 receipt. Human visits, App Store exits, first-time downloads and paid results are unknown; QA is excluded.
+- **Review windows:** December 10; December 15; December 22–January 5. Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review; Worth the Dock remains unavailable.
+- **Full receipt:** [Time Debt · Screen Time Reality Check](final-round-2026-12-08-0652-time-debt.md).
