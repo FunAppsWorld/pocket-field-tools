@@ -1,5 +1,3 @@
 # SecondYes · same place, new time
 
-Status: in progress, Dec 8 12:30 UTC checkpoint.
-
-Audience: both people still want to meet, but the agreed time no longer works. Existing SecondYes screen guide; owned route refinement. Distinct from Hand Daily, no-date-yet and first invitation material. Replace legacy referral with an original same-place reschedule and reply exercise. No external placement or native metadata work.
+Complete, Dec 8 12:30 UTC checkpoint. [Live guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/secondyes-second-date-planner.html#reschedule-a-date). Removed a legacy Wix exit and added an original visual timeline and rescheduling example with two specific times, intended-recipient privacy and a keyboard-tested confirmation reveal. Existing canonicals, official screenshots and regional campaign links unchanged. Both US and CA regional Apple URLs returned 200 for ID 6806461390. The separate guide's canonical is in sitemap.xml. Live blob `ee652d28fbe0041d645ca6e694edc4314a732b73`; source commit `97f5df74130414c1a7a02fbb283e9e0b44e026ad`. Owned route refinement, not external placement, indexed result, attribution or changes to the app.
