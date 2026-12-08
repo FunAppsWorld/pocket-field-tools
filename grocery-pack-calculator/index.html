@@ -23,7 +23,7 @@
   <div class="mast"><nav aria-label="Site navigation"><a href="../">Honest Little Apps</a><span>DinnerHandy / Kitchen counter</span></nav></div>
   <main>
     <header class="lead">
-      <div><p class="eyebrow">Grocery pack calculator</p><h1>Which packs go in <em>the basket?</em></h1><p class="dek">Your recipe needs a kilo. There’s a little left in the cupboard. Enter two shelf prices to see which mix covers dinner for the least money.</p></div>
+      <div><p class="eyebrow">Grocery pack calculator</p><h1>Which packs go in <em>the basket?</em></h1><p class="dek">Your recipe needs a kilo. There’s a little left in the cupboard. Enter two shelf prices to see which mix covers dinner for the least money.</p><p><a href="#half-recipe-basket">Halving dinner? Compare the two baskets.</a></p></div>
       <figure class="shelf" aria-label="Example shelf labels for two packs of dry pasta">
         <div class="packs" aria-hidden="true"><div class="bag small"><b>DRY<br>PASTA</b><i></i><span>300 g</span></div><div class="bag large"><b>DRY<br>PASTA</b><i></i><span>500 g</span></div></div>
         <div class="shelfedge"><span><small>PACK A</small> $1.75</span><span><small>PACK B</small> $2.25</span></div>
@@ -68,6 +68,15 @@
         <li>Find the price at which the two baskets cost the same. <a data-round href="#basket-v1=g.CAD.cheap.100000.10000.50000.225.30000.150">Test the break-even price.</a> Which basket would you choose?</li>
       </ol>
       <details><summary>Check the reasoning</summary><p>At $1.75, two big packs cost $4.50 and leave 100 g. Three small packs cost $5.25 and leave none. At $1.40, three small packs cost $4.20, saving 30¢ even though the big pack still costs less per gram. One big and one small pack supply only 800 g of the 900 g you need to buy.</p><p>Three small packs tie the $4.50 basket at $1.50 each. At that price the calculator picks the three small packs because they fit exactly. Explain when the leftover 100 g would be worth keeping.</p></details>
+    </section>
+    <section id="half-recipe-basket" class="lesson" aria-labelledby="half-recipe-title">
+      <h2 id="half-recipe-title">Half of 150 g is 75 g. Which pack should you buy?</h2>
+      <p>A full recipe uses 150 g of grated cheese. For half a recipe, divide by two: you need <strong>75 g</strong>. Say there’s none at home and the shelf has an 80 g pack for CAD $3.49 and a 150 g pack for CAD $4.99. These are sample prices.</p>
+      <ul>
+        <li><a data-round href="#basket-v1=g.CAD.cheap.15000.0.8000.349.15000.499">Compare baskets for the full 150 g</a>. One 150 g pack costs $4.99. Two 80 g packs would cost $6.98.</li>
+        <li><a data-round href="#basket-v1=g.CAD.cheap.7500.0.8000.349.15000.499">Compare baskets for the half recipe (75 g)</a>. One 80 g pack costs $3.49 and leaves 5 g. The 150 g pack costs $1.50 more and leaves 75 g.</li>
+      </ul>
+      <p>Calculate the amount you’ll use first. The larger pack costs less per gram in this example, but the smaller one costs less at checkout when you’re cooking half.</p>
     </section>
     <div class="after">
       <section class="lesson"><h2>When a bigger pack wins</h2><p>For 1,000 g of pasta with 100 g already at home, the shopping list needs 900 g. Two 500 g packs at $2.25 cost <strong>$4.50</strong> and leave 100 g. Three 300 g packs at $1.75 use exactly the amount needed for <strong>$5.25</strong>. That extra 100 g is worth considering before paying another 75¢.</p><details><summary>Can I buy one of each size?</summary><p>Yes. For 750 g, a 250 g pack at $1.40 plus a 500 g pack at $2.20 costs $3.60 and fits exactly. The calculator checks mixed baskets as well as single-size baskets.</p></details><details><summary>Which weight should I enter for a can?</summary><p>Use the label quantity that matches your recipe. If it calls for drained beans, use the drained weight on both labels. If you measure what’s already in your cupboard, use that same unit there too.</p></details><details><summary>How are ties settled?</summary><p>For the lowest cost, ties go to the basket with the least left over. For the closest fit, ties go to the lower price. If both are equal, the basket with fewer packs wins. Prices are the shelf amounts you enter, before any extra checkout charges.</p></details></section>
