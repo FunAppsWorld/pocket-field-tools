@@ -294,3 +294,19 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** 0 provable human visits; 0 first-time downloads; $0 paid results at publication. QA excluded.
 - **Outstanding:** Guild/GrimeBloom public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward. Worth the Dock remains unavailable.
 - **Review:** December 9, December 14 and December 21–January 4; report qualified visits, first-time downloads and paid results separately. Rotate next to another unclaimed December 1 app rather than extending RoomMend before evidence matures.
+
+
+## 2026-12-07 21:58–21:59 EST — SecondYes Hand Daily editorial submission
+
+- **App:** SecondYes: Second Date Planner (`6806461390`)
+- **Distinct channel:** after the RoomMend owned contextual route, submitted SecondYes to [Hand Daily Reviews](https://reviews.handdaily.com/) through its invited free editorial contact rather than creating another owned page.
+- **Native receipt:** Gmail message/thread `1a25397939e8f750`, labeled SENT. Status is SUBMITTED, not live.
+- **Audience/fit:** adults browsing independent iPhone/iPad app reviews. SecondYes helps two adults who have already met offer up to three place-and-time options in one invitation; the recipient replies in a browser without an app or account. It is not a matching service.
+- **Catalog/tier:** U.S. and Canada list numeric ID `6806461390`, developer `6787461080`, iPhone/iPad, age 18+, free with optional monthly/yearly Pro. First invitations are free and receiving/replying remains free.
+- **Privacy/rights:** no account, ads or third-party analytics. Invitation details travel in the shared link and should be sent only to the intended recipient. $0; no commission, sponsorship, reciprocal link or favorable-review obligation. Limited editorial screenshot permission only.
+- **Tracking:** `pt=129123876&ct=secondyes-handdaily&mt=8` on both regional store links.
+- **Duplicate control:** no prior Hand Daily contact or indexed SecondYes review was found. Existing dating/editorial contacts were not repeated. The December 1 independent-placement date remains unchanged while editorial review is pending.
+- **Baseline:** 0 provable visits; 0 first-time downloads; $0 paid results. Email transmission is not traffic; QA excluded.
+- **Receipt:** [SecondYes Hand Daily final round](final-round-2026-12-07-2159-secondyes.md); claim [SecondYes Hand Daily review](claims/secondyes-hand-daily-review.md).
+- **Outstanding:** add Hand Daily/SecondYes to the previously recorded review queue. Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review; Worth the Dock remains unavailable.
+- **Review:** delivery December 9, editorial status and qualified traffic December 14, and first-time downloads/paid results separately December 21–January 4. Rotate onward rather than repitching SecondYes while this request is fresh.
