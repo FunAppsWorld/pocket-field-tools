@@ -1,0 +1,2 @@
+# Dear You · opening date without letter text
+Dec 8 06:30 UTC. Reserved an improvement of the existing moving-day draft exercise: optional neutral opening-date calendar entry, independent of the letter and no inferred delivery, and a clean existing screenshot-guide route. No new page or mailing feature.
