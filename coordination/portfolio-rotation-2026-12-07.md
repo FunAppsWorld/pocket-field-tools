@@ -52,7 +52,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Wayfold: Understand the Bible | 6820304462 | 2026-12-04 | StartupBuffer |
 | Oopsville: Big Consequences | 6823844166 | 2026-12-07 | [Groupfinder — The Village Almanac](https://groupfinder.gg/library/the-village-almanac), verified on the seven-day review. Publication date unknown. |
 | Leaveword: Hiking Trip Planner | 6819138224 | 2026-12-07 | [The Usefuls finalist page](https://theusefulmedia.com/apps/usefuls/2026/leaveword/?ref=leaveword) |
-| Asterfold: Sunset Planner | 6806044403 | 2026-12-07 | Plinth |
+| Asterfold: Sunset Planner | 6806044403 | 2026-12-08 | [The Useful Apps](https://theusefulmedia.com/apps/app/asterfold/), independent verdict, pricing/alternatives and correct Apple link verified Dec 8. |
 | Quiz My Page | 6843106693 | 2026-12-08 | [iApp4Me](https://iapp4me.com/apps/quiz-my-page), public editorial referral (UTC). |
 
 ## Final round record · December 7, 2026, 9:00 a.m. America/Toronto
@@ -377,3 +377,19 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Review:** December 10, December 15 and December 22–January 5; report visits, first-time downloads and paid results separately.
 - **Receipt:** [CraveBreaker WDG and Cash Empire final round](final-round-2026-12-08-0142-cravebreaker-cash-empire.md). Claims: [CraveBreaker WDG](claims/cravebreaker-wdg-public-health.md) and [Cash Empire upgrade-math handoff](claims/cash-empire-upgrade-math-handoff.md).
 - **Next coverage:** leave both apps to mature. Rotate to another unclaimed December 1 cohort app through a different qualified outlet or audience; do not send publisher email until the sender identity is corrected.
+
+
+## Final round record · December 8, 2026, 2:39–2:46 a.m. America/Toronto
+
+- **Asterfold publisher win:** The Useful Apps confirmed and publicly published [Asterfold](https://theusefulmedia.com/apps/app/asterfold/) with an independent verdict, “get it if”/“skip it if” guidance, screenshots, alternatives, free/paid plan boundaries and the correct Apple ID `6806044403`. This advances Asterfold's latest verified independent placement to December 8.
+- **Asterfold attribution/limits:** the publisher's Apple link omits HLA provider and campaign parameters, so campaign attribution from the listing is unknown. The $249 featured launch, discount-code request, free page claim and reaction solicitation were not accepted or used.
+- **Invited badge:** the publisher expressly invited the live badge. It is now public on the [Sunset Photo Leave-By Calculator](https://funappsworld.github.io/pocket-field-tools/sunset-photo-leave-by-calculator.html). Existing first-party Apple campaigns remain `fw-sunset-us` / `fw-sunset-ca`, provider `129123876`, media type `8`. Commit `ffda0d5fb86d876a3eb703a0d7a27ed9e683d70a`; successful [Pages run 48013236571](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48013236571).
+- **SkillArena:** published and live-verified a distinct contextual path from the [five-minute thinking-break comparison](https://funappsworld.github.io/pocket-field-tools/which-first/attention-check-or-brain-training.html) into the [four-word memory-round builder](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/skillarena/build-a-fair-four-word-memory-round.html?from=thinking-guide). A completed note exposes Apple ID `6795713307`, provider `129123876`, campaign `ps-thinking-guide` and media type `8`.
+- **SkillArena evidence/tier:** commits `7489c5909b67e996803074f9782e05fbf1b4e5e0`, `890b2e91884a7bb2b6e23958e895005d602eaef2`, `0b8780b10d7c1e06da312acf8b693529a04de009`; successful run 48013236571. Official US/Canada pages show the app free without IAP, no account/ads, offline core play and Data Not Collected. Scores are game performance, not IQ or clinical results. This owned route does not reset the December 1 independent-placement date.
+- **Catalog:** reused today's [50/50 US and 50/50 Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998); no new or missing IDs, and Quiz My Page `6843106693` is present in both.
+- **Reviews:** Asterfold's December 6 shared-plan route reached 48 hours with no provable audience or paid result. SkillArena's December 1 StartupBuffer placement reached seven days; public profiles do not prove traffic or downloads from it.
+- **Metrics:** qualified human visits **0**; App Store visits **0**; first-time downloads **0**; paid results **$0** at baseline. Email, deployment, browser, exercise, clipboard and store checks are QA and excluded.
+- **Outstanding:** Squapp, Tapbookapps and TeachersFirst remain awaiting review; Daily Game Hub and App-reviews.tech remain delayed; Worth the Dock remains unavailable. Apps for Good/Asterfold and Quiz My Page plus the previously listed publisher reviews remain outstanding. Hand Daily/SecondYes remains rejected and closed.
+- **Review:** December 10, December 15 and December 22–January 5; report visits, first-time downloads and paid results separately.
+- **Receipt:** [Asterfold and SkillArena final round](final-round-2026-12-08-0246-asterfold-skillarena.md). Claims: [Asterfold Useful Apps](claims/asterfold-useful-apps-listing-badge.md) and [SkillArena thinking-break handoff](claims/skillarena-thinking-break-practice-handoff.md).
+- **Next coverage:** leave Asterfold and SkillArena to mature; rotate to an unclaimed December 1 app such as Now through a non-clinical productivity audience. Do not send a publisher email until a verified HLA send-as identity exists.
