@@ -5,6 +5,17 @@
   const params = new URLSearchParams(location.search);
   const cards = all(document, 'article.exercise');
   if (params.get('from') === 'thinking-guide') all(document, 'a.app-link').forEach(link => { const store = new URL(link.href); store.searchParams.set('ct','ps-thinking-guide'); link.href = store.href; });
+  if (params.get('from') === 'visual-guide') {
+    const guideCampaigns = Object.freeze({"score-the-centre-arrow-ignore-the-crowd":{"id":"6795311726","ct":"ps-attention-visual"},"crack-the-locker-code-rule":{"id":"6795713307","ct":"ps-skillarena-visual"},"trace-a-seven-minute-loan":{"id":"6792393696","ct":"ps-timedebt-visual"}});
+    for (const card of cards) {
+      if (!Object.hasOwn(guideCampaigns, card.id) || !location.pathname.endsWith('/'+card.id+'.html')) continue;
+      const link=one(card,'.app-link'), entry=guideCampaigns[card.id];
+      if (!link) continue;
+      const store=new URL(link.href);
+      if (store.hostname!=='apps.apple.com' || !store.pathname.endsWith('/id'+entry.id)) continue;
+      store.searchParams.set('ct',entry.ct);link.href=store.href;
+    }
+  }
   const formatDate = date => [date.getFullYear(), String(date.getMonth()+1).padStart(2,'0'), String(date.getDate()).padStart(2,'0')].join('-');
   const rawDate = new Date();
   const today = formatDate(rawDate);
