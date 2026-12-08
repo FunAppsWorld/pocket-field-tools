@@ -501,3 +501,16 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Outstanding:** Digr joins the existing open reviews. Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain pending; Worth the Dock remains unavailable. Full receipt: [Body Unpacked → Digr](final-round-2026-12-08-1141-body-unpacked-digr.md).
 - **Next:** no Digr or edshelf repeat. Review December 10, December 15 and December 22–January 5; rotate to a different app and route next.
 
+
+
+## 2026-12-08 12:45–12:48 p.m. EST — Family Ready offline planner to kit count
+
+- **Live authorized cross-link:** [Before You Go Offline](https://funappsworld.github.io/pocket-field-tools/before-offline/#app-6792019825) now sends Family Ready readers to the free [Household kit packing count](https://funappsworld.github.io/pocket-field-tools/open-cell/household-kit-packing-count.html?via=offline-planner&utm_source=before-offline). Both pages and the source link were verified live.
+- **Audience/value:** households comparing offline/no-account apps can calculate how many packs of one chosen item meet their checklist quantity before the optional app handoff.
+- **Attribution:** Apple ID 6792019825, provider 129123876, media type 8, campaigns familyready-kit-count-us / familyready-kit-count-ca / familyready-kit-count-gb. Commits 2ad8b996ed0963017238f2a76e3fb563f4d7c718 and 302bbdf604115129e3a693bae3a3d2ca0af24a7d; successful [Pages run 48122236373](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48122236373) and [search-notification run 48122217605](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48122217605). Notification success is not an indexing or ranking claim.
+- **Tier/rights:** Apple shows a free download with optional Plus. Free includes the offline Emergency Card, household plan, editable kit checklist, local search, encrypted backup/restore and Emergency Snapshot. First-party pages only; no spend, account, commission, affiliate, printable, paid API or App Store metadata change.
+- **Distinct blocked route:** GroveTab's free New App campaign requires creation of a new developer account. No account or submission was created; do not count it as a placement or send an unsolicited substitute email.
+- **Catalog:** reused today's [50/50 US–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page 6843106693.
+- **Metrics:** 0 provable qualified visits, 0 App Store visits, 0 first-time downloads and $0 paid result at baseline. QA excluded. Family Ready's December 1 independent-placement date stays unchanged.
+- **Reviews/outstanding:** review December 10, December 15 and December 22–January 5. Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr and the recorded publisher queues remain open; Worth the Dock remains unavailable.
+- **Receipt:** [Family Ready final round](final-round-2026-12-08-1248-family-ready.md) and [claim](claims/family-ready-offline-planner-kit-count.md). Next route must use a different app and distribution surface.
