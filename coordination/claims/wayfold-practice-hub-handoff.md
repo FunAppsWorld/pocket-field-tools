@@ -15,6 +15,8 @@ The established [Wayfold Practice Shelf hub](https://funappsworld.github.io/pock
 
 No existing activity or App Store URL was replaced.
 
+**Publication evidence:** page commit `1966b3ce781a473ad12fbfc6b3ec39b58d121a19`; successful [verification and IndexNow run 48097060174](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48097060174). Live browser verification observed the new section and both exact regional campaign URLs. The earlier workflow-creation run started before the page commit and failed; it is not the receipt.
+
 ## Validation
 
 - Apple U.S. and Canada both resolve numeric ID `6820304462` to Wayfold under James Gray / developer `6787461080`, free with in-app purchases for iPhone and iPad.
