@@ -1,4 +1,5 @@
 name: Check published App Store links
+# last manual catalog verification request: 2026-12-08
 on:
   workflow_dispatch:
   schedule:
