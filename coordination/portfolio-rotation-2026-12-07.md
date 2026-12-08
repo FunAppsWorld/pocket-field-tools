@@ -202,3 +202,20 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** new campaign visits 0, first-time downloads 0, paid results $0 at publication. The earlier NextRankHQ gross counter of 48 remains excluded from qualified traffic because its time window, bot filtering and QA exclusions are unavailable.
 - **Outstanding:** Guild publication for GrimeBloom; public.tools for BookingSolved; AppRater for Puffgrove; Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Apps for Good, Rando, Free Tools Directory, Games For God, Krillionverse, Lorik Roo, All Daily Games, Purdue and maetri. Worth the Dock remains unavailable.
 - **Receipt:** [Puffgrove creature-toy handoff](claims/puffgrove-creature-toy-visits-handoff.md). Review December 9, December 14 and December 21–January 4.
+
+
+## 2026-12-07 19:39–19:49 EST — Attention Age contextual exercise handoff
+
+- **App:** Attention Age: Focus Test (`6795311726`)
+- **Selection:** excluded fresh EchoMallow and Number Beasts placements plus active MazeFang and Moteparade submissions; rotated to an unclaimed Dec. 1 cohort app.
+- **Catalog:** Dec. 7 US/Canada reconciliation remains **50 matching numeric IDs** for developer `6787461080`; no duplicate same-day catalog pass.
+- **Live route:** [five-minute comparison](https://funappsworld.github.io/pocket-field-tools/which-first/attention-check-or-brain-training.html) → new “Try a free attention-to-detail exercise before choosing” handoff → [five-question exercise](https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html) → official US/Canada App Store pages.
+- **Audience/value:** adults, educators and groups get five interactive attention/task-switching questions, reasoning, group-use guidance, Moodle GIFT and offline HTML before the download ask.
+- **Validation:** official ID `6795311726`; iPhone; free with optional IAP/subscription; no account; short timed practice; result is not medical or diagnostic.
+- **Rights/cost:** owned pages; $0; no commission, outreach, third-party account or metadata work.
+- **Tracking:** public buttons verified with valid `pt=129123876&ct=detail-web&mt=8`. Dedicated `ct=attn-detail-exercise` is committed for US/Canada in `034339325f7dd16568841f934081def77924f5e8`, and its Pages build succeeded, but CDN propagation was still pending at 19:49 EST. Do not count that dedicated token as live until observed publicly.
+- **Commits:** guide `102730bf5405d093fead61c48cc47169f0192538`; claim `af5e3382099ba7ab74093855e41473a7a619319e`; receipt `bf84e95836fc797f79397bd2690d057eeef0da4a`.
+- **Baseline:** 0 provable visits; 0 provable downloads; $0 provable paid results; QA excluded.
+- **Measurement:** no new 48-hour, 7-day or 14–28-day window matured in this short round. Review Dec. 9, Dec. 14 and Dec. 21–Jan. 4; report visits, downloads and paid results separately.
+- **Pending reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story. Worth the Dock remains unavailable.
+- **Next coverage:** re-check dedicated-token propagation, then rotate to another unclaimed Dec. 1 app rather than extending this route.
