@@ -134,7 +134,8 @@ jobs:
                   for anchor in anchors:
                       store(anchor["href"],anchor["data-market"],app,"lr-"+lang+"-tool")
                   pricing = doc.matches("a","data-plan-market")
-                  assert {a["data-plan-market"] for a in pricing} == markets, url
+                  expected_markets = markets | ({"co"} if name == "call" and lang == "es" else set())
+                  assert {a["data-plan-market"] for a in pricing} == expected_markets, url
                   for anchor in pricing:
                       store(anchor["href"],anchor["data-plan-market"],app,"lr-"+lang+"-plans")
               return alt, ids, paid
@@ -282,7 +283,9 @@ jobs:
                       for tool in ("parking","call","gate"):
                           visit(lang+"/"+tool+".html#plans")
                           expect(page.locator("#plans")).to_have_attribute("open","")
-                          expect(page.locator("#plans .local-listings a")).to_have_count(5)
+                          expect(page.locator("#plans .local-listings a")).to_have_count(6 if lang == "es" and tool == "call" else 5)
+                          if lang == "es" and tool == "call":
+                              tracking(page.locator('#plans [data-plan-market="co"]').get_attribute("href"),"co","lr-es-plans","6830901901")
                           assert page.locator("#plans dt").count() == (3 if tool == "parking" else 2)
                       assert not errors, errors
                       context.close()
