@@ -1,16 +1,24 @@
 # Moteparade × ORMTA free ear-training resource
 
-- Status: RESERVED
+- Status: SUBMITTED — awaiting editorial review
 - Claimed: 2026-12-08 13:41 EST
+- Submitted: 2026-12-08 13:45 EST
 - App: Moteparade
 - Apple app ID: 6826991814
 - Outlet: Ontario Registered Music Teachers' Association (ORMTA) — Free Teaching Resources
 - Audience: Ontario studio music teachers and their students
 - Route: invited single-resource email to communications@ormta.org
 - Resource: https://funappsworld.github.io/pocket-field-tools/sound-counter/music-box-same-or-different.html?via=ormta
+- Native receipt: Gmail message `1a256f9c1e3662cc`, thread `1a256f9c1e3662cc`, verified in Sent
+- Subject: `Free browser ear-training game for ORMTA’s teaching resources`
 - Independence: qualified teaching-resource route; not a game directory, generic app directory, or owned-only placement
-- Duplicate check: no GitHub claim/receipt and no Gmail message for ORMTA, communications@ormta.org, Moteparade, or this resource at reservation time
+- Duplicate check: no GitHub claim/receipt and no Gmail message for ORMTA, communications@ormta.org, Moteparade, or this resource before submission
 - Terms/cost: ORMTA states it receives no compensation for Free Teaching Resources listings; no spend, commission, affiliate, exclusivity, or hosting grant requested
-- Rights: Honest Little Apps owns the browser activity, code, and original exercise audio; outlet is invited only to evaluate and link to the public URL
-- Baseline: 0 attributable visits, 0 attributable downloads, 0 attributable paid results
+- Rights: Honest Little Apps owns the browser activity, code and original exercise audio; ORMTA was invited only to evaluate and link to the public URL
+- Product validation: live browser round reached its enabled Same/Different decision state; no account or purchase required
+- Store validation: Apple US/Canada ID `6826991814`; free download; first 20 Parade boards, Songbook Volume I and Workshop free; optional extras are one-time purchases; no ads, subscriptions, accounts or tracking
+- Tracking: provider `129123876`; US `mote-ormta-ear-us`; Canada `mote-ormta-ear-ca`; both verified live on the `via=ormta` route
+- Baseline at submission: 0 attributable visits, 0 attributable downloads, 0 attributable paid results
 - Measurement windows: 48 hours (2026-12-10), 7 days (2026-12-15), 14–28 days (2026-12-22 through 2027-01-05)
+- Success gate: verify public ORMTA listing first; then expand only if this campaign produces at least 5 first-time downloads within a valid 24-hour attribution window or a comparably strong teacher referral signal
+- Rotation rule: Moteparade's latest verified independent public placement remains Get Indie Apps (2026-11-28) until ORMTA publishes the resource
