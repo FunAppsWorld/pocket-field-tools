@@ -16,7 +16,7 @@
     flippity: 'recall-flippity', mix: 'recall-mixer', wix: 'recall-listen',
     notebook: 'recall-notebook', guide: 'recall-guide', shared: 'recall-share',
     github: 'recall-github', question: 'recall-question', anki: 'recall-anki',
-    'emerging-america': 'pr-history-enews'
+    'bible-guide': 'recall-bible-guide', 'emerging-america': 'pr-history-enews'
   }));
   const campaign = campaigns.get(params.get('via'));
   function route(href) {
