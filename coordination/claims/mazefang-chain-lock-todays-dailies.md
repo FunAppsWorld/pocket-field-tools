@@ -1,3 +1,9 @@
 # MazeFang · The Chain Lock / Today's Dailies
 
 Reserved Dec 8 at 15:00 UTC. Candidate: independently discoverable daily Math & Logic directory for the existing browser puzzle. Dedup exact game and URL. Free native link-only intake without account, contact details, purchase or rights. Distinct from existing SlowDen and the forty-chamber browser demo. No existing web source or Apple settings changes.
+
+**Submitted once December 8, 2026, 15:00 UTC checkpoint; pending editorial review.** [Today's Dailies](https://todaysdailies.com/submit) returned **“Thanks. It’s in the queue.”** Signed-out native form, with game name The Chain Lock, Math & Logic, brand-disclosed note, and [original browser URL](https://youneedthisapp.github.io/daily-chain-lock-puzzle.html). Optional email blank. Exact name search showed zero existing games before submission. No account, price, badge, upload, license change or paid feature. Requested an ordinary external link. The [existing SlowDen placement](https://slowden.com/games/the-chain-lock/) dated Nov 29 is separate and is not a new result.
+
+**QA.** Signed-out Chrome opened the December 8 board and solved it by keyboard in three moves, matching par. Verified the pre-solve and solved App Store buttons carry the U.S. MazeFang ID 6819705249 and generic `chain-lock-page` / `chain-lock-solved` campaigns; neither provides directory-specific install attribution. Exact independent U.S./Canada storefront requests returned HTTP 200 for that ID. Browser page is canonical. App catalog check: U.S./Canada identical 50 IDs; Quiz My Page is still newest. No new listing, indexing, referral, installs, conversion or MRR is confirmed.
+
+**Next check.** Look in the existing growth sprint on or after Dec 14 for the named directory entry and its actual outbound URL. Do not resend or claim the site. If listed, verify whether it links to the browser game directly and report results separately from the existing SlowDen route.
