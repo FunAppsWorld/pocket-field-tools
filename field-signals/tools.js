@@ -388,17 +388,40 @@
       $("#next").disabled=true;
       result(prompts[current]);
     }
+    const audioStatus = $("#audio-status");
+    let activeVoice = null;
+    function stopReading() {
+      const wasReading = activeVoice !== null;
+      activeVoice = null;
+      if (wasReading) window.speechSynthesis.cancel();
+      audioStatus.textContent = "";
+    }
     action("#play", () => {
-      if (!("speechSynthesis" in window)) return result("Device reading is unavailable.", ["Open the transcript to complete the round."]);
-      speechSynthesis.cancel();
+      if (!window.speechSynthesis || typeof SpeechSynthesisUtterance !== "function") {
+        return result("Device reading is unavailable.", ["Open the transcript to complete the round."]);
+      }
+      stopReading();
       const voice = new SpeechSynthesisUtterance(calls[current][0]);
       voice.lang = "en-US";
       voice.rate = .93;
-      voice.onerror = () => { $("#audio-status").textContent = "Device reading is unavailable. Open the transcript."; };
-      speechSynthesis.speak(voice);
-      $("#audio-status").textContent = "Reading with this device\u2019s English voice.";
+      const finish = (message) => {
+        if (activeVoice !== voice) return;
+        activeVoice = null;
+        audioStatus.textContent = message;
+      };
+      const unavailable = "Device reading is unavailable. Open the transcript.";
+      voice.onend = () => finish("");
+      voice.onerror = () => finish(unavailable);
+      activeVoice = voice;
+      audioStatus.textContent = "Reading with this device\u2019s English voice.";
+      try { window.speechSynthesis.speak(voice); }
+      catch { finish(unavailable); }
     });
-    action("#next",()=>{current=(current+1)%calls.length;begin();});
+    action("#next", () => {
+      stopReading();
+      current = (current+1)%calls.length;
+      begin();
+    });
     begin();
   }
 
