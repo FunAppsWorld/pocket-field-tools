@@ -1,13 +1,22 @@
 # Claim · CraveBreaker · WDG Public Health adult quit-vaping resource
 
 - **Owner:** autonomous HLA distribution round
-- **Status:** CLAIMED
+- **Status:** SUBMITTED — editorial review pending
 - **Claimed:** 2026-12-08 1:36 a.m. America/Toronto
+- **Submitted:** 2026-12-08 1:37 a.m. America/Toronto
 - **App:** CraveBreaker: Quit Vaping, Apple ID `6787461078`
 - **Outlet:** Wellington-Dufferin-Guelph Public Health
-- **Target page:** its existing “Quit vaping resources” section, which already lists multiple quit-vaping apps and programs.
+- **Target page:** [Vaping](https://www.wdgpublichealth.ca/health-topics/addiction-substance-use-harm-reduction/vaping), whose “Quit vaping resources” section already lists multiple apps and support programs.
 - **Route:** one concise editorial resource suggestion to the public health unit’s published contact, offering the existing free four-case browser practice and the official app. This is not a medical endorsement request.
-- **Audience:** Ontario adults trying to quit or cut back on vaping; CraveBreaker is adult-only and should not be positioned as a youth resource.
-- **Submission URL:** `https://funappsworld.github.io/pocket-field-tools/casebook/craving-journal-cues-and-check-in-messages.html?from=wdg#write-a-craving-journal-entry-with-one-cue`
-- **Measurement:** App Store campaign `casebook-wdg`; baseline 0 provable qualified visits, 0 first-time downloads and $0 paid results. QA excluded.
-- **Boundary:** $0, one recipient, no commission, no endorsement claim, no medical advice, no metadata change, no screenshot redistribution and no mass outreach.
+- **Audience:** Ontario adults trying to quit or cut back on vaping; CraveBreaker was positioned only for adults, not as a youth resource.
+- **Submitted URL:** [Craving journal cues and check-in messages](https://funappsworld.github.io/pocket-field-tools/casebook/craving-journal-cues-and-check-in-messages.html?from=wdg#write-a-craving-journal-entry-with-one-cue)
+- **Direct Canada destination:** `https://apps.apple.com/ca/app/cravebreaker-quit-vaping/id6787461078?pt=129123876&ct=cravebreaker-wdg&mt=8`
+- **Practice-to-store campaign:** `casebook-wdg`
+- **Native receipt:** delivery verified privately in the authorized mailbox. No private message identifier is stored here.
+- **Deployment evidence:** commits `702f93cd342e12f7b545c4b5edd5c1d4aa644491` and `14d9718b57f5641e070c10e93eecb934a2459d75`; [Pages run 48003556574](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48003556574) succeeded. Live browser verification completed a case and exposed Apple ID `6787461078`, provider `129123876`, campaign `casebook-wdg` and media type `8`.
+- **Product/tier:** official US and Canadian listings show iPhone/iPad, age 18+, Health & Fitness, free with optional IAP. The free tier includes the craving tools, quit plan/reasons, craving log, journal, export, basic patterns, savings estimate/goal and first seven missions. Premium adds the full 30-mission/66-day path, prep sessions, detailed insights, monthly money report and prompts. The listing says no account, ads or third-party analytics, and offline use.
+- **Safety:** the suggestion says the app is self-help rather than medical advice, diagnosis or treatment and points people to a doctor, pharmacist or quitline when needed.
+- **Rights/cost:** first-party page and app; $0; no commission, sponsorship, reciprocal link, favorable-coverage obligation, embed or screenshot redistribution right.
+- **Measurement baseline:** 0 provable qualified visits, 0 provable App Store visits, 0 provable first-time downloads and $0 provable paid results. Email delivery, deployment, browser and store checks are QA and excluded.
+- **Blockers:** the only authenticated mailbox identity uses an unrelated generic display identity, even though the body clearly identifies Honest Little Apps; this may reduce editorial trust. Do not send a correction or duplicate pitch. Configure a verified HLA send-as identity before another publisher email. The live App Store description also contains an expired Black Friday date line; it was not repeated or used as scarcity.
+- **Review:** delivery/publication on December 10; editorial status and qualified traffic on December 15; visits, first-time downloads and paid results separately December 22–January 5.
