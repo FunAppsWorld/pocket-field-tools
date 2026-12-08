@@ -1,3 +1,9 @@
 # Three focus guides · clean practice paths
 
-RESERVED Dec 8 08:30 UTC. Replace legacy external first-use links for Attention Age, SkillArena and Time Debt with three existing distinct practice activities. Add tightly scoped campaign tags for guide referrals. Do not change other entry points or existing independent placements.
+**LIVE Dec 8 2026 · $0.** Replaced the three legacy Wix CTAs in existing screenshot guides with useful first-party practice. No new SEO pages, third-party placements or App Store changes. Chrome followed all three from the guides, tested keyboard reveals or ordering, and observed the exact tagged app links. All six US/CA exact campaign destinations returned HTTP 200. The narrow script checks page, known activity ID and exact Apple destination before setting the tag; previous direct/other tags are unchanged when this source is absent.
+
+- [Attention Age](https://funappsworld.github.io/pocket-field-tools/through-the-screen/attention-age-focus-test.html#first-practice): untimed middle-arrow question, answer Right; not an assessment. ID 6795311726, `ps-attention-visual`.
+- [SkillArena](https://funappsworld.github.io/pocket-field-tools/through-the-screen/skillarena-focus-training.html#first-practice): order the 4→8→5 locker-code sequence; separate from the recent four-word-memory route. ID 6795713307, `ps-skillarena-visual`.
+- [Time Debt](https://funappsworld.github.io/pocket-field-tools/through-the-screen/time-debt-screen-time-limit.html#first-practice): worked 25−7=18 example where the chosen minimum permits it, no Screen Time changes from this exercise. No interest or 2:1-cost claim. ID 6792393696, `ps-timedebt-visual`.
+
+Commit 7466a91e2b51e5bd3d9e4413154ea5e892f6632f; Pages run 48020294501 completed and all four live responses matched blobs. No traffic, indexed growth, installs or paid results yet. Apple developer still 50 identical IDs US/CA; newest Quiz My Page. Next use a distinct growth channel.
