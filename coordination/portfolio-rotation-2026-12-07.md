@@ -16,7 +16,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Gecko Gulp: Eat & Grow | 6825758988 | 2026-11-28 | Get Indie Apps |
 | GrimeBloom: Island Songs | 6832183767 | 2026-11-28 | Get Indie Apps |
 | MazeFang: Gate Logic Puzzle | 6819705249 | 2026-11-28 | Get Indie Apps |
-| Moteparade | 6826991814 | 2026-11-28 | Get Indie Apps |
+| Moteparade | 6826991814 | 2026-12-08 | [Yokily Arcade](https://yokily.com/en/g/1000079/), four-board link listing and creator credit verified. |
 | Cognilo: Brain Training Games | 6808798253 | 2026-11-30 | StartupBuffer |
 | Dropkin: Water Reminder | 6806471522 | 2026-11-30 | StartupBuffer |
 | FocusPass: App Blocker | 6795610975 | 2026-12-08 | [Plinth issue 181](https://www.ontheplinth.com/pick/181-focuspass), public editorial label and direct Apple link verified Dec 8. |
@@ -550,3 +550,18 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - **One existing publisher:** The [Arabic card](https://heapplay.com/ar/game/fluxo-gravity-runner) records an October 31, 2026 moderator test of several Classic runs in desktop Chrome using a mouse and keyboard, not a native or mobile test. The publisher's dated [Spanish roundup](https://heapplay.com/es-419/blog/no-registration-no-installation-meaning) refers to its catalog snapshot and leads to the [Latin American Spanish card](https://heapplay.com/es-419/game/fluxo-gravity-runner). These are distinct discovery pages on one outlet, not multiple placements.
 - **Indirect App Store route:** HeapPlay sends readers to the [official browser game](https://fluxrun.rork.app/play), which has its own untagged download link to [U.S. Fluxo 6787641780](https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780). Keep separate from Just1More and PlaygroundArcade. If authorized first-party browser analytics ever become available, inspect exact `heapplay.com` incoming referrals there; Apple Web Referrer may see only the first-party host instead. No placement was created, no current plays or attributed installs measured; preserve the existing rotation date.
+
+
+## 2026-12-08 15:35–15:40 EST — Moteparade Yokily publication and attribution fallback
+
+- **Independent placement:** [The Brass Bridge Music Box on Yokily Arcade](https://yokily.com/en/g/1000079/) was accepted and published December 8. It credits Honest Little Apps, describes the four free boards and launches the official hosted game by text link.
+- **Publisher receipt:** Gmail `1a255966e90d311b`, thread `1a25084709afffcf`.
+- **Audience:** players browsing Yokily's independent browser-game and logic-puzzle collections; no account is required to open the free game.
+- **Product/rights:** Moteparade `6826991814` is free upfront in both storefronts. The first 20 Parade boards, Songbook Volume I and Workshop are free; optional extras are one-time purchases. HLA owns the browser game. Yokily links rather than rehosting, embedding or copying assets.
+- **Destination/tracking:** Yokily opens the correct canonical game. Its Apple button reaches ID `6826991814`, provider `129123876`, campaign `mote-bridge-demo`. Yokily stripped the submitted UTM query. A source-specific `mote-bridge-yokily` patch was blocked by write permission (GitHub HTTP 403) and not retried.
+- **Completed distinct fallback:** [Moteparade visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/moteparade.html) now links to Yokily's listing while preserving tracked U.S. and Canadian Apple buttons under `sg-guide`. Commit `144d21d8f6dbe0bc5844556ed6301206d5cc4700`.
+- **Metrics:** 0 proven qualified Yokily visits; 0 proven first-time downloads; $0 proven paid results. Likes/comments were 0 but are not treated as visits. QA excluded.
+- **Review:** delivery December 10; qualified traffic December 15; downloads and paid results December 22–January 5. Five Apple-reported first-time downloads in 28 days justify replication.
+- **Independent seven-day funnel check:** MarkdownList reported Pocket Workpad had 2 listing visitors and sent 1 site click in its first week. This is a 50% listing-to-site click rate on a denominator of 2, not evidence of an app visit, download or paid result. App downloads and paid results remain unknown. The optional badge/newsletter offer was not accepted because listing order does not depend on it.
+- **Catalog:** today's existing reconciliation remains authoritative at 50/50 matching U.S. and Canadian numeric IDs, including Quiz My Page `6843106693`; no duplicate refresh.
+- **Outstanding:** Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review. Worth the Dock remains unavailable. ORMTA/Moteparade remains pending separately; do not duplicate either outlet.
