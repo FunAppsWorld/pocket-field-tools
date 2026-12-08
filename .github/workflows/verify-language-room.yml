@@ -245,6 +245,21 @@ jobs:
                       expect(result).to_be_visible()
                       tracking(result.locator("a").first.get_attribute("href"),"us","lr-"+lang+"-"+source,app)
                       assert result.locator("[data-details]").get_attribute("href") == "#app-"+app
+                      visit(lang+"/")
+                      page.locator("[data-query]").fill("Quiz My Page")
+                      match = page.locator("[data-search]:visible")
+                      expect(match).to_have_count(1)
+                      match.click()
+                      quiz = "6843106693"
+                      quiz_card = page.locator("#app-"+quiz)
+                      expect(quiz_card).to_be_visible()
+                      for country in ("fr","ca","mx","es","us"):
+                          page.locator("select[data-market]").select_option(country)
+                          page.locator('[data-scenario][data-id="'+quiz+'"]').press("Enter")
+                          tracking(quiz_card.locator("[data-out]").get_attribute("href"),country,"lr-"+lang+"-web",quiz)
+                          tracking(page.locator("[data-result] .button").get_attribute("href"),country,"lr-"+lang+"-choice",quiz)
+                      quiz_card.locator("summary").press("Enter")
+                      expect(quiz_card.locator("details > p")).to_contain_text("rayon" if lang == "fr" else "radio")
                       visit(lang+"/parking.html")
                       expect(page.locator("#leave")).to_contain_text("00:20")
                       page.locator("#walk").fill("70")
