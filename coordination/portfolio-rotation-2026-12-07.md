@@ -220,3 +220,23 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Pending reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story. Worth the Dock remains unavailable.
 - **Distinct-channel check:** Metricool had no connected social network. The only other available social connection was an ambiguously identified YouTube account, so no activity was taken because Little to Big is explicitly excluded. No draft or schedule was counted.
 - **Next coverage:** re-check dedicated-token propagation, then rotate to another unclaimed Dec. 1 app rather than extending this route.
+
+
+## 2026-12-07 20:35–20:42 EST — Body Unpacked food-to-body evidence lab
+
+- **App:** Body Unpacked: Health Atlas (`6819135509`)
+- **Rotation:** excluded the fresh Attention Age, Blip and Sumbriska/Everdle work plus active EchoMallow, Number Beasts, MazeFang and Moteparade claims. Body Unpacked had no active claim; its last verified independent placement was StartupBuffer on Dec. 1.
+- **Catalog:** reused the authoritative Dec. 7 US/Canada reconciliation of **50 matching numeric IDs** for developer `6787461080`; no duplicate same-day pass. Quiz My Page `6843106693` remains covered by recent placements/reviews.
+- **External outlet screened:** [edshelf Add Tool](https://edshelf.com/add-tool/) is free and educator-specific, but the fields were disabled until account creation/sign-in. No account, transmission or submission occurred; it is a blocker, not a placement.
+- **Live placement:** the [One Detail hub](https://funappsworld.github.io/pocket-field-tools/one-detail/) now exposes [Food → nutrient → body: five evidence checks](https://funappsworld.github.io/pocket-field-tools/one-detail/food-nutrient-body-evidence-questions.html), then hands off to the official regional App Store pages.
+- **Audience/value:** secondary biology, health and nutrition-literacy teachers/students, introductory postsecondary learners and curious adults receive five interactive, worked evidence checks before the app recommendation.
+- **Evidence/rights:** iron, calcium, vitamin B12 and vitamin C explanations link to NIH Office of Dietary Supplements sources. HLA owns the page, copy, code and app; facts are paraphrased and cited, with no third-party asset redistribution.
+- **Product/tier:** free with optional Pro IAP/subscription. Free includes Atlas/reference, Explore, Physiology Lab, Evidence Lens, three body systems, five daily reviews, Daily Body Case and three nutrient journeys. No account, ads, analytics or cloud AI. General education only, not diagnosis or personal treatment advice.
+- **Tracking:** US `pt=129123876&ct=body-evidence-lab-us&mt=8`; Canada `pt=129123876&ct=body-evidence-lab-ca&mt=8`; numeric ID `6819135509`.
+- **Verification:** public hub showed 54 questions across nine sets and the new card. A complete 5/5 run updated progress and score; both regional store URLs displayed the expected ID and campaigns. QA is excluded.
+- **Commits:** page `b8a5faa723896bd14c0ec910602bc2d1012084df`; hub `4acb94923dce2c91ccb7c147b5eb8837cf24cd4b`; claim `c208d10fca6ead7e1e6fefe7f5ff94872d605496`; receipt `25fe723255bb7161fb96c6596307733b63ac35db`.
+- **Baseline:** 0 provable visits; 0 provable downloads; $0 provable paid results; $0 spend.
+- **Measurement:** Dec. 1 StartupBuffer reaches seven days Dec. 8. This new route reaches 48 hours Dec. 9, seven days Dec. 14, and 14–28 days Dec. 21–Jan. 4. No mature attributable result was available; missing Apple data remains unknown.
+- **Publisher replies:** no new decision from Squapp, Tapbookapps, TeachersFirst or Daily Game Hub. Guild remains accepted but not yet publicly shared. Worth the Dock remains unavailable.
+- **Outstanding reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story.
+- **Next coverage:** rotate to another unclaimed Dec. 1 app. Do not resubmit Body Unpacked to edshelf or extend this route before its first evidence window.
