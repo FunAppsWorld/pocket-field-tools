@@ -6,6 +6,8 @@ The [Wayfold Practice Shelf hub](https://funappsworld.github.io/pocket-field-too
 
 A dedicated workflow verifies the live section and both campaign strings before sending that canonical URL to IndexNow. The workflow's HTTP result is evidence of search notification only, not indexing, ranking, traffic or a download.
 
+Publication evidence: page commit `1966b3ce781a473ad12fbfc6b3ec39b58d121a19`; successful [verification and IndexNow run 48097060174](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48097060174). Live browser verification observed the handoff and both exact regional campaign URLs. The earlier workflow-creation run fired before the page commit and failed; it is not counted.
+
 ## Validation and independence
 
 - Daily Apple reconciliation was reused rather than duplicated: U.S. 50/50 and Canada 50/50 exact IDs, Quiz My Page included, [run 47996221998](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998).
