@@ -1,3 +1,8 @@
 # GrimeBloom · hear the four candidate melodies
 
 Claimed Dec 8 21:30 UTC. Improve the existing shareable Half the Clues two-player round so both partners can listen to each candidate before guessing; preserve separate clues and post-solve Apple handoff. No new thin page or repeat submission.
+
+## Outcome
+Published live at [The Missing Island Melody](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-missing-island-melody.html). The shared two-person puzzle has four original locally synthesized note previews, with a printed-note fallback, switch/stop, and no playback until clicked. Only active during the answer phase; nothing is submitted by listening. Signed-out keyboard checked pass from Card A to B, answer view, playback UI for 1 then 2, Stop, wrong answer, natural end of 4, then correct solve. Mock-audio test checked pitches and disconnect on switching/stop/leaving the phase. Browser reported the existing partner link copied; clipboard bytes and mobile audio hardware were not independently verified. Exact tagged `hc-play` US/CA Apple links (6832183767) both HTTP 200; original canonical/sitemap retained, no noindex added. Commit 446188a883fab1958ae14c41e00bf5864bc51b93, exact public blob b85d6f02128f90c0fed3df9accfa4e167f354d55, Pages run 48166280340. IndexNow workflow 48166280027 green, no endpoint/indexing claim.
+
+Separate editorial screening: Rolando Gómez’s compendium requires a full name and email, so no submission. Daily Games to Play requires email/terms and this one-round puzzle is not daily; no submission. Existing JoyStumble, Just1More, Daily Game Hub, DleGamesHub and Music Teacher Guild paths are not duplicated. No measured installs or MRR.
