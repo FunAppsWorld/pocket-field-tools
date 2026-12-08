@@ -1,0 +1,2 @@
+# DinnerHandy · share the exact dinner
+Reserved December 8 at 05:30 UTC. Fix the Rotisserie Chicken Dinner Idea Picker share link so the recipient sees the same specific warm/cold choice, staple, and time budget. Do not duplicate the half-recipe calculator. No private text or analytics; existing regional Apple campaigns stay source-specific.
