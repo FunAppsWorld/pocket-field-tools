@@ -4,6 +4,7 @@
   const all = (root, selector) => Array.from(root.querySelectorAll(selector));
   const params = new URLSearchParams(location.search);
   const cards = all(document, 'article.exercise');
+  if (params.get('from') === 'thinking-guide') all(document, 'a.app-link').forEach(link => { const store = new URL(link.href); store.searchParams.set('ct','ps-thinking-guide'); link.href = store.href; });
   const formatDate = date => [date.getFullYear(), String(date.getMonth()+1).padStart(2,'0'), String(date.getDate()).padStart(2,'0')].join('-');
   const rawDate = new Date();
   const today = formatDate(rawDate);
