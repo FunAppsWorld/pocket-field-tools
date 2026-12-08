@@ -591,3 +591,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** MarkdownList listing visitors 2; site clicks 1. Qualified Sumbriska note opens, App Store visits, first-time downloads and paid results unknown. Apps for Good traffic/downloads/paid results unknown. QA excluded.
 - **Reviews:** delivery December 10, qualified traffic December 15, and downloads/paid results separately December 22–January 5. Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain pending; Worth the Dock remains unavailable.
 - **Receipt:** [Quiz My Page + Sumbriska final round](final-round-2026-12-08-1755-qmp-sumbriska.md).
+
+## December 8, 23:00 UTC — Indie App Catalog exclusion and Learning listing recheck
+
+- **Indie App Catalog** (indieappcatalog.com, distinct from Indie Apps and Get Indie Apps) rejected one public bare-URL submission before a receipt, citing a flag on this Apple developer account. Its page names possible examples but no specific cause. Treat it as closed for the portfolio. No retries, alternate submission routes or appeal. [Claim](claims/quiz-my-page-indie-app-catalog.md).
+- Signed-out browser independently confirmed the already-recorded [Apps for Good Learning listing](https://appsforgood.directory/app/quiz-my-page) and exact untagged Singapore Apple destination for Quiz My Page 6843106693. Existing first-party guide still links it and iApp4Me. Count Apps for Good once and keep December 10/15 review dates. No attributable installs or paid results.
