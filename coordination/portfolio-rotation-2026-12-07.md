@@ -514,3 +514,16 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** 0 provable qualified visits, 0 App Store visits, 0 first-time downloads and $0 paid result at baseline. QA excluded. Family Ready's December 1 independent-placement date stays unchanged.
 - **Reviews/outstanding:** review December 10, December 15 and December 22–January 5. Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr and the recorded publisher queues remain open; Worth the Dock remains unavailable.
 - **Receipt:** [Family Ready final round](final-round-2026-12-08-1248-family-ready.md) and [claim](claims/family-ready-offline-planner-kit-count.md). Next route must use a different app and distribution surface.
+
+## 2026-12-08 1:38–1:48 p.m. EST — Moteparade × ORMTA teaching-resource submission
+
+- **Native action:** sent one invited free-resource submission to the Ontario Registered Music Teachers' Association for the live [Music Box: Same or Different?](https://funappsworld.github.io/pocket-field-tools/sound-counter/music-box-same-or-different.html?via=ormta) activity. Gmail receipt `1a256f9c1e3662cc`; editorial decision pending, not listed.
+- **Audience/value:** Ontario studio music teachers and students receive an account-free listening warm-up using two original music-box patterns and a same/different decision.
+- **Attribution:** Apple ID `6826991814`, provider `129123876`, media `8`, campaigns `mote-ormta-ear-us` and `mote-ormta-ear-ca`; both regional handoffs verified live on the submitted route.
+- **Features/tier/rights:** Moteparade is free to download; first 20 Parade boards, Songbook Volume I and the whole Workshop are free; optional extras are one-time purchases. HLA owns the activity, code and original exercise audio. ORMTA was invited only to evaluate and link.
+- **Terms:** ORMTA states it receives no compensation for Free Teaching Resources listings. No fee, commission, affiliate, exclusivity, account, attachment, rehosting, App Store metadata or mass outreach.
+- **Daily catalog:** reused successful run `47996221998`: US 50/50 and Canada 50/50 numeric IDs, no difference, Quiz My Page `6843106693` present.
+- **Metrics:** baseline is 0 proven qualified visits, 0 proven App Store visits, 0 proven first-time downloads and $0 proven paid results. QA excluded. Pending editorial review is not a placement, so Moteparade's independent-placement date remains November 28.
+- **Reviews:** December 10, December 15 and December 22–January 5. Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr and ORMTA remain pending; Worth the Dock remains unavailable.
+- **Receipt:** [Moteparade × ORMTA final round](final-round-2026-12-08-1348-moteparade-ormta.md); [claim and native receipt](claims/moteparade-ormta-ear-training.md).
+- **Next:** do not repeat ORMTA or immediately duplicate the same activity across teacher associations. Rotate to another underserved app and a different surface after checking current claims and replies.
