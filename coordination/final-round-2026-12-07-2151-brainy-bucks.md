@@ -17,7 +17,7 @@ This is distinct from the Sleepward editorial submission completed earlier in th
 
 ## Product and rights validation
 
-Brainy Bucks (`6788619891`) is free upfront on iPhone and iPad for iOS/iPadOS 18+. The free tier includes one adaptive daily quest plus three extra quests, hints, second tries, spaced review, a weekly summary/learning plan, a Brain Buddy, one real-life reward and starter activities. Optional Plus expands quests, libraries, reports, activity collections and profile/features. The official listing states no ads and no accounts.
+**Correction recorded December 8:** Brainy Bucks (`6788619891`) is paid upfront on iPhone and iPad for iOS/iPadOS 18+: US$2.99 and CA$3.99 at the latest official storefront check, with optional in-app purchases. The free tier includes one adaptive daily quest plus three extra quests, hints, second tries, spaced review, a weekly summary/learning plan, a Brain Buddy, one real-life reward and starter activities. Optional Plus expands quests, libraries, reports, activity collections and profile/features. The official listing states no ads and no accounts.
 
 HLA owns the source page, copy and internal practice resources. The JeopardyLabs activity was already published by HLA and is linked, not copied. No third-party account, submission, fee, paid API, commission or new obligation was created.
 
