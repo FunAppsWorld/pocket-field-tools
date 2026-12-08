@@ -8,7 +8,7 @@ Audience: readers comparing a daily men’s devotional, a situational Bible app 
 
 Attribution: via=bible-guide maps to Apple campaign recall-bible-guide while retaining provider 129123876 and media type 8. Signed-out verification observed the U.S. and Canadian destination links for numeric ID 6820775927 with the exact campaign, plus the result-stage U.S. handoff after revealing the worked answer.
 
-Evidence: guide commit cc9b541ab860fc52c2bbee07bd49fb996af685a2; attribution commit e04a1d6589ea8bf2985eaa3412ada9df5c6be46f. Workflow 48061739884 completed successfully and workflow 48061740078 completed successfully. The live page initially showed the previous version, then exposed the new route after deployment propagation.
+Evidence: guide commit cc9b541ab860fc52c2bbee07bd49fb996af685a2; attribution commit e04a1d6589ea8bf2985eaa3412ada9df5c6be46f. Workflow 48061739884 completed successfully; workflow 48061740078 returned `IndexNow HTTP 200 for 1 URLs`. The live page initially showed the previous version, then exposed the new route after deployment propagation.
 
 Catalog/features/rights: reused December 8 run 47996221998 (US 50/50; Canada 50/50; no numeric-ID differences; Quiz My Page 6843106693 present). Official Apple pages list Lampstep free upfront with optional IAP, iPhone/iPad, developer James Gray, no data collected; free includes SOS, Today’s Fork, the evening check-in and Proverb of the Day. The web comparison, practice cards and screenshots are first-party; World English Bible quotations are public domain.
 
