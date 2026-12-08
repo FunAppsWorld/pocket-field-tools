@@ -42,7 +42,7 @@ on:
       - 'contour-interval-practice.html'
       - 'pause-text-with-return-time.html'
       - 'chords-in-c-major.html'
-      - 'rotating-family-call-planner.html'
+      - 'rotating-family-call-planner.html'\n      - 'screen-time-reality-check.html'
       - 'next-step/material-cost-quote-contingency-calculator.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
@@ -78,7 +78,7 @@ jobs:
               with urlopen(Request(url, headers=headers), timeout=15) as r:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
-          focused = ["contour-interval-practice.html","pause-text-with-return-time.html","chords-in-c-major.html","rotating-family-call-planner.html","next-step/material-cost-quote-contingency-calculator.html"]
+          focused = ["contour-interval-practice.html","pause-text-with-return-time.html","chords-in-c-major.html","rotating-family-call-planner.html","screen-time-reality-check.html","next-step/material-cost-quote-contingency-calculator.html"]
           def page(path):
               if path in focused: return True
               if path == "oficina-br/" or re.fullmatch(r"oficina-br/[a-z0-9-]+\.html", path): return True
