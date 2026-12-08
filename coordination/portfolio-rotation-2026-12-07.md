@@ -39,7 +39,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Number Beasts: Bond Lab | 6817125699 | 2026-12-01 | StartupBuffer |
 | PastRush: History Detective | 6818795908 | 2026-12-01 | StartupBuffer |
 | RoomMend: Safer Home Plans | 6820106548 | 2026-12-01 | StartupBuffer |
-| RushOrb: Storm Atlas | 6819697945 | 2026-12-01 | StartupBuffer |
+| RushOrb: Storm Atlas | 6819697945 | 2026-12-08 | [Plinth App of the Day](https://www.ontheplinth.com), authenticated publisher notice `1a2536b77bf3db29`; public feature announced December 8 UTC. |
 | ScopeBid: Estimate & Invoice | 6796729890 | 2026-12-01 | StartupBuffer |
 | SecondYes: Second Date Planner | 6806461390 | 2026-12-01 | StartupBuffer |
 | SkillArena: Focus Training | 6795713307 | 2026-12-01 | StartupBuffer |
@@ -276,3 +276,21 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Measurement:** review Dec. 9, Dec. 14 and Dec. 21–Jan. 4; report visits, downloads and paid results separately.
 - **Receipt:** [Brainy Bucks educator-starter handoff](final-round-2026-12-07-2151-brainy-bucks.md).
 - **Next coverage:** preserve and measure this route; rotate to another unclaimed Dec. 1 cohort app rather than extending Brainy Bucks before evidence matures.
+
+
+## 2026-12-07 21:55–21:57 EST — RoomMend free-practice handoff
+
+- **App:** RoomMend: Safer Home Plans (`6820106548`)
+- **Rotation:** skipped heavily covered Fluxo and Dear You after duplicate/outreach checks. RoomMend had no active claim and its last verified independent placement remained StartupBuffer on December 1.
+- **Live route:** the established [family emergency card or home-fix comparison](https://funappsworld.github.io/pocket-field-tools/which-first/household-emergency-card-or-home-fix-list.html#try-room-workflow) now offers four free browser cases before the download decision, links the [RoomMend practice collection](https://funappsworld.github.io/pocket-field-tools/casebook/room-walkthrough-and-maintenance-notes.html?via=home-fix-guide), and exposes exact U.S./Canada store choices.
+- **Audience/value:** adults and families deciding whether a household issue belongs in an emergency plan or a room-specific fix workflow can practice writing a repair request, recalling a doorway detail, labeling before/after photos and choosing a task with a clear follow-up. No account is required.
+- **Product/tier:** Apple U.S. and Canada list RoomMend for iPhone/iPad, free with optional IAP. Every walkthrough, unlimited rooms and notes, fix list, reminders, rechecks, side-by-side compare and room PDFs are free. One-time Plus adds more homes, photos, binder/export tools and the full timeline; no subscription.
+- **Boundary/rights/cost:** first-party pages and app; $0; no account, outreach, commission, sponsorship or third-party redistribution. The page states that RoomMend is not an inspection, certification, fall-risk assessment or medical tool and does not detect hazards in photos.
+- **Tracking:** U.S. `pt=129123876&ct=roommend-home-fix-guide-us&mt=8`; Canada `pt=129123876&ct=roommend-home-fix-guide-ca&mt=8`.
+- **Evidence:** source `c73b1f5912718725dac8b4183cc63a81383fdb50`; Pages run [47974714524](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47974714524) succeeded. Live browser checks observed the new section, all four cases and correct regional Apple ID/developer/free-IAP destinations. Claim: [RoomMend home-fix handoff](claims/roommend-home-fix-guide-handoff.md). Receipt: [final round](final-round-2026-12-07-2157-roommend.md).
+- **Fresh publisher win:** Plinth's authenticated notice `1a2536b77bf3db29` says RushOrb is its App of the Day with a written editorial reason and no pay-to-rank. The RushOrb rotation row advances to the December 8 UTC notice date. No new pitch was sent.
+- **Quiz My Page:** iApp4Me and Get Indie Apps supplied fresh live publisher confirmations. No duplicate action.
+- **Catalog:** the authoritative December 7 U.S./Canada reconciliation remains 50 matching numeric IDs for developer `6787461080`; no duplicate same-day pass.
+- **Metrics:** 0 provable human visits; 0 first-time downloads; $0 paid results at publication. QA excluded.
+- **Outstanding:** Guild/GrimeBloom public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward. Worth the Dock remains unavailable.
+- **Review:** December 9, December 14 and December 21–January 4; report qualified visits, first-time downloads and paid results separately. Rotate next to another unclaimed December 1 app rather than extending RoomMend before evidence matures.
