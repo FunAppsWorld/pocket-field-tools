@@ -260,3 +260,19 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Outstanding reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward. Worth the Dock remains unavailable.
 - **Receipt:** [Sleepward iPhoneApplicationList final round](final-round-2026-12-07-2144-sleepward.md).
 - **Next coverage:** do not duplicate Sleepward editorial outreach while this review is fresh; rotate to another unclaimed Dec. 1 cohort app or a distinct non-editorial route.
+
+
+## 2026-12-07 21:48–21:51 EST — Brainy Bucks educator-starter handoff
+
+- **App:** Brainy Bucks: Math & Reading (`6788619891`)
+- **Distinct route:** after the Sleepward editorial submission, published an owned teaching-resource handoff rather than another directory pitch.
+- **Live placement:** the established [Pocket Casebook educator page](https://funappsworld.github.io/pocket-field-tools/casebook/for-educators.html#brainy-bucks-starter) now links five worked shopping-math cases, four self-checking phonics/reading cards, the existing HLA-created 25-clue JeopardyLabs money-math game and both regional App Store destinations.
+- **Audience:** teachers, tutors and families looking for free browser practice and LMS-ready question banks.
+- **Product/tier:** iPhone/iPad, iOS/iPadOS 18+; free daily adaptive quest plus three extra quests, hints, second tries, spaced review and starter parent features. Optional Plus expands quests, library, reports, activities and profile/features. No ads or accounts.
+- **Rights/cost:** first-party page, copy and internal resources; existing public JeopardyLabs activity linked, not copied. $0; no account, external submission, paid API, commission or obligation.
+- **Tracking:** U.S. `pt=129123876&ct=brainy-educator-starter-us&mt=8`; Canada `pt=129123876&ct=brainy-educator-starter-ca&mt=8`.
+- **Evidence:** commit `ad5a35f85cd590d4c248ad52799446eed6d9c16c`; Pages run `47973259908` completed successfully; live browser verification observed the section and exact regional campaign URLs.
+- **Baseline:** 0 provable human visits; 0 first-time downloads; $0 paid results; $0 spend. QA excluded.
+- **Measurement:** review Dec. 9, Dec. 14 and Dec. 21–Jan. 4; report visits, downloads and paid results separately.
+- **Receipt:** [Brainy Bucks educator-starter handoff](final-round-2026-12-07-2151-brainy-bucks.md).
+- **Next coverage:** preserve and measure this route; rotate to another unclaimed Dec. 1 cohort app rather than extending Brainy Bucks before evidence matures.
