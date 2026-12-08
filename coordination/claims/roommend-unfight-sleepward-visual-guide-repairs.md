@@ -1,3 +1,11 @@
 # Three visual guide practice handoffs · RoomMend, UnFight, Sleepward
 
 Reserved Dec 8 after source and shared claim checks. Batch replacing precisely one legacy main practice exit per screenshot guide with a closely matching, already-live first-party exercise. Keep existing catalog, old guide sections, other tracks, screenshots, privacy and app campaigns unchanged. Not the Sleepward press repair, RoomMend comparison handoff or UnFight friend-share work.
+
+**Live Dec 8.** Signed-out browser followed the three new links to their original owned activities. Only one legacy practice exit and the adjacent example changed per guide. Other links and App Store tags remained intact.
+
+- [RoomMend](https://funappsworld.github.io/pocket-field-tools/through-the-screen/roommend-safer-home-plans.html#repair-photo-example) → the existing captioned repair-photo lesson; keyboard seek reached 9.5 s, English captions were present (MP4 206 and VTT 200), and both `wom-watch` links refer to Apple ID 6820106548.
+- [UnFight](https://funappsworld.github.io/pocket-field-tools/through-the-screen/unfight-couples-marriage.html#pause-text-example) → the existing pause-text builder; an 8:30 p.m. draft copied correctly, nothing was sent, and its U.S./Canada web campaign targets remain ID 6794421070. This is not the separate friend-share issue.
+- [Sleepward](https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html#three-night-example) → the existing stopping-point exercise; test exported three all-day entries (Dec 10–12) and retained `ps-299594-c1` for Apple ID 6796299594. Unrelated press-kit link remained intact.
+
+Source `4a1862a6d931842a045637889d75bddeecc0c5cb`, [Pages 48103322413](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48103322413); all three public blobs matched and all six URLs are sitemapped. [IndexNow run 48103324418](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48103324418) returned HTTP 200 for the three revised pages. Exact Apple URL IDs/params were verified in markup and rendered exits; the repeat live Apple response sweep was rate-limited and not rerun. No index coverage, referrals, downloads, MRR, external placements or native edits claimed.
