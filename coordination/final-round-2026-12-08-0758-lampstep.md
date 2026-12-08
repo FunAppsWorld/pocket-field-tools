@@ -25,7 +25,7 @@ Provider 129123876 and media type 8 are preserved. The revealed answer’s “Pr
 - Guide commit: cc9b541ab860fc52c2bbee07bd49fb996af685a2
 - Attribution commit: e04a1d6589ea8bf2985eaa3412ada9df5c6be46f
 - Comparison verification workflow: https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48061739884 — success
-- Search notification workflow: https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48061740078 — success
+- Search notification workflow: https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48061740078 — `IndexNow HTTP 200 for 1 URLs`
 - Daily catalog: https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998 — US 50/50 and Canada 50/50; Quiz My Page 6843106693 present.
 
 Official Apple pages identify developer James Gray, free upfront with optional IAP, iPhone/iPad support and Data Not Collected. First-party pages and official screenshots only; World English Bible quotations are public domain. No App Store metadata, paid API, spend, commission, affiliate, personal account, redistribution grant or fabricated urgency was used.
