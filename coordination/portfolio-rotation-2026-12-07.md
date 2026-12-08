@@ -53,7 +53,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Oopsville: Big Consequences | 6823844166 | 2026-12-07 | [Groupfinder — The Village Almanac](https://groupfinder.gg/library/the-village-almanac), verified on the seven-day review. Publication date unknown. |
 | Leaveword: Hiking Trip Planner | 6819138224 | 2026-12-07 | [The Usefuls finalist page](https://theusefulmedia.com/apps/usefuls/2026/leaveword/?ref=leaveword) |
 | Asterfold: Sunset Planner | 6806044403 | 2026-12-07 | Plinth |
-| Quiz My Page | 6843106693 | 2026-12-07 | Get Indie Apps |
+| Quiz My Page | 6843106693 | 2026-12-08 | [iApp4Me](https://iapp4me.com/apps/quiz-my-page), public editorial referral (UTC). |
 
 ## Final round record · December 7, 2026, 9:00 a.m. America/Toronto
 
