@@ -19,7 +19,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Moteparade | 6826991814 | 2026-11-28 | Get Indie Apps |
 | Cognilo: Brain Training Games | 6808798253 | 2026-11-30 | StartupBuffer |
 | Dropkin: Water Reminder | 6806471522 | 2026-11-30 | StartupBuffer |
-| FocusPass: App Blocker | 6795610975 | 2026-11-30 | StartupBuffer |
+| FocusPass: App Blocker | 6795610975 | 2026-12-08 | [Plinth issue 181](https://www.ontheplinth.com/pick/181-focuspass), public editorial label and direct Apple link verified Dec 8. |
 | FORGED: Daily Bible for Men | 6794772046 | 2026-12-07 | [Plinth issue 141](https://www.ontheplinth.com/pick/141-forged), verified December 7. |
 | Attention Age: Focus Test | 6795311726 | 2026-12-01 | StartupBuffer |
 | Body Unpacked: Health Atlas | 6819135509 | 2026-12-01 | StartupBuffer |
@@ -39,7 +39,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Number Beasts: Bond Lab | 6817125699 | 2026-12-01 | StartupBuffer |
 | PastRush: History Detective | 6818795908 | 2026-12-01 | StartupBuffer |
 | RoomMend: Safer Home Plans | 6820106548 | 2026-12-01 | StartupBuffer |
-| RushOrb: Storm Atlas | 6819697945 | 2026-12-08 | [Plinth App of the Day](https://www.ontheplinth.com), authenticated publisher notice `1a2536b77bf3db29`; public feature announced December 8 UTC. |
+| RushOrb: Storm Atlas | 6819697945 | 2026-12-08 | [Plinth issue 174](https://www.ontheplinth.com/pick/174-rushorb), public editorial label and direct Apple link verified Dec 8. |
 | ScopeBid: Estimate & Invoice | 6796729890 | 2026-12-01 | StartupBuffer |
 | SecondYes: Second Date Planner | 6806461390 | 2026-12-01 | StartupBuffer |
 | SkillArena: Focus Training | 6795713307 | 2026-12-01 | StartupBuffer |
