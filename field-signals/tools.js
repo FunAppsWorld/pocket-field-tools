@@ -208,11 +208,12 @@
   function trail() {
     setupCopy();
     bind(f => {
-      const lat = Number(f.get("lat")), lon = Number(f.get("lon"));
+      const a = String(f.get("lat") ?? "").trim(), b = String(f.get("lon") ?? "").trim();
+      const valid = (n, max) => /^-?(?:\d+(?:\.\d+)?|\.\d+)$/.test(n) && Number.isFinite(Number(n)) && Math.abs(Number(n)) <= max;
+      if (!valid(a, 90) || !valid(b, 180)) return result("Use signed decimal latitude and longitude.", ["Enter decimal numbers without compass letters or exponents, then check the map pin."]);
       const name = f.get("meet").trim();
       const when = f.get("when").trim();
       if (!name || !when) return result("Add a meeting label and a return or check-in note.");
-      const a = lat.toFixed(5), b = lon.toFixed(5);
       const point = "https://www.openstreetmap.org/?mlat=" + a + "&mlon=" + b + "#map=17/" + a + "/" + b;
       const box = result("Check the pin before sharing.", ["The coordinates are " + a + ", " + b + ". Opening the map shares those coordinates with OpenStreetMap."]);
       const link = node("a", "Open the map pin", box); link.href = point; link.target = "_blank"; link.rel = "noopener noreferrer";
