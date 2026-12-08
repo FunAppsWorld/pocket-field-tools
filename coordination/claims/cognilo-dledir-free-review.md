@@ -1,0 +1,2 @@
+# Cognilo Daily Puzzle · Dledir
+Dec 8 06:00 UTC reserved for one $0 standard-review form at https://dledir.com/submit. No indexed result, matching email or claim at this outlet. Verify today's official date-seeded browser game and native search before sending. Same game already on Wordleverse and separately pending at Krillionverse; do not repitch either. No account, optional email, paid promotion, badge, embedding or terms exceeding standard listings.
