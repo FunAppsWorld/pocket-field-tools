@@ -1,0 +1,2 @@
+# AheadSignal · TopRankedApps
+Reserved December 8 at 04:30 UTC for one free Cool apps listing (not rankings/editorial). US canonical untagged Apple ID 6830919010. No prior claim/email or indexed result. Confirm native search and verify listing after submit. No account, email, referral code, paid promotion, or voting.
