@@ -1,6 +1,6 @@
 # Brainy Bucks Learnamic listing and review link
 
-**Status:** RESERVED  
+**Status:** LIVE  
 **Reserved:** December 8, 2026, 14:45 EST  
 **App:** Brainy Bucks: Math & Reading (`6788619891`)  
 **Route:** independent Learnamic education listing plus an authorized contextual link from the owned screenshot guide  
@@ -13,3 +13,14 @@ Before release, verify the owned screenshot guide links to the public resource a
 Learnamic's public App Store exit reaches the correct U.S. Apple ID but does not preserve Honest Little Apps provider/campaign parameters. Do not attribute untagged downloads to Learnamic without corroborating evidence. The owned guide keeps `pt=129123876&ct=sg-guide&mt=8`.
 
 At reservation: qualified visits 0; first-time downloads 0; paid results $0. QA excluded. The 48-hour window from publication has passed with no authorized metric surfaced. Review the independent listing at seven days on December 9 and at 14–28 days December 16–30. Expand only on provable audience traffic or at least five attributable first-time downloads within 28 days.
+
+
+## Live verification — December 8, 2026, 14:47 EST
+
+- Owned route: https://funappsworld.github.io/pocket-field-tools/through-the-screen/brainy-bucks-math-reading.html
+- Independent listing: https://www.learnamic.com/learning-resources/brainy-bucks-math-reading
+- Source commit: `0a5f05cbf95a624bc197fdc37b057516d148878a`
+- Rotation commit: `915ccfc911ec9a799a46ec8b0c069837174785e0`
+- Pages deployment: [run 48145902807](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48145902807), completed successfully.
+- Public verification: the Learnamic review link, December 8 price note and both tracked regional Apple links were visible. The Learnamic page showed the correct app, topic/grade/format placement and resource description.
+- Provable results at close: qualified human visits 0; first-time downloads 0; paid results $0. Browser/deployment checks are QA and excluded.
