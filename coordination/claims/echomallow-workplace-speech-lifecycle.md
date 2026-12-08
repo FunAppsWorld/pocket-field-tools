@@ -1,3 +1,5 @@
 # EchoMallow · workplace voice playback
 
-- Reserved December 8, 2026 for the existing changed-meeting-room exercise only. Stop stale device speech on Next and Replay; preserve text and Apple exits.
+- Patch deployed December 8 to the existing [workplace listening lesson](https://funappsworld.github.io/pocket-field-tools/field-signals/changed-meeting-room-english-listening.html), with a versioned script. Next and replay cancel the previous utterance and ignore its later callbacks. The prompts, transcript, classroom edition and both Apple exits are unchanged.
+- Exact pre-fix function reproduced stale playback in a speech fixture. Patched fixture passed early Next, Replay, old callbacks, completion, missing voice, failure and wrap. On the signed-out live page, keyboard answer/Next, new question, clearing the status and the correct new transcript passed. Cloud Chrome could not speak and correctly offered the transcript, so real audible playback on a voice-enabled device remains unverified.
+- Public HTML and script matched source `9029288e88050542c08f097504540c905d748048`; [Pages run 48115889610](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48115889610). U.S. and Canadian tagged App Store links returned 200 at Apple ID 6824098747. No additional placement or measured acquisition outcome.
