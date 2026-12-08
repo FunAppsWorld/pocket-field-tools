@@ -1,3 +1,7 @@
 # Cash Empire · Empire Stage Climb from the screenshot guide
 
 Claimed December 8 22:30 UTC. Surface the existing live Apple challenge from the already-tested first-printer web route. Verify its U.S. and Canadian event pages, preserve ordinary downloads, and automatically hide challenge links outside Apple’s exact window. No App Store changes or duplicate directory submission.
+
+## Published and verified
+
+[Guide challenge section](https://funappsworld.github.io/pocket-field-tools/through-the-screen/cash-empire-clicker.html#empire-stage-climb) gives readers an optional next step into Apple’s active 15-stage Empire Stage Climb. Both marked App Store event pages 200, exact event 6834929450 and parent app 6787609925. Verified Apple serialized dates in both markets: 2026-12-01 05:00 UTC to 2026-12-31 05:00 UTC. Public wording is through Dec 30 Eastern. Signed-out keyboard Enter on Canada opened the exact live event, retaining `cash-stage-guide`; U.S. HTTP/title checked. Browser play and normal App Store buttons remain. The challenge is hidden before start, at cutoff, and without JS; mocked tests verified exact boundary milliseconds, no future wake needed for hide. Browser saves do not transfer. Source cb531ed3436b2d004ab4d3dfe0037f180c8343f1, exact served blob 853ef67211dd171566b4219ce6ea25696aca32f6, Pages 48177513781. IndexNow workflow 48177514727 succeeded, endpoint/actual indexing not claimed. No native changes, no paid work, no independent placement, no attributed downloads or revenue.
