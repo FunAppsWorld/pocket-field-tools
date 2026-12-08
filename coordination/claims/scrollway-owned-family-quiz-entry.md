@@ -1,3 +1,12 @@
 # Scrollway · visual guide to family Bible quiz
 
 Reserved 2026-12-08 23:30 UTC. Repair the visual guide's legacy branded-host handoff, using the existing clue-based web activity and a distinct search-intent entry for parents. Reuse original screenshots and practice pages; no directory resubmission, Apple changes or new indexable shell. Separate existing Gospel.to listing verification from owned work.
+
+**Live, signed-out verification complete.**
+
+## December 8, 23:30 UTC · Scrollway family Bible quiz entry
+
+- **Live $0 owned improvement:** [Family Bible Quiz visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/scrollway-bible-study-game.html#family-bible-quiz) replaces a legacy host with an original one-question keyboard reveal, a citation to Jonah 1 and a playable three-scene quiz. The existing screenshots and other routes remain. Browser confirmed visible new title, single self-canonical, no noindex, no viewport overflow at desktop width, correct handoff and all three answers keyboard-only. Both U.S. and Canadian buttons reached exact Apple ID 6821770165; free install, Daily Challenge free, Family Battle Premium. Existing guide uses <code>sg-guide</code>; existing quiz uses <code>ps-770165-s1</code>. Apple strips visible query at web display; no conversion inference.
+- **Deployment:** source bca43ff42001533a9710a0e47719244347310881, blob 3da12d6411432a350d67205d84b61a2295502182; Pages run 48187720183 succeeded and the revised copy and behavior were observed live. Existing sitemap entry preserved; search notification run 48187720690 succeeded, not indexing evidence.
+- **Existing independent discovery:** [Gospel.to Family card](https://gospel.to/apps/scrollway-bible-study-game) appears in its mobile catalog and links directly to the U.S. Apple ID without campaign. Its rating is sourced from listing copy, not hands-on proof; the app is free to download, not all features free. Date unknown. No edit, receipt, or new publication; no reset to November 19 latest verified independent placement. Keep Lumin and Games For God separate and pending. Evaluate this existing exact domain at the next authorized referrer review if visible; no installs or MRR attributed.
+- **Catalog:** Apple U.S. and Canadian profiles both still show Quiz My Page `6843106693` newest; complete pageable profile exposed the same 40 IDs by both countries. The earlier 50/50 exact API reconciliation remains last full count; this check does not imply removals. [Claim](claims/scrollway-owned-family-quiz-entry.md).
