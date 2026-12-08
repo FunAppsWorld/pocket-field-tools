@@ -1,3 +1,5 @@
 # Cognilo Daily Puzzle — Daily Guessing Games
 
 11:00 UTC Dec 8, 2026: claimed for a free link-only logic directory suggestion. Different outlet from Dledir and Daily Games to Play. No duplicate source or claim found; submit only if native form permits a signed-out brand-only suggestion.
+
+Submitted once on Dec 8, 2026 at the 11:00 UTC checkpoint through https://www.dailyguessinggames.com/submit (Logic & Puzzle). Native success status: “Thanks! We’ll take a look.” Optional email left blank. Free link-only request, no account, no embed authorization, upload, badge or spend. The official game URL https://cognilo.rork.app/daily-puzzle.html responds HTTP 200 and offers a free three-puzzle daily (number, deduction, rotation). Both direct Apple storefronts resolve to app ID 6808798253; the official browser page links untagged to that app. No public listing, ranking, install or revenue confirmed. Check the public directory Dec 15 or later; do not resubmit. US/CA catalog check 50 matching IDs; Quiz My Page newest.
