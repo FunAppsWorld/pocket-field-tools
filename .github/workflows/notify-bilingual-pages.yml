@@ -42,7 +42,8 @@ on:
       - 'contour-interval-practice.html'
       - 'pause-text-with-return-time.html'
       - 'chords-in-c-major.html'
-      - 'rotating-family-call-planner.html'\n      - 'screen-time-reality-check.html'
+      - 'rotating-family-call-planner.html'
+      - 'screen-time-reality-check.html'
       - 'next-step/material-cost-quote-contingency-calculator.html'
       - '.github/workflows/notify-bilingual-pages.yml'
 permissions:
