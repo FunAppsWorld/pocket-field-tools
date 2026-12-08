@@ -29,6 +29,8 @@ Yokily removed the submitted UTM query from its public link. The connected GitHu
 The available route was completed instead: the [Moteparade visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/moteparade.html) now links to Yokily's independent four-board listing. Its direct U.S. and Canadian Apple buttons retain `pt=129123876&ct=sg-guide&mt=8`.
 
 - Guide commit: `144d21d8f6dbe0bc5844556ed6301206d5cc4700`
+- Pages deployment: [48156112045](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48156112045), successful
+- Public readback: Yokily link, December 8 price note and both tracked regional Apple destinations visible
 - [Claim and evidence](claims/moteparade-yokily-publication-and-attribution.md)
 - [Original combined claim](claims/moteparade-yokily-and-verseinview-rehearsal.md)
 
