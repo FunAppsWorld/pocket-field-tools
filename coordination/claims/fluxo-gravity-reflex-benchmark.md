@@ -1,6 +1,6 @@
 # Fluxo · gravity-flip reaction benchmark
 
-- Status: CLAIMED
+- Status: LIVE
 - Claimed: 2026-12-08 5:44 a.m. America/Toronto
 - App: Fluxo: Gravity Runner
 - Apple ID: 6787641780
@@ -12,6 +12,11 @@
 - Official claims allowed: one tap reverses gravity; three modes; daily challenge; offline play; 18 pilots; free download with optional one-time purchases; no subscription
 - Rights: first-party HLA copy and code only; no third-party images or syndication rights
 - Spend / obligations: $0; no account, paid API, commission, affiliate or reciprocal-link obligation
+- Live URL: https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html?v=9e5909d6
+- Contextual source: https://funappsworld.github.io/pocket-field-tools/casebook/gravity-runner-lane-changes-and-flip-counts.html
+- Deployment: https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48043091811
+- Commits: `16f99022abbd19d7f75da286ba1567a7d6d2ae36`, `86fcbdd94c17772edb74febefbe9d6b8f90042cc`, `9e5909d6c2061d9c9afb90f517c8bea62670e053`
+- Verification: live page completed all five rounds and exposed both tracked regional Apple links
 - Baseline attributable results: qualified human visits unknown; App Store exits unknown; first-time downloads unknown; paid results unknown
 - Review dates: 2026-12-10 (48h), 2026-12-15 (7d), 2026-12-22 to 2027-01-05 (14–28d)
 - External route checked first: Indie Apps (indie-apps.com) is a current free independent iOS directory with 2,174 apps and immediate permanent listings, but its agent interface is explicitly read-only and states that listing must be completed by a person in the browser form. No draft or unconfirmed submission will be counted.
