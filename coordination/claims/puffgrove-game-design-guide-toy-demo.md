@@ -1,3 +1,9 @@
 # Puffgrove · from first screenshots to a pet-choice demo
 
 Claimed 2026-12-08 21:00 UTC. Convert the existing screenshot guide for offline virtual-pet seekers from a related mystery alone to a representative choice-and-habit simulator, preserving the two-person puzzle as a secondary route. Verify and deduplicate existing publisher/author posts separately; no outreach or resubmission.
+
+## Verified
+
+- [Guide exercise](https://funappsworld.github.io/pocket-field-tools/through-the-screen/puffgrove-grove-creatures.html#which-toy-won) is live: keyboard Enter reveals 2 pond visits/min versus 1.5 chime visits/min in a fictional example, not proof of preference. The link opens the [existing editable calculator](https://funappsworld.github.io/pocket-field-tools/open-cell/compare-virtual-pet-toy-visits.html?via=puffgrove-screen-guide). Keyboard changed chime count 9→11, its result 15→18.33 per ten minutes, pond unchanged at 20. The original two-person puzzle, device fit, and official screenshots are intact; all three official images HTTP 200. Signed-out Chrome passed; no mobile-device runtime assertion.
+- Guide `sg-guide` and calculator `puffgrove-toy-visits-us/ca` Apple destinations HTTP 200, exact 6823566932. Self canonical and sitemap checked. Source a52f1430af56522869641650b4e9b90801176566, exact public blob 837ea8f0ec5ac1d44c586f89ecf83b4f2c73b4a9, Pages run 48160418830. IndexNow workflow 48160330391 succeeded; actual endpoint acceptance and indexing were not inferred.
+- Existing publisher-authored DEV post, community Listed Startups and automated PlayStore Radar were verified and classified in rotation evidence, commit a5dbd612d903067eb72cb2b1d39113809e5631b2. Existing sound pack and `snd-puffgrove` destination worked. None is a new independent editorial placement. No new submissions, paid steps, native edits, attributed visits, installs, upgrades or MRR established.
