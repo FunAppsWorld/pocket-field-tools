@@ -42,7 +42,7 @@ const parts = {
 const names = Object.keys(parts);
 const options = ['Arc','Chord','Diameter','Radius','Tangent'];
 const campaignSource = new URLSearchParams(location.search).get('via');
-const campaign = {teachersfirst:'qmp-teachersfirst','photo-guide':'qmp-circle-photo-guide'}[campaignSource];
+const campaign = new Map([['teachersfirst','qmp-teachersfirst'],['photo-guide','qmp-circle-photo-guide'],['apexstudy','qmp-apexstudy-circle']]).get(campaignSource);
 if (typeof campaign === 'string') {
   for (const link of document.querySelectorAll('.transfer a[href*="apps.apple.com/"]')) {
     const destination = new URL(link.href);
