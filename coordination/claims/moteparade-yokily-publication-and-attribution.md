@@ -24,3 +24,6 @@ Primary outcome: source-specific first-time downloads. Baseline and denominator 
 - Completed fallback: the [writable Moteparade visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/moteparade.html) now offers Yokily's four-board listing and retains tracked U.S./Canada Apple buttons under `sg-guide`.
 - Source commit: `144d21d8f6dbe0bc5844556ed6301206d5cc4700`.
 - Proven metrics at close: 0 qualified Yokily visits, 0 first-time downloads, $0 paid results. QA excluded.
+
+- Pages deployment: [48156112045](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48156112045), completed successfully.
+- Public readback verified the Yokily link, December 8 price note and both tracked regional Apple destinations.
