@@ -240,3 +240,23 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Publisher replies:** no new decision from Squapp, Tapbookapps, TeachersFirst or Daily Game Hub. Guild remains accepted but not yet publicly shared. Worth the Dock remains unavailable.
 - **Outstanding reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story.
 - **Next coverage:** rotate to another unclaimed Dec. 1 app. Do not resubmit Body Unpacked to edshelf or extend this route before its first evidence window.
+
+
+## 2026-12-07 21:36–21:44 EST — Sleepward iPhoneApplicationList editorial submission
+
+- **App:** Sleepward: Bedtime Routine (`6796299594`)
+- **Rotation:** excluded fresh FocusPass, Quiz My Page/iApp4Me, Family Ready, Body Unpacked, Blip and Sumbriska work. Sleepward had no active claim and its latest verified independent placement was StartupBuffer on Dec. 1.
+- **Catalog:** reused the authoritative Dec. 7 U.S./Canada reconciliation of **50 matching numeric IDs** for developer `6787461080`; no duplicate same-day pass.
+- **Invited external route:** [iPhoneApplicationList’s submission page](https://iphoneapplicationlist.com/submit-iwidget/) invites concise app submissions to `contact@iphoneapplicationlist.com`. No indexed Sleepward listing was located before sending.
+- **Native receipt:** Gmail message/thread `1a25386ae488ae25`, labeled `SENT`, at 21:41 EST. Subject: “Sleepward — a private four-minute evening reset for iPhone and iPad.”
+- **Audience:** iPhone and iPad owners using an independent editorial app-discovery site.
+- **Assets/rights:** the email supplied the verified live [Sleepward screenshot guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html) and granted limited editorial reproduction permission for the three publisher-owned App Store screenshots with attribution.
+- **Product/tier:** iPhone/iPad, iOS/iPadOS 18+; free core evening reset, Brain Dump, tomorrow priorities, Your Hour, routines, Minimal Mode, logs, read-only Apple Health, check-ins and base noise; optional Pro adds remaining world chapters and premium sound/mixer content. No account, ads, analytics or tracking SDKs. Not a medical device; no insomnia diagnosis/treatment claim.
+- **Tracking:** U.S./Canada App Store destinations use `pt=129123876&ct=sleepward-iphone-list&mt=8`.
+- **Cost/obligation:** $0; no payment, commission, sponsorship, reciprocal link or favorable-review obligation.
+- **Publication note:** `press/sleepward.html` was committed at `34d417c5b99c0828cb8144e30a1ee5d99399f059`, but Pages still returned 404 after one recheck. It was not supplied or counted; the already-live screenshot guide was used.
+- **Baseline:** 0 provable visits; 0 provable downloads; $0 provable paid results. Submission is awaiting review, not a published placement. QA excluded.
+- **Measurement:** StartupBuffer’s Dec. 1 Sleepward route reaches seven days Dec. 8; no mature attributable Apple result was available. Review this submission Dec. 9, Dec. 14 and Dec. 21–Jan. 4, reporting visits, downloads and paid results separately.
+- **Outstanding reviews:** Guild public share; public.tools/BookingSolved; AppRater/Puffgrove; Squapp; Tapbookapps; TeachersFirst; Daily Game Hub; Apps for Good/Quiz My Page and Asterfold; Rando and Everdle/Sumbriska; Free Tools Directory/AheadSignal; Games For God and AppRater/Scrollway; Krillionverse/Cognilo; Lorik Roo/ScopeBid; All Daily Games/Sumthread; Purdue/DinnerHandy; maetri/My Midlife Story; iPhoneApplicationList/Sleepward. Worth the Dock remains unavailable.
+- **Receipt:** [Sleepward iPhoneApplicationList final round](final-round-2026-12-07-2144-sleepward.md).
+- **Next coverage:** do not duplicate Sleepward editorial outreach while this review is fresh; rotate to another unclaimed Dec. 1 cohort app or a distinct non-editorial route.
