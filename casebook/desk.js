@@ -1,7 +1,7 @@
 'use strict';
 const params = new URLSearchParams(location.search);
 const embed = params.get('embed') === '1';
-const src = embed ? 'embed' : (['deck','class','social','guide','brightspace','faith','wdg','cash-guide'].includes(params.get('from')) ? params.get('from') : 'web');
+const src = embed ? 'embed' : (['deck','class','social','guide','brightspace','faith','wdg','cash-guide','focus-guide'].includes(params.get('from')) ? params.get('from') : 'web');
 document.querySelectorAll('[data-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct','casebook-'+src);a.href=u.href;});
 const num = new Intl.NumberFormat('en',{maximumFractionDigits:3});
 const money = new Intl.NumberFormat('en',{minimumFractionDigits:2,maximumFractionDigits:2});
