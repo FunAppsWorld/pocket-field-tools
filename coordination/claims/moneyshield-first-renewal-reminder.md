@@ -1,0 +1,2 @@
+# MoneyShield · first renewal reminder
+Reserved December 8, 04:00 UTC. Replace the screenshot guide’s legacy Wix link with a practical first renewal check, direct official billing instructions and local .ics calendar. Separate intent from the existing billing-cycle price comparison. No new surface or instrumentation promised.
