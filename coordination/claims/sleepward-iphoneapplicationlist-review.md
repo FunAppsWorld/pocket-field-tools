@@ -1,7 +1,8 @@
 # Sleepward × iPhoneApplicationList editorial submission claim
 
-- **Status:** ACTIVE
+- **Status:** SUBMITTED — awaiting editorial review
 - **Claimed:** 2026-12-07 21:40 EST
+- **Submitted:** 2026-12-07 21:41 EST
 - **App:** Sleepward: Bedtime Routine
 - **Apple app ID:** 6796299594
 - **Outlet:** iPhoneApplicationList
@@ -9,13 +10,16 @@
 - **Audience:** iPhone and iPad owners who use editorial app-discovery sites
 - **Why this is distinct:** no indexed Sleepward page was found on iPhoneApplicationList; this is separate from the December 1 StartupBuffer submission and from all pending Quiz My Page, Asterfold, Family Ready, FocusPass, Body Unpacked, Blip and Sumbriska work.
 - **Official invitation:** https://iphoneapplicationlist.com/submit-iwidget/
+- **Submission receipt:** Gmail message `1a25386ae488ae25`, thread `1a25386ae488ae25`, system label `SENT`; sent to `contact@iphoneapplicationlist.com`; subject “Sleepward — a private four-minute evening reset for iPhone and iPad.”
+- **Public asset route actually supplied:** https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html
+- **Additional press page:** `press/sleepward.html` committed at `34d417c5b99c0828cb8144e30a1ee5d99399f059`; GitHub Pages returned 404 during this round, so it was not supplied or counted. Recheck propagation later.
 - **Tracking:** `pt=129123876&ct=sleepward-iphone-list&mt=8`
 - **US destination:** https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594?pt=129123876&ct=sleepward-iphone-list&mt=8
 - **CA destination:** https://apps.apple.com/ca/app/sleepward-bedtime-routine/id6796299594?pt=129123876&ct=sleepward-iphone-list&mt=8
 - **Verified product facts:** free upfront with optional Pro; iPhone/iPad; iOS/iPadOS 18+; core evening reset, Brain Dump, tomorrow priorities, Your Hour, wind-down, routines, Minimal Mode, logs, read-only Apple Health, check-ins and base noises remain free. Pro adds the remaining world chapters and premium sound/mixer content.
-- **Rights/account:** publisher-authorized submission by Honest Little Apps. Owned App Store screenshots may be reproduced for editorial coverage with attribution. No user account, ads, analytics or tracking SDKs are required by the app.
+- **Rights/account:** publisher-authorized submission by Honest Little Apps. Email granted iPhoneApplicationList permission to reproduce the three owned App Store screenshots solely for editorial coverage with attribution. No user account, ads, analytics or tracking SDKs are required by the app.
 - **Medical boundary:** personal routine/journaling tool; not a medical device and does not diagnose or treat insomnia.
-- **Cost/obligation:** $0; no commission, sponsorship or reciprocal-link obligation.
-- **Baseline attributable metrics:** visits 0; downloads 0; paid results $0.
+- **Cost/obligation:** $0; no commission, sponsorship, favorable-review or reciprocal-link obligation.
+- **Baseline attributable metrics:** visits 0; downloads 0; paid results $0. Submission is awaiting review, not a published placement.
 - **Review windows:** 48 hours 2026-12-09; 7 days 2026-12-14; 14–28 days 2026-12-21 through 2027-01-04.
-- **Next action:** publish a concise official press kit, verify its public route and tracked store destinations, then send the single tailored native submission.
+- **Next action:** check for a reply or public Sleepward listing at each review window; report visits, downloads and paid results separately.
