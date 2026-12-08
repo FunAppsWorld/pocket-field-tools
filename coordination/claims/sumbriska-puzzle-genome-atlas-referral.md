@@ -1,0 +1,7 @@
+# Sumbriska · Puzzle Genome Atlas independent coverage
+
+**Existing placement discovered and reverified Dec 8, 2026.** [Puzzle Genome Atlas](https://puzzlegenome.org/en/games/number-puzzles-sumbriska/) has a public mechanics analysis, GAME-0856. Its [versioned research record](https://github.com/chernysh-denis/puzzle-genome-atlas-corpus/blob/35f6edb6bda93c00984604f4c9529f25b6e7d55d/knowledge/games/m-r/number-puzzles-sumbriska.md) says reviewed Dec 4; public go-live time not established.
+
+- Atlas’s signed-out App Store link resolves directly and without a campaign tag to [U.S. app 6829238551](https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551). The separately linked record points to the official [Lighthouse Challenge](https://number-puzzles-sumbriska.rork.app/play), a 20-board browser sampler. One independent publisher, not two new placements.
+- Atlas checked two successful arrangements on Lantern Harbor board 2 in the browser. It did not run the native app. Do not treat the analysis as a native review, broader playtest, or endorsement. The analysis includes spoilers; avoid adding it to the default play path.
+- No new submission, copy, partnership, visibility lift, referral counts, attributed downloads or paid conversion proven. Candidate direct-source hostname for the next authorized Apple Web Referrer check: `puzzlegenome.org`. The indirect browser route may report another referrer. Report absent or unavailable source rows as unverified, not zero. Do not add a campaign parameter to the publisher’s link or contact them.
