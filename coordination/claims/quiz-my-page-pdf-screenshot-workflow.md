@@ -1,3 +1,5 @@
 # Quiz My Page · Study a PDF diagram from a screenshot
 
 Reserved Dec 8, 19:00 UTC. Existing first-photo guide audiences with a PDF, digital worksheet or slide rather than a camera photo. Add a tested local screenshot-to-Photos workflow on the existing page. Do not imply direct PDF import, uploads or new native capability. Preserve the sample diagram, source media and storefront links.
+
+**Live Dec 8.** [Screenshot-to-quiz instructions](https://funappsworld.github.io/pocket-field-tools/through-the-screen/quiz-my-page.html#pdf-diagram) show how to zoom in, save one ordinary screenshot to Photos and select that image in the app to test two labels. Linked official iPhone/iPad instructions and the existing sample. Signed-out Chrome Enter opened the practice anchor and revealed the correct diameter explanation. Both qmp-screen-guide links hit exact ID 6843106693 with HTTP 200. Canonical and sitemap verified without noindex. No new native behavior, iOS device test, listing, attributed downloads or paid results. Exact live blob ac22c36491f048430a140b8df09538744c35bb16, source 7e2011363f4bc2d6d0b13259d583e84ee90b2905.
