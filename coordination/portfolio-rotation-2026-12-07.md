@@ -53,7 +53,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Oopsville: Big Consequences | 6823844166 | 2026-12-07 | [Groupfinder — The Village Almanac](https://groupfinder.gg/library/the-village-almanac), verified on the seven-day review. Publication date unknown. |
 | Leaveword: Hiking Trip Planner | 6819138224 | 2026-12-07 | [The Usefuls finalist page](https://theusefulmedia.com/apps/usefuls/2026/leaveword/?ref=leaveword) |
 | Asterfold: Sunset Planner | 6806044403 | 2026-12-08 | [The Useful Apps](https://theusefulmedia.com/apps/app/asterfold/), independent verdict, pricing/alternatives and correct Apple link verified Dec 8. |
-| Quiz My Page | 6843106693 | 2026-12-08 | [iApp4Me](https://iapp4me.com/apps/quiz-my-page), public editorial referral (UTC). |
+| Quiz My Page | 6843106693 | 2026-12-08 | [iApp4Me](https://iapp4me.com/apps/quiz-my-page) and [Apps for Good](https://appsforgood.directory/app/quiz-my-page), two distinct public referrals verified Dec 8. Apps for Good classifies it under Learning and links to exact ID `6843106693`. |
 
 ## 2026-12-08 10:34–10:42 a.m. EST — Wayfold practice-hub handoff
 
@@ -581,3 +581,13 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** SkillArena card reactions were 0; qualified visits, App Store visits, first-time downloads and paid results are unknown. QA excluded. Review December 10, December 15 and December 22–January 5.
 - **Outstanding:** Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain pending. Existing publisher queues remain open. Worth the Dock remains unavailable. Valeri was qualified but requires a new account; no account or submission was created.
 - **Receipt:** [DozeFold + SkillArena final round](final-round-2026-12-08-1638-dozefold-skillarena.md).
+
+## December 8, 2026, 5:33–5:55 p.m. EST — Quiz My Page accepted; Sumbriska measured handoff
+
+- **Quiz My Page / Apps for Good:** publisher acceptance confirmed in Gmail `1a256933a726e8c3`; [public Learning listing](https://appsforgood.directory/app/quiz-my-page) verified with Honest Little Apps credit, accurate free/Plus boundary and exact Apple ID `6843106693`. The untagged publisher button currently uses the Singapore storefront path. The existing visual guide now links to the listing under the publisher’s explicit sharing invitation.
+- **Sumbriska / MarkdownList:** MarkdownList’s seven-day Pocket Workpad report proved 2 listing visitors and 1 site click. A source-only landing block now sends that audience to the existing Island balance ledger; `via=markdownlist` or the MarkdownList referrer carries through to exact U.S./Canada Apple ID `6829238551` with campaign `workpad-mdlist`.
+- **Boundary:** Apps for Good cross-link is an authorized independent-placement share. Sumbriska is an owned conversion-path improvement and does not reset its independent-placement date. MarkdownList’s optional badge/newsletter offer remains declined.
+- **Catalog:** reused today’s [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page. No duplicate run.
+- **Metrics:** MarkdownList listing visitors 2; site clicks 1. Qualified Sumbriska note opens, App Store visits, first-time downloads and paid results unknown. Apps for Good traffic/downloads/paid results unknown. QA excluded.
+- **Reviews:** delivery December 10, qualified traffic December 15, and downloads/paid results separately December 22–January 5. Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain pending; Worth the Dock remains unavailable.
+- **Receipt:** [Quiz My Page + Sumbriska final round](final-round-2026-12-08-1755-qmp-sumbriska.md).

@@ -12,7 +12,8 @@ function carry(link) {
     link.href = u;
   }
 }
-document.querySelectorAll('.tile,.sample,.all a,.brand,nav a,footer a').forEach(carry);
+document.querySelectorAll('[data-source-only]').forEach(el => { el.hidden = el.dataset.sourceOnly !== source; });
+document.querySelectorAll('.tile,.sample,.all a,.brand,nav a,footer a,[data-source-only] a').forEach(carry);
 function openFragment() {
   const el = document.getElementById(location.hash.slice(1));
   if (el?.matches('details.tool')) {

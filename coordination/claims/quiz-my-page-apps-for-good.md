@@ -1,6 +1,6 @@
 # Quiz My Page — Apps for Good learning directory
 
-Status: SUBMITTED — awaiting private editorial review  
+Status: LIVE — accepted and independently verified
 Claimed: 2026-12-07 15:44 EST  
 Submitted: 2026-12-07 15:45 EST  
 Owner: current HLA growth run  
@@ -28,17 +28,24 @@ The newsletter checkbox remained off. Exact confirmation:
 
 > Submission received. Quiz My Page has been saved for private editorial review. Nothing is published automatically.
 
-Status is SUBMITTED, not live. No public listing, placement, or editorial endorsement is claimed.
+## Publication outcome
+
+Apps for Good accepted the submission and published [Quiz My Page under Learning](https://appsforgood.directory/app/quiz-my-page) on December 8, 2026. Publisher confirmation: Gmail message `1a256933a726e8c3`.
+
+The signed-out page identifies Honest Little Apps, accurately explains the labelled-page and word-list use case, states the six-page free tier and optional Plus, and links to Apple ID `6843106693`. Its Apple exit is untagged and currently uses the Singapore storefront path, so no HLA campaign attribution or U.S./Canada storefront claim is attached to the publisher button. The numeric product ID is correct.
+
+The publisher expressly invited the listing to be shared. The existing [Quiz My Page visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/quiz-my-page.html) now links to this independent Learning entry beside the earlier iApp4Me feature. No badge, paid placement, newsletter signup, reciprocal obligation or product metadata change was accepted.
 
 ## Audience and measurement
 
 Audience: people browsing independent Learning apps, including students, educators, and people looking for useful small software.
 
-- Verified visits attributable to this submission: 0
-- Verified App Store downloads: 0
-- Verified paid results: $0
+- Verified qualified visits attributable to this listing: unknown
+- Verified App Store visits: unknown
+- Verified first-time downloads: unknown
+- Verified paid results: unknown
 - QA, form views, catalog checks, and operator store checks are excluded.
 
 ## Next work
 
-Check the directory and established support inbox on December 9 and December 14, then December 21–January 4. If approved, verify the public listing, Learning category, exact Apple ID, and survival of campaign parameters before advancing Quiz My Page's independent-placement date. Do not resubmit while review is open.
+Check the cross-link and publisher page December 10, qualified traffic December 15, then first-time downloads and paid results separately December 22–January 5. Do not resubmit. The publisher link does not preserve `qmp-apps-for-good`; only use a publisher-provided click count or a distinct Apple web referrer if one appears.
