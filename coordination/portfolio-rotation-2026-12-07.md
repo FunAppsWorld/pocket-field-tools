@@ -24,7 +24,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Attention Age: Focus Test | 6795311726 | 2026-12-01 | StartupBuffer |
 | Body Unpacked: Health Atlas | 6819135509 | 2026-12-01 | StartupBuffer |
 | BookingSolved: Client Booking | 6800187784 | 2026-12-01 | StartupBuffer |
-| Brainy Bucks: Math & Reading | 6788619891 | 2026-12-01 | StartupBuffer |
+| Brainy Bucks: Math & Reading | 6788619891 | 2026-12-02 | [Learnamic](https://www.learnamic.com/learning-resources/brainy-bucks-math-reading), accepted and independently verified December 8. |
 | Cash Empire Clicker | 6787609925 | 2026-12-01 | StartupBuffer |
 | CraveBreaker: Quit Vaping | 6787461078 | 2026-12-01 | StartupBuffer |
 | Dear You: Daily Letters | 6792827344 | 2026-12-01 | StartupBuffer |
@@ -532,3 +532,16 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - **One existing publisher, not a new placement:** Best Mental Health Apps’ [journaling comparison](https://bestmentalhealthapps.com/guides/journaling/) includes [Dear You](https://bestmentalhealthapps.com/apps/dear-you/) with source-checked pricing and privacy links. The direct price-source link opens [the untagged U.S. Apple listing](https://apps.apple.com/us/app/dear-you-daily-letters/id6792827344). The separate Visit button uses a directory redirect to [the first-party Dear You site](https://dear-you-daily-letters.rork.app/), whose own Apple button reaches the same app. The two routes are not two placements. No clinical review or endorsement is implied.
 - **Verification and measurement:** Source checked October 30, 2026 by the publisher; U.S. Apple still lists $6.99 monthly and $39.99 annually on December 8. The [publisher's disclosure](https://bestmentalhealthapps.com/disclosure/) says it has no approved affiliate program. Publication date, qualified visits, attributed downloads and paid results are unknown; leave the December 1 verified-coverage date unchanged. For the next standing read of Apple's Web Referrer report, if the app and domain row are visible, check exact hostname `bestmentalhealthapps.com` for the direct route only. The redirect through the first-party page may present a different referrer; do not infer indirect contribution or count a blank row as zero. No listing claim, outreach, changes or new schedule.
+
+
+## 2026-12-08 14:45 EST — Brainy Bucks Learnamic placement reconciliation
+
+- **App:** Brainy Bucks: Math & Reading (`6788619891`).
+- **Independent placement:** [Learnamic](https://www.learnamic.com/learning-resources/brainy-bucks-math-reading), accepted and published December 2; public resource and correct Apple ID verified December 8.
+- **Audience:** homeschool families, parents and educators; Learnamic also surfaces the resource in relevant math, reading and phonics collections.
+- **Owned contextual cross-link:** [Brainy Bucks screenshot guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/brainy-bucks-math-reading.html) now points to the independent review while retaining tracked U.S. and Canadian Apple buttons.
+- **Catalog/product check:** US$2.99 and CA$3.99 upfront on December 8, with optional in-app purchases. Corrected the December 7 receipt that had called the app free upfront.
+- **Tracking:** Learnamic's Apple exit reaches ID `6788619891` but strips HLA provider/campaign parameters; the owned guide preserves `pt=129123876&ct=sg-guide&mt=8`. No untagged download is attributed to Learnamic.
+- **Metrics at close:** qualified human visits 0; first-time downloads 0; paid results $0; QA excluded.
+- **Review windows:** the 48-hour window has passed without an authorized metric. Check the seven-day window December 9 and the 14–28-day window December 16–30. Do not buy the $39 feature or create another Learnamic submission: its free tier is one resource per company.
+- **Outstanding decisions:** Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review. Worth the Dock remains unavailable. Digr and ORMTA remain pending from today's distinct routes.
