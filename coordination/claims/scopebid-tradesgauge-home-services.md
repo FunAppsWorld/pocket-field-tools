@@ -1,3 +1,7 @@
 # ScopeBid · TradesGauge home-service software
 
-RESERVED · Dec 8 08:00 UTC checkpoint. Distinct unpaid niche directory for cleaning and landscaping estimators. No other TradesGauge claim, mail match, or indexed ScopeBid listing found. Use clean first-party publisher guide; do not disclose private email or buy a featured listing.
+**SUBMITTED · Dec 8 2026 · $0.** [TradesGauge](https://tradesgauge.com/submit) confirmed receipt: “Thanks, we got it.” Qualifying tools are reviewed and verified before publication, typically within a couple of weeks. No public listing verified; never resend based on silence. Check once Dec 22 before sprint cutoff; if still absent leave pending.
+
+Selected Estimating & quoting, Cleaning and Landscaping & lawn care. Submitted once as the maker, email omitted. No account, payment, badge, paid ranking, licence or commission. This buyer audience is separate from the Lorik Roo calculator submission.
+
+Submitted [clean first-party visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/scopebid-estimate-invoice.html), citing official Apple US ID 6796729890 for product verification. Real pitch: quote a repeat cleaning or lawn job without starting over; adjust labor/materials, compare margin, export a PDF. First three quotes free; Pro optional. Offline quoting and records payments without processing. Exact ID, free install and iOS 18.0 verified US/CA; initial public catalog comparison returned 50 identical IDs, newest Quiz My Page. Existing guide tags shared and not TradesGauge-specific. No discovery, install or revenue attribution yet. SlowDen candidate not submitted (requires private email and framing permission).
