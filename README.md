@@ -10,6 +10,8 @@
 
 [Watch One Move](https://funappsworld.github.io/pocket-field-tools/watch-one-move/) offers a 28-second worked video and timed captions for each app. [Play the two-gate gravity runner](https://funappsworld.github.io/pocket-field-tools/watch-one-move/when-should-you-flip-gravity-in-a-two-lane-runner.html) or [try the free daily memory game](https://funappsworld.github.io/pocket-field-tools/watch-one-move/remember-six-items-by-grouping-them-into-three-pairs.html#recall-practice).
 
+**SkillArena in an independent directory.** Everyday Used Apps lists SkillArena under Games with its free four-round Daily Arena, offline play and optional Game Center competition. [Open its Games directory and search “SkillArena”](https://everydayusedapps.com/apps/games/), or [try a free SkillArena practice round first](https://funappsworld.github.io/pocket-field-tools/practice-shelf/skillarena.html?via=github-directory). The [U.S.](https://apps.apple.com/us/app/skillarena-focus-training/id6795713307?pt=129123876&ct=skillarena-github-directory&mt=8) and [Canadian](https://apps.apple.com/ca/app/skillarena-focus-training/id6795713307?pt=129123876&ct=skillarena-github-directory&mt=8) store links keep separate campaign tracking.
+
 [Three Sessions](https://funappsworld.github.io/pocket-field-tools/three-sessions/) lets you put a short three-part practice plan into Google Calendar, Apple Calendar or Outlook. Pick from 49 plans across work, learning, music and home.
 
 [Try a field guide](https://funappsworld.github.io/pocket-field-tools/field-guides/) for a game, a group lesson, a sunset meetup, a service visit or a household handoff. [Activity and App Store links for all apps](https://funappsworld.github.io/pocket-field-tools/field-guides/activity-links.csv).
