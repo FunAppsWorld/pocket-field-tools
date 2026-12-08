@@ -1,18 +1,32 @@
 # Time Debt — Screen Time Reality Check / NoSignups claim
 
-- **Status:** CLAIMED
+- **Status:** LIVE OWNED ROUTE + INDEXNOW ACCEPTED; EXTERNAL DIRECTORY NOT SUBMITTED
 - **Claimed:** 2026-12-08 06:43 EST
+- **Completed:** 2026-12-08 06:52 EST
 - **Owner:** automation `Automation_4663bdf8c9048191b329c6b98333247e`
 - **App:** Time Debt: Screen Time Limit
 - **Apple ID:** 6792393696
 - **Developer ID:** 6787461080
-- **Primary route:** publish an open-source, no-account, in-browser Screen Time Reality Check in the authorized FunAppsWorld GitHub Pages property, then make one native submission to NoSignups
-- **Independent outlet:** https://nosignups.net / https://github.com/BraveOPotato/NoSignups
-- **Audience:** people actively looking for private, no-signup productivity and utility tools
-- **Duplicate check:** no Time Debt or Screen Time Reality Check claim exists; NoSignups repository and issue queue contain no matching tool or submission
-- **Qualification:** NoSignups is active, has 4,661 GitHub stars and 272 forks, explicitly accepts open-source in-browser tools without accounts, and supplies a native GitHub issue template
-- **Guardrails:** free; no signup; no tracking; no cookies; no external assets; local calculation; source disclosed; factual app handoff only after the tool result; no fabricated urgency; no App Store metadata work
-- **Catalog reuse:** 2026-12-08 US/CA reconciliation already completed at 50/50 with no numeric-ID difference; no duplicate run
-- **Official validation:** Apple ID 6792393696 resolves in US and Canada to James Gray / Time Debt; free download with in-app purchases. Core includes one plan, real blocking, borrowing, automatic repayment, 7-day history and emergency access; Pro adds multiple plans, schedules, multi-day repayment, longer history/reports, programs and expanded family tools.
-- **Planned tracking:** provider `129123876`; separate `time-debt-reality-us` and `time-debt-reality-ca` campaigns; media type 8
-- **Review windows:** 2026-12-10; 2026-12-15; 2026-12-22 through 2027-01-05
+- **Live tool:** https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check.html
+- **Contextual source:** https://funappsworld.github.io/pocket-field-tools/casebook/screen-time-totals-and-daily-averages.html
+- **Source:** https://github.com/FunAppsWorld/pocket-field-tools/blob/main/screen-time-reality-check.html
+- **Tool-only license:** https://funappsworld.github.io/pocket-field-tools/screen-time-reality-check-license.txt
+- **Audience:** people checking the annual cost of a daily screen-time average and comparing a realistic 15-, 30- or 60-minute reduction
+- **Useful payoff before app handoff:** daily hours/minutes become yearly hours/days; the selected reduction becomes reclaimed yearly hours/days. All arithmetic is local.
+- **Privacy/account:** no account, cookies, analytics, upload, saved inputs, external scripts or remote calculation.
+- **Rights:** first-party Honest Little Apps code in the authorized FunAppsWorld repository; the single tool is explicitly MIT-licensed without relicensing the rest of the repository.
+- **Official tier validation:** Apple ID 6792393696 resolves in US and Canada to James Gray / Time Debt, free to download with in-app purchases. Core includes one plan, real blocking, borrowing, automatic repayment, 7-day history and emergency access; Pro adds multiple plans, custom schedules, multi-day repayment, longer history/reports, programs and expanded family tools.
+- **US destination:** https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696?pt=129123876&ct=time-debt-reality-us&mt=8
+- **Canada destination:** https://apps.apple.com/ca/app/time-debt-screen-time-limit/id6792393696?pt=129123876&ct=time-debt-reality-ca&mt=8
+- **Tracking preserved:** provider `129123876`; campaigns `time-debt-reality-us` / `time-debt-reality-ca`; media type 8.
+- **Live verification:** GitHub Pages deployment run [48052900458](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48052900458) completed successfully. Browser test changed the input to 6 hours and a 60-minute reduction; the page returned 91.3 days/year, 2,190 hours/year and 365 hours/15.2 days reclaimed. Both regional store URLs retained all tracking parameters.
+- **Search distribution:** the existing verified IndexNow workflow was extended to cover this root page. Run [48053616393](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48053616393) verified the live body against the pushed blob, checked its canonical/noindex signals and returned `IndexNow HTTP 200 for 1 URLs`.
+- **Corrected incident:** run [48053429244](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48053429244) failed before creating a job because the first workflow edit contained a literal `\n` in YAML. Commit `e37e605` corrected it; the successful run above is the only search receipt counted.
+- **NoSignups:** qualified at 4,661 GitHub stars / 272 forks with a suitable native template and no duplicate tool. GitHub connector issue creation returned 403 `Resource not accessible by integration`. No issue, form, listing or receipt exists, so this is **not counted as a submission or placement**.
+- **Duplicate/overlap review:** no Time Debt claim was active. A same-phrase public calculator exists at CyberScryb; this page therefore competes on a focused, simpler annual/reclaimed-time interaction and must not be duplicated again. A future Time Debt asset should use a distinct borrowing/repayment decision rather than another general screen-time calculator.
+- **Catalog reuse:** the 2026-12-08 US/CA developer-ID reconciliation had already completed at 50/50 with no numeric-ID difference; no duplicate run.
+- **Seven-day review:** the December 1 StartupBuffer notice has no provable public Time Debt page in current search. Older independent pages remain on PostLaunchKit (checked November 5) and FindUpApp (registered November 22). This owned route does not reset Time Debt's independent-placement date.
+- **Provable result at completion:** one live useful tool, one live authorized contextual link, two working tracked regional store routes and one IndexNow HTTP 200 receipt.
+- **Attributable metrics:** human visits unknown; App Store exits unknown; first-time downloads unknown; paid results unknown / no provable revenue. QA visits and browser/store checks are excluded.
+- **Review windows:** availability/delivery 2026-12-10; qualified traffic and App Store exits 2026-12-15; downloads and paid results separately 2026-12-22 through 2027-01-05.
+- **Outstanding publisher reviews:** Squapp, Tapbookapps, TeachersFirst and Daily Game Hub. Worth the Dock remains unavailable.
