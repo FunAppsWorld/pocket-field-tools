@@ -1,19 +1,19 @@
 # SecondYes · Hand Daily editorial review
 
-- **Status:** SUBMITTED — awaiting editorial review
+- **Status:** REJECTED — scope mismatch; closed 2026-12-08
 - **Claimed:** 2026-12-07 22:00 America/Toronto
 - **Submitted:** 2026-12-07 21:59 America/Toronto
+- **Decision received:** 2026-12-08 12:23 a.m. America/Toronto
 - **App:** SecondYes: Second Date Planner
 - **Numeric ID:** `6806461390`
 - **Developer ID:** `6787461080`
 - **Outlet:** Hand Daily Reviews
-- **Route:** invited free editorial review request to `contact@handdaily.com`
-- **Native receipt:** Gmail message/thread `1a25397939e8f750`, labeled SENT
-- **Audience:** adults browsing independent iPhone/iPad app reviews
-- **Duplicate control:** no Hand Daily contact or indexed SecondYes review found; existing dating-site/editorial contacts were not repeated
-- **Product:** iPhone/iPad, age 18+, free download with optional monthly/yearly Pro. Receiving and answering are free; first invitations are free. No accounts, ads, analytics or matching/feed.
-- **Privacy boundary:** invitation details travel inside the shared link and should be sent only to the intended recipient. Calendar Fit reads only start/end times on-device, not titles or guests.
-- **Tracking:** U.S./Canada links preserve `pt=129123876&ct=secondyes-handdaily&mt=8`.
-- **Cost/rights:** $0; no commission, sponsorship, reciprocal link or favorable-review obligation. Limited permission only for editorial use of publisher-owned App Store screenshots with credit.
-- **Baseline:** 0 provable visits; 0 first-time downloads; $0 paid results. Email delivery is not a visit; QA excluded.
-- **Review:** delivery 2026-12-09; status/traffic 2026-12-14; downloads and paid results 2026-12-21 through 2027-01-04.
+- **Route:** invited free editorial review request
+- **Native receipt:** submission and rejection verified privately; internal mail identifiers are intentionally excluded from the public record.
+- **Decision:** the publisher only reviews apps and games suitable for all ages and does not cover dating apps. Do not repitch SecondYes or another dating/couples product to this outlet.
+- **Audience:** the outlet’s actual all-ages scope did not match SecondYes’s adult second-date planning use case.
+- **Duplicate control:** no prior Hand Daily contact or indexed SecondYes review was found before the submission.
+- **Tracking used:** U.S./Canada links preserved `pt=129123876&ct=secondyes-handdaily&mt=8`.
+- **Cost/rights:** $0; no commission, sponsorship, reciprocal link or favorable-review obligation. Limited editorial screenshot permission expired with the rejection.
+- **Results:** 0 provable qualified visits; 0 first-time downloads; $0 paid results. Email transmission and receipt checks are QA and excluded.
+- **Next work:** none for this pairing. Rotate SecondYes to a genuinely adult-audience outlet only after checking the active claims and duplicate history.
