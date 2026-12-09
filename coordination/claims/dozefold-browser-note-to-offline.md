@@ -1,3 +1,7 @@
 # DozeFold · browser morning note to offline app
 
-Reserved December 9, 05:30 UTC. Add an optional no-install handoff from the existing after-lights-out note to the existing editable browser note maker. Preserve existing Sleepward and DozeFold Apple links, and test that sharing the maker URL excludes typed text. No syndication or new casebook.
+Delivered December 9, 05:30 UTC. The [existing after-lights-out casebook note](https://funappsworld.github.io/pocket-field-tools/casebook/bedtime-routine-timing-and-evening-cues.html#write-a-morning-handover-before-closing-the-day) now links to a [no-install browser maker](https://funappsworld.github.io/pocket-field-tools/diagram-studio/tomorrow-worry-handoff-note-maker.html#edit-area) for a three-line note: thought, one known fact and tomorrow's first step. No new thin page, no account, no clinical claim. The existing direct DozeFold and Sleepward links remain; optional Plus is distinct.
+
+Signed-out fresh deployment keyboard activated the new link and copy control. Editing a fictional title then opening the copied maker URL loaded the original template, not the edit. The maker retains the same canonical and exact U.S. and Canadian App Store hrefs for DozeFold 6830896466 tagged `ds-open-web`. Existing casebook `df-morning-handover` remains intact. Canadian listing read back; exact U.S. link verified in DOM, search could not fetch its separate page on this pass. No physical mobile or download/paid measurement.
+
+Source 3db0eb8785e8213becefa51e5b69722427cb1236; Pages 48236537985 green and search notification 48236539039 green, not a ranking or indexing result. No unsolicited outreach or repeat of Socialocca; independent review remains pending.
