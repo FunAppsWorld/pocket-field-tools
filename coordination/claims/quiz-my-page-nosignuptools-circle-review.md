@@ -1,3 +1,3 @@
-# Quiz My Page · NoSignupTools circle practice
+# Quiz My Page · NoSignupTools screen
 
-Reserved December 9, 06:30 UTC. Check and submit the existing free browser geometry activity for link-only catalog review if no email, personal data, assets, account, fee or rights are required. Distinct from iApp4Me, ApexStudy and geology education settings. Do not duplicate an existing outlet record.
+Closed December 9, 06:30 UTC without submission. NoSignupTools is an ad-supported general utility directory; do not route a classroom activity or student traffic through it. Keep the direct free Parts of a Circle exercise and its distinct independent education channels. No listing, rights, assets, or personal information shared.
