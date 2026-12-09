@@ -882,3 +882,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 ## December 9, 11:00 UTC · Cash Empire playable upgrade example
 
 - Published and keyboard tested the payback math exercise to official browser play. Verified IncrementalGames.org's existing comparison guide links to the official game and exact U.S. App Store listing. [Evidence](claims/cash-empire-practice-to-official-first-printer.md). No new independent placement or attributed installs. Quiz My Page still newest in both regions; last exact count 50 each.
+
+## December 9, 11:30 UTC · Dropkin independent routes
+
+- [AppRater](https://apprater.net/a/dropkin-water-reminder) lists Dropkin as published December 2. The Visit button reached [the exact U.S. App Store page](https://apps.apple.com/us/app/dropkin-water-reminder/id6806471522) through a publisher redirect. The existing [NextRankHQ profile](https://nextrankhq.com/apps/dropkin-water-reminder) also reaches the same listing directly. Both exits are untagged; no new publication or attributed installs. No paid promotion or duplicate submission.
+- Quiz My Page remains newest on both official profiles; last exact count 50 each.
