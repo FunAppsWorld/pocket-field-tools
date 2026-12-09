@@ -735,3 +735,19 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Metrics: one new owned public resource, one contextual public link and one successful one-URL search notification. Qualified visits, App Store visits, first-time downloads and paid results unknown; QA excluded.
 - Outstanding: NCPH/PastRush eligible but unsent; Emerging America/PastRush, WillMakes.tv/BookingSolved, Socialocca/DozeFold, Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr, ORMTA, GAMES.GG, CALP, Purdue and Indie App Review pending. Canadian Mathematical Society closed; App Comrade blocked; Worth the Dock unavailable.
 - [Receipt](final-round-2026-12-08-2244-pastrush.md). Next work must rotate to another app and outlet.
+
+
+## December 8, 2026 · 11:41 p.m. EST · Attention Age reaction-time consistency
+
+- Status: **LIVE**. Published [Reaction Time Consistency Calculator](https://funappsworld.github.io/pocket-field-tools/field-arithmetic/reaction-time-consistency-calculator.html), a free, account-free browser tool for adults, students and educators comparing 5–20 personal reaction-time trials.
+- Distinct route: the existing [attention-to-detail exercise](https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html) now contains a contextual public link to the calculator. This is separate from the earlier five-question exercise and from all publisher submissions.
+- App handoff: exact U.S. and Canadian Apple ID `6795311726`, provider `129123876`, media `8`, campaign `attn-rt-consistency`. Both live destinations resolved to Attention Age: Focus Test from developer `6787461080`.
+- Official boundary verified: free download/IAP; 20-second practice, three core drills, 10/25-minute timers, weekly re-tests and earned results are free; optional Pro adds daily Quick/Standard/Extended circuits. Entertainment/self-practice only, not diagnostic. Current price remains on Apple.
+- Publication: commits `f02dbd584c8881b24ebc5bcd17187442ce608990`, `ad189962afc2006ee14c13440013d4a06afac0b1` and `2239026fd06eafc19eb7ebbaaec6e0019177af3b`.
+- Discovery: [workflow 48230023754](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48230023754) succeeded; job `148051229994` logged `IndexNow HTTP 200 for 1 URLs`.
+- Catalog reused: same-day [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant second run.
+- Live verification: both-session calculator output matched expected median, mean, population SD, CV, range and session deltas. Contextual link displayed publicly. QA excluded.
+- Metrics: one new public tool, one independent contextual route and one successful search notification. Qualified visits, App Store visits, first-time downloads and paid results are not yet available.
+- Reviews: route's 48-hour window opens December 10; 7-day December 15; 14–28-day December 22–January 5. December 6 Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review with no new provable placement or attributable result in the latest publisher-mail check.
+- Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, WillMakes/BookingSolved, Socialocca/DozeFold, Digr, ORMTA, GAMES.GG, CALP, Purdue and Indie App Review pending; App Comrade blocked; CMS closed; Worth the Dock unavailable.
+- [Receipt](final-round-2026-12-08-2341-attention-age.md). Next work should rotate away from Attention Age, PastRush, SecondYes and BookingSolved while these placements or active claims are fresh.
