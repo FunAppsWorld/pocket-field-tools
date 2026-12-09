@@ -784,3 +784,14 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Adult Screen Time Reality Check worked and retained both tagged Time Debt exits. NoSignupTools live form required a tool icon, so no submission was confirmed. Distinct from GitHub NoSignups. [Adult-tool claim](claims/time-debt-nosignuptools-adult-calculator.md). Did not submit classroom material to the ad-supported catalog. AppLauncher and iPip remain gated by their account/domain or launch rules.
 - U.S./Canada Apple developer pages still show Quiz My Page newest; last full count 50 each. No acquisition metrics.
+
+
+## December 9, 2026 · 1:45 a.m. EST · Blip video-review submission + live call-window handoff
+
+- Native action: one invited, free Indie App Review submission was sent to the outlet's published address for Blip ID `6830901901`; Gmail receipt `1a25989c0b09f7d7`. It is **pending editorial review**, not a public placement. Campaign `blip-indie-app-review`; no spend, commission, account, review control or rehosting permission.
+- Distinct live route: the [family-call rotation calculator](https://funappsworld.github.io/pocket-field-tools/number-studio/whose-turn-is-it-to-choose-the-family-call-time.html) now hands readers to the [Best Time to Call Family Abroad planner](https://best-time-to-call-family-abroad.rubberducked.chatgpt.site/?via=number-studio). Source commit `a9e9ff125bfce815857a663fe6e87da3b8757170`; Pages run `48246118907` succeeded. Signed-out traversal reached the planner and its exact Blip ID with campaign `blip-call-window-sites`.
+- AppSafari was verified blocked: its advertised free submission page exposes no form or working submission control and visible review dates are from 2014. Nothing was submitted; do not retry without a current verified route.
+- Catalog reused: same-day [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
+- Metrics: one native sent receipt and one live route are proven. Visits, first-time downloads and paid results remain unknown; QA excluded. Blip's independent baseline stays Get Indie Apps, November 28, until the new submission is accepted or published.
+- Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless and Indie App Review. Daily Game Hub and app-reviews.tech mail are delayed/retrying; Worth the Dock remains unavailable.
+- [Receipt](final-round-2026-12-09-0145-blip.md). Review December 11, December 16 and December 23–January 6; rotate away from Blip while this claim is active.
