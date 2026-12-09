@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reaction Time Consistency Calculator: Mean, Median, SD & CV</title>
+<meta name="description" content="Paste 5–20 reaction times in milliseconds. Compare mean, median, standard deviation, coefficient of variation and range—privately in your browser, with no account.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/field-arithmetic/reaction-time-consistency-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reaction Time Consistency Calculator">
+<meta property="og:description" content="Compare two personal reaction-time sessions without a fake score or percentile.">
+<meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/field-arithmetic/reaction-time-consistency-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#101a2b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Reaction Time Consistency Calculator","description":"A private browser calculator for the mean, median, population standard deviation, coefficient of variation and range of repeated reaction times.","url":"https://funappsworld.github.io/pocket-field-tools/field-arithmetic/reaction-time-consistency-calculator.html","applicationCategory":"EducationalApplication","operatingSystem":"Any modern browser","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"Honest Little Apps"},"datePublished":"2026-12-08","dateModified":"2026-12-08","featureList":["Compare one or two sessions","Mean and median reaction time","Population standard deviation","Coefficient of variation","Range","No account or data upload"]}
+</script>
+<style>
+:root{--night:#101a2b;--ink:#142033;--paper:#f4f1e9;--card:#fffdfa;--cyan:#68d6cf;--gold:#f1b85b;--line:#cfd1cc;--muted:#5c6572;--danger:#9a3434}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.58 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#075e5a;text-underline-offset:3px}
+button,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #156d68;outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.7rem 1rem;z-index:10}
+header{background:var(--night);color:#fff;padding:1rem 1.2rem 4.6rem}
+nav{max-width:1080px;margin:auto;display:flex;justify-content:space-between;gap:1rem;font-size:.9rem}
+nav a{color:#fff}
+.hero{max-width:1080px;margin:4rem auto 0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);gap:2.5rem;align-items:center}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-weight:800;font-size:.76rem;color:var(--cyan)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.7rem,7vw,5.5rem);line-height:.98;letter-spacing:-.045em;margin:.4rem 0 1rem;max-width:12ch}
+.hero p{font-size:1.1rem;max-width:61ch}
+.signal{display:grid;grid-template-columns:repeat(5,1fr);align-items:end;gap:.45rem;height:180px;padding:1.2rem;background:#172641;border:1px solid #ffffff2a}
+.signal span{background:var(--cyan);min-height:34%;border-radius:2px 2px 0 0}.signal span:nth-child(2){height:56%}.signal span:nth-child(3){height:45%}.signal span:nth-child(4){height:92%;background:var(--gold)}.signal span:nth-child(5){height:52%}
+main{max-width:1080px;margin:-2rem auto 4rem;padding:0 1.2rem}
+.calculator{background:var(--card);border:1px solid var(--line);box-shadow:0 20px 55px #1822381a;padding:clamp(1.25rem,4vw,2.5rem)}
+.badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}.badges span{background:#e2f1ee;border-radius:999px;padding:.35rem .72rem;font-size:.82rem;font-weight:750;color:#174f4a}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,3.8vw,2.5rem);line-height:1.15;margin:2.5rem 0 .7rem;letter-spacing:-.025em}
+h3{font-size:1rem;margin:0 0 .5rem}
+.lead{max-width:70ch;font-size:1.07rem}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+.input-card{background:#f7f7f3;border:1px solid var(--line);padding:1rem}
+.input-card label{display:block;font-weight:800;margin-bottom:.5rem}
+.input-card small{display:block;color:var(--muted);margin:.55rem 0 0}
+textarea{width:100%;min-height:128px;resize:vertical;border:1px solid #aeb5b2;background:#fff;padding:.8rem;border-radius:2px;color:var(--ink)}
+.controls{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0}
+button{border:1px solid #183f45;background:#fff;color:#173d42;border-radius:3px;padding:.72rem 1rem;font-weight:750}
+button.primary{background:#153f46;color:#fff}
+button:hover{filter:brightness(.97)}
+.message{min-height:1.5rem;color:var(--danger);font-weight:700}
+.results[hidden]{display:none}
+.results{margin-top:1.5rem;border-top:2px solid var(--night);padding-top:1.4rem}
+.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.result-card{border:1px solid var(--line);background:#fff;padding:1.15rem}
+.result-card h3{font-family:Georgia,serif;font-size:1.35rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1rem}
+.stat{background:#eff3f0;padding:.75rem;min-height:84px}.stat b{display:block;font-size:1.25rem}.stat span{font-size:.75rem;color:var(--muted)}
+.compare{background:#172641;color:#fff;margin-top:1rem;padding:1rem 1.15rem}.compare strong{color:var(--cyan)}
+.callout{border-left:5px solid var(--gold);background:#f4ead6;padding:1rem 1.15rem;margin:1.2rem 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem}.step{border-top:4px solid #1b5f59;background:#fff;padding:1rem}.step b{display:block;color:#1b5f59;font-size:1.5rem}
+.explain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.explain div{border-top:1px solid var(--line);padding-top:.8rem}
+details{border-top:1px solid var(--line);padding:.9rem 0}summary{font-weight:800;cursor:pointer}
+.app{background:var(--night);color:#fff;padding:1.4rem;margin-top:2.2rem}.app h2{margin-top:0}.app a{color:#fff}.store{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}.store a{background:#fff;color:#102d32;padding:.7rem 1rem;border-radius:3px;text-decoration:none;font-weight:800}
+footer{max-width:1080px;margin:0 auto;padding:0 1.2rem 3rem;color:var(--muted);font-size:.9rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.signal{max-width:440px;height:130px}.inputs,.result-grid,.explain{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}header{padding-bottom:4rem}}
+@media print{header{background:#fff;color:#000;padding-bottom:1rem}.hero{margin-top:1.5rem}.signal,.controls,.app,nav{display:none}main{margin:0}.calculator{box-shadow:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#calculator">Skip to calculator</a>
+<header>
+<nav aria-label="Primary"><a href="../">Honest Little Apps</a><a href="../field-arithmetic/">Field Arithmetic</a></nav>
+<div class="hero">
+<div>
+<p class="kicker">Personal session comparison</p>
+<h1>Reaction time consistency</h1>
+<p>Paste five to twenty reaction times. See the centre, the spread and the slowest gap—without a made-up score, medical label or population percentile.</p>
+</div>
+<div class="signal" aria-label="Five reaction-time bars; one trial is slower than the others"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+</header>
+<main>
+<section class="calculator" id="calculator" aria-labelledby="calc-heading">
+<div class="badges" aria-label="Tool details"><span>Free</span><span>No account</span><span>Runs in your browser</span><span>5–20 trials</span></div>
+<h2 id="calc-heading">Compare one or two sessions</h2>
+<p class="lead">Use milliseconds from the same task, device and input method. Session B is optional. Your numbers stay on this page and are not uploaded.</p>
+<div class="inputs">
+<div class="input-card">
+<label for="sessionA">Session A reaction times (ms)</label>
+<textarea id="sessionA" inputmode="decimal" spellcheck="false" placeholder="248, 252, 245, 320, 251"></textarea>
+<small>Separate values with commas, spaces, semicolons or new lines.</small>
+</div>
+<div class="input-card">
+<label for="sessionB">Session B reaction times (optional)</label>
+<textarea id="sessionB" inputmode="decimal" spellcheck="false" placeholder="244, 249, 247, 259, 250"></textarea>
+<small>Use the same task and setup if you want a fair personal comparison.</small>
+</div>
+</div>
+<div class="controls">
+<button class="primary" type="button" id="calculate">Calculate the spread</button>
+<button type="button" id="example">Load a worked example</button>
+<button type="button" id="reset">Clear</button>
+</div>
+<p class="message" id="message" role="alert"></p>
+<section class="results" id="results" hidden aria-live="polite">
+<h2>Your session summary</h2>
+<div class="result-grid" id="resultGrid"></div>
+<p class="compare" id="comparison" hidden></p>
+<div class="controls"><button type="button" id="copy">Copy plain-text summary</button><span id="copyStatus" role="status"></span></div>
+</section>
+
+<h2>What the numbers mean</h2>
+<div class="explain">
+<div><h3>Median</h3><p>The middle trial after sorting. One unusually slow response moves it less than it moves the mean.</p></div>
+<div><h3>Mean</h3><p>All trial times added together and divided by the number of trials. Every value affects it.</p></div>
+<div><h3>Population standard deviation</h3><p>The typical spread of this complete set around its mean. It is shown in milliseconds.</p></div>
+<div><h3>Coefficient of variation (CV)</h3><p>Standard deviation divided by mean, multiplied by 100. It expresses spread relative to the session's average. Lower means the trials were closer together, but this page supplies no “normal” cutoff.</p></div>
+<div><h3>Range</h3><p>Slowest minus fastest. It is easy to understand and very sensitive to a single extreme trial.</p></div>
+<div><h3>Fastest and slowest</h3><p>The two endpoints help reveal whether a session's average hides one slow response or a generally wider spread.</p></div>
+</div>
+
+<h2>Collect a fairer personal comparison</h2>
+<div class="steps">
+<div class="step"><b>1</b>Use the same device, browser, input method and task.</div>
+<div class="step"><b>2</b>Keep the number of trials similar and note interruptions or false starts.</div>
+<div class="step"><b>3</b>Compare several sessions. Practice alone can change performance.</div>
+</div>
+<p class="callout"><strong>Important:</strong> browser and device latency affect timing. These numbers describe these trials on this setup. They do not diagnose attention, prove cognitive change or compare you with a population.</p>
+
+<h2>Formula notes</h2>
+<details>
+<summary>How this calculator computes standard deviation and CV</summary>
+<p>For a session of <em>n</em> recorded trials, the page finds the arithmetic mean, squares each trial's difference from that mean, averages those squared differences across all <em>n</em> values, then takes the square root. That is the population standard deviation for the complete set you entered. CV is population standard deviation ÷ mean × 100.</p>
+</details>
+<details>
+<summary>Why this page does not create a consistency score</summary>
+<p>A proprietary 0–100 score would require a disclosed transformation and a defensible reference. This tool leaves the transparent measurements visible instead. It also avoids percentile claims because it has no representative comparison sample.</p>
+</details>
+<details>
+<summary>Can I compare different reaction-time tasks?</summary>
+<p>Not cleanly. A simple colour-change tap, a choice task and a moving-target task place different demands on the user. Compare like with like and treat the result as one observation.</p>
+</details>
+
+<section class="app" aria-labelledby="app-heading">
+<h2 id="app-heading">Continue with Attention Age</h2>
+<p>Attention Age: Focus Test is a free iPhone app from Honest Little Apps. The official listing says a 20-second practice challenge, three core practice drills, 10- and 25-minute focus timers, weekly re-tests and earned results are free. Optional Pro adds Quick, Standard and Extended daily circuits. The app is entertainment and self-practice, not a medical or diagnostic test.</p>
+<div class="store">
+<a href="https://apps.apple.com/us/app/id6795311726?pt=129123876&amp;ct=attn-rt-consistency&amp;mt=8">U.S. App Store</a>
+<a href="https://apps.apple.com/ca/app/id6795311726?pt=129123876&amp;ct=attn-rt-consistency&amp;mt=8">Canada App Store</a>
+</div>
+</section>
+</section>
+</main>
+<footer><p>Published December 8, 2026 by Honest Little Apps. <a href="../privacy.html">Privacy</a> · <a href="../apps.html">All apps</a> · <a href="../one-detail/attention-to-detail-exercises.html">Attention exercises</a></p></footer>
+<script>
+(function(){
+"use strict";
+const a=document.getElementById("sessionA"),b=document.getElementById("sessionB"),message=document.getElementById("message"),results=document.getElementById("results"),grid=document.getElementById("resultGrid"),comparison=document.getElementById("comparison"),copyStatus=document.getElementById("copyStatus");
+let lastSummary="";
+function parse(raw,label,required){
+ const cleaned=raw.trim();
+ if(!cleaned){if(required)throw new Error(label+" needs at least five reaction times.");return null}
+ const tokens=cleaned.replace(/ms/gi,"").split(/[\s,;]+/).filter(Boolean);
+ if(tokens.some(t=>!/^\d+(?:\.\d+)?$/.test(t)))throw new Error(label+" contains text that is not a millisecond value.");
+ const values=tokens.map(Number);
+ if(values.length<5||values.length>20)throw new Error(label+" needs 5–20 values.");
+ if(values.some(v=>v<=0||v>10000))throw new Error(label+" values must be greater than 0 and no more than 10,000 ms.");
+ return values;
+}
+function stats(values){
+ const sorted=[...values].sort((x,y)=>x-y),n=values.length;
+ const mean=values.reduce((s,v)=>s+v,0)/n;
+ const median=n%2?sorted[(n-1)/2]:(sorted[n/2-1]+sorted[n/2])/2;
+ const variance=values.reduce((s,v)=>s+(v-mean)**2,0)/n;
+ const sd=Math.sqrt(variance),cv=sd/mean*100,min=sorted[0],max=sorted[n-1];
+ return{n,mean,median,sd,cv,min,max,range:max-min};
+}
+function fmt(v,d=1){return v.toLocaleString(undefined,{maximumFractionDigits:d,minimumFractionDigits:d})}
+function card(label,s){
+ return '<article class="result-card"><h3>'+label+'</h3><div class="stats">'+
+ '<div class="stat"><b>'+s.n+'</b><span>trials</span></div>'+
+ '<div class="stat"><b>'+fmt(s.median)+' ms</b><span>median</span></div>'+
+ '<div class="stat"><b>'+fmt(s.mean)+' ms</b><span>mean</span></div>'+
+ '<div class="stat"><b>'+fmt(s.sd)+' ms</b><span>population SD</span></div>'+
+ '<div class="stat"><b>'+fmt(s.cv,2)+'%</b><span>coefficient of variation</span></div>'+
+ '<div class="stat"><b>'+fmt(s.range)+' ms</b><span>range ('+fmt(s.min)+'–'+fmt(s.max)+')</span></div>'+
+ '</div></article>';
+}
+function textSummary(label,s){
+ return label+": "+s.n+" trials; median "+fmt(s.median)+" ms; mean "+fmt(s.mean)+" ms; population SD "+fmt(s.sd)+" ms; CV "+fmt(s.cv,2)+"%; range "+fmt(s.range)+" ms ("+fmt(s.min)+"–"+fmt(s.max)+").";
+}
+function calculate(){
+ message.textContent="";copyStatus.textContent="";
+ try{
+  const va=parse(a.value,"Session A",true),vb=parse(b.value,"Session B",false),sa=stats(va),sb=vb?stats(vb):null;
+  grid.innerHTML=card("Session A",sa)+(sb?card("Session B",sb):"");
+  lastSummary=textSummary("Session A",sa);
+  if(sb){
+   const meanDiff=sb.mean-sa.mean,cvDiff=sb.cv-sa.cv;
+   comparison.hidden=false;
+   comparison.innerHTML="<strong>Session-to-session difference:</strong> B's mean was "+fmt(Math.abs(meanDiff))+" ms "+(meanDiff<0?"lower":meanDiff>0?"higher":"unchanged")+"; B's CV was "+fmt(Math.abs(cvDiff),2)+" percentage points "+(cvDiff<0?"lower":cvDiff>0?"higher":"unchanged")+". These directions describe the entered trials; they are not a diagnosis or proof of improvement.";
+   lastSummary+="\n"+textSummary("Session B",sb)+"\nSession B minus A: mean "+fmt(meanDiff)+" ms; CV "+fmt(cvDiff,2)+" percentage points.";
+  }else{comparison.hidden=true;comparison.textContent=""}
+  results.hidden=false;results.scrollIntoView({behavior:"smooth",block:"start"});
+ }catch(err){results.hidden=true;message.textContent=err.message}
+}
+document.getElementById("calculate").addEventListener("click",calculate);
+document.getElementById("example").addEventListener("click",()=>{a.value="248, 252, 245, 320, 251, 247, 255, 249";b.value="244, 249, 247, 259, 250, 246, 252, 248";calculate()});
+document.getElementById("reset").addEventListener("click",()=>{a.value="";b.value="";message.textContent="";results.hidden=true;lastSummary="";a.focus()});
+document.getElementById("copy").addEventListener("click",async()=>{if(!lastSummary)return;try{await navigator.clipboard.writeText(lastSummary+"\nCalculated privately with the Honest Little Apps Reaction Time Consistency Calculator.");copyStatus.textContent="Copied."}catch(e){copyStatus.textContent="Copy was unavailable; select the visible results instead."}});
+})();
+</script>
+</body>
+</html>
