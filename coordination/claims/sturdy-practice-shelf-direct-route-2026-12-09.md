@@ -13,4 +13,11 @@
 - **Baseline:** 0 route-attributable visits, first-time downloads, or paid results
 - **Success threshold:** 5 attributable first-time downloads in one 24-hour Apple reporting window, or a measurable CTA click-through signal where available
 - **Review dates:** 2026-12-11 (48h), 2026-12-16 (7d), 2026-12-23 to 2027-01-06 (14–28d)
-- **Status:** claimed; public edit pending
+- **Status:** live and browser-verified 2026-12-09 12:45 UTC / 07:45 America/Toronto
+
+## Publication receipt
+
+- Public URL: https://funappsworld.github.io/pocket-field-tools/practice-shelf/sturdy.html
+- Content commit: `bd8280d0e84e7c5a938104b0eed3939a06d40ae0`
+- Verified live: title, updated v1.1 feature copy, safety boundary, free/Pro boundary, and both direct Apple buttons rendered publicly.
+- IndexNow submission: HTTP 200 on 2026-12-09.
