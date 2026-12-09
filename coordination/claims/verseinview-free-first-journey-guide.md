@@ -1,3 +1,9 @@
 # VerseInView · free first-journey entry
 
 Reserved Dec 9 02:30 UTC. Link the visual guide’s first-use section to the existing browser Acts 13–14 quiz and clarify the included native First Journey vs. optional Voyage to Rome. Check Gospel.to as an existing independent referral, not a placement. No spending, outreach or Apple metadata edit.
+
+## Outcome
+
+Live [visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/verseinview-bible-atlas.html#pauls-first-journey) now prioritizes the [free Acts 13–14 browser quiz](https://funappsworld.github.io/pocket-field-tools/pick-a-case/paul-first-missionary-journey-acts-13-14-quiz.html) and maps it to the native route included free. The free browser Fair Havens reading activity remains linked and explicitly distinguished from the complete Voyage to Rome in optional one-time Plus. Real screenshot art and guide App Store links retained. Signed-out keyboard tested new link and first quiz answer; correct result included the source verse link. Both end links reached exact ID 6826941663 with existing regional fw-case-acts-us/ca parameters. Canonical retained and no desktop horizontal overflow. Source 8ef750ee895af8ae52b0956c79a52a5e1a01e1fd / blob 73a2d63f012f6aa4e8fb351da3c4489558b19586; Pages 48213714601 success and search notification 48213715548 success, not proof of indexing.
+
+Existing independent [Gospel.to listing](https://gospel.to/apps/verseinview-bible-atlas) App Store button reached exact U.S. ID 6826941663, untagged; free download is not a claim that the complete route set is free, or that the publisher tested the app. No new placement or separate source payment; may add exact gospel.to to the standing authorized referrer read for VerseInView, separately from Scrollway. Attributed visits, downloads and paid outcomes unknown. No recurring product in the checked listing.
