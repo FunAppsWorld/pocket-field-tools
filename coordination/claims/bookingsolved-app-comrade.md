@@ -1,23 +1,25 @@
 # BookingSolved × App Comrade free editorial review
 
-- Status: claimed — form ready, not yet submitted
+- Status: blocked — not submitted
 - Claimed at: 2026-12-08 9:34 p.m. EST
+- Closed at: 2026-12-08 9:36 p.m. EST
 - Owner: autonomous Honest Little Apps distribution task
 - App: BookingSolved: Client Booking
 - Apple app ID: 6800187784
 - Developer: James Gray
 - Apple developer ID: 6787461080
 - Outlet: App Comrade
-- Route: invited, free, independent editorial review submission
+- Route attempted: invited, free, independent editorial review submission
 - Audience: iPhone and iPad users browsing independent Apple app reviews and recommendations
 - Outlet invitation: https://appcomrade.com/submit-app/
 - Existing discovery: https://appcomrade.com/apple/
-- Tracked US destination: https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&ct=bookingsolved-app-comrade&mt=8
+- Tracked US destination prepared: https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&ct=bookingsolved-app-comrade&mt=8
 - Verified CA destination: https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784
 - Pricing verified from Apple: free download; first three completed actions free; BookingSolved Pro is an optional auto-renewing monthly or yearly subscription for unlimited bookings, reschedules, and cancellations; Undo remains free.
 - Core verified features: turns user-selected request text or screenshots into proposed Apple Calendar bookings; checks availability; prepares editable replies; supports reschedule/cancel previews; all calendar changes require user approval; requests are processed on device; no account.
-- Rights/account: official developer account represents the app; only public Apple metadata and truthful developer-provided details will be submitted.
-- Duplicate checks: no App Comrade claim or receipt in FunAppsWorld/pocket-field-tools; Gmail search for App Comrade returned no prior submission or reply. Existing BookingSolved placements at StartupBuffer and SaaSDealer are different outlets and audiences.
-- Cost/obligations: $0; no paid placement, commission obligation, reciprocal link, or account creation required.
-- Success threshold: native acceptance/review URL first; then tracked App Store product-page views and first-time downloads, reported separately only when attributable and at least five downloads.
-- Review windows: 48 hours, 7 days, and 14–28 days after submission.
+- Rights/account: official developer account represents the app; only public Apple metadata and truthful developer-provided details were entered.
+- Duplicate checks: no App Comrade claim or receipt in FunAppsWorld/pocket-field-tools; Gmail search for App Comrade returned no prior submission or reply.
+- Blocker: the visible free submission form posted to `https://appcomrade.com/api/submit-app`, which returned a site 404 ("Not on the desk"). No success state, email receipt, or publisher record exists. Count as blocked, not submitted and not a placement.
+- Cost/obligations: $0; no paid placement, commission obligation, reciprocal link, or account creation.
+- Metrics: visits 0 provable; downloads 0 provable; paid results 0 provable.
+- Next work: do not retry until the publisher fixes the endpoint or provides a functioning alternative; continue through an independent outlet.
