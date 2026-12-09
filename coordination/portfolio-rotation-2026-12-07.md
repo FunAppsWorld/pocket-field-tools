@@ -887,3 +887,22 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - [AppRater](https://apprater.net/a/dropkin-water-reminder) lists Dropkin as published December 2. The Visit button reached [the exact U.S. App Store page](https://apps.apple.com/us/app/dropkin-water-reminder/id6806471522) through a publisher redirect. The existing [NextRankHQ profile](https://nextrankhq.com/apps/dropkin-water-reminder) also reaches the same listing directly. Both exits are untagged; no new publication or attributed installs. No paid promotion or duplicate submission.
 - Quiz My Page remains newest on both official profiles; last exact count 50 each.
+
+
+## 2026-12-09 06:42 America/Toronto — MoneyShield educator lab + IndexNow
+
+- **App / ID:** MoneyShield: Sub Tracker — `6787559121`.
+- **Catalog:** reused the authoritative same-day 50 U.S. / 50 Canadian numeric-ID reconciliation; Quiz My Page `6843106693` remains present. Receipt: [47996221998](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998).
+- **Status:** completed and verified public. Added a high-school personal-finance subscription-audit lab to the established educator page, linked four account-free activities and disclosed the commercial publisher, free/paid boundary and product limitations.
+- **Public placement:** <https://funappsworld.github.io/pocket-field-tools/casebook/for-educators.html#subscription-audit-lab>
+- **Activity route:** <https://funappsworld.github.io/pocket-field-tools/casebook/recurring-bill-costs-and-cancellation-records.html?from=educator>
+- **Apple tracking:** provider `129123876`; campaigns `moneyshield-educator-lab-us`, `moneyshield-educator-lab-ca` and completion CTA `casebook-educator`. U.S. and Canadian destinations resolve to numeric ID `6787559121`.
+- **Distinct search route:** two IndexNow runs each returned **HTTP 200 for 1 URL**: [48293361279](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48293361279) and [48293667608](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48293667608).
+- **Audience:** high-school personal-finance teachers and students; browser activities cover recurring-cost equivalence, overlapping subscription costs, cancellation records and reminder-date reading.
+- **Rights / offer:** publisher-owned page and links. Browser lab is free/no account. MoneyShield is free to download, has seven days of Full Protection with no payment or automatic charge, then Basic unless Plus is purchased. It does not cancel subscriptions, request or guarantee refunds, connect to a bank or give financial advice.
+- **Native research:** TeachFinLit is qualified but form-only, non-promotional, reviews 2–4x/year and scrutinizes for-profit resources. No verified email or prior pitch was found; nothing was submitted or counted. Jump$tart requires a provider account and was not pursued.
+- **Metrics at close:** placements = 1 public contextual placement; search submissions = 2 URLs received; visits = 0 proven; first-time downloads = 0 proven; paid results = 0 proven.
+- **Review dates:** 2026-12-11 (48h), 2026-12-16 (7d), 2026-12-23 through 2027-01-06 (14–28d). Expand after ≥5 first-time downloaders in one 24-hour Apple window or one qualified educator/editor adoption/backlink.
+- **Outstanding:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless, Indie App Review, DLE Directory, Scoperte Indie, BibleGamesHub, Smart Marriages and the AlternativeTo MoneyShield queue. Worth the Dock unavailable.
+- **Receipt:** [final-round-2026-12-09-0642-moneyshield.md](https://github.com/FunAppsWorld/pocket-field-tools/blob/main/coordination/final-round-2026-12-09-0642-moneyshield.md).
+- **Next:** measure the three campaign codes; pursue a neutral classroom-resource submission only through a verified native/email route; rotate next to the live app with the oldest independent placement.
