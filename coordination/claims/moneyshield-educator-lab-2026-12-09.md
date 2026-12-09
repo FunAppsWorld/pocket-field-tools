@@ -11,4 +11,4 @@
 - **Minimum worthwhile result:** at least 5 first-time downloaders within one 24-hour Apple attribution window, or one qualified teacher/editor adoption/link.
 - **Review windows:** 2026-12-11 (48h), 2026-12-16 (7d), 2026-12-23 through 2027-01-06 (14–28d).
 - **Constraints:** $0 spend; no paid placement; no new account or commission; no App Store metadata work; no fabricated urgency; no claim that MoneyShield cancels subscriptions, secures refunds, gives financial advice or connects to a bank.
-- **Status:** active while the public educator placement is being implemented and verified.
+- **Status:** completed and verified live 2026-12-09 06:41 America/Toronto. The educator entry, four-activity route and U.S./Canada Apple campaign links are public. Two IndexNow submissions returned HTTP 200 (one URL each). No visits, first-time downloads or proceeds are yet attributable.
