@@ -867,3 +867,14 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 ## December 9, 10:30 UTC · Quiz My Page contour spacing exercise
 
 - Published an original slope-vs-interval question with keyboard reveal and verified the separate student version remains app-link- and form-free. Both regional Quiz My Page buttons resolve to 6843106693. [Evidence](claims/quiz-my-page-contour-spacing-exit-ticket.md). No new placement, index or acquisition claim. App remains newest in both profiles; last full count 50/50.
+
+
+## December 9, 2026 · 5:41 a.m. EST · UnFight relationship-education submission
+
+- Native action: sent one first-time, disclosed resource suggestion to Smart Marriages / the Coalition for Marriage, Family and Couples Education using its published directory contact. Gmail receipt `1a25a643e49e1d8e`; SENT verified and no delivery failure found. The email offered the free browser practice for independent review under At a Distance, Games/Products or Free Stuff. It requested no fee, commission, favourable review, reciprocal link, account or rehosting. Status is **pending editorial review**, not a public listing.
+- Distinct live route: the [three-session UnFight practice](https://funappsworld.github.io/pocket-field-tools/three-sessions/unfight-couples-marriage.html?via=smartmarriages) now states the free browser boundary, free/Premium app boundary, two-person Partner Mode consent, on-device privacy and non-clinical/emergency limitation before the app handoff.
+- Live verification reached US and Canadian Apple ID `6794421070` with provider `129123876`, campaign `unfight-smartmarriages` and media `8`. Generic visitors retain `plan-web`.
+- Catalog reused: same-day [50/50 US–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
+- Metrics at cutoff: one native sent receipt and one verified public improvement. Smart Marriages listing, attributable visits, first-time downloads and paid results remain 0 proven; QA excluded. The December 6 cohort has no new provable count in the shared record or fresh inbox, so its existing measurement task remains authoritative.
+- Outstanding includes Smart Marriages, Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless, Indie App Review, DLE Directory, Scoperte Indie and BibleGamesHub. Worth the Dock remains unavailable.
+- [Receipt](final-round-2026-12-09-0541-unfight.md); [claim and evidence](../claims/unfight-smart-marriages-2026-12-09.md). Review December 11, December 16 and December 23–January 6; rotate away from UnFight while this submission is fresh.
