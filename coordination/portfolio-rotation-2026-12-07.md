@@ -672,3 +672,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** one native sent receipt; zero new public placements while pending. Qualified visits, App Store visits, first-time downloads and paid results for DinnerHandy unknown. QA/store checks excluded.
 - **Reviews:** delivery December 10, editorial/publication status December 15, attributable App Store visits, first-time downloads and paid results separately December 22–January 5. Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr, ORMTA, GAMES.GG, Canadian Mathematical Society, CALP, Purdue and Indie App Review. Worth the Dock remains unavailable.
 - **Receipt:** [DinnerHandy Indie App Review round](final-round-2026-12-08-2101-dinnerhandy.md). Keep DinnerHandy's independent-placement date at November 28 unless a public review is verified; do not duplicate this outlet while pending.
+
+
+## December 9, 02:00 UTC · Gecko Gulp Spanish puzzle preview
+
+- Live [Spanish seesaw challenge](https://funappsworld.github.io/pocket-field-tools/language-room/es/juego-logica-puertas-gecko.html#reto-del-balancin) uses original illustration, no account and a keyboard-tested reveal. MX and ES reached exact app 6825758988 tagged lr-es-web, CA/US selector targets verified. English-only native app disclosed. Source and mobile routing workflow passed after accessible SVG title correction. Existing Get Indie Apps verified, not a new placement. [Claim](claims/gecko-gulp-spanish-seesaw-preview.md).
+- Apple US/CA continue to show Quiz My Page newest; latest full comparison 50/50. No installs/MRR measured.
