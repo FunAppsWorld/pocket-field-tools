@@ -979,3 +979,10 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - The [updated guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/brainy-bucks-math-reading.html#phonics-sample) now shows the cat-to-mat prompt and clearly states the app is a separate paid download. Keyboard opened the free exercise; both regional exit links point to the exact app. This closes the pending deployment check, not a new publisher placement. [Evidence](claims/brainy-bucks-clean-phonics-handoff.md). Learnamic correction remains pending.
 - U.S. and Canada still show Quiz My Page newest; last exact reconciliation 50 each. No attributed installs.
+
+
+## December 9, 16:00 UTC · Sumthread publisher paths and conversion check
+
+- [Podcast Addict’s November 23 Sumthread episode](https://podcastaddict.com/before-the-reveal/episode/252803567) is publicly discoverable under Leisure. This is an existing syndication of the studio’s short number-path puzzle, not an independent editorial endorsement. Its direct tagged Apple link resolves to exact ID `6829816144` (`reveal-podcast`, shared across podcast distribution; not solely Podcast Addict). Keep that measurement lane separate from browser directories.
+- [Everydle’s Math/Logic card](https://everydle.net/games/sumthread-web-companion/) reaches the original 3×3 daily and its Apple button resolves to the same app (`hla-puzzle-companion`, not Everydle-specific). Current host is legacy and should not be used for new promotion. [NoAdsGames’ listing](https://noadsgames.org/en/game/sumthread-number-path) reaches a different 24-board browser edition with no visible store exit; count it as play discovery, not a verified download path. Do not silently insert marketing into a partner build.
+- All Daily Games still had no public Sumthread entry in this check; no duplicate contact. Everyday Puzzles requires contact email and permits embedded play; no form, payment or asset transfer. Both Apple profiles still show Quiz My Page newest; last full reconciliation 50 each. No measured installs or revenue.
