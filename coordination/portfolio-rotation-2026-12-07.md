@@ -712,3 +712,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - [Existing captioned lesson](https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html#check-your-own-hours) now leads to free hands-on comparison and shows native upfront cost. Keyboard tested 8.00 vs 7.75 as 15 minutes, both regional links exact ID 6798048163. [Claim and proof](claims/earncheck-video-to-own-shift-check.md).
 - PostLaunchKit and BuiltByVibe still describe the native price as free. PostLaunchKit exact Apple handoff and snapshot of 59 listing views, not installs; no publisher contacts or new placements. Latest Apple release remains Quiz My Page in both markets, last exact set 50/50. MRR and attributed acquisition unverified.
+
+## December 9, 04:00 UTC · SecondYes independent comparison audit
+
+- Verified the existing radar.dating advice comparison's SecondYes card, profile, main link via the first-party website, and direct secondary source link. Both store paths reach U.S. ID 6806461390 without an Apple campaign token. For referral analysis keep the two-hop main path separate from direct publisher clicks. No listing changes, newly published coverage, or measured downloads. [Claim and exact evidence](claims/secondyes-radar-advice-attribution.md).
+- The latest U.S. and Canadian Apple developer pages still show Quiz My Page as newest; last exact full catalog 50/50. Hand Daily pending remains separate.
