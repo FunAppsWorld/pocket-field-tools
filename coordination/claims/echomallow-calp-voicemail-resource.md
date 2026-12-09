@@ -1,8 +1,9 @@
 # Claim — EchoMallow voicemail practice → CALP resource library
 
-- **Claimed:** 2026-12-08 19:46 EST
+- **Claimed:** 2026-12-08 19:42 EST
+- **Completed:** 2026-12-08 19:43 EST
 - **Owner:** current Honest Little Apps distribution round
-- **Status:** claimed; native email submission being prepared
+- **Status:** submitted; editorial review pending; do not duplicate
 - **App:** EchoMallow: English Listening
 - **Apple ID:** 6824098747
 - **Audience:** Canadian adult foundational-learning practitioners, English-language instructors, tutors, volunteers and adult learners
@@ -14,5 +15,7 @@
 - **Rights:** Honest Little Apps is the resource publisher and authorized to submit its listing information. Fictional numbers use the NANPA reserved 555 range.
 - **Tracking preserved:** resource links retain Apple provider token `pt=129123876`; directory visits set campaign `ct=bp-voice-directory`.
 - **Duplicate checks:** 2026-12-08 GitHub code search returned no CALP claim/receipt; Gmail search returned no prior CALP or Community Learning Network thread.
+- **Native receipt:** Gmail message/thread `1a258416723ff8c3`; sent to `office@calp.ca`.
+- **Metrics at send:** qualified visits, App Store visits, downloads and paid results unknown; public placement count remains zero while pending.
+- **Review:** December 10 delivery/reply; December 15 public decision/traffic; December 22–January 5 downloads and paid results separately.
 - **Do not duplicate:** no second CALP submission while this claim is active.
-- **Next:** send one concise, audience-specific resource submission; save Gmail receipt and update the shared ledger.
