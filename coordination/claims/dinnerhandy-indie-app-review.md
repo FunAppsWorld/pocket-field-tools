@@ -1,6 +1,6 @@
 # DinnerHandy · Indie App Review video consideration
 
-**SUBMITTED · December 8, 2026, 9:01 p.m. America/Toronto · $0**
+**SUBMITTED · December 8, 2026, 8:43 p.m. America/Toronto · $0**
 
 ## Outcome
 
