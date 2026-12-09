@@ -1,7 +1,7 @@
 'use strict';
 (() => {
   const search = new URLSearchParams(location.search);
-  const sources = new Map(Object.entries({pin:'plan-pin',collection:'plan-collection',blog:'plan-blog',share:'plan-share',sheet:'plan-sheet'}));
+  const sources = new Map(Object.entries({pin:'plan-pin',collection:'plan-collection',blog:'plan-blog',share:'plan-share',sheet:'plan-sheet',smartmarriages:'unfight-smartmarriages'}));
   const campaign = sources.get(search.get('via')) || 'plan-web';
   for (const link of document.querySelectorAll('[data-store]')) {
     const dest = new URL(link.href);
