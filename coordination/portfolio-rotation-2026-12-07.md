@@ -847,3 +847,14 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 ## December 9, 09:30 UTC · EchoMallow partner voicemail practice
 
 - Published a no-device-audio option for adult tutors at the existing voicemail exercise. Keyboard verified the corrected extension, private share state and both regional Apple links. [Claim and evidence](claims/echomallow-voicemail-tutor-read-back.md). No new external contact, listing or measured installs. Quiz My Page remains newest in both profiles; last exact count 50 each.
+
+
+## December 9, 2026 · 4:48 a.m. EST · Now task-window cross-link
+
+- Published and live-verified a new contextual path from the [Now visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/now-adhd-task-starter.html) to the [Latest Task Start Calculator](https://funappsworld.github.io/pocket-field-tools/open-cell/latest-task-start-calculator.html?via=now-guide). The hook asks whether the task fits before the visitor has to leave; the destination calculates wait time or shortfall before handing off to exact Apple ID `6794488304`.
+- Apple attribution remains valid downstream: provider `129123876`, campaign `oc-web`, US/Canada/UK region links. Search-notification run [48272992893](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48272992893) completed successfully.
+- Distinct native opportunity: `dicktracey909/awesome-adhd-tools` passed its published eligibility rules and had no Now duplicate. A clean, disclosed maker suggestion was attempted, but the connector returned `403 Resource not accessible by integration`; **nothing was submitted**. [Blocked receipt](../claims/now-awesome-adhd-tools-2026-12-09.md).
+- Rejected: ADHD Product Directory now imposes a reciprocal-link/account plan on its free route; Awesome ADHD's six-month/public-use rule excludes Now until February 6, 2027; Neurodiversity Directory requires an unapproved new account/upload.
+- Catalog reused: same-day [50/50 US–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
+- Metrics at cutoff: 0 provable attributable visits, 0 provable downloads and 0 paid results. The December 6 48-hour cohort still has no provable count in the shared record; its existing measurement task remains authoritative.
+- Outstanding reviews: Squapp, Tapbookapps, TeachersFirst and Daily Game Hub; Worth the Dock remains unavailable. [Receipt](final-round-2026-12-09-0448-now.md). Review December 11, December 16 and December 23–January 6; rotate away from Now until the next independent-placement review.
