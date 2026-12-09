@@ -816,3 +816,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Metrics: one native sent receipt and one new public route are proven. Qualified visits, App Store visits, first-time downloads and paid results remain unknown; QA excluded. Gecko Gulp's independent baseline remains Get Indie Apps, November 28, until Scoperte Indie accepts or publishes.
 - Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless, Indie App Review, DLE Directory and Scoperte Indie. Worth the Dock remains unavailable.
 - [Receipt](final-round-2026-12-09-0242-gecko-gulp.md). Review December 11, December 16 and December 23–January 6; rotate away from Gecko Gulp while this claim is active.
+
+## December 9, 08:00 UTC · My Midlife Story visit brief and referral
+
+- Verified the existing MenopauseFind Apps & Tools referral to exact Apple ID 6814637835; unknown publication date, so did not advance the independent rotation date. Distinct from waiting maetri. Updated the visual guide with an accurate free visit brief and a clean fictional browser note; deployed and keyboard tested. [Evidence](claims/my-midlife-story-menopausefind-and-free-visit-brief.md). No attributed downloads or revenue.
+- Both App Store developer profiles still show Quiz My Page newest; last exact count 50 each.
