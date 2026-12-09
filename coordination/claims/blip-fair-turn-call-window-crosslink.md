@@ -1,10 +1,10 @@
 # Claim: Blip · fair-turn calculator to call-window planner
 
-- **Claimed:** December 9, 2026, 2:08 a.m. America/Toronto
+- **Claimed:** December 9, 2026, 1:44 a.m. America/Toronto
 - **App:** Blip: Family Time Zone Clock · Apple ID 6830901901
 - **Route:** authorized contextual cross-link from the existing Number Studio family-call rotation calculator to the public Best Time to Call Family Abroad planner
 - **Audience:** families already deciding whose turn it is to choose the call time and therefore ready to compare the two actual schedules
-- **Status:** **LIVE and verified** at 2:12 a.m. Toronto on December 9
+- **Status:** **LIVE and verified** at 1:45 a.m. Toronto on December 9
 - **Source:** https://funappsworld.github.io/pocket-field-tools/number-studio/whose-turn-is-it-to-choose-the-family-call-time.html
 - **Destination:** https://best-time-to-call-family-abroad.rubberducked.chatgpt.site/?via=number-studio
 - **Publication receipts:** source commit a9e9ff125bfce815857a663fe6e87da3b8757170; Pages workflow 48246118907 completed successfully
