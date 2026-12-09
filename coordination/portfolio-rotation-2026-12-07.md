@@ -917,3 +917,7 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Nov 29–Dec 8 finalized Google Search Console: legacy studio 336 page impressions and 0 clicks. Blip flight arrival (226) and DinnerHandy half recipe (67) account for 87%; both source pages read-only. Pocket Field Tools property returned no finalized page rows. Do not infer direct traffic, downloads or paid results.
 - [Live Blip airport pickup guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/blip-family-time-zone-clock.html#airport-pickup-text) now includes a curb-ready second message and both regional campaign exits. Both resolve to 6830901901; no attributed installs yet. [Evidence](claims/blip-curb-ready-two-message-handoff.md).
 - Prioritize high-exposure repairs and independent audiences; retire thin variants and evaluate by real clicks, first-time downloads and paid outcomes instead of asset count.
+
+## December 9, 12:12 UTC · EchoMallow specialist listening outlet
+
+- [Lingofinds](https://lingofinds.com/categories/listening/) recorded a free, signed-out native EchoMallow suggestion with exact U.S. App Store ID `6824098747`. Specialist adult English listening discovery, separate from tutor and generic app outlets. [Receipt](claims/echomallow-lingofinds-adult-listening.md). Pending review, not a public placement or conversion. Dec 16 recheck; no duplicate.
