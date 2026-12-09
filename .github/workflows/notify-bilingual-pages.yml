@@ -91,9 +91,9 @@ jobs:
               if re.fullmatch(r"language-room/(?:(?:fr|es)/)?[a-z0-9-]+\.html", path): return True
               if path == "iphone-setups/" or re.fullmatch(r"iphone-setups/[a-z0-9-]+\.html", path): return True
               if re.fullmatch(r"diagram-studio/[a-z0-9-]+\.html", path): return True
-              if re.fullmatch(r"casebook/[a-z0-9-]+\\.html", path): return True
-              if re.fullmatch(r"practice-shelf/[a-z0-9-]+\\.html", path): return True
-              if re.fullmatch(r"practice-shelf/activities/[a-z0-9-]+/[a-z0-9-]+\\.html", path): return True
+              if re.fullmatch(r"casebook/[a-z0-9-]+\.html", path): return True
+              if re.fullmatch(r"practice-shelf/[a-z0-9-]+\.html", path): return True
+              if re.fullmatch(r"practice-shelf/activities/[a-z0-9-]+/[a-z0-9-]+\.html", path): return True
               if path == "publisher-relay/": return True
               if path.startswith("publisher-relay/"): return path != "publisher-relay/card.html" and bool(re.fullmatch(r"publisher-relay/[a-z0-9-]+\.html", path))
               if path in ("which-first/", "which-first/index.html"): return True
