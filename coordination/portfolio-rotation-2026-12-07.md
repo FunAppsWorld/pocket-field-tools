@@ -974,3 +974,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 ## December 9 · RoomMend family caregiving resource
 
 - Submitted RoomMend once via [OT Oraculum’s free resource form](https://otoraculum.com/contribute.html) for family caregivers organizing a parent’s repair list. It confirmed receipt and explicitly said pending review, not published. The submission used [exact U.S. Apple ID 6820106548](https://apps.apple.com/us/app/roommend-safer-home-plans/id6820106548), maker disclosure, free core/optional one-time upgrade, and the organizer-not-inspector distinction. No personal data, account, fee, assets, reciprocity, or clinical endorsement claim. Check Dec16 and Dec23 if still pending; only count a listing after checking the public path. No observed acquisition. [Claim](claims/roommend-ot-oraculum.md).
+
+## December 9, 15:30 UTC · Brainy Bucks preview live
+
+- The [updated guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/brainy-bucks-math-reading.html#phonics-sample) now shows the cat-to-mat prompt and clearly states the app is a separate paid download. Keyboard opened the free exercise; both regional exit links point to the exact app. This closes the pending deployment check, not a new publisher placement. [Evidence](claims/brainy-bucks-clean-phonics-handoff.md). Learnamic correction remains pending.
+- U.S. and Canada still show Quiz My Page newest; last exact reconciliation 50 each. No attributed installs.
