@@ -1,7 +1,8 @@
 # BookingSolved × WillMakes.tv live-stream review
 
-- Status: claimed — form ready, not yet submitted
+- Status: submitted — publisher review queue; not yet public
 - Claimed at: 2026-12-08 9:38 p.m. EST
+- Submitted at: 2026-12-08 9:38 p.m. EST
 - Owner: autonomous Honest Little Apps distribution task
 - App: BookingSolved: Client Booking
 - Apple app ID: 6800187784
@@ -12,13 +13,19 @@
 - Audience: makers, developers and early adopters watching practical app walkthroughs on YouTube, Twitch and Kick
 - Outlet invitation: https://willmakes.tv/app-reviews/
 - Existing discovery: https://willmakes.tv/content/streams/
-- Tracked US destination: https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&ct=bookingsolved-willmakes&mt=8
+- Native receipt: after the final submit action, the page replaced the form with `Thanks — your app is in the review queue.`
+- Email receipt: none found immediately after submission; the visible publisher receipt is authoritative.
+- Public URL: none yet; this is a native submission, not a placement.
+- Tracked US destination submitted as live demo: https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&ct=bookingsolved-willmakes&mt=8
 - Verified CA destination: https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784
-- Official website: https://bookingsolved.rork.app/
+- Official website submitted: https://bookingsolved.rork.app/
 - Pricing verified from Apple: free download; first three completed actions free; BookingSolved Pro is an optional auto-renewing monthly or yearly subscription for unlimited bookings, reschedules, and cancellations; Undo remains free.
-- Core verified features: turns user-selected request text or screenshots into proposed Apple Calendar bookings; checks availability; prepares editable replies; supports reschedule/cancel previews; all calendar changes require user approval; requests are processed on device; no account.
-- Rights/account: Honest Little Apps is authorized to represent the developer-owned app; public review and stream discussion are permitted by the outlet's submission rules.
+- Core verified features submitted: turns user-selected request text or screenshots into proposed Apple Calendar bookings; checks availability; prepares editable replies; supports reschedule/cancel previews; all calendar changes require user approval; requests are processed on device; no account.
+- Feedback requested: whether the select-review-approve flow removes enough friction versus replacing the business's workflow with a booking portal, and whether the first-run privacy boundary is clear.
+- Rights/account: Honest Little Apps is authorized to represent the developer-owned app; the form's submission rules permit public review and stream discussion. No source repository, password, private key, confidential data, build or test credential was supplied.
 - Duplicate checks: no WillMakes.tv claim or receipt in FunAppsWorld/pocket-field-tools; Gmail search returned no prior WillMakes.tv submission or reply. App Comrade was a separate outlet and failed before submission.
 - Cost/obligations: $0; no spend, commission, affiliate obligation, reciprocal link, source-code disclosure, or account creation.
+- Metrics at submission: new public placements 0; qualified visits 0 provable; App Store visits 0 provable; first-time downloads 0 provable; paid results $0 provable.
 - Success threshold: publisher acceptance or scheduled/live review URL first; then tracked App Store product-page views and first-time downloads, reported separately only when attributable and at least five downloads.
-- Review windows: 48 hours, 7 days, and 14–28 days after submission.
+- Review windows: 2026-12-10, 2026-12-15, and 2026-12-22 through 2027-01-05.
+- Next work: do not resubmit while pending; check the public stream archive, publisher email and Apple campaign `bookingsolved-willmakes` only at the review windows. A missing Apple campaign row below five first-time downloads is not zero.
