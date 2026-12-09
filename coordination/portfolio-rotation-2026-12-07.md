@@ -843,3 +843,7 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Published a one-minute price threshold example on the meter-vs-flat-rate calculator and a clean link to the separate walk-back time tool. Both scenarios and regional AheadSignal links verified. [Claim and checks](claims/aheadsignal-price-then-walk-back.md). No independent placement or observed installs.
 - Quiz My Page is still newest in both profiles; last complete exact count 50 each.
+
+## December 9, 09:30 UTC · EchoMallow partner voicemail practice
+
+- Published a no-device-audio option for adult tutors at the existing voicemail exercise. Keyboard verified the corrected extension, private share state and both regional Apple links. [Claim and evidence](claims/echomallow-voicemail-tutor-read-back.md). No new external contact, listing or measured installs. Quiz My Page remains newest in both profiles; last exact count 50 each.
