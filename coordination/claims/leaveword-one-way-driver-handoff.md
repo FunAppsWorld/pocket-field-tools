@@ -1,3 +1,9 @@
 # Leaveword · point-to-point hike pickup text
 
 Reserved 2026-12-09 01:00 UTC. Serve the separate shuttle-driver audience on the existing editable practice page; add confirmation, no-signal fallback, optional local App Store handoff and visual guide entry. No listing change, direct communication, new page or live trip guidance.
+
+## December 9, 01:00 UTC · Leaveword point-to-point hike pickup text
+
+- **Live $0 owned improvement:** the [visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/leaveword-hiking-trip-planner.html) now points to the [editable pickup text](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/leaveword/one-way-hike-driver-pickup-text.html#one-way-hike-driver-pickup-text). It names distinct trailheads, a precise finish lot and landmark, pickup time zone, agreed no-service backup and reply confirmation. Full route with a trusted contact remains separate; cited the National Park Service. No auto-send, location or emergency service, and no actual trip message sent.
+- Signed-out keyboard followed the new guide link, edited and copied a fictional note, and followed both exact Apple ID 6819138224 links. Existing campaign `ps-138224-n1` was retained, CA landed with parameters, US did not display them after navigation; attribution is unverified. Existing canonical, sitemap, screenshots on guide and desktop zero-overflow confirmed. Source 592ed92b363f08f0ac4627163ab62df8ecc85f04, Pages 48200938005 verified live; search notification 48200938129 green, not proof of indexing.
+- Apple profiles still lead with Quiz My Page `6843106693` both markets, last full 50/50. OpenSEO finalized Dec8 Pacific still has no date row for the separate Studio property; not a zero-traffic inference. No paid or measured install result. No duplicate independent placement or vote.
