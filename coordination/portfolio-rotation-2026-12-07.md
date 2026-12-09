@@ -774,3 +774,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Metrics: public route verified; App711 public URL none yet. Qualified visits, App Store visits, first-time downloads and paid results unknown; QA excluded.
 - Blocker: Daily Game Hub mail is temporarily delayed by Gmail and still retrying; no rejection or placement claimed. Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711 and Fluxo Endless remain pending. Worth the Dock remains unavailable.
 - [Receipt](final-round-2026-12-09-0047-oopsville.md). Review App711 December 11, qualified traffic December 16, and first-time downloads/paid results separately December 23–January 6. Rotate away from Oopsville while this claim is active.
+
+## December 9, 06:00 UTC · Pocket Field Tools Google discovery diagnosis
+
+- Live 2,328-entry XML sitemap and unique scoped source paths validated. Google inspection still has no known index record for eight sampled URLs, including root, catalog and Quiz My Page paths. No broader conclusion, new crawl request, or sitemap change; direct Google Sitemaps login gated. [Claim and next check](claims/pocket-field-tools-google-indexing-triage.md). Continue independent referrals alongside this channel.
+- Apple U.S./Canada still show Quiz My Page latest; last full exact count 50 each. No install or paid evidence from this check.
