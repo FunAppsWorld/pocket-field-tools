@@ -1,11 +1,11 @@
 # Claim: Blip · Indie App Review video submission
 
-- **Claimed:** December 9, 2026, 2:02 a.m. America/Toronto
+- **Claimed:** December 9, 2026, 1:41 a.m. America/Toronto
 - **App:** Blip: Family Time Zone Clock · Apple ID 6830901901
 - **Outlet:** [Indie App Review](https://indieappreview.com/submit.html)
 - **Audience:** people who actively watch independent iPhone/iPad app reviews and indie developers looking for useful small apps
 - **Route:** invited free native email submission to hello@funnelhound.app, the address published on Indie App Review's submission page
-- **Status:** **SUBMITTED / editorial review pending** at 2:03 a.m. Toronto on December 9, 2026
+- **Status:** **SUBMITTED / editorial review pending** at 1:42 a.m. Toronto on December 9, 2026
 - **Native receipt:** Gmail message 1a25989c0b09f7d7, thread 1a25989c0b09f7d7; provider accepted it into Sent
 - **Fit verified:** the outlet accepts live iPhone/iPad apps made by solo developers or small teams and says reviews are free and cannot be bought
 - **What was sent:** app name, exact campaign-preserving App Store link, iPhone/iPad platforms, solo team size, concise use case, privacy boundary, free-versus-Plus boundary and one honest review question
