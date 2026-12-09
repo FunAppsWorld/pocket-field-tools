@@ -937,3 +937,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - IndexNow submission returned HTTP 200.
 - Baseline results remain 0 provable visits / 0 first-time downloads / 0 paid results; review on Dec 11, Dec 16, and Dec 23–Jan 6.
 - Full receipt: https://github.com/FunAppsWorld/pocket-field-tools/blob/main/coordination/final-round-2026-12-09-0745-sturdy.md
+
+## December 9, 13:00 UTC · Sleepward live check and DoseBeacon caregiver outlet
+
+- The normal [Sleepward guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html#after-a-late-shift) now renders its late-shift example and links to the previously verified private, account-free note. Both guide Apple links carry exact ID `6796299594`. This closes the 12:00 deployment check, not a new referral placement.
+- An independent [Norfolk and Waveney medicines-app resource](https://nwknowledgenow.nhs.uk/wp-content/uploads/2026/02/A2-Apps-Health-and-Medication-v1.0.pdf#page=1) invites developers to suggest additions by email. Audience is UK carers comparing reminder/record tools. The [UK App Store](https://apps.apple.com/gb/app/dosebeacon-pill-reminder/id6796910918) lists the exact DoseBeacon ID `6796910918` and optional in-app purchases. Its UK snapshot showed free upfront, unlike verified US/Canada paid upfront; reconfirm UK before stating a specific price. Existing Gmail and ledger checks did not show a prior pitch. Email-only; nothing sent, endorsed, placed or attributed.
+- Official U.S. and Canadian developer profiles still show Quiz My Page newest; last exact count 50 each. Rotate to an eligible native route next, rather than more owned pages or repeated checks.
