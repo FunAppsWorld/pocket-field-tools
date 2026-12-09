@@ -1,8 +1,8 @@
 # Number Beasts · Canadian Mathematical Society teacher-resource suggestion
 
-**SUBMITTED + OWNED ROUTE LIVE · December 8, 2026, 7:02 p.m. America/Toronto · $0.**
+**DELIVERY FAILED + OWNED ROUTE LIVE · December 8, 2026, 7:02 p.m. America/Toronto · $0.**
 
-The Canadian Mathematical Society's Resources for Teachers page explicitly invites recommendations by email with a brief description. Honest Little Apps submitted the original free [make-ten card calculator](https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-make-ten-pairs-can-your-4-5-and-6-cards-form.html?via=cms) to `www-education@cms.math.ca`. Native Gmail receipt and thread: `1a25809efa3cb59b`. Editorial decision is pending; no CMS publication is claimed.
+The Canadian Mathematical Society's Resources for Teachers page explicitly invites recommendations by email with a brief description. Honest Little Apps submitted the original free [make-ten card calculator](https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-make-ten-pairs-can-your-4-5-and-6-cards-form.html?via=cms) to `www-education@cms.math.ca`. Native Gmail receipt and thread: `1a25809efa3cb59b`. Gmail returned a permanent 550 5.1.1 failure (message `1a25809f2bc029fc`); it was not delivered, and no editorial decision or CMS publication is pending. A resend has not been authorized.
 
 ## Audience, value and attribution
 
@@ -18,4 +18,4 @@ HLA owns the calculator, copy and code. The publisher was invited only to evalua
 
 A November 18 email to the separate CMS Math Matters newsletter concerned an unrelated Make 24 resource. No prior message to this teacher-resource address and no Number Beasts/CMS claim existed.
 
-Baseline qualified visits, App Store visits, first-time downloads and paid results are unknown. Email, deployment and browser checks are QA and excluded. Check delivery December 10, publication/qualified traffic December 15, and downloads/paid results separately December 22–January 5. Do not duplicate the CMS route while pending.
+Baseline qualified visits, App Store visits, first-time downloads and paid results are unknown. Email, deployment and browser checks are QA and excluded. Do not retry the failed mailbox. If a resend to a newly verified public CMS contact is approved and delivered, set new review windows from that delivery; do not count the Gmail Sent receipt as successful delivery.
