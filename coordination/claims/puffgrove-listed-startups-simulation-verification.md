@@ -1,3 +1,9 @@
 # Puffgrove · Listed Startups simulation referral
 
 Reserved Dec 9 08:30 UTC to verify an existing simulation/mobile-app audience and exact Puffgrove destination. Read-only; distinct from AppRater, Just1More and NextRankHQ. No submission, fee, content license or outreach.
+
+**Checked December 9:** the Listed Startups product page returned HTTP 500 on first load and one reload. Search cards in Simulation and Mobile Apps are not a working referral. No further retry or new submission.
+
+- **Active niche route:** [FindUpApp Virtual Pet category](https://findupapp.com/category/ios/lifestyle-pets-virtual-pet) and broader Simulation category expose the [exact public profile](https://findupapp.com/app/ios/6823566932). Signed-out browser verified the direct `https://apps.apple.com/us/app/id6823566932` button. Its profile says registered November 22; data and summary are automated, not an editorial test. Record this as passive catalog discovery, distinct from the November 19 independent notice.
+- **Active discovery profile:** [PlayStore Radar](https://playstoreradar.com/ios/game/6823566932) has a separate direct, untagged Apple button for 6823566932, which opened the official U.S. listing via public readback. Its estimates are not actual analytics. November 4 is app release date, not verified publication date.
+- Both routes are public and untagged; check hostnames only when authorized Apple Web Referrer becomes available. No new placement, qualified visits, installs or revenue measured; keep independent rotation date. The earlier GrimeBloom Just1More puzzle links to a legacy host and is not counted as a verified app referral. AppRater Puffgrove not verified; public All Daily Games and Center for Food Conservation library had no exact Sumthread or unit-price-tool match in this check, not evidence of rejection. No emails sent.
