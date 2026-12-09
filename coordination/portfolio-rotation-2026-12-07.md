@@ -717,3 +717,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Verified the existing radar.dating advice comparison's SecondYes card, profile, main link via the first-party website, and direct secondary source link. Both store paths reach U.S. ID 6806461390 without an Apple campaign token. For referral analysis keep the two-hop main path separate from direct publisher clicks. No listing changes, newly published coverage, or measured downloads. [Claim and exact evidence](claims/secondyes-radar-advice-attribution.md).
 - The latest U.S. and Canadian Apple developer pages still show Quiz My Page as newest; last exact full catalog 50/50. Hand Daily pending remains separate.
+
+## December 9, 04:30 UTC · BookingSolved overlap checker repair
+
+- Deployed separate service/reset overlap reporting and linked the existing late-client planner. Keyboard and mixed 10-minute service/15-minute reset case tested live; exact regional Apple destinations and tags preserved. [Claim and evidence](claims/bookingsolved-reset-overlap-to-delay.md). No new independent placement, attributed installs, or MRR.
+- Apple still shows Quiz My Page newest: last full match 50/50. Existing WillMakes.tv and public.tools queues remain separate and pending.
