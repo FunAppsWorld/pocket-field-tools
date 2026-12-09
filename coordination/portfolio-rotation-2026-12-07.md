@@ -821,3 +821,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Verified the existing MenopauseFind Apps & Tools referral to exact Apple ID 6814637835; unknown publication date, so did not advance the independent rotation date. Distinct from waiting maetri. Updated the visual guide with an accurate free visit brief and a clean fictional browser note; deployed and keyboard tested. [Evidence](claims/my-midlife-story-menopausefind-and-free-visit-brief.md). No attributed downloads or revenue.
 - Both App Store developer profiles still show Quiz My Page newest; last exact count 50 each.
+
+## December 9, 08:30 UTC · Puffgrove discovery-path readback
+
+- FindUpApp Virtual Pet and PlayStore Radar show working existing Puffgrove links to Apple ID 6823566932. Listed Startups returned HTTP 500 twice; did not count its search preview. [Evidence and measurement limits](claims/puffgrove-listed-startups-simulation-verification.md). No new independent placement or attributable installs. Review next queued outlet rather than repeating these checks.
+- Quiz My Page remains latest in both regions; last exact count 50 each.
