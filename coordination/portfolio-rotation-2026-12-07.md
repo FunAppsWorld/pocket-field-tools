@@ -800,3 +800,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Updated the existing aorta question with an original accessible diagram, [NHLBI source](https://www.nhlbi.nih.gov/health/heart/blood-flow), and a link to the exact artery flashcard. Verified live by keyboard with both regional Body Unpacked hrefs. [Claim](claims/body-unpacked-artery-direction-example.md). No adopted listing, indexing, first-time download or MRR claim.
 - Apple U.S./Canada still show Quiz My Page latest; last full count 50 each.
+
+## December 9, 07:30 UTC · Sumbriska daily math directory
+
+- DLE Directory confirmed one free link suggestion saved for review; no public listing. Original daily #343 solved by keyboard, and both regional Apple destinations point to 6829238551. [Claim and receipt](claims/sumbriska-dle-directory-link-suggestion.md). Check Dec 14 only; no attributed acquisition.
+- Both Apple developer pages continue to show Quiz My Page newest; last exact set remains 50 each.
