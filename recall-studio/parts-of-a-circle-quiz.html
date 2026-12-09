@@ -54,7 +54,17 @@ const parts = {
 const names = Object.keys(parts);
 const options = ['Arc','Chord','Diameter','Radius','Tangent'];
 const campaignSource = new URLSearchParams(location.search).get('via');
-const campaign = new Map([['teachersfirst','qmp-teachersfirst'],['photo-guide','qmp-circle-photo-guide'],['apexstudy','qmp-apexstudy-circle']]).get(campaignSource);
+let campaign = new Map([['teachersfirst','qmp-teachersfirst'],['photo-guide','qmp-circle-photo-guide'],['apexstudy','qmp-apexstudy-circle']]).get(campaignSource);
+// The publisher links the bare page URL. When the browser sends its referrer, use a fixed Apple campaign.
+if (campaignSource === null && document.referrer) {
+  try {
+    const source = new URL(document.referrer);
+    if (source.origin === 'https://iapp4me.com' &&
+        (source.pathname === '/' || source.pathname === '/apps/quiz-my-page')) {
+      campaign = 'qmp-iapp4me-circle';
+    }
+  } catch { /* Leave the standard campaign in place. */ }
+}
 if (typeof campaign === 'string') {
   for (const link of document.querySelectorAll('.transfer a[href*="apps.apple.com/"]')) {
     const destination = new URL(link.href);
