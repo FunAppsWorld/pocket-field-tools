@@ -1,6 +1,6 @@
 # PastRush · NCPH Digital Public History Directory
 
-CLAIMED December 8, 2026, 10:42 p.m. EST (Toronto).
+PUBLISHED / SEARCH NOTIFIED December 8, 2026, 10:42–10:44 p.m. EST (Toronto). NCPH native submission remains UNSENT; do not count it as a placement.
 
 ## Scope
 
@@ -21,3 +21,13 @@ Create and publish one first-party, open-access Museum Evidence Lab that unifies
 - Editorial/publication: December 15, 2026.
 - Attributable metrics: December 22, 2026 through January 5, 2027.
 
+
+## Verified outcome
+
+- Published the [Museum Evidence Lab](https://funappsworld.github.io/pocket-field-tools/casebook/museum-evidence-lab.html), a free, account-free learning route for educators, students, families and public-history learners, and linked it from the [PastRush hub](https://funappsworld.github.io/pocket-field-tools/practice-shelf/pastrush.html).
+- Verified exact app ID `6818795908`, developer `6787461080`, US$2.99 and CA$3.99 upfront, six included investigations and an optional one-time Founder Lifetime unlock. No subscription.
+- Published hrefs retain provider `129123876`, media `8` and campaign `pastrush-ncph`; Canada retained parameters after landing, while Apple normalized the visible U.S. URL. Campaign recording is unproved.
+- [Search workflow 48223050635](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48223050635) logged `IndexNow HTTP 200 for 1 URLs`. This is a recrawl notification, not proof of indexing or traffic.
+- The NCPH form and criteria were validated, but no contact email was transmitted and Submit was not pressed. Status remains eligible/unsent.
+- At 48 hours, Emerging America had no reply or public result. At seven days, Startup Buffer receipt `1a232f54f0203d81` confirms a public profile but no acquisition metrics. In the 14–28-day window, NextRankHQ remained live and displayed 45 publisher-reported profile views and 0 upvotes; neither figure is a qualified visit, App Store visit, download or paid result.
+- One owned public resource, one contextual link and one successful search notification are proved. Qualified visits, App Store visits, first-time downloads and paid results remain unknown. [Final receipt](../final-round-2026-12-08-2244-pastrush.md).
