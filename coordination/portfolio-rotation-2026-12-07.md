@@ -756,3 +756,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Endless acknowledged one free link-only Fluxo native form submission; pending, not public. Exact playable started a desktop run, visible App Store href points to 6787641780, both regional listings verified separately. No personal contact, rehosting permission, spend, account or paid promotion. [Claim and receipt](claims/fluxo-endless-original-browser-review.md). No installation or revenue attribution.
 - Apple U.S./Canada still show Quiz My Page latest; last full exact count 50/50. Check Endless only at the December 15 routine review or on a material publisher response.
+
+## December 9, 05:30 UTC · DozeFold no-install note path
+
+- The casebook after-lights-out note now opens a three-line browser note maker with no installation. Keyboard verified that copied links contain the public example, never the test edit. Exact regional Apple links retained. [Claim and evidence](claims/dozefold-browser-note-to-offline.md). Socialocca unchanged, no new independent listing or attributable acquisition.
+- Apple U.S./Canada still lead with Quiz My Page, last exact full count 50 each.
