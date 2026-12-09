@@ -1,3 +1,7 @@
 # Gecko Gulp · Spanish seesaw preview
 
 Reserved December 9, 02:00 UTC. Add an original no-install matching exercise for Spanish-speaking readers in the existing comparison. Use the seesaw mechanic, not the French berry path or the English Anchor example. Preserve store selectors, geographic campaigns and canonical. No placement or outreach.
+
+## Outcome
+
+[Published Spanish illustrated challenge](https://funappsworld.github.io/pocket-field-tools/language-room/es/juego-logica-puertas-gecko.html#reto-del-balancin) on the existing canonical guide. Original SVG and a no-script keyboard reveal explain that Spring tips the leaf, Anchor holds a gate and Float crosses water. The preview is not presented as an in-app level; native language remains clearly English. Mexico and Spain landed on exact 6825758988 with existing lr-es-web campaign. Canada and U.S. selectors generated the right exact regional links. Signed-out keyboard revealed Spring; desktop no horizontal overflow. Initial version had an SVG title counted as a second document title by the workflow. Accessible SVG description correction 6f48900f0e0c7f5d298460e754c2480a9f3ba319 (blob 1cae1ce894494e93b63caf0d030e31963cfc0d77) deployed in Pages 48209480896; full source and mobile routing checks passed in 48209481235. Search notification process passed separately, not proof of indexing. Existing Get Indie Apps route still lands on exact app; no new placement or measured install/MRR.
