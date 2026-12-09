@@ -653,3 +653,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - The current [December parent productivity comparison](https://mindscout.net/topics/productivity-parents) no longer shows Sleepward or Time Debt in its 12-app picks and has neither exact Apple ID in the page. Older November search snapshots included them; record historical coverage, not an active additional source or a new removal timestamp.
 - Both individual previously approved profiles are still searchable within MindScout and public: [Sleepward](https://mindscout.net/apps/sleepward-bedtime-routine) links Apple ID `6796299594`; [Time Debt](https://mindscout.net/apps/time-debt-screen-time) links `6792393696` and discloses optional Pro. Their current profile store buttons use publisher `ref` and UTM parameters, not HLA Apple campaign tokens. At the next standing authorized Apple Web Referrer check, evaluate exact `mindscout.net` for both apps; do not assume attribution to the old comparison or infer downloads from presence. No ownership claims, contacts, pricing correction, or new placements.
+
+
+## December 9, 01:30 UTC · GrimeBloom guide to partner puzzle
+
+- Live [visual guide entry](https://funappsworld.github.io/pocket-field-tools/through-the-screen/grimebloom-island-songs.html#play-with-a-partner) now leads to the pre-existing free pair puzzle. Signed-out keyboard flow solved both cards and verified exact regional GrimeBloom store routes, with existing campaign `hc-play`; screenshots and solo choices retained. Pages 48205279103 and search notification 48205280313 succeeded; indexing and acquisition are unverified. [Claim and proof](claims/grimebloom-visual-guide-pair-puzzle.md).
+- DleGamesHub and Purdue library were checked on their scheduled dates; no live placements verified, no duplicate submission or contact. Current Apple US/CA profiles still show Quiz My Page latest; most recent exact full catalog is 50/50.
