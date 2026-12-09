@@ -22,3 +22,43 @@ Send one targeted, invited editorial/listing request for Oopsville: Big Conseque
 - Delivery/public route: December 11, 2026.
 - Qualified referral traffic: December 16, 2026.
 - First-time downloads and paid results separately: December 23, 2026 through January 6, 2027.
+
+
+## December 9 execution
+
+### Native editorial submission — sent, pending review
+
+- Sent at 12:41 a.m. EST to `support@app711.com`.
+- Subject: `Review suggestion: an offline town where every choice leaves a trail`.
+- Native receipt: Gmail message/thread `1a25951951bc7d8b`.
+- The note supplied verified free/paid boundaries, intended users, differentiator, both tracked regional Apple destinations and the first-party developer site.
+- The note explicitly limited the route to editorial review/listing, declined paid ranking, and granted no APK/IPA mirroring or redistribution right.
+- Status: **submitted / pending editorial review**. This is not counted as a public placement.
+- Public listing URL: none yet.
+- Provable App711 visits, first-time downloads and paid results: unknown / unknown / unknown; QA excluded.
+
+### Distinct contextual route — live
+
+- Added a short, situation-matched link from the public Oopsville visual guide to the existing cause-and-effect question `Who heard the news firsthand?`.
+- Guide: https://funappsworld.github.io/pocket-field-tools/through-the-screen/oopsville-big-consequences.html
+- Destination: https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=studio#q-6823844166
+- The answer reveal presents verified US and Canadian Apple links for ID `6823844166` with campaign `detail-studio`, provider `129123876`, media `8`.
+- Commit: `44bb72a0ddde8611678aecce3ffe51a83d89d956`.
+- Search receipt: Actions run `48238083157`, job `148078047624`; `IndexNow HTTP 200 for 1 URLs`.
+- Browser verification: guide link, selected question, answer, and both tracked Apple destinations visibly present.
+- Baseline at publication: visits unknown; first-time downloads unknown; paid results unknown; QA excluded.
+
+## In-window prior review
+
+- The earlier Groupfinder → Village Almanac → Oopsville route remained public and traversable on December 9.
+- Public entry: https://groupfinder.gg/library/the-village-almanac
+- Referral tool: https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/tabletop/npc-relationship-generator.html?via=groupfinder
+- The tool still exposed the tracked Apple destination for ID `6823844166` using `ct=npc-village-groupfinder`.
+- Visible Groupfinder engagement counters: 0 recommendations, 0 follows, no reviews. These are not store visits or downloads.
+- Provable visits, first-time downloads and paid results: unknown / unknown / unknown; no unsupported attribution.
+
+## Updated review windows
+
+- App711 delivery/public listing check: December 11, 2026.
+- Contextual route and App711 qualified referral check: December 16, 2026.
+- First-time downloads and paid results separately: December 23, 2026 through January 6, 2027.
