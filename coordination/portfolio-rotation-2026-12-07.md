@@ -722,3 +722,16 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Deployed separate service/reset overlap reporting and linked the existing late-client planner. Keyboard and mixed 10-minute service/15-minute reset case tested live; exact regional Apple destinations and tags preserved. [Claim and evidence](claims/bookingsolved-reset-overlap-to-delay.md). No new independent placement, attributed installs, or MRR.
 - Apple still shows Quiz My Page newest: last full match 50/50. Existing WillMakes.tv and public.tools queues remain separate and pending.
+
+
+## December 8, 2026, 10:42–10:44 p.m. EST — PastRush museum-evidence search route
+
+- Published the free, account-free [Museum Evidence Lab](https://funappsworld.github.io/pocket-field-tools/casebook/museum-evidence-lab.html) and linked it from the [PastRush Practice Shelf hub](https://funappsworld.github.io/pocket-field-tools/practice-shelf/pastrush.html). Audience: educators, students, families and museum/public-history learners.
+- Exact app ID `6818795908`, developer `6787461080`; US$2.99 and CA$3.99 upfront; six investigations included before an optional one-time Founder Lifetime unlock. Fixed hrefs use provider `129123876`, media `8`, campaign `pastrush-ncph`. Canada retained parameters after landing; U.S. campaign recording remains unproved.
+- Extended the verified search notifier to Casebook/Practice Shelf pages. [Run 48223050635](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48223050635) logged `IndexNow HTTP 200 for 1 URLs`; not proof of indexing, ranking or visits.
+- NCPH's free directory form was eligible but left unsent because its stable contact email and final submission were not transmitted in the unattended run. Not a placement.
+- Review windows: Emerging America still pending at 48 hours; Startup Buffer approval email `1a232f54f0203d81` confirms its public PastRush profile at seven days but no acquisition metrics; NextRankHQ remains live in the 14–28-day window and displayed 45 publisher-reported profile views and 0 upvotes, not qualified visits or downloads.
+- Catalog reused [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`.
+- Metrics: one new owned public resource, one contextual public link and one successful one-URL search notification. Qualified visits, App Store visits, first-time downloads and paid results unknown; QA excluded.
+- Outstanding: NCPH/PastRush eligible but unsent; Emerging America/PastRush, WillMakes.tv/BookingSolved, Socialocca/DozeFold, Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr, ORMTA, GAMES.GG, CALP, Purdue and Indie App Review pending. Canadian Mathematical Society closed; App Comrade blocked; Worth the Dock unavailable.
+- [Receipt](final-round-2026-12-08-2244-pastrush.md). Next work must rotate to another app and outlet.
