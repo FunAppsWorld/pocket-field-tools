@@ -751,3 +751,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Reviews: route's 48-hour window opens December 10; 7-day December 15; 14–28-day December 22–January 5. December 6 Squapp, Tapbookapps, TeachersFirst and Daily Game Hub remain awaiting review with no new provable placement or attributable result in the latest publisher-mail check.
 - Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, WillMakes/BookingSolved, Socialocca/DozeFold, Digr, ORMTA, GAMES.GG, CALP, Purdue and Indie App Review pending; App Comrade blocked; CMS closed; Worth the Dock unavailable.
 - [Receipt](final-round-2026-12-08-2341-attention-age.md). Next work should rotate away from Attention Age, PastRush, SecondYes and BookingSolved while these placements or active claims are fresh.
+
+## December 9, 05:00 UTC · Fluxo browser arcade distribution
+
+- Endless acknowledged one free link-only Fluxo native form submission; pending, not public. Exact playable started a desktop run, visible App Store href points to 6787641780, both regional listings verified separately. No personal contact, rehosting permission, spend, account or paid promotion. [Claim and receipt](claims/fluxo-endless-original-browser-review.md). No installation or revenue attribution.
+- Apple U.S./Canada still show Quiz My Page latest; last full exact count 50/50. Check Endless only at the December 15 routine review or on a material publisher response.
