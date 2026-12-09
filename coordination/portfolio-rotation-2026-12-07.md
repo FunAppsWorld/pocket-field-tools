@@ -628,3 +628,15 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Measurement:** QA only. At the existing December 20 read, if authorized App Store Connect data is available, inspect exact `qmp-iapp4me-circle` separately from `iapp4me.com` direct Web Referrer. Apple shows campaign data after five distinct first-time downloads; a missing row is not zero. Partner placement not counted twice. Current U.S./Canada Apple profiles still lead with Quiz My Page; most recent full comparison was 50/50.
 
 [Claim](claims/quiz-my-page-iapp4me-circle-attribution.md).
+
+
+## December 8, 2026, 7:39–7:43 p.m. EST — EchoMallow adult-learning submission
+
+- **EchoMallow / CALP:** submitted the original free [English voicemail phone number practice](https://funappsworld.github.io/pocket-field-tools/before-offline/voicemail-phone-number-listening-practice.html?message=1&via=directory) to the Community Adult Learning Program resource library through its public resource route. Gmail receipt `1a258416723ff8c3`; editorial review pending, not a public placement. Audience: Canadian adult English instructors, tutors, volunteers and learners. Exact Apple ID `6824098747`.
+- **Validation:** browser practice is free, account-free and independent of the app; twelve fictional voicemail rounds use reserved 555 numbers, browser speech, transcript, feedback and answer reveal. EchoMallow is free with optional Plus; all nine Casebook cases and daily practice are free. Synthetic playback and “not an assessment/CEFR score” were disclosed. Honest Little Apps submitted as publisher and rights holder.
+- **Tracking:** the submitted directory URL preserves provider `129123876`, media `8`, exact regional store IDs and campaign `bp-voice-directory`.
+- **Channel filter:** rejected Auvoxi after its live indexed submission URL returned 404. Verified TORUS's live ESOL resource page and invited Google form but did not submit or duplicate after choosing CALP.
+- **Catalog:** reused today's authoritative [50/50 U.S.–Canada numeric-ID reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998) for developer `6787461080`, including Quiz My Page `6843106693`; no duplicate run.
+- **Metrics:** one native sent receipt; zero new public placements while pending. Qualified visits, App Store visits, first-time downloads and paid results unknown. Review December 10, December 15 and December 22–January 5; report each metric separately.
+- **Outstanding:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr, ORMTA, GAMES.GG, Canadian Mathematical Society and CALP remain pending. Worth the Dock remains unavailable.
+- **Receipt:** [EchoMallow CALP round](final-round-2026-12-08-1943-echomallow-calp.md). Next work must rotate to another app and outlet; do not duplicate CALP.
