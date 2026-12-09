@@ -20,7 +20,8 @@ Consult | 14:55 | 20 | 5</textarea></label><p class="muted" id="format">Up to 20
  <div class="out" id="result" aria-live="polite"><h3>One cleanup buffer overlaps</h3><p>The first appointment occupies the station through 2:15 p.m. A 2 p.m. trim lands in its 15-minute reset window.</p></div><div id="schedule" class="table" hidden><table><thead><tr><th scope="col">Appointment</th><th scope="col">Starts</th><th scope="col">Service ends</th><th scope="col">Ready again</th></tr></thead><tbody></tbody></table></div>
 <div class="actions"><a class="btn" data-store href="https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;ct=fw-appointment-overlap-us&amp;mt=8">Check a client request in BookingSolved</a><a class="btn light" data-store href="https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784?pt=129123876&amp;ct=fw-appointment-overlap-ca&amp;mt=8">Canadian App Store</a></div><p class="muted">BookingSolved checks pasted requests against Apple Calendar and prepares replies you review and send yourself.</p>
 </section>
-<section class="panel"><h2>Which appointments overlap?</h2><p>Blocks occupy the time from their start through service and required reset. One appointment ending at exactly the next start does not overlap. Check the real calendar before sending a new time to a client.</p><p>The sample checks a single room or operator. Keep separate runs for different people or resources. A result marked next day crosses midnight.</p><div class="actions"><a href="appointment-buffer-time-calculator.html">Plan valid start times for one service length</a><a href="recurring-cleaning-visit-price-calculator.html">Price a repeat cleaning visit</a></div></section>
+<section class="panel"><h2>Which appointments overlap?</h2><p>Blocks occupy the time from their start through service and required reset. One appointment ending at exactly the next start does not overlap. Check the real calendar before sending a new time to a client.</p><p>The sample checks a single room or operator. Keep separate runs for different people or resources. A result marked next day crosses midnight.</p><div class="actions"><a href="appointment-buffer-time-calculator.html">Plan valid start times for one service length</a>
+<a href="decision-desk/appointment-running-late-schedule-calculator.html">If the first client is late, see who needs a new time</a><a href="recurring-cleaning-visit-price-calculator.html">Price a repeat cleaning visit</a></div></section>
 </main><footer class="wrap">Honest Little Apps. This tool runs in your browser.</footer>
 <script>(function(){
   const form=document.querySelector('#calendar'),input=document.querySelector('#blocks'),out=document.querySelector('#result'),wrap=document.querySelector('#schedule'),rows=wrap.querySelector('tbody');
@@ -45,8 +46,11 @@ Consult | 14:55 | 20 | 5</textarea></label><p class="muted" id="format">Up to 20
     const a=events[i];
     for(const b of events.slice(i+1)){
      if(b.a>=a.c)break;
-     const minutes=Math.min(a.c,b.c)-b.a,service=b.a<a.b?'Service overlap':'Reset overlap';
-     problems.push(service+': '+a.label+' and '+b.label+' share '+minutes+' min. The first block is clear at '+time(a.c));
+     const end=Math.min(a.c,b.c);
+     const duringService=Math.max(0,Math.min(end,a.b)-b.a);
+     const duringReset=Math.max(0,end-Math.max(b.a,a.b));
+     const intervals=[duringService && duringService+' min before '+a.label+' ends',duringReset && duringReset+' min during '+a.label+'’s reset'].filter(Boolean);
+     problems.push(b.label+' overlaps '+a.label+': '+intervals.join(' and ')+'. The first block is clear at '+time(a.c).replace(/\.$/,'')+'.');
     }
     const row=document.createElement('tr');[a.label,time(a.a),time(a.b),time(a.c)].forEach(t=>add('td',t,row));rows.append(row);
    }
