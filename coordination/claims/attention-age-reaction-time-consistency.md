@@ -1,6 +1,6 @@
 # Attention Age · reaction-time consistency calculator
 
-CLAIMED December 8, 2026, 11:39 p.m. EST (Toronto).
+LIVE December 8, 2026, 11:41 p.m. EST (Toronto).
 
 ## Scope
 
@@ -22,3 +22,17 @@ Publish one first-party, account-free calculator at `field-arithmetic/reaction-t
 - Delivery and live route: December 10, 2026.
 - Search/qualified traffic: December 15, 2026.
 - First-time downloads and paid results separately: December 22, 2026 through January 5, 2027.
+
+
+## Live outcome
+
+- Tool: https://funappsworld.github.io/pocket-field-tools/field-arithmetic/reaction-time-consistency-calculator.html
+- Contextual route: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html
+- Receipt: [final-round-2026-12-08-2341-attention-age.md](../final-round-2026-12-08-2341-attention-age.md)
+- Publication commit: `f02dbd584c8881b24ebc5bcd17187442ce608990`.
+- Contextual-link commit: `ad189962afc2006ee14c13440013d4a06afac0b1`.
+- Sitemap commit: `2239026fd06eafc19eb7ebbaaec6e0019177af3b`.
+- IndexNow workflow `48230023754`, job `148051229994`: `HTTP 200 for 1 URLs`.
+- U.S. and Canadian tracked destinations resolved to Apple ID `6795311726`; the Canadian canonical kept `ct=attn-rt-consistency` and `pt=129123876`.
+- Browser calculation check passed. QA excluded from acquisition metrics.
+- At close: qualified visits, App Store visits, first-time downloads and paid results are not yet available.
