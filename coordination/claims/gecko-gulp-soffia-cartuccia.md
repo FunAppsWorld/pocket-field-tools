@@ -6,7 +6,7 @@
 - **Outlet:** Soffia Cartuccia · Scoperte Indie · https://soffiacartuccia.it/en/developers/
 - **Audience:** multilingual readers of an independent Italian gaming outlet's indie-discovery, review and creator-story coverage
 - **Route:** invited free email pitch to redazione@soffiacartuccia.it with the required subject “Scoperte Indie - Game pitch”
-- **Status:** **SUBMITTED / editorial review pending**. This is a native submission, not a public placement or promised story.
+- **Status:** **CLOSED / iOS review declined** on December 9, 2026 at 21:26 UTC. The editor’s current mobile test setup is Android-only; no coverage published.
 - **Native receipt:** Gmail sent message `1a259c1146875d74`; thread `1a259c1146875d74`.
 - **Duplicate check:** no prior HLA or Gecko Gulp contact with this outlet found in Gmail or GitHub before sending.
 - **Fit verified:** the outlet welcomes solo developers worldwide across mobile, PC and console; launched complete games qualify; editorial consideration is free and does not guarantee coverage or a positive verdict.
@@ -19,5 +19,5 @@
 - **Primary outcome:** accurate editorial coverage with working official store destination.
 - **Minimum worthwhile result:** one accurate public story or five campaign-linked first-time downloads in 28 days.
 - **Measurement at submission:** one native sent-mail receipt is proven. Public URL, visits, App Store exits, first-time downloads and paid results are unknown; QA excluded.
-- **Review windows:** delivery/public response December 11; qualified traffic December 16; downloads and paid results separately December 23–January 6.
-- **Lock:** do not pitch Gecko Gulp to Soffia Cartuccia again while active.
+- **Editor reply:** Gmail message `1a25cb359d18e515`, same thread. The editor singled out the shed-skin puzzle mechanic positively but cannot test the iOS app. No reply needed, and no publication or attribution checks remain for this pitch.
+- **Lock:** do not pitch iOS titles for review while the outlet’s testing is Android-only. Reopen only if the editor confirms iOS testing or there is a live Android version.
