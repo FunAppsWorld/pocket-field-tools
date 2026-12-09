@@ -878,3 +878,7 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Metrics at cutoff: one native sent receipt and one verified public improvement. Smart Marriages listing, attributable visits, first-time downloads and paid results remain 0 proven; QA excluded. The December 6 cohort has no new provable count in the shared record or fresh inbox, so its existing measurement task remains authoritative.
 - Outstanding includes Smart Marriages, Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless, Indie App Review, DLE Directory, Scoperte Indie and BibleGamesHub. Worth the Dock remains unavailable.
 - [Receipt](final-round-2026-12-09-0541-unfight.md); [claim and evidence](../claims/unfight-smart-marriages-2026-12-09.md). Review December 11, December 16 and December 23–January 6; rotate away from UnFight while this submission is fresh.
+
+## December 9, 11:00 UTC · Cash Empire playable upgrade example
+
+- Published and keyboard tested the payback math exercise to official browser play. Verified IncrementalGames.org's existing comparison guide links to the official game and exact U.S. App Store listing. [Evidence](claims/cash-empire-practice-to-official-first-printer.md). No new independent placement or attributed installs. Quiz My Page still newest in both regions; last exact count 50 each.
