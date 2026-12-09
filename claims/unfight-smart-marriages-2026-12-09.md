@@ -1,24 +1,35 @@
-# Active claim — UnFight → Smart Marriages free resource directory
+# Completed claim — UnFight → Smart Marriages free resource directory
 
-- Claimed: 2026-12-09T10:42:00Z
+- Claimed: 2026-12-09T10:36:00Z
+- Public resource updated and verified: 2026-12-09T10:39:00Z
+- Native suggestion sent: 2026-12-09T10:40:49Z
 - Owner: scheduled Honest Little Apps distribution run
 - App: UnFight: Couples & Marriage (Apple ID 6794421070)
 - Outlet: Smart Marriages / Coalition for Marriage, Family and Couples Education
-- Planned native action: one disclosed, first-time email suggesting the free browser practice plan for editorial review under At a Distance / Games & Products / Free Stuff
+- Native action: one disclosed, first-time email suggested the free browser practice plan for editorial review under At a Distance / Games & Products / Free Stuff
 - Audience: couples and relationship educators seeking short, self-guided communication practice
-- Outlet fit verified: directory is live, searchable and explicitly invites programs/classes/resources; free listings are stated; contact route is published
+- Outlet fit verified: directory is live and searchable, explicitly invites programs/classes/resources, states listings are free, and publishes the contact used
 - Prior-contact check: no Smart Marriages message or receipt in Gmail; no shared-record claim found
 - App/store validation:
   - US/Canada Apple ID 6794421070, free download with optional IAP, iPhone, iOS 17+
-  - free: Calm Down, break timer, safety resources, Say It Right styles, saved history and one guided session weekly
+  - free: Calm Down, break timer, safety resources, Brief/Gentle/Direct Say It Right drafts, saved history and one guided session weekly
   - premium: unlimited guided RESET/Partner sessions, Detailed style, unlimited agreements/check-in history and recurring-topic summaries
   - no account, no analytics/advertising SDKs; writing stays on device subject to the user's own iPhone backup settings
   - communication tool only; not therapy, counseling, medical/legal advice or emergency help
 - First-party resource: https://funappsworld.github.io/pocket-field-tools/three-sessions/unfight-couples-marriage.html?via=smartmarriages
-- Planned Apple campaign: provider 129123876, `ct=unfight-smartmarriages`, media 8
+- Live improvement: the page now states the free browser boundary, paid app boundary, consent/privacy behavior and safety limitations before the app handoff
+- Tracking verified live:
+  - US: `https://apps.apple.com/us/app/unfight-couples-marriage/id6794421070?pt=129123876&ct=unfight-smartmarriages&mt=8`
+  - Canada: `https://apps.apple.com/ca/app/unfight-couples-marriage/id6794421070?pt=129123876&ct=unfight-smartmarriages&mt=8`
 - Rights: link-only permission to public first-party resource and official Apple pages; no rehosting permission
+- Gmail native receipt: `1a25a643e49e1d8e` (SENT); post-send search found no delivery failure
+- Status: **SUBMITTED + LIVE OWNED ROUTE**; editorial listing remains pending
 - Primary outcome: editor acknowledgement or public directory listing with working resource link
-- Baseline: 0 Smart Marriages submissions, 0 attributable visits, 0 attributable downloads, 0 paid results
+- Baseline at cutoff:
+  - native submissions: 1 proven
+  - public Smart Marriages listings: 0 proven
+  - attributable visits: 0 proven
+  - attributable first-time downloads: 0 proven
+  - paid results: 0 proven
 - Minimum worthwhile result: 5 source-attributed first-time downloaders within 28 days of a verified listing, or qualified referral evidence sufficient to repeat once
-- Status: claimed; no email sent and no public placement yet
-- Claim expiry: 2026-12-09T11:42:00Z if no receipt is recorded
+- Review windows: 2026-12-11 (48h delivery/editor reply), 2026-12-16 (7d qualified referral), 2026-12-23 through 2027-01-06 (14–28d downloads and paid results)
