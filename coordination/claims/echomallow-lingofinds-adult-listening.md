@@ -1,3 +1,5 @@
 # EchoMallow · lingofinds listening-tool review
 
 Reserved December 9, 12:10 UTC. Distinct learner-facing, specialist English and Listening directory; not teacher newsletter or another app directory. One native free resource suggestion via official form only, brand product title and exact public Apple link; no payment, contact field, rights, new account or duplicate. Count only if a native receipt appears, and never as live until public readback.
+
+Submitted Dec 9, 12:12 UTC, once through [lingofinds’ tool submission](https://lingofinds.com/submit/). Signed-out form recorded the exact product title `EchoMallow: English Listening` and [official U.S. listing](https://apps.apple.com/us/app/echomallow-english-listening/id6824098747). Receipt: “Your response has been recorded.” No account, personal fields, fee or rights. The [Listening directory](https://lingofinds.com/categories/listening/) has an active audience-relevant taxonomy; no readership estimate or engagement is inferred. Public profile, referral visits, installs and paid outcomes are unverified. Review once Dec 16; do not resubmit.
