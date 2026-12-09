@@ -926,3 +926,14 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Verified [FindThatSoftware’s ScopeBid profile](https://findthatsoftware.com/tools/scopebid) reaches the exact India App Store listing, and [SaaSolution’s trade-business profile](https://saasolution.io/tool/scopebid/) sends readers via the official product site to the correct US listing. Existing and untagged. Neither path proves downloads, and indirect attribution is not interchangeable with direct.
 - BookingSolved’s existing FounderTools card still points to a legacy host; a clean replacement is available but updating the public card requires contacting the publisher. No contact or profile change was made. Quiz My Page newest in both stores, last exact count 50 each.
+
+
+## 2026-12-09 07:45 America/Toronto — Sturdy niche editorial + direct search route
+
+- Reused the authoritative same-day 50-US / 50-Canada numeric-ID catalog reconciliation; Quiz My Page 6843106693 remains present in both.
+- Verified Sturdy Apple ID 6800233450 and current version 1.1.0 (released 2026-12-08), including the exact free/Pro and non-medical boundaries.
+- Submitted one unsent, $0 native directory suggestion to Still Got Fire / Notbroken; Gmail receipt `1a25acbc58028e43`. Editorial review pending.
+- Published and browser-verified direct US/Canada tracked App Store buttons plus current copy on https://funappsworld.github.io/pocket-field-tools/practice-shelf/sturdy.html (commit `bd8280d0e84e7c5a938104b0eed3939a06d40ae0`).
+- IndexNow submission returned HTTP 200.
+- Baseline results remain 0 provable visits / 0 first-time downloads / 0 paid results; review on Dec 11, Dec 16, and Dec 23–Jan 6.
+- Full receipt: https://github.com/FunAppsWorld/pocket-field-tools/blob/main/coordination/final-round-2026-12-09-0745-sturdy.md
