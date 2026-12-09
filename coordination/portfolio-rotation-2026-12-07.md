@@ -706,3 +706,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Verified the October 24 Amateur Radio Weekly issue 444 and its same-issue syndicated copy each open exact Family Ready ID 6792019825. One existing editorial placement, two web domains; archive uses publisher UTM only, syndicated link untagged. No Apple campaign or attributable installs inferred.
 - Separate PostLaunchKit entry displayed 68 publisher-reported listing views in the live browser, not app traffic, downloads or conversions. Measurement candidates and exact source evidence: [Family Ready claim](claims/family-ready-amateur-radio-weekly-attribution.md). No submission, change, or new placement. Both Apple profiles continue to show Quiz My Page latest, last full exact catalog 50/50.
+
+
+## December 9, 03:30 UTC · EarnCheck paid-hours video handoff
+
+- [Existing captioned lesson](https://funappsworld.github.io/pocket-field-tools/watch-one-move/check-paid-shift-hours-after-an-unpaid-break.html#check-your-own-hours) now leads to free hands-on comparison and shows native upfront cost. Keyboard tested 8.00 vs 7.75 as 15 minutes, both regional links exact ID 6798048163. [Claim and proof](claims/earncheck-video-to-own-shift-check.md).
+- PostLaunchKit and BuiltByVibe still describe the native price as free. PostLaunchKit exact Apple handoff and snapshot of 59 listing views, not installs; no publisher contacts or new placements. Latest Apple release remains Quiz My Page in both markets, last exact set 50/50. MRR and attributed acquisition unverified.
