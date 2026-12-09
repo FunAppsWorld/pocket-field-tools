@@ -911,3 +911,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Added an original late-shift example to the owned visual guide; [Pages deployment](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48297668798) was still pending at the verification cutoff. [Existing browser note](https://funappsworld.github.io/pocket-field-tools/pass-notes/focus.html#end-of-shift-wind-down-note) edited successfully; keyboard sharing copied only the template link, and both exits target Sleepward ID `6796299594`. Recheck guide after deployment; no new external placement or attributed downloads. [Claim](claims/sleepward-after-late-shift-note.md).
 - Quiz My Page remains newest on both official profiles; last exact count 50 each.
+
+## December 9, 12:05 UTC · Search-to-download pivot
+
+- Nov 29–Dec 8 finalized Google Search Console: legacy studio 336 page impressions and 0 clicks. Blip flight arrival (226) and DinnerHandy half recipe (67) account for 87%; both source pages read-only. Pocket Field Tools property returned no finalized page rows. Do not infer direct traffic, downloads or paid results.
+- [Live Blip airport pickup guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/blip-family-time-zone-clock.html#airport-pickup-text) now includes a curb-ready second message and both regional campaign exits. Both resolve to 6830901901; no attributed installs yet. [Evidence](claims/blip-curb-ready-two-message-handoff.md).
+- Prioritize high-exposure repairs and independent audiences; retire thin variants and evaluate by real clicks, first-time downloads and paid outcomes instead of asset count.
