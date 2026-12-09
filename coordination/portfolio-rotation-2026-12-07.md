@@ -761,3 +761,16 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - The casebook after-lights-out note now opens a three-line browser note maker with no installation. Keyboard verified that copied links contain the public example, never the test edit. Exact regional Apple links retained. [Claim and evidence](claims/dozefold-browser-note-to-offline.md). Socialocca unchanged, no new independent listing or attributable acquisition.
 - Apple U.S./Canada still lead with Quiz My Page, last exact full count 50 each.
+
+
+## December 9, 2026 · 12:47 a.m. EST · Oopsville App711 + cause-and-effect route
+
+- External native action: sent one invited, first-time Oopsville review/listing suggestion to App711 (`support@app711.com`), Gmail receipt `1a25951951bc7d8b`. It is **pending editorial review**, not a public placement. The note limited rights to official Apple/developer links, prohibited APK/IPA rehosting, and declined paid ranking or commission.
+- App boundary: Oopsville: Big Consequences, exact Apple ID `6823844166`; free download + IAP, no ads/account/subscription, offline. Campaign `oopsville-app711`, provider `129123876`, media `8`.
+- Distinct live route: the [Oopsville visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/oopsville-big-consequences.html) now points naturally to the exact [cause-and-effect question](https://funappsworld.github.io/pocket-field-tools/one-detail/cause-and-effect-game-puzzles.html?via=studio#q-6823844166). The answer reveal exposes working U.S. and Canadian Apple destinations with `ct=detail-studio`.
+- Publication: commit `44bb72a0ddde8611678aecce3ffe51a83d89d956`; Actions run `48238083157`, job `148078047624`, logged `IndexNow HTTP 200 for 1 URLs`.
+- In-window review: the prior [Groupfinder Village Almanac entry](https://groupfinder.gg/library/the-village-almanac) and its [referral tool](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/tabletop/npc-relationship-generator.html?via=groupfinder) remained public and traversable to Oopsville ID `6823844166` with `ct=npc-village-groupfinder`. Visible counters were 0 recommendations, 0 follows and no reviews; those are not visits or downloads.
+- Catalog reused: same-day [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
+- Metrics: public route verified; App711 public URL none yet. Qualified visits, App Store visits, first-time downloads and paid results unknown; QA excluded.
+- Blocker: Daily Game Hub mail is temporarily delayed by Gmail and still retrying; no rejection or placement claimed. Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711 and Fluxo Endless remain pending. Worth the Dock remains unavailable.
+- [Receipt](final-round-2026-12-09-0047-oopsville.md). Review App711 December 11, qualified traffic December 16, and first-time downloads/paid results separately December 23–January 6. Rotate away from Oopsville while this claim is active.
