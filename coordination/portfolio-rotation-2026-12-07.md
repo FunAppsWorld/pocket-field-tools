@@ -795,3 +795,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Metrics: one native sent receipt and one live route are proven. Visits, first-time downloads and paid results remain unknown; QA excluded. Blip's independent baseline stays Get Indie Apps, November 28, until the new submission is accepted or published.
 - Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless and Indie App Review. Daily Game Hub and app-reviews.tech mail are delayed/retrying; Worth the Dock remains unavailable.
 - [Receipt](final-round-2026-12-09-0145-blip.md). Review December 11, December 16 and December 23–January 6; rotate away from Blip while this claim is active.
+
+## December 9, 07:00 UTC · Body Unpacked blood-flow visual
+
+- Updated the existing aorta question with an original accessible diagram, [NHLBI source](https://www.nhlbi.nih.gov/health/heart/blood-flow), and a link to the exact artery flashcard. Verified live by keyboard with both regional Body Unpacked hrefs. [Claim](claims/body-unpacked-artery-direction-example.md). No adopted listing, indexing, first-time download or MRR claim.
+- Apple U.S./Canada still show Quiz My Page latest; last full count 50 each.
