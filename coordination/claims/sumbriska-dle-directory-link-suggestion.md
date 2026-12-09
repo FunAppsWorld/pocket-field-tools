@@ -1,3 +1,5 @@
 # Sumbriska · DLE Directory (.com)
 
 Reserved Dec 9, 07:30 UTC. Distinct from DlesList, Dledir, Everdle and Daily Games. Audience: people browsing free daily math games. One public signed-out link suggestion for https://number-puzzles-sumbriska.rork.app/daily only if not already listed or submitted and no identity, payment, reciprocal obligation or media rights required. Do not duplicate this claim.
+
+**Submitted once; editorial review pending, not public.** DLE Directory Math form returned `Thanks for the suggestion` / `Your game has been saved for review.` No email, account, payment, reciprocal link or assets were submitted. Exact name search showed no matching card before the action. The signed-out original daily #343 was solved with one keyboard flip, matching all four island totals. The visible Apple link targets free-download Sumbriska ID 6829238551; official US and CA pages verified. Existing Apple link untagged. No visits, downloads or revenue attributed; QA is not acquisition. Look for a public Math listing on Dec 14 at the existing checkpoint, and do not resend.
