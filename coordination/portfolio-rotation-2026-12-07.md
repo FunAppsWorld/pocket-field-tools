@@ -779,3 +779,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Live 2,328-entry XML sitemap and unique scoped source paths validated. Google inspection still has no known index record for eight sampled URLs, including root, catalog and Quiz My Page paths. No broader conclusion, new crawl request, or sitemap change; direct Google Sitemaps login gated. [Claim and next check](claims/pocket-field-tools-google-indexing-triage.md). Continue independent referrals alongside this channel.
 - Apple U.S./Canada still show Quiz My Page latest; last full exact count 50 each. No install or paid evidence from this check.
+
+## December 9, 06:30 UTC · NoSignupTools screening
+
+- Adult Screen Time Reality Check worked and retained both tagged Time Debt exits. NoSignupTools live form required a tool icon, so no submission was confirmed. Distinct from GitHub NoSignups. [Adult-tool claim](claims/time-debt-nosignuptools-adult-calculator.md). Did not submit classroom material to the ad-supported catalog. AppLauncher and iPip remain gated by their account/domain or launch rules.
+- U.S./Canada Apple developer pages still show Quiz My Page newest; last full count 50 each. No acquisition metrics.
