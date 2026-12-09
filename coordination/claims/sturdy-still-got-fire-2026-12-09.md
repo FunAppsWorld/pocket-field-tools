@@ -14,4 +14,12 @@
 - **Attribution:** Apple provider 129123876; campaign `sturdy-still-got-fire-20261209`
 - **Success threshold:** publisher acceptance or at least 5 attributable first-time downloads in one 24-hour Apple reporting window
 - **Review dates:** 2026-12-11 (48h), 2026-12-16 (7d), 2026-12-23 to 2027-01-06 (14–28d)
-- **Status:** claimed; native suggestion pending
+- **Status:** submitted 2026-12-09 12:33 UTC / 07:33 America/Toronto; editorial review pending
+
+## Native receipt
+
+- Gmail message/thread: `1a25acbc58028e43`
+- Sent to: nathan@bigbang.business
+- Subject: Directory suggestion: Sturdy’s private GLP-1 strength planner
+- Native URL: https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a25acbc58028e43
+- Submission stated the free/Pro boundary, privacy model, medication-advice limits, developer/publisher identity, and tracked US/Canada Apple destinations.
