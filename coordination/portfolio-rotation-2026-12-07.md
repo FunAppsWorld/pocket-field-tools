@@ -661,7 +661,7 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - DleGamesHub and Purdue library were checked on their scheduled dates; no live placements verified, no duplicate submission or contact. Current Apple US/CA profiles still show Quiz My Page latest; most recent exact full catalog is 50/50.
 
 
-## December 8, 2026, 8:57–9:01 p.m. EST — DinnerHandy independent video-review submission
+## December 8, 2026, 8:41–8:43 p.m. EST — DinnerHandy independent video-review submission
 
 - **DinnerHandy / Indie App Review:** sent one invited editorial submission to the free independent video-review queue for solo and small-team apps. Gmail receipt `1a258786df9ea147`; editorial decision pending, not a placement. Audience: viewers seeking hands-on video reviews of indie iPhone and iPad apps. Exact Apple ID `6826415429`.
 - **Validation:** fresh U.S. and Canadian storefront checks both reached DinnerHandy under developer ID `6787461080`. The app is free with 12 dinners, check-in, kitchen, fridge clock and cooking mode; Premium adds 18 dinners through monthly, yearly with a seven-day trial for new subscribers, or one-time Lifetime. Offline/no-account/no-ads/no-data-collection claims and the AI-assisted, human-edited, not-test-kitchen-tested recipe limitation were disclosed.
