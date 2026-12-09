@@ -678,3 +678,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - Live [Spanish seesaw challenge](https://funappsworld.github.io/pocket-field-tools/language-room/es/juego-logica-puertas-gecko.html#reto-del-balancin) uses original illustration, no account and a keyboard-tested reveal. MX and ES reached exact app 6825758988 tagged lr-es-web, CA/US selector targets verified. English-only native app disclosed. Source and mobile routing workflow passed after accessible SVG title correction. Existing Get Indie Apps verified, not a new placement. [Claim](claims/gecko-gulp-spanish-seesaw-preview.md).
 - Apple US/CA continue to show Quiz My Page newest; latest full comparison 50/50. No installs/MRR measured.
+
+
+## December 9, 02:30 UTC · VerseInView included journey handoff
+
+- [Visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/verseinview-bible-atlas.html#pauls-first-journey) now opens the free Acts 13–14 quiz as the first try and explains the native route is included. The existing browser Fair Havens exercise remains free; the complete native Voyage to Rome is one-time Plus. Keyboard quiz result and both exact tagged Apple links verified. [Claim](claims/verseinview-free-first-journey-guide.md).
+- [Gospel.to](https://gospel.to/apps/verseinview-bible-atlas) is an existing independent, exact, untagged U.S. app path, not a new placement. Quiz My Page remains latest in U.S./Canada; previous exact comparison 50/50. No attributed downloads or paid results.
