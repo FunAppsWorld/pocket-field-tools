@@ -838,3 +838,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - In-window review: the prior December 7 11:55 p.m. contextual route had not reached 48 hours at this cutoff. No new Squapp, Tapbookapps, TeachersFirst or Daily Game Hub decision; app-reviews.tech remains delayed/retrying.
 - Outstanding includes BibleGamesHub/Ninefruit, Guild/GrimeBloom, public.tools/BookingSolved, AppRater/Puffgrove, Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Apps for Good, Rando, Everdle, Free Tools Directory, Games For God, Krillionverse, Lorik Roo, All Daily Games, Purdue, maetri, iPhoneApplicationList, Hand Daily, App711, Fluxo Endless, Indie App Review, DLE Directory and Scoperte Indie. Worth the Dock remains unavailable.
 - [Receipt](final-round-2026-12-09-0338-ninefruit.md). Review December 11, December 16 and December 23–January 6; rotate away from Ninefruit while this claim is active.
+
+## December 9, 09:00 UTC · AheadSignal parking price to return time
+
+- Published a one-minute price threshold example on the meter-vs-flat-rate calculator and a clean link to the separate walk-back time tool. Both scenarios and regional AheadSignal links verified. [Claim and checks](claims/aheadsignal-price-then-walk-back.md). No independent placement or observed installs.
+- Quiz My Page is still newest in both profiles; last complete exact count 50 each.
