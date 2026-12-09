@@ -11,7 +11,7 @@ Create and publish one first-party, open-access Museum Evidence Lab that unifies
 - Route: free native editorial submission; no payment, commission, affiliate, reciprocal-link, account, credential or exclusivity.
 - Distinctness: no repository claim, Gmail contact or directory result matched NCPH, PastRush or Museum Evidence Lab before this claim. Do not duplicate Emerging America, NextRankHQ, Call Window or NCHE.
 - Rights: Honest Little Apps owns the web activities and PastRush; fictional archive examples are labelled as fictional.
-- Current official Apple listing: free download with optional one-time Founder Lifetime in-app purchase; six of twelve investigations free. This supersedes older claims that described PastRush as an upfront paid download.
+- Current official Apple listings: US$2.99 and CA$3.99 upfront, with an optional one-time Founder Lifetime in-app purchase; six of twelve investigations are included before that optional unlock. Browser validation on December 8, 2026 supersedes a stale search snapshot that incorrectly described the download as free.
 - Tracking: if the public project links to Apple, preserve provider `129123876`, media `8`, exact ID `6818795908`, and use fixed regional campaign `pastrush-ncph`.
 - Measurement: submission is pending until NCPH confirms publication. Count directory exposure, qualified project visits, App Store visits, first-time downloads and paid results separately. A missing Apple campaign row below five distinct first-time downloads is unknown, not zero.
 
