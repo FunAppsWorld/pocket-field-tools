@@ -640,3 +640,11 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Metrics:** one native sent receipt; zero new public placements while pending. Qualified visits, App Store visits, first-time downloads and paid results unknown. Review December 10, December 15 and December 22–January 5; report each metric separately.
 - **Outstanding:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Digr, ORMTA, GAMES.GG, Canadian Mathematical Society and CALP remain pending. Worth the Dock remains unavailable.
 - **Receipt:** [EchoMallow CALP round](final-round-2026-12-08-1943-echomallow-calp.md). Next work must rotate to another app and outlet; do not duplicate CALP.
+
+## December 9, 01:00 UTC · Leaveword point-to-point hike pickup text
+
+- **Live $0 owned improvement:** the [visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/leaveword-hiking-trip-planner.html) now points to the [editable pickup text](https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/leaveword/one-way-hike-driver-pickup-text.html#one-way-hike-driver-pickup-text). It names distinct trailheads, a precise finish lot and landmark, pickup time zone, agreed no-service backup and reply confirmation. Full route with a trusted contact remains separate; cited the National Park Service. No auto-send, location or emergency service, and no actual trip message sent.
+- Signed-out keyboard followed the new guide link, edited and copied a fictional note, and followed both exact Apple ID 6819138224 links. Existing campaign `ps-138224-n1` was retained, CA landed with parameters, US did not display them after navigation; attribution is unverified. Existing canonical, sitemap, screenshots on guide and desktop zero-overflow confirmed. Source 592ed92b363f08f0ac4627163ab62df8ecc85f04, Pages 48200938005 verified live; search notification 48200938129 green, not proof of indexing.
+- Apple profiles still lead with Quiz My Page `6843106693` both markets, last full 50/50. OpenSEO finalized Dec8 Pacific still has no date row for the separate Studio property; not a zero-traffic inference. No paid or measured install result. No duplicate independent placement or vote.
+
+[Claim](claims/leaveword-one-way-driver-handoff.md).
