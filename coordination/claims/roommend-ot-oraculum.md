@@ -1,3 +1,3 @@
 # RoomMend · OT Oraculum caregiver resource
 
-Reserved Dec 9, ~15:11 UTC for one maker-disclosed, public-link-only resource suggestion. No earlier listing or matching submission identified. Not yet submitted.
+December 9, 2026. Submitted RoomMend once via [OT Oraculum’s free resource form](https://otoraculum.com/contribute.html) for family caregivers organizing a parent’s repair list. It confirmed receipt and explicitly said pending review, not published. The submission used [exact U.S. Apple ID 6820106548](https://apps.apple.com/us/app/roommend-safer-home-plans/id6820106548), maker disclosure, free core/optional one-time upgrade, and the organizer-not-inspector distinction. No personal data, account, fee, assets, reciprocity, or clinical endorsement claim. Check Dec16 and Dec23 if still pending; only count a listing after checking the public path. No observed acquisition.
