@@ -858,3 +858,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Catalog reused: same-day [50/50 US–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
 - Metrics at cutoff: 0 provable attributable visits, 0 provable downloads and 0 paid results. The December 6 48-hour cohort still has no provable count in the shared record; its existing measurement task remains authoritative.
 - Outstanding reviews: Squapp, Tapbookapps, TeachersFirst and Daily Game Hub; Worth the Dock remains unavailable. [Receipt](final-round-2026-12-09-0448-now.md). Review December 11, December 16 and December 23–January 6; rotate away from Now until the next independent-placement review.
+
+## December 9, 10:00 UTC · Time Debt free productivity outlet
+
+- [FreeNoSignup](https://freenosignup.com/submit/) recorded one free Screen Time Reality Check link suggestion. Browser calculator and both regional exact App Store exits verified; the directory listing is not live. [Claim and evidence](claims/time-debt-freenosignup-productivity.md). Dec 16 review, no attributed installs. Different outlet from the icon-gated NoSignupTools.
+- U.S. and Canada still show Quiz My Page newest; last exact full count remains 50 each.
