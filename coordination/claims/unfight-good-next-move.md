@@ -1,0 +1,3 @@
+# UnFight · Good Next Move
+
+Reserved December 9, 2026 17:15 UTC. [Good Next Move](https://goodnextmove.com/goals/existing-relationships/) serves adult couples comparing app formats and answer visibility, distinct from SmartMarriages' practitioner resource audience. Use invited free reviewer form, only public brand and exact US Apple App Store ID `6794421070`, optional email blank. No paid placement, account, assets or clinical claims. Website has Cloudflare verification; no bypass or interactive challenge without requisite permission. No submission, live placement or attributed installs as of reservation.
