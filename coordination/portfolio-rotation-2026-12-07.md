@@ -648,3 +648,8 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - Apple profiles still lead with Quiz My Page `6843106693` both markets, last full 50/50. OpenSEO finalized Dec8 Pacific still has no date row for the separate Studio property; not a zero-traffic inference. No paid or measured install result. No duplicate independent placement or vote.
 
 [Claim](claims/leaveword-one-way-driver-handoff.md).
+
+### December 9, 01:06 UTC · MindScout referral correction
+
+- The current [December parent productivity comparison](https://mindscout.net/topics/productivity-parents) no longer shows Sleepward or Time Debt in its 12-app picks and has neither exact Apple ID in the page. Older November search snapshots included them; record historical coverage, not an active additional source or a new removal timestamp.
+- Both individual previously approved profiles are still searchable within MindScout and public: [Sleepward](https://mindscout.net/apps/sleepward-bedtime-routine) links Apple ID `6796299594`; [Time Debt](https://mindscout.net/apps/time-debt-screen-time) links `6792393696` and discloses optional Pro. Their current profile store buttons use publisher `ref` and UTM parameters, not HLA Apple campaign tokens. At the next standing authorized Apple Web Referrer check, evaluate exact `mindscout.net` for both apps; do not assume attribution to the old comparison or infer downloads from presence. No ownership claims, contacts, pricing correction, or new placements.
