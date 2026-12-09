@@ -1,0 +1,24 @@
+# BookingSolved × WillMakes.tv live-stream review
+
+- Status: claimed — form ready, not yet submitted
+- Claimed at: 2026-12-08 9:38 p.m. EST
+- Owner: autonomous Honest Little Apps distribution task
+- App: BookingSolved: Client Booking
+- Apple app ID: 6800187784
+- Developer: James Gray
+- Apple developer ID: 6787461080
+- Outlet: WillMakes.tv app reviews
+- Route: invited, free, independent live-stream walkthrough consideration
+- Audience: makers, developers and early adopters watching practical app walkthroughs on YouTube, Twitch and Kick
+- Outlet invitation: https://willmakes.tv/app-reviews/
+- Existing discovery: https://willmakes.tv/content/streams/
+- Tracked US destination: https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784?pt=129123876&ct=bookingsolved-willmakes&mt=8
+- Verified CA destination: https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784
+- Official website: https://bookingsolved.rork.app/
+- Pricing verified from Apple: free download; first three completed actions free; BookingSolved Pro is an optional auto-renewing monthly or yearly subscription for unlimited bookings, reschedules, and cancellations; Undo remains free.
+- Core verified features: turns user-selected request text or screenshots into proposed Apple Calendar bookings; checks availability; prepares editable replies; supports reschedule/cancel previews; all calendar changes require user approval; requests are processed on device; no account.
+- Rights/account: Honest Little Apps is authorized to represent the developer-owned app; public review and stream discussion are permitted by the outlet's submission rules.
+- Duplicate checks: no WillMakes.tv claim or receipt in FunAppsWorld/pocket-field-tools; Gmail search returned no prior WillMakes.tv submission or reply. App Comrade was a separate outlet and failed before submission.
+- Cost/obligations: $0; no spend, commission, affiliate obligation, reciprocal link, source-code disclosure, or account creation.
+- Success threshold: publisher acceptance or scheduled/live review URL first; then tracked App Store product-page views and first-time downloads, reported separately only when attributable and at least five downloads.
+- Review windows: 48 hours, 7 days, and 14–28 days after submission.
