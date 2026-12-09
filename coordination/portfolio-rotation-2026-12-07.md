@@ -863,3 +863,7 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - [FreeNoSignup](https://freenosignup.com/submit/) recorded one free Screen Time Reality Check link suggestion. Browser calculator and both regional exact App Store exits verified; the directory listing is not live. [Claim and evidence](claims/time-debt-freenosignup-productivity.md). Dec 16 review, no attributed installs. Different outlet from the icon-gated NoSignupTools.
 - U.S. and Canada still show Quiz My Page newest; last exact full count remains 50 each.
+
+## December 9, 10:30 UTC · Quiz My Page contour spacing exercise
+
+- Published an original slope-vs-interval question with keyboard reveal and verified the separate student version remains app-link- and form-free. Both regional Quiz My Page buttons resolve to 6843106693. [Evidence](claims/quiz-my-page-contour-spacing-exit-ticket.md). No new placement, index or acquisition claim. App remains newest in both profiles; last full count 50/50.
