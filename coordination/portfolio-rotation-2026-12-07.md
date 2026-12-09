@@ -805,3 +805,14 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - DLE Directory confirmed one free link suggestion saved for review; no public listing. Original daily #343 solved by keyboard, and both regional Apple destinations point to 6829238551. [Claim and receipt](claims/sumbriska-dle-directory-link-suggestion.md). Check Dec 14 only; no attributed acquisition.
 - Both Apple developer pages continue to show Quiz My Page newest; last exact set remains 50 each.
+
+## December 9, 2026 · 2:42 a.m. EST · Gecko Gulp editorial pitch + three-form handoff
+
+- Native action: sent one invited, free, first-time Gecko Gulp pitch to Soffia Cartuccia / Scoperte Indie, following its published developer instructions. Gmail receipt `1a259c1146875d74`; no bounce found at the post-send check. It is **pending editorial review**, not a public placement. Campaign `gecko-scoperte-indie`; no spend, commission, account, review control or rehosting permission.
+- Distinct live route: the [MazeFang vs Gecko Gulp comparison](https://funappsworld.github.io/pocket-field-tools/which-first/gate-and-gecko-logic-games.html) now sends interested readers to the exact [spring, anchor and float explanation](https://funappsworld.github.io/pocket-field-tools/through-the-screen/gecko-gulp-eat-grow.html#three-shed-forms). Signed-out traversal reached the guide and both regional Apple destinations for ID `6825758988` with provider `129123876` and `ct=sg-guide`.
+- Publication: commit `14acbff78bc703d264e51be7e16bf30d855a6e32`; comparison verification run `48254633540` and search-notification run `48254633753` succeeded.
+- GamerMenu was recorded blocked: its current free form exists, but no authorized noninteractive submission route was available and the historical tips address had permanently failed. Nothing was submitted.
+- Catalog reused: same-day [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
+- Metrics: one native sent receipt and one new public route are proven. Qualified visits, App Store visits, first-time downloads and paid results remain unknown; QA excluded. Gecko Gulp's independent baseline remains Get Indie Apps, November 28, until Scoperte Indie accepts or publishes.
+- Outstanding: Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, App711, Fluxo Endless, Indie App Review, DLE Directory and Scoperte Indie. Worth the Dock remains unavailable.
+- [Receipt](final-round-2026-12-09-0242-gecko-gulp.md). Review December 11, December 16 and December 23–January 6; rotate away from Gecko Gulp while this claim is active.
