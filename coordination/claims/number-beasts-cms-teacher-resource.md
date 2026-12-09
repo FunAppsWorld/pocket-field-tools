@@ -8,7 +8,7 @@ The Canadian Mathematical Society's Resources for Teachers page explicitly invit
 
 The resource serves Canadian elementary mathematics teachers and families studying number operations and number bonds. Students change counts of 4, 5 and 6 cards, predict the maximum number of pairs totaling ten, then compare the explanation of the limiting 4/6 pile and the two-card 5/5 pairs.
 
-The browser calculator is completely free, account-free and first-party. The separate Number Beasts app is a paid iPhone/iPad download, verified at US$2.99 / CA$3.99 on December 7, with optional IAP. That distinction was disclosed in both the resource and submission.
+The browser calculator is completely free, account-free and first-party. The separate Number Beasts app is a paid iPhone/iPad download, verified at US$2.99 / CA$3.99. The December 9 public Apple listing explicitly says there are no in-app purchases. The free browser versus paid native distinction was disclosed in the resource and original submission.
 
 The public CMS route now preserves Apple provider `129123876`, media `8`, campaigns `numberbeasts-cms-us` / `numberbeasts-cms-ca`, and exact ID `6817125699`. Source commit `c612ad50449464344e891b9e916fb52acd8e68ee`; Pages run [48189127099](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48189127099). Signed-out verification showed result 6 for the default example and both exact tracked regional store destinations.
 
