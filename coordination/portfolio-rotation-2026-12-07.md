@@ -684,3 +684,19 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - [Visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/verseinview-bible-atlas.html#pauls-first-journey) now opens the free Acts 13–14 quiz as the first try and explains the native route is included. The existing browser Fair Havens exercise remains free; the complete native Voyage to Rome is one-time Plus. Keyboard quiz result and both exact tagged Apple links verified. [Claim](claims/verseinview-free-first-journey-guide.md).
 - [Gospel.to](https://gospel.to/apps/verseinview-bible-atlas) is an existing independent, exact, untagged U.S. app path, not a new placement. Quiz My Page remains latest in U.S./Canada; previous exact comparison 50/50. No attributed downloads or paid results.
+
+
+## December 8, 2026, 9:34–9:38 p.m. EST — BookingSolved live-stream review submission
+
+- **Completed native action:** BookingSolved was submitted to [WillMakes.tv app reviews](https://willmakes.tv/app-reviews/) for free independent live-stream walkthrough consideration. The publisher's success state read `Thanks — your app is in the review queue.` Status is submitted/pending, not a placement.
+- **Audience and pitch:** makers, developers and early adopters watching app walkthroughs across YouTube, Twitch and Kick. The pitch asks whether selecting a client request, reviewing detected details and approving an Apple Calendar change saves steps versus replacing a solo service business's workflow with a portal, and whether the first-run privacy boundary is clear.
+- **Destination and attribution:** exact Apple ID `6800187784`, developer `6787461080`, provider `129123876`, campaign `bookingsolved-willmakes`, media `8`. U.S. and Canadian storefronts loaded the exact app.
+- **Features and tier:** free download; first three completed actions free; optional monthly/yearly Pro for unlimited bookings, reschedules and cancellations; Undo remains free. No account; selected requests are processed on device and every Calendar change requires approval.
+- **Rights and cost:** first-party developer-owned app and official website. No source repository, build, credential, private data or test access supplied. $0; no commission, affiliate, reciprocal-link, paid-placement or account obligation.
+- **Blocked independent outlet:** App Comrade's advertised free form posted to a broken `/api/submit-app` endpoint and returned 404. Record blocked/not submitted; do not retry until fixed.
+- **Publisher reply:** Socialocca confirmed DozeFold's ownership evidence and will continue its review (Gmail `1a2587bcb35ee943`). Pending, not public; no reply needed.
+- **Catalog/reviews:** reused today's authoritative [50/50 U.S.–Canada numeric-ID reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run. Apps for Good remains live for Quiz My Page. Sumbriska/MarkdownList remains 2 listing visitors and 1 site click, not an App Store visit/download/paid result.
+- **Metrics:** one native submission, zero new public placements. Qualified visits, App Store visits, first-time downloads and paid results for BookingSolved are 0 provable/unknown; QA excluded.
+- **Review:** December 10, December 15 and December 22–January 5. Do not duplicate WillMakes.tv while pending. A missing Apple campaign row below five distinct first-time downloads is not zero.
+- **Outstanding:** WillMakes.tv/BookingSolved; Socialocca/DozeFold; Squapp, Tapbookapps and TeachersFirst/Quiz My Page; Daily Game Hub; Digr; ORMTA; GAMES.GG; CALP; Purdue; Indie App Review. Canadian Mathematical Society is closed after delivery failure; App Comrade blocked; Worth the Dock unavailable.
+- **Receipt:** [BookingSolved WillMakes final round](final-round-2026-12-08-2138-bookingsolved.md). Claims: [WillMakes.tv](claims/bookingsolved-willmakes.md) and [App Comrade](claims/bookingsolved-app-comrade.md).
