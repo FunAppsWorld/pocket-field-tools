@@ -700,3 +700,9 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 - **Review:** December 10, December 15 and December 22–January 5. Do not duplicate WillMakes.tv while pending. A missing Apple campaign row below five distinct first-time downloads is not zero.
 - **Outstanding:** WillMakes.tv/BookingSolved; Socialocca/DozeFold; Squapp, Tapbookapps and TeachersFirst/Quiz My Page; Daily Game Hub; Digr; ORMTA; GAMES.GG; CALP; Purdue; Indie App Review. Canadian Mathematical Society is closed after delivery failure; App Comrade blocked; Worth the Dock unavailable.
 - **Receipt:** [BookingSolved WillMakes final round](final-round-2026-12-08-2138-bookingsolved.md). Claims: [WillMakes.tv](claims/bookingsolved-willmakes.md) and [App Comrade](claims/bookingsolved-app-comrade.md).
+
+
+## December 9, 03:00 UTC · Family Ready newsletter attribution
+
+- Verified the October 24 Amateur Radio Weekly issue 444 and its same-issue syndicated copy each open exact Family Ready ID 6792019825. One existing editorial placement, two web domains; archive uses publisher UTM only, syndicated link untagged. No Apple campaign or attributable installs inferred.
+- Separate PostLaunchKit entry displayed 68 publisher-reported listing views in the live browser, not app traffic, downloads or conversions. Measurement candidates and exact source evidence: [Family Ready claim](claims/family-ready-amateur-radio-weekly-attribution.md). No submission, change, or new placement. Both Apple profiles continue to show Quiz My Page latest, last full exact catalog 50/50.
