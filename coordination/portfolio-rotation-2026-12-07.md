@@ -826,3 +826,15 @@ December 7, 2026 (Toronto). Spend $0. Daily developer reconciliation for `678746
 
 - FindUpApp Virtual Pet and PlayStore Radar show working existing Puffgrove links to Apple ID 6823566932. Listed Startups returned HTTP 500 twice; did not count its search preview. [Evidence and measurement limits](claims/puffgrove-listed-startups-simulation-verification.md). No new independent placement or attributable installs. Review next queued outlet rather than repeating these checks.
 - Quiz My Page remains latest in both regions; last exact count 50 each.
+
+## December 9, 2026 · 3:38 a.m. EST · Ninefruit teaching-game suggestion + try-before-download route
+
+- Native action: sent one invited, first-time suggestion to BibleGamesHub after its contact page explicitly welcomed game ideas, family/class/church-use examples and collaborations. Gmail receipt `1a259f43549f3fef`; no bounce found at the post-send check. Status is **pending editorial review**, not a public placement. The submission offered a free, no-account browser activity with link-only permission and requested no fee, reciprocal link or favorable review.
+- Audience/resource: families, Sunday school teachers, youth groups and Bible learners can use the [four Fruit of the Spirit reflection exercises](https://funappsworld.github.io/pocket-field-tools/casebook/fruit-of-the-spirit-reflection-exercises.html?from=biblegameshub) without installing the app.
+- Distinct live route: the [Ninefruit visual guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/ninefruit-fruit-of-the-spirit.html) now links from its first task to the exact patience exercise. Signed-out traversal reached the correct answer reveal and the Apple CTA for ID `6820778195`, provider `129123876`, campaign `casebook-web`.
+- Publication: commit `b6e9173495d65d93b90473b148fd78731c4f80f3`; search-notification run `48262907192` succeeded.
+- Catalog reused: same-day [50/50 U.S.–Canada reconciliation](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/47996221998), including Quiz My Page `6843106693`; no redundant run.
+- Metrics: one native sent receipt and one new live route are proven. Qualified visits, App Store visits, first-time downloads and paid results remain unknown; QA excluded. Ninefruit's independent baseline remains StartupBuffer, December 1.
+- In-window review: the prior December 7 11:55 p.m. contextual route had not reached 48 hours at this cutoff. No new Squapp, Tapbookapps, TeachersFirst or Daily Game Hub decision; app-reviews.tech remains delayed/retrying.
+- Outstanding includes BibleGamesHub/Ninefruit, Guild/GrimeBloom, public.tools/BookingSolved, AppRater/Puffgrove, Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, Apps for Good, Rando, Everdle, Free Tools Directory, Games For God, Krillionverse, Lorik Roo, All Daily Games, Purdue, maetri, iPhoneApplicationList, Hand Daily, App711, Fluxo Endless, Indie App Review, DLE Directory and Scoperte Indie. Worth the Dock remains unavailable.
+- [Receipt](final-round-2026-12-09-0338-ninefruit.md). Review December 11, December 16 and December 23–January 6; rotate away from Ninefruit while this claim is active.
