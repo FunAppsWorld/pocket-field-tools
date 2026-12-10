@@ -1,3 +1,5 @@
 # MazeFang · puzzled.online · Two-Gate Switch Maze
 
 Reserved Dec 10, 13:30 UTC. Exact public title and MazeFang both absent from the directory search. Use the existing 40-chamber Web puzzle for spatial recruits, not the separate Chain Lock daily. Free external link only; no fee, account, contact, badge or rehosting. Verified keyboard movement and both exact regional Apple link targets before submitting.
+
+[puzzled.online](https://puzzled.online/submit.html) confirmed “Thanks! Your puzzle is submitted and awaiting verification. We’ll review it soon.” Submitted [Two-Gate Switch Maze](https://funappsworld.github.io/pocket-field-tools/second-turn/two-gate-switch-maze-game.html) in Spatial, Free, Web, difficulty 3, as 40 fixed chambers, separate from the Chain Lock daily. Keyboard moved from 0 to 1 in chamber one; exact U.S./CA outbound links target MazeFang 6819705249 with shared fw-turn-maze-us/ca tags. No charge, account, contact, badge, assets or rehosting. Website receipt, not public placement or attributable downloads. Review Dec 15 and Dec 23, no resubmission.
