@@ -1,3 +1,7 @@
 # AheadSignal parking utility to Everyday Used Apps
 
 Reserved December 10, 19:00 UTC. Existing Utilities directory carries equivalent Android Pinned; no exact AheadSignal on home search or shared ledger. Use open, free [community suggestion](https://everydayusedapps.com/suggest-app/) with maker disclosure, not paid creator intake. No account, contact details, payment, reciprocal or assets/rights. Exact U.S. Apple 6830919010, Canadian official listing independently verified. Submitted status not yet established.
+
+## Result · Dec 10 19:00 UTC checkpoint
+
+Live signed-out form finished and showed “Thank you for your suggestion!” followed by confirmation that it was logged into its review queue. Category Utilities, iOS only. Entered exact U.S. URL with provider 129123876, campaign eua-aheadsignal-parking and mt=8; browser verified tagged input opens the correct app, with Apple’s displayed post-navigation URL omitting the query. Verify the public listing and whether it preserves the outbound token before reporting attribution. Copy: “Parked on Level 3 with no GPS? Save the level and bay anyway. On the street, AheadSignal uses the sign rules you confirm and the meter time you enter to give you one move-by time and a reminder. The core is free on iPhone, with optional paid upgrades. It does not pay the meter or replace posted signs. Submitted by Honest Little Apps, the maker.” Both optional name and email blank. No account, fee, listing or measured conversion. Recheck Dec 17 and 23; no duplicate.
