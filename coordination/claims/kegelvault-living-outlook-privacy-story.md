@@ -1,3 +1,5 @@
 # KegelVault · Living Outlook privacy story
 
 Reserved on December 11, 2026 for one optional story suggestion through the publisher’s public invited story-ideas form, not a correction or a request for endorsement. Audience: adult readers comparing the privacy footprint of pelvic health routine apps and looking for an account-free reminder. Verified exact U.S. Apple ID 6845567777 and the developer’s publicly hosted privacy policy, including the device backup caveat. No payment, contact details, audience metrics, rights grants, or clinical claims. Do not duplicate.
+
+Status: **SUBMITTED, not published.** The signed-out form returned https://livingoutlook.com/contact/received with “Thanks — your message is with the newsroom.” Name: Honest Little Apps; topic: Editorial / story idea. Shared the exact U.S. Apple listing and the developer’s live privacy policy, no contact details. Recheck the article/comparison once December 18, then stop unless something materially changes. No attributed results.
