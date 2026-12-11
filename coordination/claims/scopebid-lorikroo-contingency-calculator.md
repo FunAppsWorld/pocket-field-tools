@@ -39,3 +39,6 @@ Attributable human visits: **unknown**. First-time downloads: **unknown**. Paid 
 - Public listing and qualified visits: December 14
 - First-time downloads and paid results: December 21–January 4
 - Expand only after a verified public entry or attributable qualified traffic; five source-linked first-time downloads within 28 days justify one replication
+
+## Public publication follow-up · December 11, 14:30 UTC
+**LIVE, first verified December 11; original publication date unknown.** Signed-out [Lorik Roo Community Freebies](https://lorikroo.com/#community) lists “Material Cost & Quote Contingency Calculator” under Productivity. Its link preserves the full submitted UTM URL. At 8% on $2,500 with a $300 buffer, $100 remains; at 16%, $100 falls outside the buffer. The optional native CTA landed on exact U.S. Apple 6796729890 with `ct=scopebid-lorikroo` and `pt=129123876` preserved. No human referrals, installs or paid results established; QA excluded. This supersedes the pending publication status above. No repeat outreach. Check campaign outcomes Dec 21 if authorized.
