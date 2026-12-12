@@ -1817,3 +1817,14 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 - **Closed/unavailable:** Church Tech Mag hard-bounced; Ministry Built returned Vercel `DEPLOYMENT_NOT_FOUND`; Church Production Magazine was skipped because an earlier pitch already existed. ChristianPicks was rejected after its perpetual content license and AI-written listing policy were reviewed.
 - **Provable close:** 2 native submissions; 1 useful public owned route; 0 new independent placements; 0 provable non-QA visits; 0 first-time downloads; $0 paid results proved. QA excluded.
 - **Reviews:** `fgFirstMove` and `fgPassItOn` are first due December 14; next checks December 19 and December 26–January 9. [Full receipt and open review list](claims/forged-faith-tools-sermon-followup-2026-12-12.md).
+
+
+## 2026-12-12 — FORGED Glorifind + awesome-bible
+
+- Scope: FORGED only (Apple 6794772046; developer 6787461080); US and CA catalog destinations revalidated.
+- Glorifind Christian search engine: ownership/label review submitted; Gmail SENT receipt `1a26c9a8ffbd3f0a`; reviewer campaign `fgGlorifindReview`; pending, not a placement.
+- awesome-bible curated resource list: editorial suggestion submitted; Gmail SENT receipt `1a26c9caf86111b3`; campaign `fgAwesomeBible`; pending, not a placement.
+- Existing New Testament resume tool and catch-up calendar audited. Both already have relevant live FORGED paths and valid campaign tracking, so no thin duplicate or redundant CTA was added.
+- Metrics at close: 0 proven non-QA visits; 0 proven first-time downloads; $0 proven paid results.
+- Review: 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 through 2027-01-09 (14–28d).
+- Full receipt: [forged-glorifind-awesome-bible-2026-12-12.md](claims/forged-glorifind-awesome-bible-2026-12-12.md)
