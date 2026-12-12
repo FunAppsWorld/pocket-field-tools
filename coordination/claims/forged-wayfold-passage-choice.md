@@ -1,0 +1,2 @@
+# Passage choice • December 12, 2026
+Reserved at 12:57 UTC. Common Table passage finder (FORGED, Wayfold), Practice Shelf Jonah group meeting (Wayfold) and Scrollway Ruth family recall. Existing four-choice finder has generic FORGED link. Baseline qualified traffic and conversion rate unknown. Sequential test of app-specific continuations. Compare each campaign's first-time downloads after 28 days, require five per campaign before repeating and check paid outcomes independently. Exclude QA. No outreach claim.
