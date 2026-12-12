@@ -1,2 +1,8 @@
 # The Common Table • Gospel.to web apps
 December 12, 2026. Reserve a single native website suggestion for the free group activities at https://funappsworld.github.io/pocket-field-tools/christmas-table/ if absent. Distinct from all mobile profiles. Keep ft26table and activity campaigns. No verified source baseline or denominator. Check delivery Dec 14, referrals Dec 19, Apple first-time downloads and paid outcomes separately Dec 26–Jan 9. Five attributable downloads in 28 days warrant a second audience test. No personal data, contact or fees.
+
+## SUBMITTED • December 12 at about 10:41 Toronto
+
+[Gospel.to web directory](https://gospel.to/web) returned no match for Common Table among 63 web apps. One $0 [native website suggestion](https://gospel.to/submit) for [The Common Table](https://funappsworld.github.io/pocket-field-tools/christmas-table/) for households and church groups planning Christmas readings and games. Native confirmation “Thanks. We’ll pull it in and take a look.” URL only, no account, email, commercial obligation or separate profile submissions. Public listing unconfirmed. Check index before further action. Do not resend.
+
+Verified the homepage quiz button, opening question and feedback about the three gifts in Matthew 2. The web exercise is free and the optional separate FORGED offer leads to 6794772046 with pt 129123876, ct ft26table and mt 8. Apple redirected to the correct US listing without visible parameters. No source-specific attribution. No verified non-QA visits, downloads or paid results. Existing independent dates unchanged.
