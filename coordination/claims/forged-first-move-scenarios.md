@@ -1,0 +1,2 @@
+# FORGED • The first move
+Claimed Dec 12 2026. New choose-your-response Bible discussion game for men at mens-bible-study-scenarios.html, owned discovery via Casebook and Practice Shelf. Original scenarios, existing official screenshot, app 6794772046. Baseline no prior page, audience denominator unknown. Compare direct fgFirstMove and peer fgPassItOn Apple first-time downloads at 28 days, review paid evidence separately. Five attributed first-time downloads per campaign before replicating. Exclude QA.
