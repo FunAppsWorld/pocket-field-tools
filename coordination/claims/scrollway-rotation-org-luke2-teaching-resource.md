@@ -7,7 +7,7 @@
 - **Outlet:** Rotation.org
 - **Route:** invited email suggestion to the public Sunday-school technology/resource desk
 - **Recipient:** `rotation.org@gmail.com`
-- **Status:** CLAIMED — native suggestion pending in this round
+- **Status:** SUBMITTED — editorial review pending; not public
 - **Audience:** Sunday-school teachers, Christian educators and pastors looking for Bible apps, technology activities and Luke 2 lesson resources
 - **Qualification:** Rotation.org’s public software/app resource page welcomes suggested apps; its contact page invites site suggestions by email. The site maintains a specific Bible apps and online-tools topic and a Luke 2 Shepherds and Angels lesson collection.
 - **Duplicate check:** exact Gmail search for Rotation.org plus Scrollway, Apple ID `6821770165` or Luke 2 returned no prior sent or received message.
@@ -25,3 +25,14 @@
 - **Minimum worthwhile result:** public inclusion, or at least five campaign-linked first-time downloads within 28 days.
 - **Review windows:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 through 2027-01-09 (14–28d).
 - **Rotation note:** Scrollway’s last verified independent placement remains 2026-11-19 until publication is independently verified.
+
+## Native submission receipt
+
+- **Submitted:** 2026-12-12 07:38:16 EST
+- **Gmail message/thread:** `1a26a42dbff836d9`
+- **Verified recipient:** `rotation.org@gmail.com`
+- **Verified subject:** “Resource suggestion: free Luke 2 Bible clue activity”
+- **Verified Gmail state:** `SENT`
+- **Verified body:** correct free activity, Luke 2 fit, publisher disclosure, tier boundary, rights limit and tracked U.S./Canada destinations were present.
+- **Immediate delivery check:** no bounce or delivery-failure message found.
+- **Immediate attributable results:** 0 provable visits; 0 provable first-time downloads; 0 paid results.
