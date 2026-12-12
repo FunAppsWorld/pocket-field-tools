@@ -65,6 +65,26 @@ try {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),f+' width');
     console.log('PASS mobile',f||'home');
   }
+  const card=await ctx.newPage();
+  await card.setViewportSize({width:320,height:465});
+  await card.clock.install({time:new Date("2026-12-20T14:00:00Z")});
+  for(const [date,expected,number] of [['2026-12-20','Matthew 1',1],['2027-01-04','Matthew 1',1],['2027-01-08','Matthew 5',5],['2027-01-09','Matthew 6',6],['2027-01-10','Matthew 6',6],['2027-02-11','Mark 1',29],['2027-12-31','Revelation 22',260],['2028-01-01','Revelation 22',260]]){
+    await card.clock.setFixedTime(new Date(date+'T14:00:00Z'));
+    await card.goto(root+'today.html?view=card');
+    assert.equal(await card.locator('#book').innerText(),expected);
+    assert.equal(await card.locator('#number').innerText(),'Reading '+number+' of 260');
+    assert.equal(await card.locator('li[data-date]').count(),260);
+    assert.ok(await card.evaluate(()=>document.documentElement.scrollWidth<=320 && document.documentElement.scrollHeight<=465),date+' card size');
+    console.log('PASS date card',date,expected);
+  }
+  await card.goto(root+'today.html');
+  assert.ok(await card.evaluate(()=>document.documentElement.scrollWidth<=320),'chapter list width');
+  await card.goto(root+'../publisher-relay/bible-reading.html');
+  const embedded=card.frameLocator('iframe[title="2027 weekday Bible reading"]');
+  await embedded.locator('#reading').waitFor({timeout:12000});
+  assert.equal(await embedded.locator('#book').innerText(),'Revelation 22');
+  console.log('PASS live embedded reading');
+  await card.close();
   await page.setViewportSize({width:1366,height:920});
   await page.goto(root);
   assert.ok(await page.locator('.qr img').isVisible());
