@@ -1749,3 +1749,7 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 
 ## December 12 • FORGED, Wayfold and Scrollway
 [Four live owned updates and checks](claims/forged-wayfold-passage-choice.md) • Common Table passage finder and 90-day invitation, Practice Shelf Jonah discussion and Ruth family quiz. New direct campaigns fg26finder and wf26finder. StartupBuffer Wayfold destination reconfirmed. Independent rotation dates unchanged. No verified attributable visits, first-time downloads or paid results. Exclude QA. Review Dec 14, 19 and Dec 26–Jan 9.
+
+
+## 2026-12-12T13:29 UTC • FORGED
+[Seven playable Bible scenarios](https://funappsworld.github.io/pocket-field-tools/mens-bible-study-scenarios.html) live via Casebook and Practice Shelf with a private friend challenge. ReligiousGames.org New Entry receipt confirmed, publication pending. [Verification and open reviews](claims/forged-first-move-scenarios.md). No verified attributable visits, first-time downloads or paid results. No rotation reset. Review Dec 14, 19 and Dec 26–Jan 9.
