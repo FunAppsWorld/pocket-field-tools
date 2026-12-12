@@ -6,6 +6,11 @@ function planCharges(period, months) {
 }
 function showEstimate(box) {
   const option = box.querySelector('.plan').selectedOptions[0];
+  if(option.dataset.period==='free'){
+    box.querySelector('output').textContent=box.dataset.currency+' 0.00';
+    box.querySelector('.formula').textContent='No purchase required for this activity.';
+    return;
+  }
   const months = Number(box.querySelector('.duration').value);
   const count = planCharges(option.dataset.period, months);
   const upfront = Number(box.dataset.upfront);
