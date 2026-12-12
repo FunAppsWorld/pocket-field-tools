@@ -1692,3 +1692,16 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 - **Review dates:** December 14; December 19; December 26–January 9.
 - **Receipt:** [AheadSignal + PastRush final round](final-round-2026-12-12-0340-aheadsignal-pastrush.md).
 
+
+
+## December 12, 09:39 UTC · Now practice handoff live; JotBud contribution blocked
+
+- **Live owned route:** [Now Practice Shelf](https://funappsworld.github.io/pocket-field-tools/practice-shelf/now.html) now follows four free first-step activities with a contextual handoff into Now: ADHD Task Starter `6794488304` and its visual guide.
+- **Tracking and destination:** U.S. campaign `now-practice-shelf-us`, Canada campaign `now-practice-shelf-ca`, provider `129123876`, media type `8`. Public readback showed both regional links; the U.S. exit opened the exact Apple app by James Gray. Commit `0a4dfd6def26f8626bfb0969b1db534f616d978e`.
+- **Truth boundary:** the route describes only the verified free core—one task, first step, two-minute timer, Stuck breakdown, unlimited tasks, Brain Dump, focus timers and daily planning—and labels routines, Time Mirror insights, full history/CSV and Mochi customization as optional Pro. No account and no diagnosis/treatment claim.
+- **Distinct route screened:** JotBud's Awesome ADHD Tools welcomes developer suggestions, requires a working free version and forbids affiliate/referral links. Now was absent from the list and issue history. The native issue write failed with GitHub `403 Resource not accessible by integration`; the web form required sign-in. **No submission, issue, placement or review timer exists.**
+- **Catalog/rotation:** reused today's successful 51/51 U.S. and 51/51 Canada numeric-ID reconciliation; Quiz My Page `6843106693` and KegelVault `6845567777` remain present. Now keeps its December 1 StartupBuffer independent-placement baseline because this owned route does not reset rotation.
+- **Provable close:** 1 live owned contextual route; 0 new independent public placements; 0 native submissions; 0 attributable human visits; 0 first-time downloads; 0 paid results. QA excluded. No attributable results were available for in-window 48-hour, 7-day or 14–28-day reviews.
+- **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, CozyGG, Sumbriska at dledex, Quiz My Page at Awareverse and FORGED at Lumin. Worth the Dock remains unavailable; JotBud is blocked/unsent.
+- **Reviews:** December 14, December 19, and December 26–January 9.
+- **Evidence:** [claim](claims/now-practice-shelf-app-handoff.md) · [final receipt](final-round-2026-12-12-0439-now.md).
