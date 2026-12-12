@@ -31,8 +31,9 @@ try {
     const result=page.locator('#result');
     assert.ok((await result.innerText()).length>15,f);
     if(i<10){
+      if(i===4){assert.match(await result.innerText(),/Acts 10/);await page.locator('select[name=next]').selectOption('89');assert.equal(await result.locator('li').count(),171);await page.locator('select[name=next]').selectOption('98');}
       const n=await result.locator('li').count();
-      assert.equal(n,[260,90,16,16,171,4,52,4,7,260][i],f);
+      assert.equal(n,[260,90,16,16,162,4,52,4,7,260][i],f);
       if(i===0){
         const [file]=await Promise.all([page.waitForEvent('download'),page.locator('button[data-do=ics]').click()]);
         assert.equal(fs.readFileSync(await file.path(),'utf8').split('BEGIN:VEVENT').length,261);
