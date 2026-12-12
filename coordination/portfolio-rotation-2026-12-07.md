@@ -1765,3 +1765,8 @@ FORGED only · December 12. [Timed small-group exercise](https://funappsworld.gi
 ## December 12 • FORGED only • Christmas Bible trivia
 
 [Live score challenge](https://funappsworld.github.io/pocket-field-tools/christmas-table/christmas-bible-trivia.html), [reader invitations](https://funappsworld.github.io/pocket-field-tools/christmas-table/christmas-eve-bible-reading.html) and [shared Advent dates](https://funappsworld.github.io/pocket-field-tools/christmas-table/seven-night-advent-plan.html) verified. Joystumble educational game receipt 8vd2z26c in review. No independent placement confirmed. No attributable visits, first downloads or paid conversions established. QA excluded. [Campaigns, coverage, next checks Dec 14, Dec 19, Dec 26–Jan 9](claims/forged-christmas-quiz-joystumble.md).
+
+
+## December 12 • FORGED only • Midweek reminder
+
+[Sunday plan](https://funappsworld.github.io/pocket-field-tools/reading-desk/luke-and-acts-sunday-plan.html) and [bulletin copy](https://funappsworld.github.io/pocket-field-tools/through-the-screen/forged-sharing-kit.html#church-bulletin) now lead to the [free sermon tool](https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html) with optional return link. Public.tools Notes & Notebooks submitted for review only. Tech for Jesus skipped. Last confirmed independent date unchanged. No attributable visits, downloads or paid outcomes verified. [Receipt, campaign checks and open reviews for Dec 14, 19 and Dec 26–Jan 9](claims/forged-sermon-techforjesus.md).
