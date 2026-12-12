@@ -1,2 +1,13 @@
-# FORGED • group leader QR slides and KipFound
-Dec 12 2026. Reserved the Common Table slide selector, three new projection activities linking to existing original FORGED, Wayfold and Scrollway exercises and one free KipFound tool suggestion. Prior three slides lack these routes. No confirmed baseline impressions, scans or download denominator. Compare existing Apple campaigns by app over sequential 28-day windows. Five first-time downloads on a campaign justify a further test, with paid starts measured separately. Shared tokens do not isolate a slide or directory. Review Dec 14, Dec 19, Dec 26–Jan 9. Exclude QA.
+# Group leader slides • December 12, 2026
+
+Released on GitHub Pages at [d6b7886](https://github.com/FunAppsWorld/pocket-field-tools/commit/d6b7886783a5d4086ed6590606ac1b7c68027a64). Three new choices in the existing Common Table tool. Owned distribution only. $0.
+
+- [Project the workplace dilemma](https://funappsworld.github.io/pocket-field-tools/christmas-table/group-bible-study-slides.html?activity=decision) linked from the group notes on [The first move](https://funappsworld.github.io/pocket-field-tools/mens-bible-study-scenarios.html). Original discussion prompts, existing genuine Day 1 image verified. Free web scenarios. FORGED Day 1 free, Days 2–90 paid.
+- [Jonah](https://funappsworld.github.io/pocket-field-tools/christmas-table/group-bible-study-slides.html?activity=jonah) for group study. Wayfold includes Ruth and Jonah free. Four additional books with Lifetime.
+- [Ruth](https://funappsworld.github.io/pocket-field-tools/christmas-table/group-bible-study-slides.html?activity=ruth) for family teams. Scrollway Daily Challenge free, Family Battle paid.
+- All three QR files decoded at 1600 and 800 pixels wide and matched the published GitHub source byte for byte. Browser verified 1600 px images, matching phone and download links, selecting an answer and opening the Jonah and Ruth clues. US and CA listings verified. FORGED 6794772046 / fgFirstMove, Wayfold 6820304462 / ps-304462-c1, Scrollway 6821770165 / ps-770165-c1. All three Apple links carry pt 129123876 and mt 8. US redirects ended at the correct numeric IDs without visible tags. Existing host ft26share and peer fgPassItOn unchanged.
+- [KipFound](https://kipfound.com/submit/) received one ordinary free tool submission for the decision link at approximately 09:43 Toronto. Native receipt “Thanks — your tool was received for review. No account needed.” No contact details, fees or paid feature request. Pending human review. Check the public index, do not resubmit. No independent placement change.
+
+## Measurement
+
+No verified non-QA visits or scans. No attributable first-time downloads. Paid starts and proceeds unknown. No verified denominator. Exclude all test activity. Compare 28 days with preceding 28 days when data exists. Shared tags cannot identify a particular QR scan or directory. Review Dec 14, Dec 19, Dec 26–Jan 9 with [the two FORGED campaigns](forged-first-move-scenarios.md). Five attributable first-time downloads per campaign justify another test. Check paid results separately.
