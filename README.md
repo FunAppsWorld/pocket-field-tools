@@ -1,5 +1,7 @@
 # Pocket Field Tools
 
+[The Common Table](https://funappsworld.github.io/pocket-field-tools/christmas-table/) · Play six Christmas Bible questions, assign a reading to 2–5 people or plan a [men’s study of James 1](https://funappsworld.github.io/pocket-field-tools/christmas-table/james-bible-study-agenda.html). [Read three short reflections](https://funappsworld.github.io/pocket-field-tools/christmas-table/#read) or [share a free activity](https://funappsworld.github.io/pocket-field-tools/christmas-table/share.html).
+
 [Play Split Decision](https://funappsworld.github.io/pocket-field-tools/split-decision/?via=github), a three-question game for one screen and two teams. Try the [number talk](https://funappsworld.github.io/pocket-field-tools/split-decision/number-detectives.html?via=github&mode=teams) or [English listening rounds](https://funappsworld.github.io/pocket-field-tools/split-decision/sound-booth.html?via=github). Each topic includes Canvas and Moodle question banks.
 
 [App Price Notebook](https://funappsworld.github.io/pocket-field-tools/price-notebook/?via=github) compares download prices and individual purchases across 49 iPhone apps in the United States and Canada. [See the FORGED plan calculator](https://funappsworld.github.io/pocket-field-tools/price-notebook/forged-daily-bible-for-men.html?via=github) or [get the source-linked dataset](https://funappsworld.github.io/pocket-field-tools/price-notebook/store-prices.csv).
