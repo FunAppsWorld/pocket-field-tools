@@ -27,6 +27,7 @@ function show(focus){
  for(const item of el('answers').children)item.setAttribute('aria-pressed',String(button===item));
  const result=el('result');result.replaceChildren();
  for(const [tag,copy] of [['p',i?y:x],['b','Read '+ref],['h3',prompt]]){const line=document.createElement(tag);line.textContent=copy;result.append(line)}
+ if(index===6){const opening=document.createElement('a');opening.href='prayer-before-a-difficult-conversation.html#apology';opening.textContent='Rehearse an apology without a “but” →';result.append(opening)}
  };el('answers').append(button)});
  if(focus){el('q').focus();el('tag').scrollIntoView({block:'nearest'})}
 }
