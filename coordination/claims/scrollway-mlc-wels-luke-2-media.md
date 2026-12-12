@@ -18,4 +18,5 @@
 - **Primary outcome:** accepted public inclusion in the outlet's searchable Bible-lesson resource collection with the resource URL intact
 - **Minimum worthwhile result:** public inclusion or at least 5 attributable first-time downloads in one Apple 24-hour reporting window
 - **Review dates:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 to 2027-01-09 (14–28d)
-- **Status:** claimed; native form submission pending
+- **Status:** NOT SUBMITTED — the native form and resource fit were validated, but the unattended run could not complete the form's final third-party Submit action. No publisher communication occurred and no review timer starts.
+- **Disposition:** closed for this unattended run; use a different independent route rather than treating this prepared form as distribution.
