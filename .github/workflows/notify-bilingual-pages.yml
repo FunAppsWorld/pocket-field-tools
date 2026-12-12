@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'coordination/indexnow-forged-table-2026-12-12.txt'
       - 'language-room/**/*.html'
       - 'language-room/*.html'
       - 'which-first/*.html'
@@ -111,6 +112,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "christmas-table/index.html": return base + "christmas-table/"
               if path == "oficina-br/index.html": return base + "oficina-br/"
               if path == "weekly-on-the-calendar/index.html": return base + "weekly-on-the-calendar/"
               if path in ("language-room/index.html", "language-room/fr/index.html", "language-room/es/index.html"): return base + path[:-10]
@@ -170,6 +172,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-table-2026-12-12.txt": set(["christmas-table/index.html","christmas-table/christmas-bible-trivia.html","christmas-table/nativity-story-order.html","christmas-table/christmas-eve-bible-reading.html","christmas-table/seven-night-advent-plan.html","christmas-table/christmas-dinner-prayer.html","christmas-table/james-1-19-listening.html","christmas-table/father-child-bible-walk.html","christmas-table/90-day-christian-challenge-dates.html","christmas-table/matthew-5-9-memory.html","christmas-table/fatherhood-service-challenge.html","christmas-table/james-bible-study-agenda.html","christmas-table/silent-prayer-timer.html","christmas-table/where-to-start-reading-bible.html","christmas-table/two-person-service-plan.html","christmas-table/bible-words-matching-game.html","christmas-table/why-three-wise-men.html","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html","christmas-table/james-mirror-mens-group.html","christmas-table/share.html"]),
               "coordination/indexnow-forged-2026-12-12.txt": set(["repeat-visit/nehemiah-2-small-group-study.html","number-studio/how-long-will-a-scripture-reading-and-quiet-prayer-take.html","bible-reading-plan-catch-up-calendar.html","price-notebook/forged-daily-bible-for-men.html","pattern-book/mens-devotional-one-action-card.html","through-the-screen/verseinview-bible-atlas.html","through-the-screen/ninefruit-fruit-of-the-spirit.html","through-the-screen/scrollway-bible-study-game.html","app-fit/reflect.html","practice-shelf/forged.html"]),
               "coordination/indexnow-forged-practice-2026-12-12.txt": set(["one-detail/small-group-bible-study-questions.html","notes/small-group-bible-study-notes.html","half-the-clues/bible-study-pair-activities.html","before-offline/offline-bible-reading-iphone.html","next-step/feeding-five-thousand-four-gospels-compare.html","casebook/bible-chapter-context-and-reading-order.html","pattern-book/bible-study-evidence-question-builder.html","try-it-twice/discussion-question-mark-10-bartimaeus.html","number-studio/how-long-is-a-verse-memory-practice-round.html","diagram-studio/bible-chapter-discussion-airtime-chart.html","open-cell/bible-study-reader-rotation.html","try-it-twice/proverbs-15-one-sentence-reply.html","iphone-setups/iphone-bible-study-reading-note.html","pattern-book/parable-lost-coin-close-reading.html","round-bell/small-group-bible-discussion-timer.html"]),
           }
