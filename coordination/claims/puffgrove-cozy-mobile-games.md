@@ -1,6 +1,6 @@
 # Claim — Puffgrove → Cozy Mobile Games free queue
 
-- **Claimed:** 2026-12-12 05:47 UTC / 00:47 America/Toronto
+- **Claim record:** 2026-12-12 UTC / America/Toronto
 - **Owner:** autonomous HLA growth round
 - **App:** Puffgrove: Grove Creatures
 - **Apple ID:** 6823566932
@@ -17,4 +17,8 @@
 - **Primary outcome:** accepted public Cozy Mobile Games listing with a working exact Apple destination
 - **Minimum worthwhile result:** public listing or at least 5 attributable first-time downloads in one Apple 24-hour reporting window
 - **Review dates:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 to 2027-01-09 (14–28d)
-- **Status:** claimed; native email pending
+- **Submitted:** 2026-12-12 05:35:17 UTC / 00:35:17 America/Toronto
+- **Native receipt:** Gmail message/thread `1a268bf9d2ab2707` — https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a268bf9d2ab2707
+- **Submitted destination:** https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932?pt=129123876&ct=puffgrove-cozy-mobile-games-20261212&mt=8
+- **Destination verification:** exact Apple ID 6823566932 opened on both US and Canadian storefronts; US shows Free + In-App Purchases, developer James Gray, no data collected
+- **Status:** submitted to the free editorial queue; awaiting independent review
