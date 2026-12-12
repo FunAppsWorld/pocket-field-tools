@@ -1791,3 +1791,8 @@ FORGED only · December 12. [Timed small-group exercise](https://funappsworld.gi
 - **Provable close:** native editorial submissions 1; factual correction requests 1; new independent public placements 0; attributable human visits 0 proved; first-time downloads 0 proved; paid results 0 proved. QA excluded. AppTierList's existing F-tier 25/100, number 30 Bible Reading Plan, number 53 Bible Devotionals and number 65 Devotional Reading positions are baselines, not conversions.
 - **Outstanding:** For All Things Bible and AppTierList are pending. Keep ReligiousGames, The Free Tools Directory, public.tools, Lumin, Tapbookapps and other earlier FORGED reviews in their original records. Daily Game Hub remains closed after delivery failure. Worth the Dock remains unavailable. Faith.tools remains blocked and unsent.
 - **Reviews:** December 14 for delivery and fgFirstMove/fgPassItOn; December 19 for qualified traffic; December 26–January 9 for first-time downloads and paid results. Full [round receipt](claims/forged-for-all-things-bible-apptierlist-2026-12-12.md).
+
+
+## December 12 · FORGED AppTierList accuracy correction
+
+A fresh official storefront read superseded the earlier AppTierList correction premise. Both the U.S. and Canadian Apple pages show version 1.5.1 dated November 15, 2026. AppTierList's version date was correct. The earlier correction request was retracted immediately in the same email thread and the publisher was told no change was needed. Status is closed, not pending. Public AppTierList discovery remains live. [Corrected evidence](claims/forged-for-all-things-bible-apptierlist-2026-12-12.md). No visit, download or paid result is inferred.
