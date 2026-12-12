@@ -1,0 +1,2 @@
+# The Common Table • Gospel.to web apps
+December 12, 2026. Reserve a single native website suggestion for the free group activities at https://funappsworld.github.io/pocket-field-tools/christmas-table/ if absent. Distinct from all mobile profiles. Keep ft26table and activity campaigns. No verified source baseline or denominator. Check delivery Dec 14, referrals Dec 19, Apple first-time downloads and paid outcomes separately Dec 26–Jan 9. Five attributable downloads in 28 days warrant a second audience test. No personal data, contact or fees.
