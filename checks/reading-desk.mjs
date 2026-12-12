@@ -80,11 +80,24 @@ try {
   await card.goto(root+'today.html');
   assert.ok(await card.evaluate(()=>document.documentElement.scrollWidth<=320),'chapter list width');
   await card.goto(root+'../publisher-relay/bible-reading.html');
+  await card.locator('iframe[title="2027 weekday Bible reading"]').scrollIntoViewIfNeeded();
   const embedded=card.frameLocator('iframe[title="2027 weekday Bible reading"]');
   await embedded.locator('#reading').waitFor({timeout:12000});
   assert.equal(await embedded.locator('#book').innerText(),'Revelation 22');
   console.log('PASS live embedded reading');
   await card.close();
+  await page.goto(root);
+  const links = await page.locator('main a.tile').evaluateAll(es=>es.map(e=>e.href));
+  assert.equal(new Set(links).size,25);
+  for(const link of links.slice(15)){
+    await page.goto(link);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),link+' width');
+    assert.ok(await page.locator('article > .button').isVisible());
+  }
+  console.log('PASS 25 unique entries and all ten field note layouts');
+  await page.goto(root+'downloads.html');
+  assert.equal(await page.locator('a[download]').count(),20);
+  console.log('PASS all twenty file links');
   await page.setViewportSize({width:1366,height:920});
   await page.goto(root);
   assert.ok(await page.locator('.qr img').isVisible());
