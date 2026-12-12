@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
     paths:
+      - 'prayer-before-work.html'
+      - 'reading-desk/index.html'
+      - 'reading-desk/shift-work-bible-reading-plan.html'
+      - 'reading-desk/rotating-shifts-and-mark.html'
+      - 'christmas-table/when-a-child-asks-you-to-put-your-phone-down.html'
       - 'coordination/indexnow-forged-plan-dates-2026-12-12.txt'
       - 'coordination/indexnow-forged-checkins-2026-12-12.txt'
       - 'coordination/indexnow-forged-leader-turn-2026-12-12.txt'
@@ -94,6 +99,7 @@ jobs:
                   return r.read()
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
           focused = ["contour-interval-practice.html","pause-text-with-return-time.html","chords-in-c-major.html","rotating-family-call-planner.html","screen-time-reality-check.html","next-step/material-cost-quote-contingency-calculator.html"]
+          focused.extend(["prayer-before-work.html","reading-desk/index.html","reading-desk/shift-work-bible-reading-plan.html","reading-desk/rotating-shifts-and-mark.html","practice-shelf/activities/forged/plan-a-ten-minute-devotional-before-work.html","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html","through-the-screen/forged-sharing-kit.html"])
           def page(path):
               if path in focused: return True
               if path == "oficina-br/" or re.fullmatch(r"oficina-br/[a-z0-9-]+\.html", path): return True
