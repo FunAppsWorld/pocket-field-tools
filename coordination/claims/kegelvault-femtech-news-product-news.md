@@ -7,7 +7,7 @@
 - **Route:** invited product-news / editorial tip
 - **Outlet:** Femtech News EU
 - **Recipient:** redaktion@techtruster.dk
-- **Status:** CLAIMED — native submission pending in this round
+- **Status:** SUBMITTED — Gmail native receipt verified
 - **Audience:** editors and readers covering pelvic health, women’s health technology, privacy, product safety and new products
 - **Why this is qualified:** the outlet’s public editorial page invites product news and story tips, specifically names pelvic health, privacy/data/safety and new products, and takes a global outlook.
 - **Duplicate check:** exact Gmail searches for the recipient plus KegelVault returned no prior sent or received message.
@@ -22,3 +22,14 @@
 - **Baseline at claim:** 0 provable Femtech News EU visits; 0 provable first-time downloads; 0 paid results.
 - **Review windows:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 through 2027-01-09 (14–28d).
 - **Rotation note:** KegelVault’s last verified independent public placement remains FindUpApp on 2026-12-11 until an editorial publication is independently verified.
+
+## Submission result
+
+- **Submitted:** 2026-12-12 06:46:50 EST
+- **Native receipt:** Gmail message `1a26a13c68bc2537`; thread `1a26a13c68bc2537`
+- **Verified labels:** `SENT`
+- **Verified recipient:** `redaktion@techtruster.dk`
+- **Verified subject:** “Product news: KegelVault, a private pelvic-floor routine companion”
+- **Verified body:** correct U.S. and Canadian tracked Apple destinations, launch geography, free/Plus boundary, privacy facts and medical-device boundary were present.
+- **Publication status:** editorial review pending; this submission is not counted as a public placement.
+- **Immediate attributable results:** 0 provable visits; 0 provable first-time downloads; 0 paid results.
