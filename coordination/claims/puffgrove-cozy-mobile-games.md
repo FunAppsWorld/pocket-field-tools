@@ -17,8 +17,10 @@
 - **Primary outcome:** accepted public Cozy Mobile Games listing with a working exact Apple destination
 - **Minimum worthwhile result:** public listing or at least 5 attributable first-time downloads in one Apple 24-hour reporting window
 - **Review dates:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 to 2027-01-09 (14–28d)
-- **Submitted:** 2026-12-12 05:35:17 UTC / 00:35:17 America/Toronto
-- **Native receipt:** Gmail message/thread `1a268bf9d2ab2707` — https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a268bf9d2ab2707
+- **Delivery attempted:** 2026-12-12 05:35:17 UTC / 00:35:17 America/Toronto
+- **Sent-message receipt:** Gmail thread `1a268bf9d2ab2707` — https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a268bf9d2ab2707
+- **Bounce receipt:** Gmail message `1a268bfb9910f52f` — https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a268bfb9910f52f
+- **Delivery failure:** remote server returned `554 5.7.1 Relay access denied` at 2026-12-12 05:35:24 UTC
 - **Submitted destination:** https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932?pt=129123876&ct=puffgrove-cozy-mobile-games-20261212&mt=8
 - **Destination verification:** exact Apple ID 6823566932 opened on both US and Canadian storefronts; US shows Free + In-App Purchases, developer James Gray, no data collected
-- **Status:** submitted to the free editorial queue; awaiting independent review
+- **Status:** BLOCKED — not delivered and not submitted. The publisher mailbox rejected the message. Do not retry unless the outlet publishes a working mailbox or native form.
