@@ -17,4 +17,9 @@
 - **Primary outcome:** an accepted CozyGG editorial mention with a working exact Apple destination
 - **Minimum worthwhile result:** public editorial inclusion or at least 5 attributable first-time downloads in one 24-hour Apple reporting window
 - **Review dates:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 to 2027-01-09 (14–28d)
-- **Status:** claimed; send pending
+- **Status:** SUBMITTED — awaiting editorial review; no public placement yet
+
+- **Sent:** 2026-12-12 07:42:43 UTC / 02:42:43 America/Toronto
+- **Native receipt:** Gmail thread `1a2693447623595d` — https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a2693447623595d
+- **Delivery check:** no immediate bounce or rejection found after send
+- **Measured after send:** visits 0; first-time downloads 0; paid results 0 (reporting has not matured)
