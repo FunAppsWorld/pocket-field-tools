@@ -1775,3 +1775,8 @@ FORGED only · December 12. [Timed small-group exercise](https://funappsworld.gi
 ## December 12 • FORGED only • 90-day challenge cost check
 
 [Live calendar](https://funappsworld.github.io/pocket-field-tools/christmas-table/90-day-christian-challenge-dates.html) → [monthly cost estimate](https://funappsworld.github.io/pocket-field-tools/price-notebook/forged-daily-bible-for-men.html#plan-dates) → verified US and Canadian 6794772046. The Free Tools Directory, Time & Date confirmed “Submission received!” for the calendar. Pending review. No independent placement change. Both pages unknown to Google at inspection. No attributable non-QA visits, first downloads or paid outcomes verified. [Receipt, November checks and campaigns fgPlanDates / fgDateDirectory](claims/forged-plan-dates.md). Check Dec 14, Dec 19 and Dec 26–Jan 9. No resubmission.
+
+
+## Dec 12 · FORGED only · Before work
+
+[Live six-prayer guide](https://funappsworld.github.io/pocket-field-tools/prayer-before-work.html), five-day calendar, studio profile, Reading Desk RSS, website card, newsletter copy and contextual links verified. [Launch evidence and campaign table](claims/forged-prayer-before-work.md). One invited question sent to The Faith at Work Podcast. No third-party publication confirmed. All nine inspected URLs unknown to Google at the check. No attributable visits, first downloads or paid outcomes established. QA excluded. Recheck Dec 14, Dec 19 and Dec 26–Jan 9. Existing read-only measurement scope updated. Keep prior reviews open and avoid repeat submissions.
