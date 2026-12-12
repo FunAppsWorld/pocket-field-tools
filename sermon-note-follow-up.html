@@ -14,7 +14,7 @@
 <p id="status" role="status"></p><textarea id="manual" aria-label="Sermon follow-up note to copy manually" rows="5" hidden readonly></textarea>
 <noscript><p>Write down one takeaway, name one observable action, and choose a day to check in. The interactive buttons need JavaScript.</p></noscript></section>
 <section class="card" id="example" aria-labelledby="example-title"><h2 id="example-title">What to do with sermon notes after church</h2><p>Pick one takeaway, name the next moment you can use it, and choose a day to check how it went.</p><ol><li><strong>Keep one line:</strong> Listen before you answer (James 1:19).</li><li><strong>Give it a moment:</strong> At dinner, ask one more question before giving advice.</li><li><strong>Check on Wednesday:</strong> Did I learn something I would’ve missed if I’d jumped in?</li></ol><p class="small"><a href="#maker-title">Make your own follow-up note</a></p></section>
-<section class="card" aria-labelledby="next-sunday"><h2 id="next-sunday">Keep next Sunday’s note, too.</h2><p>Use free Sermon Notes in FORGED on iPhone and iPad. If you want a weekday routine, Day 1 adds a Bible passage, a practical challenge, and quiet prayer. Day 1 is free; Days 2–90 are an optional paid upgrade.</p><div class="row"><a class="cta" href="https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;ct=fw-sermon-followup&amp;mt=8">Get FORGED · U.S.</a><a href="https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;ct=fw-sermon-followup&amp;mt=8">Canadian App Store</a><a href="through-the-screen/forged-daily-bible-for-men.html#day-one-preview">See how Day 1 works</a></div></section></main>
+<section class="card" id="share" aria-labelledby="share-title"><h2 id="share-title">Pass the exercise along, not your note.</h2><p>Give a small group or church newsletter the public example. These buttons never include what you wrote above.</p><div class="row" id="sharing-actions" hidden><button class="alt" id="copy-group-link" type="button">Copy group link</button><button class="alt" id="copy-bulletin" type="button">Copy bulletin blurb</button></div><p id="share-status" role="status"></p><textarea id="share-fallback" aria-label="Public text to copy" rows="4" hidden readonly></textarea><p class="small"><a href="sermon-note-follow-up.html?via=sermon-group#example">Open the public example</a></p></section><section class="card" aria-labelledby="next-sunday"><h2 id="next-sunday">Keep next Sunday’s note, too.</h2><p>Use free Sermon Notes in FORGED on iPhone and iPad. If you want a weekday routine, Day 1 adds a Bible passage, a practical challenge, and quiet prayer. Day 1 is free; Days 2–90 are an optional paid upgrade.</p><div class="row"><a class="cta" data-sermon-store href="https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;ct=fw-sermon-followup&amp;mt=8">Get FORGED · U.S.</a><a data-sermon-store href="https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;ct=fw-sermon-followup&amp;mt=8">Canadian App Store</a><a href="through-the-screen/forged-daily-bible-for-men.html#day-one-preview">See how Day 1 works</a></div></section></main>
 <footer><span>Honest Little Apps</span><a href="bible-reading-plan-catch-up-calendar.html#restart-reading">Restart a Bible reading plan</a></footer>
 <script>(() => {
 "use strict";
@@ -51,5 +51,19 @@ get('calendar').addEventListener('click',()=>{
  const link=document.createElement('a');link.href=object;link.download='sermon-follow-up.ics';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(object),30000);
  status.textContent='Calendar file downloaded. Open it to add the reminder.';
 });
+const publicRoot='https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html';
+const campaign = new Map([['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
+if(campaign){
+ document.querySelectorAll('[data-sermon-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaign);a.href=u.href;});
+}
+const shareStatus=get('share-status'), shareFallback=get('share-fallback');
+async function copyPublic(text,done){
+ shareFallback.hidden=true;
+ try{await navigator.clipboard.writeText(text);shareStatus.textContent=done;}
+ catch{shareFallback.value=text;shareFallback.hidden=false;shareFallback.focus();shareFallback.select();shareStatus.textContent='Select and copy the public text below.';}
+}
+get('copy-group-link').addEventListener('click',()=>copyPublic(publicRoot+'?via=sermon-group#example','Group link copied. Your own note was not included.'));
+get('copy-bulletin').addEventListener('click',()=>copyPublic('What’s one thing you can put into practice from Sunday’s sermon? This free browser tool helps you pick one takeaway, turn it into one action, and set a midweek check-in. No account needed. '+publicRoot+'?via=sermon-bulletin#example','Bulletin blurb copied. Your own note was not included.'));
+get('sharing-actions').hidden=false;
 form.hidden=false;
 })();</script></body></html>
