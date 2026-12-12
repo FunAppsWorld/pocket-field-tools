@@ -8,7 +8,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Puffgrove: Grove Creatures | 6823566932 | 2026-11-19 | NextRankHQ |
 | Scrollway: Bible Study Game | 6821770165 | 2026-11-19 | Faithful Kids |
 | Sumthread: Number Path Puzzle | 6829816144 | 2026-11-25 | AppRater |
-| AheadSignal: Parking Timer | 6830919010 | 2026-11-28 | Get Indie Apps |
+| AheadSignal: Parking Timer | 6830919010 | 2026-12-12 | [The Useful Apps](https://theusefulmedia.com/apps/app/aheadsignal/), current independent verdict, purchase boundaries and exact U.S. Apple exit verified Dec 12. |
 | Blip: Family Time Zone Clock | 6830901901 | 2026-11-28 | Get Indie Apps |
 | DinnerHandy: Easy Dinner Ideas | 6826415429 | 2026-12-10 | [The Useful Apps](https://theusefulmedia.com/apps/app/dinnerhandy/), exact U.S. download verified. |
 | DozeFold: Fall Back Asleep | 6830896466 | 2026-11-28 | Get Indie Apps |
@@ -54,6 +54,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 | Leaveword: Hiking Trip Planner | 6819138224 | 2026-12-07 | [The Usefuls finalist page](https://theusefulmedia.com/apps/usefuls/2026/leaveword/?ref=leaveword) |
 | Asterfold: Sunset Planner | 6806044403 | 2026-12-08 | [The Useful Apps](https://theusefulmedia.com/apps/app/asterfold/), independent verdict, pricing/alternatives and correct Apple link verified Dec 8. |
 | Quiz My Page | 6843106693 | 2026-12-08 | [iApp4Me](https://iapp4me.com/apps/quiz-my-page) and [Apps for Good](https://appsforgood.directory/app/quiz-my-page), two distinct public referrals verified Dec 8. Apps for Good classifies it under Learning and links to exact ID `6843106693`. |
+| KegelVault: Pelvic Floor | 6845567777 | 2026-12-11 | [FindUpApp](https://findupapp.com/app/ios/6845567777), free Health & Fitness directory route with exact U.S. Apple exit verified Dec 11. |
 
 ## 2026-12-08 10:34–10:42 a.m. EST — Wayfold practice-hub handoff
 
@@ -1679,3 +1680,15 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 - **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub and CozyGG. Worth the Dock remains unavailable.
 - **Review dates:** December 14; December 19; December 26–January 9.
 - **Receipt:** [coordination/final-round-2026-12-12-0239-puffgrove-sumthread.md](final-round-2026-12-12-0239-puffgrove-sumthread.md)
+
+## December 12, 08:40 UTC · AheadSignal live; PastRush repaired; second outlet blocked
+
+- **Independent placement:** [AheadSignal on The Useful Apps](https://theusefulmedia.com/apps/app/aheadsignal/) is live and verified. Publisher confirmation is Gmail thread `1a2693bf5117ccbe`; its primary exit opens exact Apple ID `6830919010`. The page supplies an independent verdict, current free/one-time/subscription boundary, screenshots, alternatives and FAQs. The US$50 feature and referral-bonus offers were not accepted. [Evidence](claims/aheadsignal-the-useful-apps-live.md).
+- **Distinct live repair:** [PastRush Museum Evidence Lab](https://funappsworld.github.io/pocket-field-tools/casebook/museum-evidence-lab.html) now truthfully states that PastRush `6818795908` is free to download, six investigations are free and Founder Lifetime is an optional one-time unlock. Provider `129123876`, media `8` and `pastrush-ncph` remain intact. NCPH's criteria and native form were verified, but the final unattended representational submit was not completed; status remains **eligible / unsent**, not a placement. [Evidence](claims/pastrush-ncph-museum-evidence-lab.md).
+- **Duplicate prevented:** Cozy Mobile Games already had a same-day Puffgrove attempt in Gmail and that delivery is recorded as relay-denied. Gecko Gulp was not sent to the same outlet. [Control record](claims/gecko-gulp-cozy-mobile-games-duplicate-control.md).
+- **Catalog/rotation:** reused the same-day 51/51 U.S. and 51/51 Canada numeric-ID reconciliation. Quiz My Page `6843106693` and KegelVault `6845567777` remain present. No duplicate catalog run. Rotation now advances AheadSignal to December 12 and includes KegelVault's Dec 11 FindUpApp route.
+- **Provable close:** 1 independent public placement; 1 live first-party correction; 0 native submissions; 0 attributable human visits proved; 0 first-time downloads proved; 0 paid results proved. QA excluded.
+- **Outstanding:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub and CozyGG remain awaiting review. Worth the Dock remains unavailable. NCPH is unsent and therefore not an outstanding review.
+- **Review dates:** December 14; December 19; December 26–January 9.
+- **Receipt:** [AheadSignal + PastRush final round](final-round-2026-12-12-0340-aheadsignal-pastrush.md).
+
