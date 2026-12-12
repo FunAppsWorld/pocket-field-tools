@@ -1796,3 +1796,15 @@ FORGED only · December 12. [Timed small-group exercise](https://funappsworld.gi
 ## December 12 · FORGED AppTierList accuracy correction
 
 A fresh official storefront read superseded the earlier AppTierList correction premise. Both the U.S. and Canadian Apple pages show version 1.5.1 dated November 15, 2026. AppTierList's version date was correct. The earlier correction request was retracted immediately in the same email thread and the publisher was told no change was needed. Status is closed, not pending. Public AppTierList discovery remains live. [Corrected evidence](claims/forged-for-all-things-bible-apptierlist-2026-12-12.md). No visit, download or paid result is inferred.
+
+
+## December 12, 2026, 4:44 p.m. EST · FORGED only · Life Bible devotional plan
+
+- **Native editorial submission:** Life Bible's invited author program received one original five-day plan, *One Faithful Move*, by the Honest Little Apps Editorial Team. All five days meet the publisher's 400–600-word format and close with an action, reflection or prayer. Gmail message/thread `1a26c36ce9dd1359` is verified `SENT` with the DOCX attached. Status is **editorial review pending**, not public.
+- **Audience and rights:** the route targets Life Bible's existing Christian reading audience. World English Bible quotations are public domain; devotional prose is original and copyright is retained unless a separate written agreement is accepted. No fee, commission, affiliate arrangement, reciprocal link, paid placement or rehosting right was accepted.
+- **Tracked destination:** `https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgLifeBible&mt=8`. The optional author note states Day 1 and the verified basics are free, while Days 2–90 and additional journeys require Premium. The plan itself contains no product pitch.
+- **Store verification:** current U.S. and Canadian pages both resolve to FORGED `6794772046` under developer `6787461080`, version 1.5.1 dated November 15. Current prices remain US$10.99 monthly / US$69.99 annual / US$149.99 lifetime and CA$14.99 monthly / CA$99.99 annual / CA$199.99 lifetime.
+- **Provable close:** 1 native submission; 0 new public independent placements; 0 verified non-QA visits; 0 attributable first-time downloads; 0 paid results. A sent email is not acceptance or publication.
+- **Review timing:** check delivery and editorial status December 14; traffic and first-time downloads December 19; paid results December 26–January 9. Review `fgFirstMove` and `fgPassItOn` on December 14, not early.
+- **Open/closed:** FORGED's earlier editorial queues stay open in their own records. AppTierList is corrected and closed. Daily Game Hub is closed after final delivery failure and must not be retried. Worth the Dock remains unavailable.
+- **Evidence:** [Life Bible submission claim](claims/forged-life-bible-devotional-plan-2026-12-12.md). FORGED retains its December 7 Plinth independent-placement date until publication is verified.
