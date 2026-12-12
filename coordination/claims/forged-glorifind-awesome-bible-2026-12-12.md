@@ -75,7 +75,8 @@ Closed/unavailable: Daily Game Hub (failed delivery; do not resend), Worth the D
 
 ## Live organic-search improvement
 
-**Status:** Public production change committed and live deployment pending GitHub Pages propagation.  
+**Status:** Public and browser-verified live after GitHub Pages propagation.  
 **Page:** https://funappsworld.github.io/pocket-field-tools/bible-reading-plan-catch-up-calendar.html  
 **Commit:** `8349df0eeee2dcc893ea9bd1138f254843a61ce1`  
+**Browser verification:** the deployed document returned a parseable `WebApplication` JSON-LD block on 2026-12-12.  
 **Change:** added accurate `WebApplication` structured data for the existing free restart/catch-up calculator. The schema identifies the page as a free browser utility, preserves the canonical URL, and names Honest Little Apps as publisher. No new thin page, invented review, rating, FAQ, price claim or app-store metadata was added. The existing visible FORGED Day 1 bridge, genuine app image and campaign links remain unchanged.
