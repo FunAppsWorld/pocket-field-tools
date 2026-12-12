@@ -31,3 +31,13 @@ Create and publish one first-party, open-access Museum Evidence Lab that unifies
 - The NCPH form and criteria were validated, but no contact email was transmitted and Submit was not pressed. Status remains eligible/unsent.
 - At 48 hours, Emerging America had no reply or public result. At seven days, Startup Buffer receipt `1a232f54f0203d81` confirms a public profile but no acquisition metrics. In the 14–28-day window, NextRankHQ remained live and displayed 45 publisher-reported profile views and 0 upvotes; neither figure is a qualified visit, App Store visit, download or paid result.
 - One owned public resource, one contextual link and one successful search notification are proved. Qualified visits, App Store visits, first-time downloads and paid results remain unknown. [Final receipt](../final-round-2026-12-08-2244-pastrush.md).
+
+
+## Reopened execution · December 12, 2026, 03:40 America/Toronto
+
+- **Claim status:** REOPENED for the previously unsent NCPH native form. No competing claim or prior NCPH submission was found.
+- **Fresh product validation:** official U.S. and Canadian listings now show PastRush as free to download with optional in-app purchases. Version 1.1.0 is live; six investigations are free and Founder Lifetime is a one-time optional unlock. This supersedes the December 8 upfront-price snapshot.
+- **Repair required before submission:** update the open-access lab's stale app-price paragraph while preserving provider `129123876`, media `8` and campaign `pastrush-ncph`.
+- **Baseline:** 0 attributable NCPH visits, 0 first-time downloads, 0 paid results.
+- **Current review windows:** December 14, December 19, and December 26 through January 9.
+- **Status:** CLAIMED — public repair and native submission pending.
