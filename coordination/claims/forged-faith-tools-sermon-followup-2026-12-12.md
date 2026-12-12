@@ -22,6 +22,15 @@
 - Submitted price disclosure: US$10.99 monthly / US$69.99 annual with an eligible-new-subscriber 14-day trial / US$149.99 lifetime; CA$14.99 monthly / CA$99.99 annual / CA$199.99 lifetime.
 - Ownership was disclosed as creator-owned. The app does not generate content with generative AI; its devotional and Bible content is fixed.
 
+## Second native submission: gospel.to
+
+- Submitted the exact FORGED App Store destination once through the free [gospel.to app submission](https://gospel.to/submit).
+- Native receipt displayed: **“Thanks. We’ll pull it in and take a look.”**
+- Status: **directory review pending; not public**. Do not resend.
+- Audience: gospel.to's existing Bible, devotional, discipleship, church-software and Christian-app discovery audience.
+- Tracked destination: `https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fgGospelTo&mt=8`.
+- The form required only the public app link. No account, email opt-in, payment, affiliate arrangement, commission, reciprocal link, asset upload or new rights grant was accepted.
+
 ## Live owned discovery route
 
 - [FORGED Practice Shelf](https://funappsworld.github.io/pocket-field-tools/practice-shelf/forged.html?v=cb94575b) now contains the live contextual hook: **“Sunday’s best line usually disappears by Wednesday. Turn it into one action.”**
@@ -41,6 +50,7 @@
 - **Church Tech Mag:** one targeted story-tip email used the publication’s own published editorial mailbox, but Gmail received an immediate hard delivery failure because the remote server was misconfigured. Status closed; do not retry or call it submitted.
 - **Ministry Built:** its indexed page advertised a free church-tech directory, but the live root and About URL returned Vercel `404 DEPLOYMENT_NOT_FOUND`. No form submission was possible. Status unavailable; no claim.
 - **Church Production Magazine:** skipped because Gmail showed a prior October 18 pitch to the same editorial mailbox. Avoided duplicate publisher activity.
+- **ChristianPicks:** inspected but not submitted. Its terms grant a perpetual, royalty-free license to submitted content, and the site states that listing copy is written with AI after web extraction. That weakens brand and factual control, so the route was rejected.
 
 ## Store and rights verification
 
@@ -51,7 +61,7 @@
 
 ## Measurement and reviews
 
-- New native submissions: **1** (faith.tools, pending).
+- New native submissions: **2** (faith.tools and gospel.to, both pending).
 - New useful public owned routes: **1** (Practice Shelf → Sermon Note Follow-Up).
 - New verified independent public placements: **0**.
 - Provable non-QA visits: **0**.
@@ -62,6 +72,6 @@
 
 ## Outstanding FORGED reviews and next work
 
-Pending in their existing records: **faith.tools, Life Bible, For All Things Bible, Lumin, ReligiousGames.org, Ochlos, NTSLibrary, Small Group Podcast, Joystumble, public.tools, The Free Tools Directory, and The Faith at Work Podcast**. AppTierList is corrected and closed. Daily Game Hub is closed after final delivery failure. Worth the Dock and Ministry Built are unavailable. Church Tech Mag is closed after hard delivery failure.
+Pending in their existing records: **faith.tools, gospel.to, Life Bible, For All Things Bible, Lumin, ReligiousGames.org, Ochlos, NTSLibrary, Small Group Podcast, Joystumble, public.tools, The Free Tools Directory, and The Faith at Work Podcast**. AppTierList is corrected and closed. Daily Game Hub is closed after final delivery failure. Worth the Dock and Ministry Built are unavailable. Church Tech Mag is closed after hard delivery failure.
 
-Next distinct work: verify publication before any faith.tools follow-up; use first-party Search Console and Apple campaign data at the scheduled windows; pursue a new existing-audience route only after duplicate and payment checks.
+Next distinct work: verify publication before any faith.tools or gospel.to follow-up; use first-party Search Console and Apple campaign data at the scheduled windows; pursue a new existing-audience route only after duplicate and payment checks.
