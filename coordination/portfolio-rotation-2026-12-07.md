@@ -1808,3 +1808,12 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 - **Review timing:** check delivery and editorial status December 14; traffic and first-time downloads December 19; paid results December 26–January 9. Review `fgFirstMove` and `fgPassItOn` on December 14, not early.
 - **Open/closed:** FORGED's earlier editorial queues stay open in their own records. AppTierList is corrected and closed. Daily Game Hub is closed after final delivery failure and must not be retried. Worth the Dock remains unavailable.
 - **Evidence:** [Life Bible submission claim](claims/forged-life-bible-devotional-plan-2026-12-12.md). FORGED retains its December 7 Plinth independent-placement date until publication is verified.
+
+
+## December 12, 2026, 5:40 p.m. EST · FORGED faith.tools and sermon follow-up
+
+- **Native directory submission:** FORGED `6794772046` was recommended once through faith.tools' invited free form with campaign `fgFaithTools`. The form confirmed receipt. Status is **editorial review pending**, not public; do not resend.
+- **Live owned path:** the [FORGED Practice Shelf](https://funappsworld.github.io/pocket-field-tools/practice-shelf/forged.html?v=cb94575b) now links a concise Sunday-to-Wednesday hook into the verified [Sermon Note Follow-Up](https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html?via=practice-shelf#maker-title). Exact U.S./Canada store exits retain provider `129123876`, media `8`, campaign `fw-sermon-followup`. This owned cross-link does not reset the December 7 independent-placement date.
+- **Closed/unavailable:** Church Tech Mag hard-bounced; Ministry Built returned Vercel `DEPLOYMENT_NOT_FOUND`; Church Production Magazine was skipped because an earlier pitch already existed.
+- **Provable close:** 1 native submission; 1 useful public owned route; 0 new independent placements; 0 provable non-QA visits; 0 first-time downloads; $0 paid results proved. QA excluded.
+- **Reviews:** `fgFirstMove` and `fgPassItOn` are first due December 14; next checks December 19 and December 26–January 9. [Full receipt and open review list](claims/forged-faith-tools-sermon-followup-2026-12-12.md).
