@@ -1705,3 +1705,16 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 - **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, CozyGG, Sumbriska at dledex, Quiz My Page at Awareverse and FORGED at Lumin. Worth the Dock remains unavailable; JotBud is blocked/unsent.
 - **Reviews:** December 14, December 19, and December 26–January 9.
 - **Evidence:** [claim](claims/now-practice-shelf-app-handoff.md) · [final receipt](final-round-2026-12-12-0439-now.md).
+
+
+## December 12, 10:40 UTC · Cash Empire submitted; Moteparade PWA route ineligible
+
+- **Native submission:** Cash Empire Clicker `6787609925` was sent once to [I Love Web Games](https://www.ilovewebgames.com/developers) for its curated indie HTML5/WebGL audience. Gmail receipt `1a269d6dc212b833`; status is **awaiting editorial review**, not public. [Claim](claims/cash-empire-ilovewebgames-2026-12-12.md).
+- **Validated build and terms:** https://cash-empire.rork.app/play is the complete free browser edition, account-free and touch/desktop compatible, with local saves, 15 stages, no forced ads, no gambling and no real-money cash-out. The publisher advertises free, non-exclusive review with no revenue cut and normally human-reviews within two days.
+- **Tracked destination:** https://apps.apple.com/us/app/cash-empire-clicker/id6787609925?pt=129123876&ct=cash-empire-ilovewebgames-20261212&mt=8 . Permission is limited to embedding the existing hosted build plus studio credit/link; no rehosting, repackaging or modification.
+- **Distinct blocked route:** Web Apps Directory invited Moteparade's live maker to PWA Directory only if it had a valid manifest and service worker. The live maker exposes no manifest link or document manifest attribute, so no submission or review timer exists. The existing Web Apps Directory review remains pending around December 29. [Evidence](claims/moteparade-pwa-directory-eligibility-2026-12-12.md).
+- **Catalog:** reused today's authoritative numeric-ID reconciliation: U.S. `51/51`, Canada `51/51`; Quiz My Page `6843106693`, KegelVault `6845567777` and Cash Empire `6787609925` are present. No duplicate run.
+- **Provable close:** native submissions 1; new public placements 0; live owned routes 0; attributable human visits 0 proved; first-time downloads 0 proved; paid results 0 proved. Gmail and validation opens are excluded.
+- **Rotation:** Cash Empire retains its December 1 independent-placement date until publication is verified. Moteparade retains December 8 Yokily.
+- **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub, CozyGG, Sumbriska at dledex, Quiz My Page at Awareverse, FORGED at Lumin, Moteparade at Web Apps Directory and Cash Empire at I Love Web Games. Worth the Dock remains unavailable; PWA Directory is blocked, not pending.
+- **Reviews:** December 14; December 19; December 26–January 9. Full [round receipt](final-round-2026-12-12-0540-cash-empire.md).
