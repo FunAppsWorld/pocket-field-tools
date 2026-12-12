@@ -16,15 +16,52 @@ async function copy(s,el){try{await navigator.clipboard.writeText(s);let prev=el
 function shareButton(el,get){el.onclick=async()=>{let data=get();if(navigator.share){try{await navigator.share(data);return}catch(e){if(e.name==='AbortError')return}}await copy([data.text,data.url].join('\n'),el)}}
 let share=$('#share');if(share)shareButton(share,()=>({text:share.dataset.hook,url:base+'?via=friend'}));
 function pairOptions(arr,handler){let group=line();arr.forEach((s,i)=>{let b=btn(s,()=>{Array.from(group.children).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));handler(i)},group);b.setAttribute('aria-pressed','false')});return group}
+
+// Only the full Christmas quiz offers a head-to-head round. Keep the church embed compact.
+function tableDuel(){
+ const target=document.querySelector('#duel');
+ if(!target)return null;
+ const match=location.hash.match(/^#score=([0-6])$/);
+ const rival=match?Number(match[1]):null;
+ const here=new URL(location.href);
+ const joy=here.searchParams.get('utm_source')==='joystumble'||/^https:\/\/(www\.)?joystumble\.com\//i.test(document.referrer);
+ const now=new Date();
+ const until=now.getMonth()===11?25-now.getDate():-1;
+ if(rival!==null)target.textContent='Score to '+(rival===6?'match':'beat')+' · '+rival+'/6';
+ else if(until>=0)target.textContent=until===0?'Christmas Day · Take the family challenge':until===1?'Christmas Eve · One round before dinner':until+' days until Christmas · 6 questions';
+ if(window.parent!==window)document.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'});
+ return function(points,missed){
+  const title=h(points+' / 6'+(rival===null?(points===6?' · Perfect round':' correct'):points===rival?' · Tie game':points>rival?' · You won by '+(points-rival):' · '+(rival-points)+' short of a tie'));
+  title.tabIndex=-1;
+  if(missed.length){
+   let panel=make('details','',box);
+   make('summary','Check what I missed ('+missed.length+')',panel);
+   for(const item of missed){make('strong',item[0],panel);text(item[3],panel)}
+  }else text('Six for six. Who at your table can match that?');
+  let send=btn(points===6?'Challenge someone to match 6/6':'Send my '+points+'/6 challenge',()=>{});
+  shareButton(send,()=>({text:'I got '+points+'/6 on Christmas Bible trivia. Can you '+(points===6?'match':'beat')+' that without looking it up?',url:base+'?via=friend#score='+points}));
+  btn('Play again',()=>build(0,JSON.parse($('#data').textContent)),box,'light');
+  const extra=make('aside','',box);extra.className='last';
+  make('strong','One question for tonight',extra);
+  text((until>0?'Who could use a call before Christmas?':'Who could use a call today?')+' Pick a name. If you’re putting it off, start with Joshua 1:9 on courage.',extra);
+  let go=make('a','Try Day 1 free in FORGED ↗',extra);
+  let u=new URL(document.querySelector('a[data-store]').href);
+  u.searchParams.set('ct',rival!==null?'fgTableDuel':joy?'fgJoyQuiz':'fgQuizEnd');
+  go.href=u.href;go.className='button';go.target='_blank';go.rel='noopener';
+  hint('Bible plan for men · iPhone & iPad · Days 2–90 paid',extra);
+  title.focus({preventScroll:true});box.scrollIntoView({block:'nearest'});
+ }
+}
 function build(mode,d){
 box.replaceChildren();msg('');
 if(mode===0){
-let q=0,points=0;
+let q=0,points=0;const duel=tableDuel(),missed=[];
 function ask(){
 box.replaceChildren();msg('');
+if(q===d.length&&duel)return duel(points,missed);
 if(q===d.length){h(points+' / '+d.length+' correct');text('Try the three gifts question on someone who hasn’t played yet.');let send=btn('Challenge a friend',()=>{});shareButton(send,()=>({text:'I got '+points+'/6. How many wise men does Matthew actually count?',url:base+'?via=friend'}));btn('Play again',()=>build(mode,d),box,'light');return}
 let [question,answers,key,why]=d[q];hint('QUESTION '+(q+1)+' OF '+d.length);h(question);let r=line();
-answers.forEach((a,i)=>btn(a,()=>{Array.from(r.children).forEach((b,j)=>{b.disabled=true;if(j===key)b.className='right'});if(i===key)points++;text((i===key?'Yes. ':'Answer: '+answers[key]+'. ')+why);q++;let next=btn(q===d.length?'See my score':'Next question',ask);next.focus({preventScroll:true})},r))
+answers.forEach((a,i)=>btn(a,()=>{Array.from(r.children).forEach((b,j)=>{b.disabled=true;if(j===key)b.className='right'});if(i===key)points++;else missed.push(d[q]);text((i===key?'Yes. ':'Answer: '+answers[key]+'. ')+why);q++;let next=btn(q===d.length?'See my score':'Next question',ask);next.focus({preventScroll:true})},r))
 }ask()
 }
 if(mode===1){let k=0,done=make('ol','',box),r=line();[2,4,1,0,3].forEach(i=>btn(d[i].split(' · ')[0],e=>{if(k!==i){msg('Earlier in Luke, something else happens first. Try another scene.');return}make('li',d[i],done);e.currentTarget.remove();k++;msg(k===5?'All five in order. Which detail did the angel tell them to look for?':k+' of 5 in place. What comes next?');if(k===5)btn('Reset the scenes',()=>build(mode,d))},r))}
