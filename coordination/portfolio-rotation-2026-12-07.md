@@ -1757,3 +1757,6 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 ## December 12 • FORGED only • Before you speak
 
 [Six conversation prayers](https://funappsworld.github.io/pocket-field-tools/prayer-before-a-difficult-conversation.html) live from nine tested paths. New Matthew 5 Common Table feed study live. IndexNow HTTP 200 for nine URLs across the verified batches. Ochlos confirmed submission for review. NTSLibrary four-Gospel resource recommendation sent once. Neither is a verified publication. No attributable non-QA visits, first-time downloads or paid results established. [Receipt, outstanding reviews and Dec 14, Dec 19, Dec 26–Jan 9 checks](final-round-2026-12-12-1142-forged-conversations.md). Only FORGED promotion active. No independent date reset.
+
+
+FORGED only · December 12. [Timed small-group exercise](https://funappsworld.github.io/pocket-field-tools/small-group-bible-study-questions.html#one-voice) live from the airtime chart and group slides. Small Group Podcast editorial question sent, publication unknown. USMB unavailable. No verified visits, downloads or paid conversions. Independent baseline unchanged. Check Dec 14, Dec 19 and Dec 26–Jan 9. [Receipt and open reviews](final-round-2026-12-12-1242-forged-leader.md).
