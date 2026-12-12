@@ -1,0 +1,22 @@
+# Puffgrove Practice Shelf → current app handoff
+
+- **Claimed:** 2026-12-12 07:45 EST (America/Toronto)
+- **App:** Puffgrove: Grove Creatures
+- **Apple numeric ID:** `6823566932`
+- **Route:** https://funappsworld.github.io/pocket-field-tools/practice-shelf/puffgrove.html
+- **Route type:** authorized contextual cross-link on an existing publisher-owned activity hub
+- **Audience:** visitors completing creature-habitat, virtual-pet introduction and grove-map activities
+- **Status:** CLAIMED — live update pending
+- **Coverage gap:** the hub offered four relevant activities and adjacent tools but no contextual explanation of the app’s current free/paid boundary and no direct regional App Store continuation.
+- **Planned change:** add one compact post-activity “Continue in Puffgrove” section linking the official visual guide plus exact U.S. and Canadian Apple destinations.
+- **Current product facts:** Puffgrove is free to download on iPhone/iPad. The Grove, Toy Trail and Sniff Out are free with no ads. Optional Puffgrove Plus expands the Pet Life systems and is sold monthly, yearly with an eligible-new-subscriber trial, or as a lifetime purchase. Optional item bundles and Dewgem packs also exist. Creatures do not die, get sick or run away. The app is offline, account-free and reports Data Not Collected.
+- **U.S. campaign:** `puffgrove-practice-shelf-us`
+- **Canada campaign:** `puffgrove-practice-shelf-ca`
+- **Provider/media:** `pt=129123876`, `mt=8`
+- **Rights:** first-party page, guide, copy and destinations; no third-party creative or redistribution.
+- **Cost/obligations:** $0; no account, commission, affiliate, reciprocal link, paid API or App Store metadata change.
+- **Primary outcome:** qualified activity visitors who continue to the official app listing.
+- **Baseline:** 0 provable campaign visits; 0 provable first-time downloads; 0 paid results.
+- **Minimum worthwhile result:** 10 qualified hub visits, two tracked store exits or one attributable first-time download within 28 days.
+- **Review windows:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 through 2027-01-09 (14–28d).
+- **Rotation note:** this owned route will not reset Puffgrove’s last verified independent-placement date.
