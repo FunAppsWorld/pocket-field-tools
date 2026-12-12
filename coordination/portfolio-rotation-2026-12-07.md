@@ -1745,3 +1745,7 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 - **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, CozyGG, Sumbriska at dledex, Quiz My Page at Awareverse, FORGED at Lumin, Moteparade at Web Apps Directory, Cash Empire at I Love Web Games, KegelVault at Femtech News EU and Scrollway at Rotation.org.
 - **Closed/unavailable:** Daily Game Hub final delivery failure; Worth the Dock unavailable; Moteparade at pwa.directory blocked/unsent; MLC-WELS form qualified/unsent.
 - **Reviews:** December 14; December 19; December 26–January 9. Full [round receipt](final-round-2026-12-12-0743-scrollway-puffgrove.md).
+
+
+## December 12 • FORGED, Wayfold and Scrollway
+[Four live owned updates and checks](claims/forged-wayfold-passage-choice.md) • Common Table passage finder and 90-day invitation, Practice Shelf Jonah discussion and Ruth family quiz. New direct campaigns fg26finder and wf26finder. StartupBuffer Wayfold destination reconfirmed. Independent rotation dates unchanged. No verified attributable visits, first-time downloads or paid results. Exclude QA. Review Dec 14, 19 and Dec 26–Jan 9.
