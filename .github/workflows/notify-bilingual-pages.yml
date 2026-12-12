@@ -49,6 +49,7 @@ on:
       - 'screen-time-reality-check.html'
       - 'next-step/material-cost-quote-contingency-calculator.html'
       - '.github/workflows/notify-bilingual-pages.yml'
+      - 'coordination/indexnow-forged-2026-12-12.txt'
 permissions:
   contents: read
 concurrency:
@@ -167,6 +168,15 @@ jobs:
           if not urls and not focus_changes and os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
+          request_path = "coordination/indexnow-forged-2026-12-12.txt"
+          if previous and set(previous) != {"0"} and any(f.get("filename") == request_path and f.get("status") == "added" for f in compare.get("files", [])):
+              approved_forged = set(["repeat-visit/nehemiah-2-small-group-study.html","number-studio/how-long-will-a-scripture-reading-and-quiet-prayer-take.html","bible-reading-plan-catch-up-calendar.html","price-notebook/forged-daily-bible-for-men.html","pattern-book/mens-devotional-one-action-card.html","through-the-screen/verseinview-bible-atlas.html","through-the-screen/ninefruit-fruit-of-the-spirit.html","through-the-screen/scrollway-bible-study-game.html","app-fit/reflect.html","practice-shelf/forged.html"])
+              requested_forged = [p.strip() for p in __import__("base64").b64decode(json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/contents/" + request_path + "?ref=" + os.environ["GITHUB_SHA"]))["content"]).decode().splitlines() if p.strip()]
+              if not requested_forged or len(requested_forged) > len(approved_forged) or not set(requested_forged) <= approved_forged:
+                  raise ValueError("Invalid exact FORGED request manifest")
+              for path in requested_forged:
+                  record = json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/contents/" + path + "?ref=" + os.environ["GITHUB_SHA"]))
+                  focus_changes[path] = record["sha"]
           class HtmlSignals(HTMLParser):
               def __init__(self):
                   super().__init__()
