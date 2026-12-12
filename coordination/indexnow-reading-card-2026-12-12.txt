@@ -1,0 +1,4 @@
+reading-desk/today.html
+reading-desk/index.html
+reading-desk/new-testament-weekdays-2027.html
+reading-desk/downloads.html
