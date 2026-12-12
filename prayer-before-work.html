@@ -27,7 +27,7 @@
 <details><summary>Premium prices · US and Canada</summary><p>US$10.99 monthly, US$69.99 yearly or US$149.99 lifetime. CA$14.99 monthly, CA$99.99 yearly or CA$199.99 lifetime. Subscriptions renew until cancelled. Check Apple’s terms before purchase.</p><a href="price-notebook/forged-daily-bible-for-men.html#plan-dates">Estimate 90 days</a></details>
 <div class="scan"><img src="workscan.svg" width="148" height="148" alt="QR code to the FORGED App Store page"><span>Scan with your iPhone to try Day 1.</span></div>
 </aside></div>
-<details id="week"><summary>Put five prayers on my calendar</summary><p>Start on your next workday. Each all-day entry includes a prayer and a link back. Choose Monday to Friday or five days in a row. Import once to avoid duplicates. Your dates stay in this browser until you save the file.</p>
+<details id="week"><summary>Put five prayers on my calendar</summary><p>Start on your next workday. Each all-day entry includes a prayer and a link back. Your selected prayer comes first, followed by the next four in order. Choose Monday to Friday or five days in a row. Import once to avoid duplicates. Your dates stay in this browser until you save the file.</p>
 <div class="row"><label>First date<input type="date" required min="2026-01-01" max="2100-12-20" id="start"></label><label>Schedule<select id="pace"><option value="weekdays">Monday to Friday</option><option value="all">Five consecutive days</option></select></label></div><p id="range" role="status"></p><a class="go" id="ics" download="five-workday-prayers.ics" hidden>Save calendar file (.ics)</a><noscript>Turn on JavaScript to choose dates.</noscript></details>
 <details id="host"><summary>Add a prayer card to a church or group website</summary><p>Copy this optional card. It rotates through the six prayers, includes a discussion question and links back here. No account or script installation required.</p><textarea aria-label="Prayer card embed code" rows="4" readonly>&lt;iframe title="Workday prayer and group question" src="https://funappsworld.github.io/pocket-field-tools/workday-prayer-card.html" width="100%" height="510" loading="lazy" style="border:0"&gt;&lt;/iframe&gt;</textarea><a href="workday-prayer-card.html">Preview the card</a></details></main>
 <footer>Original prayers by Honest Little Apps, makers of FORGED. <a href="reading-desk/feed.xml">RSS</a><a href="through-the-screen/forged-sharing-kit.html#workday">Newsletter copy</a></footer>
@@ -90,6 +90,7 @@ function makeWeek(){
 }
 by('start').oninput=makeWeek;by('pace').onchange=makeWeek;
 links.forEach((a,i)=>a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();history.replaceState(null,'',a.hash);draw()});
-addEventListener('hashchange',draw);
-draw();
+function route(){draw();if(location.hash==='#week'||location.hash==='#host'){const panel=by(location.hash.slice(1));panel.open=true;panel.scrollIntoView()}}
+addEventListener('hashchange',route);
+route();
 })();</script></body></html>
