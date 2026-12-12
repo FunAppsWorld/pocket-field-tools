@@ -1663,3 +1663,19 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 - MLC-WELS Bible Lesson Media Resources was screened as a distinct teaching outlet; no duplicate was found and the activity fit. Its final native Submit action was not completed in this unattended run. **No publisher submission, receipt or review timer.** [Closed route record](claims/scrollway-mlc-wels-luke-2-media.md).
 - Same-day Apple reconciliation remains US `51/51` and CA `51/51`; Quiz My Page `6843106693` and KegelVault `6845567777` are present. Full round: [receipt](final-round-2026-12-12-0134-scrollway.md).
 - Proven close: 1 independent public browser-game placement, 0 native submissions, 1 live owned search/context route, 0 attributable human visits, 0 first-time downloads and 0 paid results. Review NoAdsGames and the Scrollway Luke 2 route Dec 14, Dec 19, and Dec 26–Jan 9. Puffgrove, Scrollway and Sumbriska retain the oldest independent-placement date `2026-11-19`; reconcile active claims before the next outlet.
+
+
+## December 12, 07:48 UTC · Puffgrove CozyGG submitted; Sumthread handoff live
+
+- **External native submission:** Puffgrove `6823566932` was sent once to CozyGG's invited editorial desk for its comfort-first game-news and recommendation audience. Gmail receipt `1a2693447623595d`; no immediate bounce. Status is **awaiting review**, not a public placement.
+- **Tracked Puffgrove destination:** https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932?pt=129123876&ct=puffgrove-cozygg-20261212&mt=8
+- **Distinct live route:** Sumthread `6829816144` now has a verified contextual bridge from its public rehearsal shelf to the full 4×4 browser board, plus a reciprocal target-sum activity link.
+- **Live source:** https://funappsworld.github.io/pocket-field-tools/rehearsals/sumthread.html
+- **Live board:** https://funappsworld.github.io/pocket-field-tools/number-path-4x4-puzzle.html?via=rehearsal&board=1
+- **Verified campaigns:** `fw-numberpath-us-rehearsal`; `fw-numberpath-ca-rehearsal`; Apple provider `129123876`; media type `8`.
+- **Catalog:** same-day reconciliation remains 51/51 U.S. and 51/51 Canada by numeric ID; no duplicate rerun.
+- **Provable metrics at close:** visits 0; first-time downloads 0; paid results 0. Public independent placements 0; native submissions 1; live owned contextual routes 1.
+- **Blocker:** Metricool brand `6935208` has no connected social network, so no social post was scheduled or claimed. Connect at https://app.metricool.com/brands/connections?blogId=6935208
+- **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, Daily Game Hub and CozyGG. Worth the Dock remains unavailable.
+- **Review dates:** December 14; December 19; December 26–January 9.
+- **Receipt:** [coordination/final-round-2026-12-12-0239-puffgrove-sumthread.md](final-round-2026-12-12-0239-puffgrove-sumthread.md)
