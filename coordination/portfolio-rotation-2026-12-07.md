@@ -1760,3 +1760,8 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 
 
 FORGED only · December 12. [Timed small-group exercise](https://funappsworld.github.io/pocket-field-tools/small-group-bible-study-questions.html#one-voice) live from the airtime chart and group slides. Small Group Podcast editorial question sent, publication unknown. USMB unavailable. No verified visits, downloads or paid conversions. Independent baseline unchanged. Check Dec 14, Dec 19 and Dec 26–Jan 9. [Receipt and open reviews](final-round-2026-12-12-1242-forged-leader.md).
+
+
+## December 12 • FORGED only • Christmas Bible trivia
+
+[Live score challenge](https://funappsworld.github.io/pocket-field-tools/christmas-table/christmas-bible-trivia.html), [reader invitations](https://funappsworld.github.io/pocket-field-tools/christmas-table/christmas-eve-bible-reading.html) and [shared Advent dates](https://funappsworld.github.io/pocket-field-tools/christmas-table/seven-night-advent-plan.html) verified. Joystumble educational game receipt 8vd2z26c in review. No independent placement confirmed. No attributable visits, first downloads or paid conversions established. QA excluded. [Campaigns, coverage, next checks Dec 14, Dec 19, Dec 26–Jan 9](claims/forged-christmas-quiz-joystumble.md).
