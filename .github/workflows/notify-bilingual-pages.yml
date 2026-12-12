@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'coordination/indexnow-forged-leader-turn-2026-12-12.txt'
       - 'coordination/indexnow-forged-speak-sources-2026-12-12.txt'
       - 'coordination/indexnow-forged-speak-2026-12-12.txt'
       - 'coordination/indexnow-reading-card-2026-12-12.txt'
@@ -178,6 +179,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-leader-turn-2026-12-12.txt": set(["small-group-bible-study-questions.html","christmas-table/group-bible-study-slides.html"]),
               "coordination/indexnow-forged-speak-sources-2026-12-12.txt": set(["christmas-table/james-1-19-listening.html","christmas-table/fatherhood-service-challenge.html","christmas-table/silent-prayer-timer.html","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html","mens-bible-study-scenarios.html","reading-desk/a-question-before-advice.html","sermon-note-follow-up.html"]),
               "coordination/indexnow-forged-speak-2026-12-12.txt": set(["prayer-before-a-difficult-conversation.html","christmas-table/james-1-19-listening.html","christmas-table/fatherhood-service-challenge.html","christmas-table/silent-prayer-timer.html","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html","mens-bible-study-scenarios.html","reading-desk/a-question-before-advice.html","sermon-note-follow-up.html"]),
               "coordination/indexnow-reading-card-2026-12-12.txt": set(["reading-desk/today.html","reading-desk/index.html","reading-desk/new-testament-weekdays-2027.html","reading-desk/downloads.html"]),
