@@ -1,0 +1,3 @@
+# FORGED · Christmas at the table
+
+Claimed Dec 12, 2026. New interactive Christmas reading, fatherhood and small-group activities in /christmas-table/, selected contextual routes and original posts. Avoid overlapping restarts, device guides and plan price comparisons. Campaign groups ft26table, ft26posts and ft26share. Baseline for new URLs is no prior exposure. Compare first-time downloads against preceding channel windows when available. Check discovery in 48 hours, traffic Dec 19 and first downloads Dec 26–Jan 9. Consider a second series if at least five first-time downloads and repeat qualified traffic are visible. Missing figures stay unknown.
