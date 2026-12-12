@@ -1770,3 +1770,8 @@ FORGED only · December 12. [Timed small-group exercise](https://funappsworld.gi
 ## December 12 • FORGED only • Midweek reminder
 
 [Sunday plan](https://funappsworld.github.io/pocket-field-tools/reading-desk/luke-and-acts-sunday-plan.html) and [bulletin copy](https://funappsworld.github.io/pocket-field-tools/through-the-screen/forged-sharing-kit.html#church-bulletin) now lead to the [free sermon tool](https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html) with optional return link. Public.tools Notes & Notebooks submitted for review only. Tech for Jesus skipped. Last confirmed independent date unchanged. No attributable visits, downloads or paid outcomes verified. [Receipt, campaign checks and open reviews for Dec 14, 19 and Dec 26–Jan 9](claims/forged-sermon-techforjesus.md).
+
+
+## December 12 • FORGED only • 90-day challenge cost check
+
+[Live calendar](https://funappsworld.github.io/pocket-field-tools/christmas-table/90-day-christian-challenge-dates.html) → [monthly cost estimate](https://funappsworld.github.io/pocket-field-tools/price-notebook/forged-daily-bible-for-men.html#plan-dates) → verified US and Canadian 6794772046. The Free Tools Directory, Time & Date confirmed “Submission received!” for the calendar. Pending review. No independent placement change. Both pages unknown to Google at inspection. No attributable non-QA visits, first downloads or paid outcomes verified. [Receipt, November checks and campaigns fgPlanDates / fgDateDirectory](claims/forged-plan-dates.md). Check Dec 14, Dec 19 and Dec 26–Jan 9. No resubmission.
