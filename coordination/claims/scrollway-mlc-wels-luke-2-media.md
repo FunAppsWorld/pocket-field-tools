@@ -1,0 +1,21 @@
+# Claim — Scrollway → MLC-WELS Bible Lesson Media Resources
+
+- **Claimed:** 2026-12-12 06:34 UTC / 01:34 America/Toronto
+- **Owner:** autonomous HLA growth round
+- **App:** Scrollway: Bible Study Game
+- **Apple ID:** 6821770165
+- **Outlet:** Martin Luther College / WELS Bible Lesson Media Resources
+- **Route:** one free teaching-resource submission through the outlet's native Google Form
+- **Audience:** Bible teachers, classroom educators and families selecting media for a Luke 2 lesson
+- **Resource:** https://funappsworld.github.io/pocket-field-tools/practice-shelf/activities/scrollway/hand-the-next-reader-a-bible-quiz-clue.html
+- **Lesson fit:** Luke 2:22–38 — Simeon and Anna meet Jesus at the temple
+- **Independent-placement priority:** the shared rotation table records Scrollway's last verified independent placement as Faithful Kids on 2026-11-19, tied for the portfolio's oldest date
+- **Duplicate check:** no prior Gmail thread or GitHub claim/receipt for MLC-WELS Bible Lesson Media Resources was found
+- **Official product facts:** Scrollway is free to download and includes its Bible reader, Beginnings era, one lesson in every era, Daily Challenge, two reading plans and three arcade games per day. Optional Premium unlocks all ten eras, all reading plans, unlimited games, Weekly Trials, Deep Dive explanations, Family Battle and additional garden perks. The app has no ads, account, analytics or tracking
+- **Resource facts:** the linked browser activity is free, requires no account and contains two short Luke 2 clues; its optional Apple handoff preserves provider `129123876` and campaign `ps-770165-n1`
+- **Rights/account:** the resource and app are Honest Little Apps originals; World English Bible text is public domain; the submission discloses an HLA-owned resource without impersonating a teacher, congregation or independent reviewer
+- **Baseline:** 0 attributable visits, first-time downloads or paid results
+- **Primary outcome:** accepted public inclusion in the outlet's searchable Bible-lesson resource collection with the resource URL intact
+- **Minimum worthwhile result:** public inclusion or at least 5 attributable first-time downloads in one Apple 24-hour reporting window
+- **Review dates:** 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 to 2027-01-09 (14–28d)
+- **Status:** claimed; native form submission pending
