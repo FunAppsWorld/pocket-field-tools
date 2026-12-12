@@ -71,3 +71,11 @@ No first-party Search Console query or impression claim is recorded because no c
 Outstanding: Glorifind, awesome-bible, faith.tools, gospel.to, Squapp, Tapbookapps, TeachersFirst, Life Bible, For All Things Bible, Lumin, ReligiousGames, Ochlos, NTSLibrary, Small Group Podcast, Joystumble, public.tools, Free Tools Directory and Faith at Work Podcast.
 
 Closed/unavailable: Daily Game Hub (failed delivery; do not resend), Worth the Dock (unavailable), Church Tech Magazine (hard bounce), Ministry Built (unavailable), Church Production (duplicate), ChristianPicks (terms/format conflict).
+
+
+## Live organic-search improvement
+
+**Status:** Public production change committed and live deployment pending GitHub Pages propagation.  
+**Page:** https://funappsworld.github.io/pocket-field-tools/bible-reading-plan-catch-up-calendar.html  
+**Commit:** `8349df0eeee2dcc893ea9bd1138f254843a61ce1`  
+**Change:** added accurate `WebApplication` structured data for the existing free restart/catch-up calculator. The schema identifies the page as a free browser utility, preserves the canonical URL, and names Honest Little Apps as publisher. No new thin page, invented review, rating, FAQ, price claim or app-store metadata was added. The existing visible FORGED Day 1 bridge, genuine app image and campaign links remain unchanged.
