@@ -1,0 +1,25 @@
+name: Check Reading Desk links and mobile actions
+on:
+  push:
+    branches: [main]
+    paths: ['checks/reading-desk.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            checks
+            reading-desk
+            sitemap.xml
+          sparse-checkout-cone-mode: false
+      - name: Test the published site in Chrome
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          node checks/reading-desk.mjs
