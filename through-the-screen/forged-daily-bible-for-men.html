@@ -25,10 +25,13 @@
   function revealSharedSample() {
     const direct = location.hash === '#three-minute-devotional';
     if (direct) sample.open = true;
-    const friend = direct && params.get('from') === 'devotional-friend';
+    const source = params.get('from');
+    const siblingTags = new Map([['wayfold-day1','fw-wayfold-day1'],['lampstep-day1','fw-lampstep-day1']]);
+    const tag = direct && source === 'devotional-friend' ? 'sg-forged-friend'
+      : location.hash === '#day-one-preview' ? siblingTags.get(source) : null;
     previewLinks.forEach((a, i) => {
       const url = new URL(originals[i]);
-      if (friend) url.searchParams.set('ct', 'sg-forged-friend');
+      if (tag) url.searchParams.set('ct', tag);
       a.href = url.href;
     });
   }
