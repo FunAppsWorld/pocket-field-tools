@@ -4,7 +4,7 @@ The [December 7 catalog check](https://github.com/FunAppsWorld/pocket-field-tool
 
 | App | Apple ID | Latest matching notice (UTC) | Publisher |
 | --- | --- | --- | --- |
-| Number Puzzles: Sumbriska | 6829238551 | 2026-11-19 | NextRankHQ |
+| Number Puzzles: Sumbriska | 6829238551 | 2026-12-10 | [AppRater](https://apprater.net/a/number-puzzles-sumbriska), public iOS listing and exact U.S. Apple exit verified Dec 12. |
 | Puffgrove: Grove Creatures | 6823566932 | 2026-11-19 | NextRankHQ |
 | Scrollway: Bible Study Game | 6821770165 | 2026-11-19 | Faithful Kids |
 | Sumthread: Number Path Puzzle | 6829816144 | 2026-11-25 | AppRater |
@@ -1731,3 +1731,17 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 - **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, CozyGG, Sumbriska at dledex, Quiz My Page at Awareverse, FORGED at Lumin, Moteparade at Web Apps Directory, Cash Empire at I Love Web Games and KegelVault at Femtech News EU.
 - **Queue correction:** Daily Game Hub is **closed after final delivery failure**, not awaiting review. Worth the Dock remains unavailable. Moteparade's PWA Directory route is blocked/unsent because the current site has no valid web-app manifest.
 - **Reviews:** December 14; December 19; December 26–January 9. Full [round receipt](final-round-2026-12-12-0647-attention-age-kegelvault.md).
+
+
+## December 12, 12:43 UTC · Scrollway teaching suggestion sent; Puffgrove handoff live; Sumbriska rotation corrected
+
+- **Native teaching-resource submission:** Scrollway: Bible Study Game `6821770165` was suggested once to Rotation.org’s invited Sunday-school technology/resource desk. The supplied free browser activity maps to Luke 2:22–38, needs no account or install, cites the passage and discloses Honest Little Apps as maker. Gmail message/thread `1a26a42dbff836d9` is verified `SENT` to the outlet’s public address; no immediate bounce was found. Status is **editorial review pending**, not public. [Claim and receipt](claims/scrollway-rotation-org-luke2-teaching-resource.md).
+- **Scrollway tracking and terms:** U.S. campaign `scrollway-rotation-org-us`, Canada campaign `scrollway-rotation-org-ca`, provider `129123876`, media `8`. The pitch states the app’s free core and optional Premium boundary, World English Bible public-domain status, publisher affiliation and limited link/quote permission. No fee, account, affiliate, commission, reciprocal link or rehosting right.
+- **Live owned route:** [Puffgrove Practice Shelf](https://funappsworld.github.io/pocket-field-tools/practice-shelf/puffgrove.html) now follows four free activities with a concise “Continue in Puffgrove” handoff. It states that the Grove, Toy Trail and Sniff Out are free with no ads; Plus and item packs are optional; the app works offline and needs no account. The guide and exact U.S./Canada App Store exits were verified live. Commit `62b3d00910b3938a825fc2e3e0d3ee744ab93c1f`; campaigns `puffgrove-practice-shelf-us` and `puffgrove-practice-shelf-ca`. [Claim](claims/puffgrove-practice-shelf-app-handoff.md).
+- **Rotation correction:** [Sumbriska on AppRater](https://apprater.net/a/number-puzzles-sumbriska) is a public iOS listing dated December 10. Signed-out browser verification followed its primary exit to exact Apple ID `6829238551`. The $49/6-month and $14/month promotion offers were not accepted. Sumbriska advances from November 19 to **December 10**. [Evidence](claims/sumbriska-apprater-live-2026-12-10.md).
+- **Unsent control:** MLC-WELS’s Google Form remained unsubmitted; no publisher contact or review timer exists. Rotation.org was used as the completed distinct teaching route.
+- **Catalog:** reused today’s authoritative exact numeric-ID reconciliation: U.S. `51/51`, Canada `51/51`; Quiz My Page `6843106693`, KegelVault `6845567777`, Scrollway and Puffgrove remain present. No duplicate catalog run.
+- **Provable close:** 1 native teaching submission; 1 live useful owned route; 1 existing independent placement newly verified; 0 new independent placements created by this round; 0 attributable human visits proved; 0 first-time downloads proved; 0 paid results proved. QA excluded.
+- **Outstanding reviews:** Squapp, Tapbookapps, TeachersFirst, CozyGG, Sumbriska at dledex, Quiz My Page at Awareverse, FORGED at Lumin, Moteparade at Web Apps Directory, Cash Empire at I Love Web Games, KegelVault at Femtech News EU and Scrollway at Rotation.org.
+- **Closed/unavailable:** Daily Game Hub final delivery failure; Worth the Dock unavailable; Moteparade at pwa.directory blocked/unsent; MLC-WELS form qualified/unsent.
+- **Reviews:** December 14; December 19; December 26–January 9. Full [round receipt](final-round-2026-12-12-0743-scrollway-puffgrove.md).
