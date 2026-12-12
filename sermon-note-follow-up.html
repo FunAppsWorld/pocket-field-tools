@@ -60,7 +60,7 @@ get('calendar').addEventListener('click',()=>{
  status.textContent='Calendar file downloaded. Open it to add the reminder.';
 });
 const publicRoot='https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html';
-const campaign = new Map([['techforjesus','fgSermonTech'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
+const campaign = new Map([['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
 if(campaign){
  document.querySelectorAll('[data-sermon-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaign);a.href=u.href;});
  if(campaign.startsWith('fw-sermon-')){const preview=get('sermon-day-preview');const url=new URL(preview.href);url.searchParams.set('from',campaign==='fw-sermon-group'?'sermon-group':'sermon-bulletin');preview.href=url.href;}
