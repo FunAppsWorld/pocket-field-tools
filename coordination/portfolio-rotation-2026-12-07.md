@@ -1753,3 +1753,7 @@ December 11, 17:05 UTC: [James 1:19 Scripture recall drill](https://funappsworld
 
 ## 2026-12-12T13:29 UTC • FORGED
 [Seven playable Bible scenarios](https://funappsworld.github.io/pocket-field-tools/mens-bible-study-scenarios.html) live via Casebook and Practice Shelf with a private friend challenge. ReligiousGames.org New Entry receipt confirmed, publication pending. [Verification and open reviews](claims/forged-first-move-scenarios.md). No verified attributable visits, first-time downloads or paid results. No rotation reset. Review Dec 14, 19 and Dec 26–Jan 9.
+
+## December 12 • FORGED only • Before you speak
+
+[Six conversation prayers](https://funappsworld.github.io/pocket-field-tools/prayer-before-a-difficult-conversation.html) live from nine tested paths. New Matthew 5 Common Table feed study live. IndexNow HTTP 200 for nine URLs across the verified batches. Ochlos confirmed submission for review. NTSLibrary four-Gospel resource recommendation sent once. Neither is a verified publication. No attributable non-QA visits, first-time downloads or paid results established. [Receipt, outstanding reviews and Dec 14, Dec 19, Dec 26–Jan 9 checks](final-round-2026-12-12-1142-forged-conversations.md). Only FORGED promotion active. No independent date reset.
