@@ -1,0 +1,3 @@
+# FORGED • Christmas Bible trivia • December 12, 2026
+
+In progress 18:22 UTC. Reserve the existing Common Table six-question Christmas Bible trivia game, its score screen, and one new JoyStumble game listing if eligible. OpenPlayer.One as an alternative if appropriate. No changes to the landing hub, app listing or other game listings. Check independent audience versus peer invitations, keep prior campaigns, no known acquisition baseline. Review Dec 14, 19, Dec 26–Jan 9. Exclude QA.
