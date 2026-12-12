@@ -33,13 +33,13 @@
 <footer>Original prayers by Honest Little Apps, makers of FORGED. <a href="reading-desk/feed.xml">RSS</a><a href="through-the-screen/forged-sharing-kit.html#workday">Newsletter copy</a></footer>
 <script>(()=>{
 const by=id=>document.getElementById(id), base=document.querySelector('link[rel=canonical]').href;
-const sources={friend:'fgWorkPeer',profile:'fgWorkProfile',rss:'fgWorkReader',shift:'fgWorkShift',roster:'fgWorkRoster',practice:'fgWorkPractice',dad:'fgWorkHome',desk:'fgWorkDesk',note:'fgWorkNote',calendar:'fgWorkCalendar',card:'fgWorkCard',group:'fgWorkGroup'};
+const sources={crew:'fgWorkCrew',friend:'fgWorkPeer',profile:'fgWorkProfile',rss:'fgWorkReader',shift:'fgWorkShift',roster:'fgWorkRoster',practice:'fgWorkPractice',dad:'fgWorkHome',desk:'fgWorkDesk',note:'fgWorkNote',calendar:'fgWorkCalendar',card:'fgWorkCard',group:'fgWorkGroup'};
 const source=new URLSearchParams(location.search).get('via');
 if(Object.hasOwn(sources,source)){
  const url=new URL(by('apple').href);url.searchParams.set('ct',sources[source]);by('apple').href=url.href;
 }
 const prayers=Array.from(document.querySelectorAll('#read article')), links=Array.from(document.querySelectorAll('nav a'));
-let current=0, asGroup=source==='group'||source==='note', file;
+let current=0, asGroup=source==='group'||source==='note'||source==='crew', file;
 const draw=()=>{
  current=Math.max(0,prayers.findIndex(p=>'#'+p.id===location.hash));
  prayers.forEach((p,i)=>{
