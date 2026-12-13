@@ -25,9 +25,41 @@ const isoNum=d=>d.replaceAll('-',''),clean=s=>s.replaceAll('\\','\\\\').replaceA
 const storeLink=c=>'https://apps.apple.com/app/id6794772046?pt=129123876&ct='+c+'&mt=8';
 const webChapterCodes='MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' ');
 const webChapterLinks=new Map(nt.map(ref=>{const cut=ref.lastIndexOf(' '),book=names.indexOf(ref.slice(0,cut));return [ref,'https://ebible.org/eng-web/'+webChapterCodes[book]+ref.slice(cut+1).padStart(2,'0')+'.htm']}));
+function chapterNote([date,ref]){
+  return '- [ ] '+date+' · ['+ref+']('+webChapterLinks.get(ref)+')';
+}
+function weekNote(part,n){
+  return '## Week '+n+' · '+part[0][0]+'\n\n'+part.map(chapterNote).join('\n')+'\n\nOne line I want to remember —\n\nOne thing I will try before next week — ';
+}
+function weeklyPreview(){
+  const pick=$('note-week');
+  if(!pick)return;
+  $('chooseweek').hidden=false;
+  if(!pick.options.length){
+    for(let i=1;i<=52;i++)pick.add(new Option('Week '+i,i));
+  }
+  const n=Number(pick.value);
+  const part=rows.slice((n-1)*5,n*5);
+  $('week-dates').textContent=nice(part[0][0])+' – '+nice(part[4][0]);
+  $('week-passages').replaceChildren(...part.map(([date,ref])=>{
+    const li=document.createElement('li'),a=document.createElement('a');
+    a.href=webChapterLinks.get(ref);
+    a.textContent=ref;
+    li.append(nice(date)+' · ',a);
+    return li;
+  }));
+  $('week-note').value=weekNote(part,n);
+  $('week-save').download='readings-'+part[0][0]+'.md';
+  $('week-save').href='data:text/markdown;charset=utf-8,'+encodeURIComponent($('week-note').value+'\n');
+  $('note-tools').hidden=false;
+}
 function serialize(kind,p,slug,title,url){
 let foot='The Reading Desk by Honest Little Apps',promo='Optional separate devotional: FORGED for iPhone and iPad. Day 1 free, Days 2-90 paid. '+storeLink('rd27library');
 if(kind==='ini')return '[plan]\r\ntitle='+title.replaceAll('’',"'")+'\r\n\r\n[description]\r\n'+foot+'. One entry per session. Choose your own dates. '+root+slug+'.html\r\n\r\n[readings]\r\n'+p.map(a=>a[1]).join('\r\n')+'\r\n';
+if(kind==='md'&&slug==='new-testament-weekdays-2027'){
+ const sections=Array.from({length:52},(_,i)=>weekNote(p.slice(i*5,i*5+5),i+1));
+ return '# New Testament weekday checklist\n\nOpen a chapter in the World English Bible, then check it off in your own copy. Weekends are open.\n\n'+sections.join('\n\n')+'\n\n['+foot+']('+url+')\n\n'+promo+'\n';
+}
 if(kind==='md')return '# '+title+'\n\n'+p.map(([d,r,t])=>'- [ ] '+d+' · '+r+(t?' — '+t:'')).join('\n')+'\n\n['+foot+']('+url+')\n\n'+promo+'\n';
 if(kind==='csv')return [['Date','Reading','Question or action','Plan','Optional devotional (separate)'],...p.map(([d,r,t],i)=>[d,r,t,i===0?url:'',i===0?promo:''])].map(row=>row.map(f=>'"'+f.replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n';
 const fold=s=>s.match(/.{1,73}/g).join('\r\n ');
@@ -65,7 +97,16 @@ if(mode===12)html=choices('text','Passage',relay)+count('voices','Readers',5,3,2
 if(mode===13)html=choices('text','Passage',ladder)+opt('depth','Group',['New readers','Mixed experience','Read it many times']);
 if(mode===14)html=opt('chapter','Chapter',james.map((a,j)=>'James '+(j+1)+' · '+a[1]))+opt('place','Where?',['Home','Work','Group chat']);
 form.insertAdjacentHTML('beforeend',html);
+if($('note-week')){
+  $('note-week').addEventListener('change',weeklyPreview);
+  $('select-note').addEventListener('click',()=>{$('week-note').focus();$('week-note').select()});
+  if(params.get('via')==='workpad'){
+    const button=document.querySelector('#forged a.button');
+    if(button)button.href=storeLink('fgWeekNote');
+  }
+}
 function redraw(){
+if($('preview-week')&&$('note-week'))$('preview-week').hidden=!form.checkValidity();
 $('manual').hidden=true;$('message').textContent='';
 let fd=new FormData(form),v={},query=new URLSearchParams();
 for(const [key,x] of fd)if(key!=='day'){v[key]=key==='date'?x:Number(x);query.set(key,x)}
@@ -74,7 +115,7 @@ if(mode===11)query.set('round',seed);
 link=root+slug+'.html?'+query.toString();
 if(mode<10){
 if(!form.checkValidity()||(mode===9&&!v.days.length)){rows=[];result.textContent='Choose a valid date and at least one reading day.';$('actions').hidden=true;return}
-$('actions').hidden=false;rows=plan(mode,v.date,v);const first=rows[0],last=rows[rows.length-1];
+$('actions').hidden=false;rows=plan(mode,v.date,v);if(mode===0)weeklyPreview();const first=rows[0],last=rows[rows.length-1];
 let more=mode===5?'<details><summary>Check the detail</summary><p>'+scenes[v.scene][5]+'</p></details>':'';
 if(mode===6)more='<p>Acts 1 begins '+nice(rows[24][0])+'. Compare Luke 24:50–53 with Acts 1:1–11.</p>';
 if(mode===3&&first[0]<today)more='<p>The start date has passed. Move the finish forward to keep one chapter per day.</p>';
