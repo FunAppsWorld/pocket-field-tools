@@ -1,0 +1,3 @@
+# FORGED · Reading Desk pace comparison
+Active 2026-12-12 23:33 Toronto. Reserve Reading Desk index and ListOfWebsites free submission for this resource. Original 52-week New Testament comparison with whole weeks off, audience of reading groups and weekday readers. No other apps. No spend. No duplicate found in ledger, email or public search.
+Primary outcome first downloads via rd27plans per eligible reader if measurable. Baseline Nov 15–Dec 12 exact property no page rows, denominator and Apple results unknown. Compare preceding vs next 28 days, flag recent launch, pooled routes and sparse traffic. Exclude QA. Require five attributable first downloads and source evidence before expansion. Check Dec 14, Dec 19, Dec 26–Jan 9.
