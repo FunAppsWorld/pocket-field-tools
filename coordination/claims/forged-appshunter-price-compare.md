@@ -19,3 +19,7 @@ Day 1 free, Days 2–90 paid. Apple monthly / annual / lifetime US$10.99 / 69.99
 ## Measurement
 
 Search Console returned no property page rows Nov 15–Dec 12. The price index and FORGED price URL were unknown to Google on Dec 13. Prioritize the confirmed external link and direct sharing. Qualified visits unverified. First downloads unverified. Subscriptions, lifetime sales and revenue unverified. All test activity excluded. Follow existing checks on Dec 15, 20, Dec 27–Jan 10. Check [fgFirstMove and fgPassItOn](forged-first-move-scenarios.md) Dec 14 from 08:29 Toronto, Dec 19, Dec 26–Jan 9. Partner and sermon delivery windows begin later Dec 13. Plinth/StartupBuffer Dec 14, Lumin Dec 16. Keep MarkdownList and Glorifind pending. Next gap is first-party referrer evidence for getforged.rork.app. Do not repeat outreach.
+
+## Sharing check · December 13 at 09:43 Toronto
+
+[Final deployment](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49123068465) successful. Card opens the seven-month example. [Canadian 13-month example](https://funappsworld.github.io/pocket-field-tools/price-notebook/forged-daily-bible-for-men.html?via=shared&months=13#ca) reopened from the visible Page link in a new tab, restored both totals and reached Canadian 6794772046 with pn-shared and provider 129123876. No reading date in the shared URL. Copy control displayed “Copied.” but test clipboard readback was empty, so clipboard transfer remains unconfirmed. The visible field provides a manual fallback. No attribution claimed.
