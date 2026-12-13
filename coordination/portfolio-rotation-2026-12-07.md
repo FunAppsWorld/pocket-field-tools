@@ -1829,3 +1829,13 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 - Metrics at close: 0 proven non-QA visits; 0 proven first-time downloads; $0 proven paid results.
 - Review: 2026-12-14 (48h), 2026-12-19 (7d), 2026-12-26 through 2027-01-09 (14–28d).
 - Full receipt: [forged-glorifind-awesome-bible-2026-12-12.md](claims/forged-glorifind-awesome-bible-2026-12-12.md)
+
+
+## December 12, 2026, 7:39 p.m. EST · FORGED only · men’s-group leadership resource
+
+- **Live public improvement:** the [seven-scenario men’s Bible discussion resource](https://funappsworld.github.io/pocket-field-tools/mens-bible-study-scenarios.html?via=cltoday#case-1) now carries truthful `LearningResource` schema and source-specific Apple attribution. Signed-out production verification confirmed the exact FORGED destination with provider `129123876`, media `8` and campaign `fgCLToday`. The page remains free/account-free, uses genuine FORGED imagery and clearly states that Days 2–90 require Premium.
+- **Native submission:** Christian Leadership Today’s invited resource channel received one suggestion for its church-leader audience. Gmail message/thread `1a26cd555e2a9727` is verified `SENT` to its published address with no immediate failure. Status is **editorial review pending**, not public.
+- **Closed route:** Men of the Rock’s invited address hard-bounced immediately. Sent receipt `1a26cd42a61bd367`; failure `1a26cd43333ff452`. Status is **failed/closed**, not pending; do not resend without a new working channel.
+- **Catalog and tiers:** exact U.S./Canada FORGED `6794772046` product pages and developer `6787461080` identity were reverified. Version 1.5.1; free Day 1/core tools and paid Days 2–90 boundary remain current. Prices observed: US$10.99 monthly / US$69.99 annual / US$149.99 lifetime; CA$14.99 monthly / CA$99.99 annual / CA$199.99 lifetime.
+- **Provable close:** 1 live public upgrade; 1 delivered native submission; 0 new independent placements; 0 proven non-QA visits; 0 proven first-time downloads; $0 proven paid results. Search Console was unavailable in the configured connector, so no search-performance claim was made.
+- **Reviews:** `fgFirstMove`, `fgPassItOn`, `fgCLToday` and publisher status on December 14; qualified traffic/downloads December 19; downloads/paid results December 26–January 9. Earlier FORGED queues stay open in their own records. Full [claim and receipts](claims/forged-christian-leadership-today-2026-12-12.md).
