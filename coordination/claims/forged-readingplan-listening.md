@@ -1,0 +1,3 @@
+# FORGED only · Seven days of listening
+Active 2026-12-12 22:38 Toronto. Reserve ReadingPlan / pricejh.com invited contribution of seven references and an interactive practice on the existing Reading Desk listening week. No other contact. Check production before submitting. $0.
+Baseline Nov 15–Dec 12 Search Console, exact Pocket Field Tools prefix, no page rows returned. No verified attributable downloads or paid outcomes available. Compare eligible non-QA landings, store taps, first-time downloads and paid results separately over 28 days. Five attributable first downloads per channel to expand. Preserve pooled rd27plans without assigning its totals to this route.
