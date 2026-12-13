@@ -1854,3 +1854,7 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 ## December 12 · 21:45 Toronto · FORGED only
 
 [Spoken verse recall and IndexPage receipt](claims/forged-verse-recall-indexpage.md). [Practice](https://funappsworld.github.io/pocket-field-tools/bible-verse-first-letter-practice.html) live for Scripture learners via the workbench. Apple 6794772046 retained fgRecall13. IndexPage confirmed its Research & Study Tools suggestion entered editorial review. No independent publication yet. Do not resubmit. Non-QA visits, first downloads and paid results unverified. Check with fgFirstMove and fgPassItOn Dec 14, 19 and Dec 26–Jan 9. Search discovery unresolved.
+
+## December 12 · 22:42 Toronto · FORGED only
+
+[Listening week receipt](claims/forged-readingplan-listening.md). [Men’s Day 1](https://funappsworld.github.io/pocket-field-tools/seven-day-bible-plan-for-men.html) → [two-person listening exercise](https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-days-of-listening.html#reply) → Apple 6794772046 verified live. ReadingPlan invited reference list sent once, no confirmed publication. No resend. Retain Dec 7 Plinth baseline. Both pages unknown to Google. Non-QA visits, first downloads and paid results unverified. Review Dec 14, 19 and Dec 26–Jan 9 with fgFirstMove and fgPassItOn.
