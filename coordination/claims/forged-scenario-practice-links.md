@@ -1,0 +1,1 @@
+FORGED only · Dec 12 Toronto · In progress. Seven scenario links from work prayers, conversation prayers and James five-day challenge. Topic chooser, private follow-up and Reading Desk feed post. No publisher contact.
