@@ -31,6 +31,7 @@ function chapterNote([date,ref]){
 function weekNote(part,n){
   return '## Week '+n+' · '+part[0][0]+'\n\n'+part.map(chapterNote).join('\n')+'\n\nOne line I want to remember —\n\nOne thing I will try before next week — ';
 }
+function weekFriend(part){return ['Want to read five New Testament chapters together? Here are the dates and free links. No app needed.','',...part.map(([date,ref])=>nice(date)+' — '+ref+': '+webChapterLinks.get(ref)), '', 'After the last chapter, let’s each share one line we want to remember.'].join('\n');}
 function weeklyPreview(){
   const pick=$('note-week');
   if(!pick)return;
@@ -49,6 +50,7 @@ function weeklyPreview(){
     return li;
   }));
   $('week-note').value=weekNote(part,n);
+  if($('week-friend')){$('week-friend').value=weekFriend(part);$('week-friend-status').textContent='';}
   $('week-save').download='readings-'+part[0][0]+'.md';
   $('week-save').href='data:text/markdown;charset=utf-8,'+encodeURIComponent($('week-note').value+'\n');
   $('note-tools').hidden=false;
@@ -100,6 +102,7 @@ form.insertAdjacentHTML('beforeend',html);
 if($('note-week')){
   $('note-week').addEventListener('change',weeklyPreview);
   $('select-note').addEventListener('click',()=>{$('week-note').focus();$('week-note').select()});
+  if($('copy-week-friend'))$('copy-week-friend').addEventListener('click',async()=>{const field=$('week-friend'),status=$('week-friend-status'),value=field.value;if(!value||!form.checkValidity())return;try{await navigator.clipboard.writeText(value);if(field.value===value)status.textContent='Copied. Paste it into your message.';}catch{if(field.value!==value||!form.checkValidity())return;field.focus();field.select();status.textContent='Text selected. Use your device’s copy command.';}});
   if(params.get('via')==='workpad'){
     const button=document.querySelector('#forged a.button');
     if(button)button.href=storeLink('fgWeekNote');
