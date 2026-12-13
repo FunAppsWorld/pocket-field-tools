@@ -37,6 +37,8 @@ function tableDuel(){
    let panel=make('details','',box);
    make('summary','Check what I missed ('+missed.length+')',panel);
    for(const item of missed){make('strong',item[0],panel);text(item[3],panel)}
+   const nextClues=make('a','Matthew or Luke? Try four new clues with verse answers →',panel);
+   nextClues.href='why-three-wise-men.html#whose-account';nextClues.target='_blank';nextClues.rel='noopener';
   }else text('Six for six. Who at your table can match that?');
   let send=btn(points===6?'Challenge someone to match 6/6':'Send my '+points+'/6 challenge',()=>{});
   shareButton(send,()=>({text:'I got '+points+'/6 on Christmas Bible trivia. Can you '+(points===6?'match':'beat')+' that without looking it up?',url:base+'?via=friend#score='+points}));
