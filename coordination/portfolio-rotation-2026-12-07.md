@@ -1858,3 +1858,7 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 ## December 12 · 22:42 Toronto · FORGED only
 
 [Listening week receipt](claims/forged-readingplan-listening.md). [Men’s Day 1](https://funappsworld.github.io/pocket-field-tools/seven-day-bible-plan-for-men.html) → [two-person listening exercise](https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-days-of-listening.html#reply) → Apple 6794772046 verified live. ReadingPlan invited reference list sent once, no confirmed publication. No resend. Retain Dec 7 Plinth baseline. Both pages unknown to Google. Non-QA visits, first downloads and paid results unverified. Review Dec 14, 19 and Dec 26–Jan 9 with fgFirstMove and fgPassItOn.
+
+## December 12 · 23:39 Toronto · FORGED only
+
+[Reading Desk and FidesHunt receipt](claims/forged-reading-breaks-listofwebsites.md). Live [weeks-off calculator](https://funappsworld.github.io/pocket-field-tools/reading-desk/#pace) with shareable chapter assignments, Apple 6794772046 via rd27plans and IndexNow HTTP 200. Google coverage unresolved. FidesHunt Bible & Study confirmed receipt of the direct app submission using fgFidesHunt, pending human review. No external listing claimed. Do not resend. ListOfWebsites skipped. Non-QA visits, first downloads and paid results unknown. Keep Plinth baseline and Dec 14, 19, Dec 26–Jan 9 checks with fgFirstMove and fgPassItOn.
