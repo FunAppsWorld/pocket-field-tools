@@ -1,0 +1,3 @@
+# FORGED · A two-reader grace at Christmas dinner
+
+Reserved December 13, 2026 05:41 Toronto. Existing Common Table Christmas Eve reading and Christmas dinner prayer only. Test an original call and response with a host view and an optional second-reader link for adult family hosts. No duplication found. Keep all existing campaigns. Primary outcome is tagged first downloads per eligible host or recipient. Baseline counts and denominator unknown. Compare fgGraceLead and fgGraceReply alongside prior ft26table with no causal inference. Require five attributed first downloads per campaign in 28 days before expansion. Review Dec 15, 20, Dec 27–Jan 10 using existing checks, excluding QA. No spend.
