@@ -1844,3 +1844,8 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 ## December 12 · FORGED · Reading Desk and prayer routes
 
 [Seven contextual links, Sunday feed post, topic menu and calendar check](claims/forged-scenario-practice-links.md) live. Owned distribution. fgCasePractice and fgCaseDesk. No attributable visits, first downloads or paid results verified. Exclude QA. Review with fgFirstMove and fgPassItOn Dec 14, Dec 19 and Dec 26–Jan 9. Prior Christian Leadership Today status clarified to email sent, delivery and review unconfirmed. No resend.
+
+
+## Dec 12 · FORGED only · 20:45 Toronto
+
+[Live homepage entry and group QR](claims/forged-catholic-gentleman-promise.md) for fathers and men's groups. [Case 4](https://funappsworld.github.io/pocket-field-tools/mens-bible-study-scenarios.html#case-4) and peer route verified to 6794772046. IndexNow HTTP 200 for three changed tools. Google coverage unresolved. The Catholic Gentleman invited question sent once, no acknowledgement or public placement confirmed. Do not resend. No-Subscription 0261 is existing coverage. No verified attributable human visits, first downloads or paid results. Exclude QA. Check fgFirstMove and fgPassItOn Dec 14, Dec 19, Dec 26–Jan 9. Prior queues remain separate.
