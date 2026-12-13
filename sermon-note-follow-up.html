@@ -27,6 +27,25 @@
 "use strict";
 const get = id => document.getElementById(id);
 const form = get('plan'), when = get('when'), takeaway = get('takeaway'), action = get('action'), status = get('status'), manual = get('manual');
+const groupSteps=new Map([
+ ['storm',['Mark 4:35–41','The disciples woke Jesus and told him what frightened them.','Before bed, tell a trusted friend one worry I’ve been keeping to myself.']],
+ ['meeting',['Philippians 2:1–11','Whose interests are missing from the conversation?','Before the next vote, ask the person who will do the work what the plan costs them.']],
+ ['road',['Luke 10:25–37','The Samaritan paid the innkeeper to continue caring for the man.','Text the friend I offered to help and name a time I can bring dinner.']],
+ ['seat',['James 2:1–9','Even where I offer someone a seat can show favoritism.','At the next gathering, introduce myself to someone standing alone and invite them to sit with me.']]
+]);
+const params=new URLSearchParams(location.search);
+const step=params.get('via')==='group-try'&&groupSteps.get(params.get('passage'));
+if(step){
+ document.querySelector('.hero .kicker').textContent='After the discussion · '+step[0];
+ document.querySelector('.hero h1').textContent='What will you try before you meet again?';
+ document.querySelector('.hero .lead').textContent='Change the example to fit your week. Copy it before closing this tab.';
+ get('maker-title').textContent='My next step · '+step[0];
+ get('maker-title').nextElementSibling.textContent='Your reminder leaves out your words. Copy the note separately to keep it.';
+ if(!takeaway.value)takeaway.value=step[0]+' — '+step[1];
+ if(!action.value)action.value=step[2];
+ get('next-sunday').textContent='Take one detail back to your group.';
+ const next=document.createElement('a');next.href='#next-sunday';next.textContent='Keep a record with free Sermon Notes in FORGED ↓';form.after(next);
+}
 function localDate(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');}
 function compact(d){return d.toISOString().slice(0,10).replaceAll('-','');}
 function makeCalendar(ymd,now,uid,include=false){
@@ -34,7 +53,7 @@ function makeCalendar(ymd,now,uid,include=false){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(ymd))return null;
  const start = new Date(ymd+'T00:00:00Z');if(!Number.isFinite(+start)||start.toISOString().slice(0,10)!==ymd)return null;
  const end = new Date(+start+86400000);
- return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Sermon Note//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:'+uid+'@honestlittleapps','DTSTAMP:'+now.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),'DTSTART;VALUE=DATE:'+compact(start),'DTEND;VALUE=DATE:'+compact(end),'SUMMARY:Revisit Sunday\u2019s sermon',...(include?[address.slice(0,70),' '+address.slice(70)]:[]),'TRANSP:TRANSPARENT','END:VEVENT','END:VCALENDAR',''].join('\r\n');
+ return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Sermon Note//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:'+uid+'@honestlittleapps','DTSTAMP:'+now.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),'DTSTART;VALUE=DATE:'+compact(start),'DTEND;VALUE=DATE:'+compact(end),step?'SUMMARY:Check in on my group discussion':'SUMMARY:Revisit Sunday\u2019s sermon',...(include?[address.slice(0,70),' '+address.slice(70)]:[]),'TRANSP:TRANSPARENT','END:VEVENT','END:VCALENDAR',''].join('\r\n');
 }
 const today = new Date(), suggested = new Date(today.getFullYear(),today.getMonth(),today.getDate()+3);
 when.min = localDate(today);when.max='2099-12-31';when.value=localDate(suggested);
@@ -44,7 +63,7 @@ function buildNote(){
  if(!form.reportValidity())return null;
  const a=takeaway.value.trim(),b=action.value.trim();
  if(!a||!b){status.textContent='Write a takeaway and a specific action first.';(a?action:takeaway).focus();return null;}
- return 'Sermon follow-up\nTakeaway: '+a+'\nAction: '+b+'\nCheck in: '+when.value;
+ return (step?'Group follow-up':'Sermon follow-up')+'\nTakeaway: '+a+'\nAction: '+b+'\nCheck in: '+when.value;
 }
 get('copy').addEventListener('click',async()=>{
  const note=buildNote();if(!note)return;
@@ -60,7 +79,7 @@ get('calendar').addEventListener('click',()=>{
  status.textContent='Calendar file downloaded. Open it to add the reminder.';
 });
 const publicRoot='https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html';
-const campaign = new Map([['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
+const campaign = step?'fgGroupTry':new Map([['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
 if(campaign){
  document.querySelectorAll('[data-sermon-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaign);a.href=u.href;});
  if(campaign.startsWith('fw-sermon-')){const preview=get('sermon-day-preview');const url=new URL(preview.href);url.searchParams.set('from',campaign==='fw-sermon-group'?'sermon-group':'sermon-bulletin');preview.href=url.href;}
