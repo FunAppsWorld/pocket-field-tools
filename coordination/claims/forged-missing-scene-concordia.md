@@ -1,0 +1,5 @@
+# FORGED · The missing scene and a family resource
+
+Reserved Dec 13 2026 at 18:34 Toronto. FORGED 6794772046 only. $0. Existing JoyStumble Christmas quiz links to christmas-table/nativity-story-order.html. Reserve that page and sitemap for a two-person missing scene after the family reaches the manger, Luke 2:17–19, with a concrete Bible Basics next step. Preserve ft26table and ft26share. No new URL to index. Separately reserve one [Concordia Center for the Family resource form](https://www.concordiafamilystore.org/submit-a-resource) for the existing Matthew 6 walk. No previous Concordia claim or mail match. No unrelated outreach.
+
+Baseline: five ordered scenes and generic app link, no missing scene. Eligible finishes, installs and paid outcomes unknown. Compare first downloads per eligible reader for the pooled channel with previous 28 days where measurable. No claim of isolating the change from pooled traffic or seasonal variation. Five attributed first downloads with credible exposure before extending. Exclude QA. Check access and status Dec 15, qualified traffic Dec 20, downloads and paid outcomes Dec 27–Jan 10. Start independent clock only on publication.
