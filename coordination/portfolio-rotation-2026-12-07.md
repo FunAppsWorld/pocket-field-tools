@@ -1837,5 +1837,10 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 - **Native submission:** Christian Leadership Today’s invited resource channel received one suggestion for its church-leader audience. Gmail message/thread `1a26cd555e2a9727` is verified `SENT` to its published address with no immediate failure. Status is **editorial review pending**, not public.
 - **Closed route:** Men of the Rock’s invited address hard-bounced immediately. Sent receipt `1a26cd42a61bd367`; failure `1a26cd43333ff452`. Status is **failed/closed**, not pending; do not resend without a new working channel.
 - **Catalog and tiers:** exact U.S./Canada FORGED `6794772046` product pages and developer `6787461080` identity were reverified. Version 1.5.1; free Day 1/core tools and paid Days 2–90 boundary remain current. Prices observed: US$10.99 monthly / US$69.99 annual / US$149.99 lifetime; CA$14.99 monthly / CA$99.99 annual / CA$199.99 lifetime.
-- **Provable close:** 1 live public upgrade; 1 delivered native submission; 0 new independent placements; 0 proven non-QA visits; 0 proven first-time downloads; $0 proven paid results. Search Console was unavailable in the configured connector, so no search-performance claim was made.
+- **Provable close:** 1 live public upgrade; 1 email sent, receipt unconfirmed; 0 new independent placements; 0 proven non-QA visits; 0 proven first-time downloads; $0 proven paid results. Search Console was unavailable in the configured connector, so no search-performance claim was made.
 - **Reviews:** `fgFirstMove`, `fgPassItOn`, `fgCLToday` and publisher status on December 14; qualified traffic/downloads December 19; downloads/paid results December 26–January 9. Earlier FORGED queues stay open in their own records. Full [claim and receipts](claims/forged-christian-leadership-today-2026-12-12.md).
+
+
+## December 12 · FORGED · Reading Desk and prayer routes
+
+[Seven contextual links, Sunday feed post, topic menu and calendar check](claims/forged-scenario-practice-links.md) live. Owned distribution. fgCasePractice and fgCaseDesk. No attributable visits, first downloads or paid results verified. Exclude QA. Review with fgFirstMove and fgPassItOn Dec 14, Dec 19 and Dec 26–Jan 9. Prior Christian Leadership Today status clarified to email sent, delivery and review unconfirmed. No resend.
