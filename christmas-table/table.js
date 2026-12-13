@@ -57,11 +57,13 @@ function tableDuel(){
 function build(mode,d){
 box.replaceChildren();msg('');
 if(mode===0){
+const bonus=document.getElementById('verse-round');
+if(bonus)bonus.dispatchEvent(new CustomEvent('scorechange',{detail:false}));
 let q=0,points=0;const duel=tableDuel(),missed=[];
 function ask(){
 box.replaceChildren();msg('');
 if(q===d.length&&duel)return duel(points,missed);
-if(q===d.length){h(points+' / '+d.length+' correct');text('Try the three gifts question on someone who hasn’t played yet.');let send=btn('Challenge a friend',()=>{});shareButton(send,()=>({text:'I got '+points+'/6. How many wise men does Matthew actually count?',url:base+'?via=friend'}));btn('Play again',()=>build(mode,d),box,'light');return}
+if(q===d.length){if(bonus)bonus.dispatchEvent(new CustomEvent('scorechange',{detail:true}));h(points+' / '+d.length+' correct');text('Try the three gifts question on someone who hasn’t played yet.');let send=btn('Challenge a friend',()=>{});shareButton(send,()=>({text:'I got '+points+'/6. How many wise men does Matthew actually count?',url:base+'?via=friend'}));btn('Play again',()=>build(mode,d),box,'light');return}
 let [question,answers,key,why]=d[q];hint('QUESTION '+(q+1)+' OF '+d.length);h(question);let r=line();
 answers.forEach((a,i)=>btn(a,()=>{Array.from(r.children).forEach((b,j)=>{b.disabled=true;if(j===key)b.className='right'});if(i===key)points++;else missed.push(d[q]);text((i===key?'Yes. ':'Answer: '+answers[key]+'. ')+why);q++;let next=btn(q===d.length?'See my score':'Next question',ask);next.focus({preventScroll:true})},r))
 }ask()
