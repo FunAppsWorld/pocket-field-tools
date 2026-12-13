@@ -1,0 +1,3 @@
+# FORGED · Joystumble Christmas quiz handoff
+
+Reserved Dec 13 2026 11:32 Toronto, FORGED 6794772046 only, $0. Verify [Joystumble game](https://joystumble.com/g/8vd2z26c) after the publisher’s 10:19 Toronto approval email, no resubmission. Check the actual embed and make the quiz’s desktop QR and main App Store action agree with the existing fgJoyQuiz finish. Check a relevant Game Night route for group hosts. No prior source-specific QR. Qualified plays and downloads unknown. Compare fgJoyQuiz first-time downloads per eligible publisher play with the first available comparable period. Require five with a credible denominator before extending. Exclude QA and flag mixed exposure. Recheck Dec 15, 20 and Dec 27–Jan 10.
