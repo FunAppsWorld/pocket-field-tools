@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'coordination/indexnow-forged-room-2026-12-12.txt'
       - 'prayer-before-work.html'
       - 'reading-desk/index.html'
       - 'reading-desk/shift-work-bible-reading-plan.html'
@@ -187,6 +188,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-room-2026-12-12.txt": set(["mens-bible-study-scenarios.html","bible-verse-first-letter-practice.html","seven-day-bible-plan-for-men.html"]),
               "coordination/indexnow-forged-plan-dates-2026-12-12.txt": set(["price-notebook/forged-daily-bible-for-men.html","christmas-table/90-day-christian-challenge-dates.html"]),
               "coordination/indexnow-forged-checkins-2026-12-12.txt": set(["sermon-note-follow-up.html","reading-desk/luke-and-acts-sunday-plan.html","christmas-table/christmas-bible-trivia.html","christmas-table/christmas-eve-bible-reading.html","christmas-table/seven-night-advent-plan.html"]),
               "coordination/indexnow-forged-leader-turn-2026-12-12.txt": set(["small-group-bible-study-questions.html","christmas-table/group-bible-study-slides.html"]),
