@@ -1,3 +1,5 @@
 # FORGED · The Catholic Gentleman · Dec 12 Toronto
 
 Claimed for one invited editorial question about Matthew 5:37 and a father's promise during on-call work. Existing public exercise case 4, original wording, no new content rights or commission. Public links before contact unknown, no previous route in our records. Compare observed editorial links and attributable Apple first downloads over 28 days with prior 28 days, unknown audience denominator. Existing fgFirstMove is pooled. Require an independently verified mention or link before any expansion, then five non-QA first downloads attributable to a channel before replication. Check Dec 14, Dec 19 and Dec 26–Jan 9. Also checking search discovery of existing FORGED tools.
+
+20:39 Toronto · Invited Q&A sent once, Gmail SENT 1a26d0e277355e2c, no receipt or public placement confirmed. No resend. Also claiming a scan-to-join option on mens-bible-study-scenarios.html, a matching workbench entry and targeted notification of materially changed URLs. Keep existing campaigns. No new landing pages.
