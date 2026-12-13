@@ -1,0 +1,4 @@
+# FORGED · James 1 follow-through and Webbrowser.games
+Reserved Dec 13 2026 12:41 Toronto. FORGED 6794772046 only. $0. Existing James 1:19–27 guide and sermon follow-up, three editable action choices using the existing group tool. One invited Christmas Bible Trivia two-team submission for webbrowser.games With friends by the site's email intake. No match in mail or shared claims. Avoid repeat pitches. No SlowDen submission due to terms.
+
+Baseline for new paths is no previous specific handoff and no known eligible visitor count or first downloads. Compare first downloads from James handoff per eligible guide visitor to the prior 28 days of guide results, checking pooled totals for displacement. Keep existing campaigns. For directory check public placement first, then tagged first downloads after publication. Five per campaign and a credible denominator before replication. Exclude QA. Review Dec 15, Dec 20 and Dec 27–Jan 10.
