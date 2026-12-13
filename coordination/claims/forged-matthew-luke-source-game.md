@@ -2,3 +2,10 @@
 Reserved Dec 13 2026 13:40 Toronto. FORGED 6794772046 only. $0. One interactive follow-up in christmas-table/why-three-wise-men.html plus a link inside the full quiz missed-answer review (table.js). Existing JoyStumble solo players and family study leaders. Preserve existing attribution and controls. No prior source exercise. Visits and first downloads unknown. Compare fgGospelPair first downloads per qualified finish against prior article downloads per eligible reader where available, check pooled quiz and article results for displacement. Five attributed first downloads and a comparable denominator before extending. Exclude QA. Review Dec 15, Dec 20 and Dec 27–Jan 10.
 
 Reserved 13:44 Toronto. [ChristCall directory](https://home.christcall.org/directory/) official Submit for review form only, one FORGED free basic request. No contact or listing found. No sponsored option. Verify published destination and fgChristCall only on acceptance. Review on the dates above and again from publication.
+
+## SUBMITTED · Dec 13, 2026 · 13:44–13:45 Toronto
+
+One free basic request through [ChristCall’s official Submit for review link](https://home.christcall.org/directory/) for men turning Sunday sermon notes into a Monday action. [Form](https://api.leadconnectorhq.com/widget/form/XLkKAtRNfZ69pVkUNU1f) returned “😊 We appreciate your feedback! Thank you for taking the time to complete this form.” No listing ID. No fee, account or agreement. Policy links were placeholders. Authorized contact and public app information only. No sponsor request. [Submitted Apple link](https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgChristCall&mt=8) reached FORGED. No proof of acceptance, clicks, or token retention. Do not resubmit. Recheck directory and replies Dec 15. Keep prior webbrowser.games pending, no repeat.
+
+## Deployment check
+First [combined build](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49148602330) succeeded but deploy failed. Public quiz still returned the original missed-answer review at 13:45. Await production checks.
