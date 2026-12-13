@@ -23,7 +23,7 @@ function followUp(result){
  const start=stamp(tomorrow);tomorrow.setDate(tomorrow.getDate()+1);
  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Check In//EN','BEGIN:VEVENT','UID:case-'+(index+1)+'-'+start+'@funappsworld.github.io','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;VALUE=DATE:'+start,'DTEND;VALUE=DATE:'+stamp(tomorrow),'TRANSP:TRANSPARENT','SUMMARY:One minute to follow up','DESCRIPTION:'+actions[index]+' '+cases[index][6],'END:VEVENT','END:VCALENDAR',''];
  if(fileUrl)URL.revokeObjectURL(fileUrl);
- fileUrl=URL.createObjectURL(new Blob([lines.join('\\r\\n')],{type:'text/calendar;charset=utf-8'}));
+ fileUrl=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/calendar;charset=utf-8'}));
  const a=document.createElement('a'),note=document.createElement('small');
  a.href=fileUrl;a.download='one-minute-follow-up.ics';a.textContent='Save tomorrow’s check-in (.ics)';
  note.textContent='Your calendar file includes the question below and the passage. Your answer stays off it. '+actions[index];result.append(a,note);
