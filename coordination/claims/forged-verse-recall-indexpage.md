@@ -1,0 +1,2 @@
+# FORGED · December 12 · Verse recall
+Claimed for an accessible spoken practice mode on bible-verse-first-letter-practice.html and one free IndexPage education suggestion. ListOfWebsites alternative only if no submission. Scripture memory students and leaders. Existing fgRecall13 pooled, volume and denominator unknown. Compare 28 days before and after for attributable first downloads, no causal inference. Check for a public source and five non-QA first downloads before extending, paid separately. Reviews Dec 14, 19, Dec 26–Jan 9.
