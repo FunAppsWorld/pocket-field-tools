@@ -1,0 +1,5 @@
+# FORGED only · Joystumble discovery and awesome-bible
+
+Reserved Dec 13 2026 15:33 Toronto. $0. Existing [Christmas quiz](https://joystumble.com/g/8vd2z26c) and christmas-table/christmas-bible-trivia.html. Publisher invited a free play badge on Dec 13. Check eligibility and existing status before adding one disclosed, qualified link with no external script. No resubmission or rating. Second route is confirmation of [awesome-bible acceptance](https://github.com/awesome-bible/awesome-bible.github.io/commit/5c9936c3cb80f37263efc79ffb4d66c3d84864e2) and its onward link. ChristianAppReviews charges for new listings, skipped.
+
+Measure fgJoyQuiz first downloads per qualified publisher play, compare 28 days against available pre-change period (less than a day, heavily confounded by QA and seasonal demand). Eligible baseline plays and first downloads unknown. Retain only with a useful referral path. Require five attributed first downloads and a credible denominator before replicating. Check Dec 15 and 20 and Dec 27–Jan 10 in the current Common Table windows. Exclude tests.
