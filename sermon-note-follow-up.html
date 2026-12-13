@@ -33,8 +33,14 @@ const groupSteps=new Map([
  ['road',['Luke 10:25–37','The Samaritan paid the innkeeper to continue caring for the man.','Text the friend I offered to help and name a time I can bring dinner.']],
  ['seat',['James 2:1–9','Even where I offer someone a seat can show favoritism.','At the next gathering, introduce myself to someone standing alone and invite them to sit with me.']]
 ]);
+const jamesSteps=new Map([
+ ['listen',['James 1:19–21','I can be quick to hear even when I already have an answer.','At dinner, ask “What happened next?” before I offer advice.']],
+ ['mirror',['James 1:22–25','Hearing what to do is the easy part.','Before lunch tomorrow, do one thing I said I would do last week.']],
+ ['care',['James 1:26–27','An offer of help should leave room for an honest no.','Today, ask someone who has been left out whether they would like company this week.']]
+]);
 const params=new URLSearchParams(location.search);
-const step=params.get('via')==='group-try'&&groupSteps.get(params.get('passage'));
+const jamesStep=params.get('via')==='james-week' && jamesSteps.get(params.get('practice'));
+const step=jamesStep || (params.get('via')==='group-try'&&groupSteps.get(params.get('passage')));
 if(step){
  document.querySelector('.hero .kicker').textContent='After the discussion · '+step[0];
  document.querySelector('.hero h1').textContent='What will you try before you meet again?';
@@ -79,7 +85,7 @@ get('calendar').addEventListener('click',()=>{
  status.textContent='Calendar file downloaded. Open it to add the reminder.';
 });
 const publicRoot='https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html';
-const campaign = step?'fgGroupTry':new Map([['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
+const campaign = jamesStep?'fgJamesWeek':step?'fgGroupTry':new Map([['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
 if(campaign){
  document.querySelectorAll('[data-sermon-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaign);a.href=u.href;});
  if(campaign.startsWith('fw-sermon-')){const preview=get('sermon-day-preview');const url=new URL(preview.href);url.searchParams.set('from',campaign==='fw-sermon-group'?'sermon-group':'sermon-bulletin');preview.href=url.href;}
