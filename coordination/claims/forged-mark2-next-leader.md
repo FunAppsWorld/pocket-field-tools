@@ -1,0 +1,4 @@
+# FORGED · Mark 2 leader handoff
+Reserved December 13, 2026 07:42 Toronto. $0. Existing mark-2-friends-mens-bible-study-guide.html and contextual link from the Mark 2 exercise in the FORGED web guide. One invited seekfindGOD resource suggestion for first-time group leaders if verified and available. No matching receipt in claims, shared ledger or mail. No 24:14 contact, already approached.
+ 
+Compare tagged first-time downloads per eligible recipient over 28 days to the preceding 28 days of shared guide use. Existing fw-mark2-host campaign mixes recipients and hosts, new recipient baseline unavailable, audience denominator unknown. Count five attributable first downloads before replication and check paid starts separately. Exclude internal checks and bots. Check Dec 15, Dec 20 and Dec 27–Jan 10.
