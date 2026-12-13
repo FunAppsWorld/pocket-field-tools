@@ -1,0 +1,5 @@
+# FORGED · Seven readings from memory
+
+Reserved December 13, 2026 at 10:34 Toronto. FORGED 6794772046 only, $0. Connect the seven existing calendar readings to matching public-domain WEB practice prompts in the existing memorizer. Private text never goes in a challenge link. Check the NoSignupTools native directory for a first submission of the web exercise, if eligible. No prior matching listing in mail or shared receipts. The generic November 27 acknowledgement predates creation of this tool on December 12. Do not repeat IndexPage. Check FindUpApp read-only.
+
+Primary outcome is partner first-time downloads per eligible referred visitor. No prior partner links, prior traffic and Apple results unknown. Compare 28 days with previous direct recall activity, with unequal exposure noted. Preserve fgRecall13 for direct activity and fgWeek13 / fgWeekCal13 on the plan. Require five attributable first downloads plus a credible denominator before extending. Exclude QA. Check December 15 and 20, then December 27–January 10.
