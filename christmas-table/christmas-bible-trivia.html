@@ -44,7 +44,8 @@
    const from=new URLSearchParams(location.search);
    const joy=from.get('utm_source')==='joystumble'||/^https:\/\/(www\.)?joystumble\.com\//i.test(document.referrer);
    const fk=from.get('via')==='faithfulkids'||/^https:\/\/(www\.)?faithfulkids\.app\//i.test(document.referrer);
-   url.searchParams.set('ct',joy?'fgJoyQuiz':fk?'fgFaithFamily':'fgTableTeams');
+   const browserGame=from.get('via')==='webbrowser'||/^https:\/\/(www\.)?webbrowser\.games\//i.test(document.referrer);
+   url.searchParams.set('ct',joy?'fgJoyQuiz':fk?'fgFaithFamily':browserGame?'fgBrowserPlay':'fgTableTeams');
    const cta=tag('a','Try Day 1 free in FORGED ↗',panel);cta.className='button';cta.href=url.href;cta.target='_blank';cta.rel='noopener';
    tag('p','Optional iPhone and iPad devotional for men. Days 2–90 are paid. Prices below.',panel).className='hint';
    final.tabIndex=-1;final.focus({preventScroll:true});card.scrollIntoView({block:'start'});return;
