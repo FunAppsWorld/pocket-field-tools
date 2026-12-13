@@ -27,5 +27,26 @@ function updateAgenda(){const stops={8:[0,1,3,6,8],12:[0,2,5,10,12],20:[0,3,8,16
   }
   manual.hidden=true;statusLine.textContent="";}
 minutes.addEventListener("change",updateAgenda);
-document.querySelector("#copy-guide").addEventListener("click",async()=>{const text="Who carries the mat on the way out? · Mark 2:1–12 · "+minutes.value+" minutes\n\n"+items.map(li=>li.querySelector("time").textContent+" | "+li.innerText.split("min").slice(1).join("min").trim()).join("\n\n")+"\n\n"+nextLeader();try{await navigator.clipboard.writeText(text);statusLine.textContent="Agenda copied.";}catch{manual.value=text;manual.hidden=false;manual.focus();manual.select();statusLine.textContent="Select and copy the agenda below.";}});
+document.querySelector("#copy-guide").addEventListener("click",async()=>{
+  const link=nextLeader();
+  const agenda=items.map(li=>{
+    const time=li.querySelector("time").textContent;
+    return time+" | "+li.innerText.replace(time,"").trim();
+  });
+  const text="Who carries the mat on the way out? · Mark 2:1–12 · "+minutes.value+" minutes\n\n"+agenda.join("\n\n")+"\n\n"+link;
+  manual.value=text;
+  manual.readOnly=true;
+  manual.hidden=false;
+  manual.onfocus=()=>manual.select();
+  statusLine.textContent="Your agenda is ready below. Check the link before sending.";
+  try{
+    await navigator.clipboard.writeText(text);
+    if(link===nextLeader())statusLine.textContent="Check your paste before sending. You can also select and copy the full agenda below.";
+  }catch{
+    if(link!==nextLeader())return;
+    statusLine.textContent="Select and copy the agenda below.";
+    manual.focus();
+    manual.select();
+  }
+});
 updateAgenda();
