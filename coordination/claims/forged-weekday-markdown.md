@@ -1,0 +1,4 @@
+# FORGED · Weekday chapter links for Markdown readers
+Reserved December 13 2026 at 08:42 Toronto. FORGED 6794772046 only, $0. Reading Desk weekday Markdown export, its existing .md file and plan page, plus the Pocket Workpad weekly devotional template. Check MarkdownList for the distinct Reading Desk generator only if eligible and missing. Do not resubmit Pocket Workpad or contact Orange Villa.
+ 
+Primary outcome is first-time Apple downloads per qualified reading-plan visitor. Compare the next 28 days against the prior 28. Baseline exposure and download counts unknown. Broad rd27library, rd27plans and workpad campaigns are shared. Separate new Workpad-to-plan exits where possible. Exclude checks and bots. Look for five attributed first downloads before considering replication. Check Dec 15, Dec 20 and Dec 27–Jan 10.
