@@ -1862,3 +1862,7 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 ## December 12 · 23:39 Toronto · FORGED only
 
 [Reading Desk and FidesHunt receipt](claims/forged-reading-breaks-listofwebsites.md). Live [weeks-off calculator](https://funappsworld.github.io/pocket-field-tools/reading-desk/#pace) with shareable chapter assignments, Apple 6794772046 via rd27plans and IndexNow HTTP 200. Google coverage unresolved. FidesHunt Bible & Study confirmed receipt of the direct app submission using fgFidesHunt, pending human review. No external listing claimed. Do not resend. ListOfWebsites skipped. Non-QA visits, first downloads and paid results unknown. Keep Plinth baseline and Dec 14, 19, Dec 26–Jan 9 checks with fgFirstMove and fgPassItOn.
+
+## December 13 · 00:41 Toronto · FORGED only
+
+[Two-team Christmas quiz and Faithful Kids receipt](claims/forged-faithful-kids-table-teams.md). Live [Nativity story](https://funappsworld.github.io/pocket-field-tools/christmas-table/nativity-story-order.html) to [six rounds](https://funappsworld.github.io/pocket-field-tools/christmas-table/christmas-bible-trivia.html#teams) to Apple 6794772046 for dads verified with fgTableTeams and fgFaithFamily. Faithful Kids confirmed the free website submission by form and email. Awaiting review, no independent listing yet. Do not resend. Google discovery unresolved. Visits excluding QA, first downloads and paid results unverified. Check Dec 15, 20 and Dec 27–Jan 10. Retain fgFirstMove and fgPassItOn Dec 14, 19 and Dec 26–Jan 9.
