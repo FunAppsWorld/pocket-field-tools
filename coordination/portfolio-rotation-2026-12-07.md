@@ -1870,3 +1870,8 @@ A fresh official storefront read superseded the earlier AppTierList correction p
 ## December 13 · 01:45 Toronto · FORGED only
 
 [Small group follow-through and Kerrville receipt](claims/forged-group-application-curlie.md). [Reading Desk discussion](https://funappsworld.github.io/pocket-field-tools/reading-desk/bible-study-question-ladder.html?text=3&depth=1) now leads to four editable applications and Apple 6794772046 via fgGroupTry. Live US and CA checks passed. One invited podcast question sent to Kerrville with the James 2 exercise, awaiting review. No independent placement yet. Curlie not submitted. Do not duplicate. Both canonical pages unknown to Google. No verified human visits excluding QA, first downloads or paid results. Review Dec 15, 20, Dec 27–Jan 10. Preserve fgFirstMove and fgPassItOn Dec 14, 19, Dec 26–Jan 9.
+
+
+## December 13 · 02:42 Toronto · FORGED only
+
+[Fatherhood calendar and Discipleship for Dads receipt](claims/forged-dads-repeat-job.md). Live [home conversation](https://funappsworld.github.io/pocket-field-tools/prayer-before-a-difficult-conversation.html#home) to [four-week calendar](https://funappsworld.github.io/pocket-field-tools/christmas-table/fatherhood-service-challenge.html#repeat) to Apple 6794772046 via fgDadFour. Browser download and tracked destination verified. IndexNow HTTP 200 for two URLs. Google indexing unknown. One invited topic sent to Discipleship for Dads, awaiting review. No new independent placement. Do not resend. Non-QA visits, first downloads and paid results each unverified. Review Dec 15, 20 and Dec 27–Jan 10. Preserve fgFirstMove and fgPassItOn Dec 14, 19 and Dec 26–Jan 9.
