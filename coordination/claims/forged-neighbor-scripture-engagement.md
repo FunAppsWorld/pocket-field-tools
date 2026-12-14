@@ -1,0 +1,8 @@
+# FORGED · Who acted as a neighbor?
+Dec 13 2026, 22:38 Toronto · $0 · FORGED 6794772046 only.
+
+Everyday Used Apps reported the earlier correction Dec 13 21:45 Toronto. Verified via [All Apps & Tools](https://everydayusedapps.com/apps/tools/) then FORGED search. Launch now opens [the Bible Words section](https://funappsworld.github.io/pocket-field-tools/through-the-screen/forged-daily-bible-for-men.html#bible-words). App Store opens FORGED US 6794772046. A separate erroneous Play Store label also points to Apple. No Android claim or repeat contact. The website provides no referrer in this check. Existing placement, no new listing.
+
+Reserve the #bible-words exercise and contextual entry from christmas-table/bible-words-matching-game.html. Improve the existing exercise for adult beginners with Luke 10 evidence and a practical choice. Retain sg-bible-words, compare first downloads per eligible preview visit against the prior equal 28 days. Counts and denominator unknown. No Search Console page rows Nov 15–Dec 12 PT, no ranking inference. Require five attributed first downloads and a credible denominator before expanding. Exclude QA. Check Dec 15, Dec 20, Dec 27–Jan 10.
+
+Reserve one invited link suggestion to [Scripture Engagement](https://scripture-engagement.org/contact/) for the existing Luke 2 three-reader resource if the public form supports a transparent studio submission. No previous match in claims, repository search or mail. No individual identity or new commitments.
