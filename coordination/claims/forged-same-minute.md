@@ -5,3 +5,8 @@ Compare Apple first-time downloads per eligible visitor to prior solo timer, equ
 
 ## Dec 13 · 19:42 Toronto
 Production build [49186702997](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49186702997) succeeded. [Silent prayer timer](https://funappsworld.github.io/pocket-field-tools/christmas-table/silent-prayer-timer.html) and shelf updated in place. First-party Search Console Nov 15–Dec 12 returned no page rows. No ranking or organic traffic inferred. Existing FORGED profile at The Tool Directory excluded. Reserved Cootab for one free standard suggestion of this web timer only if eligible. No duplicate in recent claims, mail search or web search.
+
+## LIVE · Dec 13 19:44 Toronto
+Opened the [shelf](https://funappsworld.github.io/pocket-field-tools/christmas-table/) → Quiet timer → Pray with a friend in 3 minutes. Two public sessions showed the same local start second from the generated link. Copy showed “Copied” but the browser clipboard did not confirm the text, so tested the visible invitation URL directly. Start, end and missed state exercised in local clock tests. Live solo return, 600 px official Day 1 screenshot and QR loaded. Buttons with pt=129123876, mt=8 and ct=ft26table (direct) or ft26share (friend) both redirected to Apple 6794772046 under 6787461080 retaining pt and ct. Web shared minute is separate from free Day 1 with solo prayer. Paid Days 2–90 and Prayer series. US monthly/year/lifetime $10.99/$69.99/$149.99, CA $14.99/$99.99/$199.99 checked on Apple. No traffic counted.
+
+Cootab excluded platform-default hosts, no submission. No independent listing from this timer yet.
