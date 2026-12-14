@@ -165,12 +165,53 @@ if(page===6){
  el('startTime').onchange=el('length').onchange=agenda;agenda()
 }
 if(page===7){
- let n=0,total=0;
- function ask(){let [question,choices,key,verse,why]=Q[n];txt('count','Question '+(n+1)+' of 6 · '+total+' correct');txt('question',question);el('answers').innerHTML=choices.map(v=>btn(v)).join('');answer('');
- all('#answers button').forEach((b,i)=>b.onclick=()=>{
- all('#answers button').forEach(x=>x.disabled=true);if(i===key)total++;txt('count','Question '+(n+1)+' of 6 · '+total+' correct');
- answer('<p class="cap">Ephesians '+verse+'</p><h2>'+(key===i?'Exactly.':choices[key])+ '</h2><p>'+why+'</p>'+(n===5?'<p>You got '+total+' of 6. Ask a friend to try the question about Paul’s chains.</p>':'')+btn(n===5?'Play again':'Next question','hot'));
- out.querySelector('button').onclick=()=>{n++;if(n===6){n=total=0}ask();el('question').focus()}})}
+ const link=document.querySelector('#app a.store');
+ const codes=el('quiz-codes');
+ if(link && codes){
+  const tag=new URL(link.href).searchParams.get('ct');
+  const code=JSON.parse(codes.textContent)[tag];
+  if(code && el('qr')){el('qr').src=code;el('qr').alt='Scan for FORGED on the App Store'}
+  if(window.self!==window.top){link.target='_blank';link.rel='noopener'}
+ }
+ const prompts=[
+  ['A prisoner asks for prayer. What would help him open his mouth?', 'Paul asks for words and the courage to speak about the gospel. Who could you ask about their own request before you pray tonight?'],
+  ['Before Paul mentions a single piece of armor, whose strength does he name?', 'He points to the Lord’s strength. Name one task you’ve been trying to carry alone.'],
+  ['Think of the last person you argued with. Which phrase rules them out as the enemy?', '“Flesh and blood.” What would change in the first line of your reply?'],
+  ['What verb connects the reason for the armor in verse 11 to the command in verse 14?', 'Stand. Say one thing you’ll hold to even if the next conversation gets awkward.'],
+  ['What two things does Paul tell his readers to take in verse 17, and what do they represent?', 'The helmet of salvation and the sword of the Spirit, the word of God. Which of those meanings did you forget?'],
+  ['Before Paul asks for something personal, who else does he want remembered?', 'All the saints. Think of someone outside your usual prayer circle.']
+ ];
+ let n=0,total=0,missed=[];
+ const count=()=>txt('count','Question '+(n+1)+' of 6 · '+total+' correct');
+ function finish(){
+  txt('question','Ephesians 6:18–20');txt('count','Prayer for tonight');el('answers').innerHTML='';
+  answer('<p class="cap">First score · '+total+' of 6</p><h2>Who needs your three minutes tonight?</h2><p>Paul told his friends exactly what to pray for. Ask one person, “What would you like me to pray for tonight?” Listen for the words they use.</p><p>Try the quiet three-minute prayer timer on free Day 1 in FORGED. Keep their request in mind as the screen dims.</p><a class="button hot" href="#app">See Day 1 and the armor milestones ↓</a>'+btn('Play again'),true);
+  out.querySelector('button').onclick=()=>{n=total=0;missed=[];ask();el('question').focus()};
+ }
+ function recall(deck,k){
+  const j=deck[k], [clue,reply]=prompts[j];
+  txt('count','From memory · '+(k+1)+' of '+deck.length+' · Ephesians '+Q[j][3]);
+  txt('question',clue);el('answers').innerHTML='';answer('<p>Say it aloud before you look.</p>'+btn('Show the answer','hot'));
+  el('question').focus();
+  out.querySelector('button').onclick=()=>{
+   answer('<p>'+reply+'</p>'+btn(k+1<deck.length?'Next memory card':'Finish the round','hot'),true);
+   out.querySelector('button').onclick=()=>k+1<deck.length?recall(deck,k+1):finish()
+  }
+ }
+ function ask(){
+  const [question,choices,key,verse,why]=Q[n];count();txt('question',question);
+  el('answers').innerHTML=choices.map(v=>btn(v)).join('');answer('');
+  all('#answers button').forEach((b,i)=>b.onclick=()=>{
+   all('#answers button').forEach(x=>x.disabled=true);
+   if(i===key)total++;else missed.push(n);
+   count();
+   const label=missed.length?'Retry just the ones I missed ('+missed.length+')':'Try all six without choices';
+   answer('<p class="cap">Ephesians '+verse+'</p><h2>'+(key===i?'Exactly.':choices[key])+'</h2><p>'+why+'</p>'+(n===5?'<p>You got '+total+' of 6. Can you still say it with the choices gone?</p>'+btn(label,'hot')+btn('Skip to the prayer'):btn('Next question','hot')),true);
+   const buttons=out.querySelectorAll('button');
+   buttons[0].onclick=()=>{if(n===5){recall(missed.length?missed:[0,1,2,3,4,5],0);return}n++;ask();el('question').focus()};
+   if(n===5)buttons[1].onclick=finish
+  })
+ }
  ask()
 }
 if(page===8){
