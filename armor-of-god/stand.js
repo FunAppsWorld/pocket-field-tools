@@ -247,8 +247,25 @@ if(page===2){
       solution.focus()
      };
     }
+    const challenge=duo?invite:invite+'&turns='+turns;
+    if(!duo){
+     const preview=document.createElement('details');
+     const summary=document.createElement('summary');
+     summary.textContent='Check the link before you send it';
+     summary.style.cssText='cursor:pointer;padding:12px 0';
+     const anchor=document.createElement('a');
+     anchor.href=challenge;anchor.target='_blank';anchor.rel='noopener';
+     anchor.textContent=turns===6?'Open the perfect round challenge ↗':'Open the '+turns+'-turn challenge ↗';
+     const field=document.createElement('textarea');
+     field.readOnly=true;field.rows=3;field.value=challenge;
+     field.setAttribute('aria-label','Challenge link to copy');
+     field.style.cssText='box-sizing:border-box;width:100%;display:block;margin:10px 0;font:inherit';
+     field.onclick=()=>field.select();
+     preview.append(summary,anchor,field);
+     out.append(preview);
+    }
     txt('share',duo?'Send the same cards ↗':'Send my score and cards ↗');
-    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. '+(turns===6?'Can you match a perfect round?':'Can you beat that on the same board?'),duo?invite:invite+'&turns='+turns));
+    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. '+(turns===6?'Can you match a perfect round?':'Can you beat that on the same board?'),challenge));
    }else if(duo){
     busy=true;player=1-player;
     answer((hit?clue:'<p>Different pairs. Remember those numbers.</p>')+btn('Pass to '+('AB'[player]),'hot'),true);
