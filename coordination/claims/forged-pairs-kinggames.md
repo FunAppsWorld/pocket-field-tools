@@ -1,0 +1,6 @@
+# FORGED · Pass the phone
+Reserved 2026-12-14 03:36 Toronto, FORGED only 6794772046, $0. Reserve armor-of-god/matching-game.html, page 2 handler of stand.js, and the motion-free alternative in group-kit.html for a scored two-player mode. Current discovery via studio GitHub profile → group kit and existing YouTube marble game → activities. Test whether handing the phone to a partner after each turn leads to a shared practical challenge. Keep existing campaigns. Use fgStandPair for the leader link and fgKingPairs only for KingGames.
+
+Reserve one native [KingGames](https://kinggames.org/en/submit-a-game) review suggestion for this original game, subject to the free form. [Existing matching games audience](https://kinggames.org/en/matching). No match for KingGames in mail, repository search or prior claims. No sponsored placement, commission or account.
+
+Baseline first-time downloads and eligible plays unknown. Compare first downloads per qualified player against previous 28 days for the existing paths where possible. New game and pooled partner tags limit inference. Require five attributable first-time downloads and credible exposure before repeating. Check delivery Dec 16, traffic Dec 21, downloads and paid evidence separately Dec 28–Jan 11. Reset publisher windows at actual listing. Exclude tests and bots.
