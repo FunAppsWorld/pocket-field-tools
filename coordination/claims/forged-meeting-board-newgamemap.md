@@ -1,0 +1,5 @@
+# FORGED · One board for the whole group
+
+Reserved Dec 14 2026 at 11:35 Toronto. $0, Apple 6794772046 only. Reserve armor-of-god/group-kit.html, matching-game.html and stand.js sections 11 and 2 for a dated remote group opener and a daily-first game URL. Existing shared board implementation and SlowDen, Yokily and OpenPlayer activity in [previous receipt](forged-six-pairs-daily.md). No repeat contact. Reserve one free [New Game Map](https://newgamemap.com/submit) maker suggestion of the daily game per invitation. No corresponding prior claim, email or listing found. Distinct from D-Group, already contacted elsewhere.
+
+Compare attributable first downloads per eligible player over 28 days to the preceding 28 days, using unique store exits per completed game if volume is low. Baseline numerator and denominator unavailable. Require five source-linked first downloads and credible exposure before replication. New release, shared group token and other submissions limit comparisons. Exclude QA, bots and previews. Check access Dec 16, referral evidence Dec 21 and first downloads and paid outcomes Dec 28–Jan 11. 
