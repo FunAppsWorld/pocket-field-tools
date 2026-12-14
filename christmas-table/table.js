@@ -18,10 +18,15 @@ let share=$('#share');if(share)shareButton(share,()=>({text:share.dataset.hook,u
 function pairOptions(arr,handler){let group=line();arr.forEach((s,i)=>{let b=btn(s,()=>{Array.from(group.children).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));handler(i)},group);b.setAttribute('aria-pressed','false')});return group}
 
 // Only the full Christmas quiz offers a head-to-head round. Keep the church embed compact.
-function tableDuel(){
+function tableDuel(round){
  const target=document.querySelector('#duel');
  if(!target)return null;
- const match=location.hash.match(/^#score=([0-6])$/);
+ const match=location.hash.match(/^#score=([0-6])(?:&first=([1-6]))?$/);
+ const originalOrder=round.slice();
+ if(match && match[2] && Number(match[2])<=round.length){
+   const start=Number(match[2])-1;
+   round.unshift(...round.splice(start,1));
+ }
  const rival=match?Number(match[1]):null;
  const here=new URL(location.href);
  const joy=here.searchParams.get('utm_source')==='joystumble'||/^https:\/\/(www\.)?joystumble\.com\//i.test(document.referrer);
@@ -40,9 +45,20 @@ function tableDuel(){
    const nextClues=make('a','Matthew or Luke? Try four new clues with verse answers →',panel);
    nextClues.href='why-three-wise-men.html#whose-account';nextClues.target='_blank';nextClues.rel='noopener';
   }else text('Six for six. Who at your table can match that?');
-  let send=btn(points===6?'Challenge someone to match 6/6':'Send my '+points+'/6 challenge',()=>{});
-  shareButton(send,()=>({text:'I got '+points+'/6 on Christmas Bible trivia. Can you '+(points===6?'match':'beat')+' that without looking it up?',url:base+'?via=friend#score='+points}));
+  const firstMiss=missed[0];
+  const challengeURL=base+'?via=friend#score='+points+(firstMiss?'&first='+(originalOrder.indexOf(firstMiss)+1):'');
+  const opener=firstMiss?firstMiss[0]+' I missed this one. Can you beat my '+points+'/6?':'I got 6/6 on Christmas Bible trivia. Can you match it without looking it up?';
+  if(firstMiss)text('Send the one that stumped you. Your friend gets this question first, without the answer.',box);
+  let send=btn(firstMiss?'Share my missed question · '+points+'/6':'Challenge someone to match 6/6',()=>{});
+  shareButton(send,()=>({text:opener,url:challengeURL}));
   btn('Play again',()=>build(0,JSON.parse($('#data').textContent)),box,'light');
+  const shareDetails=make('details','',box);
+  make('summary','See the challenge and copy it by hand',shareDetails);
+  const note=make('textarea','',shareDetails);
+  note.value=opener+'\n'+challengeURL;note.readOnly=true;
+  note.setAttribute('aria-label','Challenge message and link');note.onclick=()=>note.select();
+  const testLink=make('a','Open the challenge in a new tab ↗',shareDetails);
+  testLink.href=challengeURL;testLink.target='_blank';testLink.rel='noopener';
   const extra=make('aside','',box);extra.className='last';
   make('strong','One question for tonight',extra);
   text((until>0?'Who could use a call before Christmas?':'Who could use a call today?')+' Pick a name. If you’re putting it off, start with Joshua 1:9 on courage.',extra);
@@ -59,12 +75,12 @@ box.replaceChildren();msg('');
 if(mode===0){
 const bonus=document.getElementById('verse-round');
 if(bonus)bonus.dispatchEvent(new CustomEvent('scorechange',{detail:false}));
-let q=0,points=0;const duel=tableDuel(),missed=[];
+let q=0,points=0;const duel=tableDuel(d),missed=[];
 function ask(){
 box.replaceChildren();msg('');
 if(q===d.length&&duel)return duel(points,missed);
 if(q===d.length){if(bonus)bonus.dispatchEvent(new CustomEvent('scorechange',{detail:true}));h(points+' / '+d.length+' correct');text('Try the three gifts question on someone who hasn’t played yet.');let send=btn('Challenge a friend',()=>{});shareButton(send,()=>({text:'I got '+points+'/6. How many wise men does Matthew actually count?',url:base+'?via=friend'}));btn('Play again',()=>build(mode,d),box,'light');return}
-let [question,answers,key,why]=d[q];hint('QUESTION '+(q+1)+' OF '+d.length);h(question);let r=line();
+let [question,answers,key,why]=d[q];hint((q===0&&duel&&/^#score=[0-6]&first=[1-6]$/.test(location.hash)?'FRIEND’S PICK · ':'')+'QUESTION '+(q+1)+' OF '+d.length);h(question);let r=line();
 answers.forEach((a,i)=>btn(a,()=>{Array.from(r.children).forEach((b,j)=>{b.disabled=true;if(j===key)b.className='right'});if(i===key)points++;else missed.push(d[q]);text((i===key?'Yes. ':'Answer: '+answers[key]+'. ')+why);q++;let next=btn(q===d.length?'See my score':'Next question',ask);next.focus({preventScroll:true})},r))
 }ask()
 }
