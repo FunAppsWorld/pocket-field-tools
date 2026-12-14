@@ -4,7 +4,7 @@
 
 Start with a situation. Let one person read the question and another find the passage. Give everyone a little time before inviting an answer. Anyone can pass. Pick one thing to try before you meet again.
 
-[Download the leader edition](https://raw.githubusercontent.com/FunAppsWorld/pocket-field-tools/refs/heads/forged/leader-edition-dec14/forged-leaders/FORGED-Leader-Edition.html) · [Read the 24 short posts](posts.md)
+[Download the leader edition](https://raw.githubusercontent.com/FunAppsWorld/pocket-field-tools/refs/heads/forged/leader-edition-dec14/forged-leaders/FORGED-Leader-Edition.zip) · [Read the 24 short posts](posts.md)
 
 Save the HTML file and open it in a browser. It contains 12 interactive prayer tools, all 64 cards and 24 short posts. The activities work offline. Save one portrait image at a time or filter the cards and print four per US Letter sheet. Copy any notes you want to keep before you change activities.
 

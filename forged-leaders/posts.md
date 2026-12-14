@@ -1,6 +1,6 @@
 # 24 short readings for the week
 
-For a bulletin, a breakfast table or a message to a friend. Each piece stands on its own. [The leader edition](https://raw.githubusercontent.com/FunAppsWorld/pocket-field-tools/refs/heads/forged/leader-edition-dec14/forged-leaders/FORGED-Leader-Edition.html) includes copyable captions and a portrait image for each one. Use a reading where the host welcomes it.
+For a bulletin, a breakfast table or a message to a friend. Each piece stands on its own. [The leader edition](https://raw.githubusercontent.com/FunAppsWorld/pocket-field-tools/refs/heads/forged/leader-edition-dec14/forged-leaders/FORGED-Leader-Edition.zip) includes copyable captions and a portrait image for each one. Use a reading where the host welcomes it.
 
 [Back to 64 discussion cards](README.md)
 
