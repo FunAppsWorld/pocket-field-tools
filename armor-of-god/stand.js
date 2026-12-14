@@ -91,7 +91,8 @@ if(page===1){
 if(page===2){
  const via=params.get('via'), fromSlow=via==='slowden'||/^https:\/\/(www\.)?slowden\.com\//i.test(document.referrer);
  const fromYok=via==='yokily'||/^https:\/\/(www\.)?yokily\.com\//i.test(document.referrer);
- const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':'fgStand';
+ const fromOpen=via==='openplayer'||/^https:\/\/(www\.)?openplayer\.one\//i.test(document.referrer);
+ const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':'fgStand';
  const link=document.querySelector('#app a.store');
  if(link){
   const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
@@ -149,6 +150,32 @@ if(page===2){
  function score(){
   txt('score',duo?'A '+points[0]+' · B '+points[1]+(done<6?'  /  '+(busy?'Pass to ':'Turn for ')+('AB'[player]):'  /  Final'):done+' of 6 pairs · '+turns+(turns===1?' turn':' turns'));
  }
+ // A link fixes the order, never the answers or game state.
+ function today(){
+  const now=new Date();
+  return [now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+ }
+ function validBoard(id){
+  if(/^r[0-9a-f]{8}$/.test(id))return true;
+  if(!/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/.test(id))return false;
+  const d=new Date(id+'T12:00:00Z');
+  return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===id;
+ }
+ function randomBoard(){return 'r'+Math.floor(Math.random()*4294967296).toString(16).padStart(8,'0')}
+ function layout(id){
+  let state=2166136261;
+  for(const c of id)state=Math.imul(state^c.charCodeAt(0),16777619);
+  const deck=Array.from({length:12},(_,i)=>i);
+  for(let i=11;i>0;i--){
+   state=(Math.imul(state,1664525)+1013904223)>>>0;
+   const j=Math.floor(state/4294967296*(i+1));
+   [deck[i],deck[j]]=[deck[j],deck[i]];
+  }
+  return deck;
+ }
+ const incoming=params.get('board');
+ let id=validBoard(incoming)?incoming:randomBoard();
+ const label=()=>id.startsWith('r')?(id===incoming?'Friend’s board':'Practice board'):'Daily board · '+id;
  function deal(){
   stopQuiet();const token=++run;open=[];busy=false;done=turns=player=0;points=[0,0];answer('');score();
   if(mode){
@@ -156,11 +183,14 @@ if(page===2){
    txt('rule',duo?'One try each, even after a match. Let both players see the cards before you pass.':'Flip two cards. Match each piece of armor to its meaning in six turns for a perfect round.');
   }
   el('shareBox').hidden=true;txt('status','');
-  const data=shuffle(Array.from({length:12},(_,i)=>i));
+  const data=layout(id);
+  if(el('board-label'))txt('board-label',label());
+  if(el('daily'))txt('daily',id===today()?'Replay today’s cards':'Today’s challenge');
+  txt('share','Share this board ↗');
   el('grid').innerHTML=data.map((k,i)=>btn(String(i+1))).join('');
   const cards=all('#grid button');
-  const invite=here+'?via=friend'+(duo?'&players=2':'');
-  action('share',()=>share(duo?'Bring one phone. Can we match the six pieces in Ephesians 6 before dinner?':'Can you find six Bible pairs in fewer than 15 turns?',invite));
+  const invite=here+'?via=friend&board='+id+(duo?'&players=2':'');
+  action('share',()=>share(duo?'Bring one phone. Can we match the six pieces in Ephesians 6 before dinner?':'Same twelve cards. Can you find all six Armor of God pairs in under 15 turns?',invite));
   cards.forEach((b,i)=>b.onclick=()=>{
    if(busy||open.includes(i)||b.disabled)return;
    const k=data[i],p=P[k%6];
@@ -182,7 +212,8 @@ if(page===2){
     const result=duo?(points[0]===points[1]?'A draw.':'Player '+(points[0]>points[1]?'A':'B')+' wins.'):'Six pairs in '+turns+' turns.';
     answer('<h2>'+result+'</h2>'+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
     lastPrayer(p);
-    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. Can you beat that?',invite));
+    txt('share','Send the same cards ↗');
+    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. '+(turns===6?'Can you match a perfect round?':'Can you beat that on the same board?'),invite));
    }else if(duo){
     busy=true;player=1-player;
     answer((hit?clue:'<p>Different pairs. Remember those numbers.</p>')+btn('Pass to '+('AB'[player]),'hot'),true);
@@ -193,7 +224,9 @@ if(page===2){
   })
  }
  if(mode){action('duo',()=>{if(!duo){duo=true;deal()}});action('solo',()=>{if(duo){duo=false;deal()}})}
- action('reset',deal);deal()
+ action('reset',()=>{id=randomBoard();deal()});
+ if(el('daily'))action('daily',()=>{id=today();deal()});
+ deal()
 }
 const pad=n=>('0'+n).slice(-2);
 const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
