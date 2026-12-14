@@ -168,6 +168,11 @@ if(page===7){
  const link=document.querySelector('#app a.store');
  const codes=el('quiz-codes');
  if(link && codes){
+  // RSSAmp wraps the article and outgoing links. Only recognize our own published feed URL.
+  if(location.origin==='https://rssamp.com' && location.pathname==='/api/frame' &&
+     params.get('u')===base+'bible-quiz.html?via=reader'){
+   link.href='https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgStandRSS&mt=8';
+  }
   const tag=new URL(link.href).searchParams.get('ct');
   const code=JSON.parse(codes.textContent)[tag];
   if(code && el('qr')){el('qr').src=code;el('qr').alt='Scan for FORGED on the App Store'}
