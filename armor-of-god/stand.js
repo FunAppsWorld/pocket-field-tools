@@ -23,11 +23,43 @@ if(page===0){
  all('.choices button').forEach((b,i)=>b.onclick=()=>choose(i));choose(param('piece'))
 }
 if(page===1){
- let slots,word,idx,order,fast,game=0;
+ let slots,word,idx,order,game=0;
+ const fromGame=params.get('utm_source')==='joystumble'||/^https:\/\/(www\.)?joystumble\.com\//i.test(document.referrer);
+ const source=typeof cam==='string'?cam:fromGame?'fgGoldJoy':'fgStand';
+ const storeLink=document.querySelector('#app a.store');
+ if(storeLink){
+  const url=new URL(storeLink.href);url.searchParams.set('ct',source);storeLink.href=url.href;
+  if(window.self!==window.top){storeLink.target='_blank';storeLink.rel='noopener'}
+ }
+ const codes=el('marble-codes');
+ if(codes && el('qr')){
+  const src=JSON.parse(codes.textContent)[source];
+  if(src){el('qr').src=src;el('qr').alt='Scan for FORGED on the App Store'}
+ }
+ // A round carries only a versioned random seed and the chosen speed.
+ const invite=/^1-([0-9a-f]{8})-(0|700|1100)$/.exec(params.get('round')||'');
+ let seed=invite?invite[1]:null, state;
+ const draw=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return state/4294967296};
+ const deal=list=>{for(let i=list.length-1;i>0;i--){let j=Math.floor(draw()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list};
+ const challenge=()=>{
+  const speed=el('speed').value;
+  const url=here+'?via=friend&round=1-'+seed+'-'+speed;
+  return [speed==='0'?'Can you match the Ephesians 6 clue?':'I watched it turn silver. Can you follow the gold through '+(speed==='700'?'eight':'four')+' swaps?',url];
+ };
+ function setInvite(){
+  const [message,url]=challenge();
+  action('share',()=>share(message,url));
+  txt('share','Challenge a friend to this round ↗');
+  txt('status','');el('shareBox').hidden=true;
+  if(el('round-link'))el('round-link').href=url;
+ }
+ if(invite)el('speed').value=invite[2];
  const balls=all('.track i'),keys=all('.slots button'),xs=[16.67,50,83.33];
  function position(ball,slot){ball.style.left=xs[slot]+'%';ball.style.top='50%'}
- function init(){
-  ++game;slots=[0,1,2];order=shuffle([0,1,2,3,4,5]).slice(0,3);idx=pick(slots);word=order[idx];answer('');
+ function init(replay=false){
+  if(!replay||!seed)seed=Math.floor(Math.random()*4294967296).toString(16).padStart(8,'0');
+  state=parseInt(seed,16);setInvite();
+  ++game;slots=[0,1,2];order=deal([0,1,2,3,4,5]).slice(0,3);idx=Math.floor(draw()*3);word=order[idx];answer('');
   balls.forEach((b,i)=>{position(b,i);b.classList.toggle('lit',idx===i)});
   keys.forEach((b,i)=>{b.textContent=['Left','Middle','Right'][i];b.disabled=true});
   txt('notice','Watch the '+['left','middle','right'][idx]+' marble.');el('start').hidden=false;el('speed').disabled=false;txt('start','Start round')
@@ -37,7 +69,7 @@ if(page===1){
   const speed=balls[0].animate?+el('speed').value:0;
   let swaps=speed===0?0:speed===1100?4:8;
   let cur=idx;
-  for(let k=0;k<swaps;k++){let a=k===0?idx:pick(slots),b=(a+1+Math.floor(2*Math.random()))%3;
+  for(let k=0;k<swaps;k++){let a=k===0?idx:Math.floor(draw()*3),b=(a+1+Math.floor(2*draw()))%3;
    let A=balls[slots[a]],B=balls[slots[b]];
    if(k===0){balls.forEach(v=>v.classList.remove('lit'))}
    txt('notice','Swap '+(k+1)+' of '+swaps);
@@ -45,15 +77,16 @@ if(page===1){
    await Promise.all([arc(A,a,b,-1),arc(B,b,a,1)]);if(n!==game)return;
    position(A,b);position(B,a);[slots[a],slots[b]]=[slots[b],slots[a]];cur=slots.indexOf(idx)
   }
-  let answers=shuffle(order.slice());let loc=answers.indexOf(word);[answers[loc],answers[cur]]=[answers[cur],answers[loc]];
+  let answers=deal(order.slice());let loc=answers.indexOf(word);[answers[loc],answers[cur]]=[answers[cur],answers[loc]];
   if(!swaps){balls.forEach(v=>v.classList.remove('lit'));txt('notice','Which word belongs with the '+P[word][1].toLowerCase()+'?')}
   else txt('notice','Where did the gold marble finish?')
   keys.forEach((b,i)=>{b.disabled=false;b.textContent=P[answers[i]][0];b.onclick=()=>{
    balls[idx].classList.add('lit');keys.forEach(x=>x.disabled=true);txt('notice',i===cur?'You found it.':'It was '+['on the left.','in the middle.','on the right.'][cur]);
-   const p=P[word];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[6]+'</p><p><b>'+p[7]+'</b></p>'+btn('Play again','hot')+' <a class="button" href="matching-game.html">Match all six</a>');out.querySelector('button').onclick=()=>{init();el('speed').onchange()};
+   const p=P[word];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[6]+'</p><p><b>'+p[7]+'</b></p>'+btn('New round','hot')+' '+btn('Replay these clues')+(document.body.classList?.contains('compact')?'':'<p><a href="#app">See what you earn on Day 7 in FORGED ↓</a></p>')+'<a href="matching-game.html" target="_blank" rel="noopener">Match all six pairs</a>');
+   out.querySelectorAll('button').forEach((button,j)=>button.onclick=()=>{init(j===1);el('speed').onchange();el('start').focus()});
   }})
  }
- init();el('speed').onchange=()=>txt('notice',el('speed').value==='0'?'Match the word to the piece of armor. No movement.':'Watch the '+['left','middle','right'][idx]+' marble.');if(matchMedia('(prefers-reduced-motion: reduce)').matches||!balls[0].animate)el('speed').value='0';if(!balls[0].animate)el('speed').disabled=true;el('speed').onchange();action('start',play)
+ init(true);el('speed').onchange=()=>{setInvite();txt('notice',el('speed').value==='0'?'Match the word to the piece of armor. No movement.':'Watch the '+['left','middle','right'][idx]+' marble.')};if(matchMedia('(prefers-reduced-motion: reduce)').matches||!balls[0].animate)el('speed').value='0';if(!balls[0].animate)el('speed').disabled=true;el('speed').onchange();action('start',play)
 }
 if(page===2){
  let open=[],busy=false,done=0,turns=0,run=0;
