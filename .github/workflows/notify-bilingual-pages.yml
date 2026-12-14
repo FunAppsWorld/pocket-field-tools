@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-moments-2026-12-14.txt"
       - 'coordination/indexnow-forged-grace-2026-12-13.txt'
       - 'coordination/indexnow-forged-luke-2026-12-13.txt'
       - 'coordination/indexnow-forged-dads-2026-12-13.txt'
@@ -130,6 +131,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "mens-bible-challenges/index.html": return base + "mens-bible-challenges/"
               if path == "reading-desk/index.html": return base + "reading-desk/"
               if path == "christmas-table/index.html": return base + "christmas-table/"
               if path == "oficina-br/index.html": return base + "oficina-br/"
@@ -191,6 +193,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-moments-2026-12-14.txt": set(["mens-bible-challenges/index.html","mens-bible-challenges/bible-questions-for-dads.html","mens-bible-challenges/christian-work-ethics.html","mens-bible-challenges/short-prayers-for-shift-workers.html","mens-bible-challenges/christian-marriage-conversation-starters.html","mens-bible-challenges/bible-true-or-false.html","mens-bible-challenges/christian-encouragement-texts.html","mens-bible-challenges/gospel-story-order-quiz.html","mens-bible-challenges/acts-of-service-for-men.html","mens-bible-challenges/bible-terms-for-beginners.html","mens-bible-challenges/sermon-application-challenges.html"]),
               "coordination/indexnow-forged-grace-2026-12-13.txt": set(["christmas-table/christmas-dinner-prayer.html","christmas-table/christmas-eve-bible-reading.html"]),
               "coordination/indexnow-forged-luke-2026-12-13.txt": set(["christmas-table/bible-words-matching-game.html","christmas-table/christmas-eve-bible-reading.html"]),
               "coordination/indexnow-forged-dads-2026-12-13.txt": set(["christmas-table/fatherhood-service-challenge.html","prayer-before-a-difficult-conversation.html"]),
