@@ -29,6 +29,7 @@ function tableDuel(round){
  }
  const rival=match?Number(match[1]):null;
  const here=new URL(location.href);
+ const rando=!here.searchParams.has('via') && (here.searchParams.get('utm_source')==='rando'||(!here.searchParams.has('utm_source') && /^https:\/\/(www\.)?rando\.gg\//i.test(document.referrer)));
  const joy=here.searchParams.get('utm_source')==='joystumble'||/^https:\/\/(www\.)?joystumble\.com\//i.test(document.referrer);
  const now=new Date();
  const until=now.getMonth()===11?25-now.getDate():-1;
@@ -64,7 +65,7 @@ function tableDuel(round){
   text((until>0?'Who could use a call before Christmas?':'Who could use a call today?')+' Pick a name. If you’re putting it off, start with Joshua 1:9 on courage.',extra);
   let go=make('a','Try Day 1 free in FORGED ↗',extra);
   let u=new URL(document.querySelector('a[data-store]').href);
-  u.searchParams.set('ct',rival!==null?'fgTableDuel':joy?'fgJoyQuiz':'fgQuizEnd');
+  u.searchParams.set('ct',rival!==null?'fgTableDuel':joy?'fgJoyQuiz':rando?'fgRandoQuiz':'fgQuizEnd');
   go.href=u.href;go.className='button';go.target='_blank';go.rel='noopener';
   hint('Bible plan for men · iPhone & iPad · Days 2–90 paid',extra);
   title.focus({preventScroll:true});box.scrollIntoView({block:'nearest'});
