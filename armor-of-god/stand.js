@@ -91,8 +91,9 @@ if(page===1){
 if(page===2){
  const via=params.get('via'), fromSlow=via==='slowden'||/^https:\/\/(www\.)?slowden\.com\//i.test(document.referrer);
  const fromYok=via==='yokily'||/^https:\/\/(www\.)?yokily\.com\//i.test(document.referrer);
+ const fromMap=via==='newgamemap'||/^https:\/\/(www\.)?newgamemap\.com\//i.test(document.referrer);
  const fromOpen=via==='openplayer'||/^https:\/\/(www\.)?openplayer\.one\//i.test(document.referrer);
- const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':'fgStand';
+ const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
  const link=document.querySelector('#app a.store');
  if(link){
   const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
@@ -174,7 +175,7 @@ if(page===2){
   return deck;
  }
  const incoming=params.get('board');
- let id=validBoard(incoming)?incoming:randomBoard();
+ let id=validBoard(incoming)?incoming:params.get('daily')==='1'?today():randomBoard();
  const label=()=>id.startsWith('r')?(id===incoming?'Friend’s board':'Practice board'):'Daily board · '+id;
  function deal(){
   stopQuiet();const token=++run;open=[];busy=false;done=turns=player=0;points=[0,0];answer('');score();
@@ -365,6 +366,34 @@ if(page===10){
  action('hide',()=>{mask.fill(true);paint()});action('show',()=>{mask.fill(false);paint()});paint()
 }
 if(page===11){
+ const date=el('meetingDate');
+ if(date){
+  const note=el('meetingText'),play=el('meetingPlay'),copyDate=el('meetingCopy');
+  const questions=[
+   'What fact would change someone’s plans if you told them today?',
+   'Who deserves credit for something you were thanked for?',
+   'Which conversation could begin with a question instead of a defense?',
+   'Where have you been assuming the worst before hearing the whole story?',
+   'What helps you remember God’s mercy after you let someone down?',
+   'Which words from this passage would you want to remember under pressure?'
+  ];
+  function prepare(){
+   const day=date.value,d=new Date(day+'T12:00:00Z');
+   const ok=/^20\d\d-\d\d-\d\d$/.test(day)&&Number.isFinite(+d)&&d.toISOString().slice(0,10)===day;
+   copyDate.disabled=!ok;play.hidden=!ok;txt('meetingQuestion','');txt('meetingStatus','');
+   if(!ok){note.value='';play.removeAttribute('href');txt('meetingStatus','Choose a valid date from 2000 through 2099.');return}
+   const i=Math.floor(+d/86400000)%6;
+   const url=base+'matching-game.html?via=group&board='+day;
+   play.href=url;
+   note.value='Before we meet on '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'})+', try six pairs from Ephesians 6. How few turns can you manage? Bring your first score and keep the card locations to yourself.\n'+url;
+   txt('meetingQuestion','Read Ephesians '+P[i][2]+' together. '+questions[i]);
+  }
+  date.value=ymd(new Date());date.oninput=prepare;prepare();
+  copyDate.onclick=async()=>{
+   try{await navigator.clipboard.writeText(note.value);txt('meetingStatus','Invitation copied.')}
+   catch{note.focus();note.select();txt('meetingStatus','Copy the selected invitation.')}
+  };
+ }
  const dest=base+'marbles.html?via=partner';
  const copy=[
  'Can you track one marble through eight swaps? Pause at ten seconds and pick a word before you read Ephesians 6:16. Try the free Stand Firm Bible game from Honest Little Apps. No account needed. '+dest,
