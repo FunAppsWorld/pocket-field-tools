@@ -1,0 +1,5 @@
+# FORGED · Can you still name the pair with the cards gone?
+
+Reserved Dec 14, 2026 at 13:42 Toronto · FORGED 6794772046 only · $0. Reserve armor-of-god/matching-game.html and page 2 of stand.js for a short optional memory check after the last match. [SlowDen](https://slowden.com/games/armor-of-god-six-pairs/) already has a live player. No resubmission. Reserve one [Dledir Standard](https://dledir.com/submit) native maker suggestion of Six Pairs subject to live duplicate check and synchronized daily play. No prior matching pitch located. Preserve local-day and friend layouts. No badge, paid slot or commissions.
+
+Measure attributable first downloads per eligible player, fallback distinct Apple exits per finished board. Baseline numerators and denominators unavailable. Compare sequential 28-day periods if available, require at least five attributable first downloads and credible non-test exposure before replication. New release and overlapping changes limit inference. Exclude QA, previews and bots. Review Dec 16, Dec 21, Dec 28–Jan 11.
