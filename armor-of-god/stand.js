@@ -90,7 +90,8 @@ if(page===1){
 }
 if(page===2){
  const via=params.get('via'), fromSlow=via==='slowden'||/^https:\/\/(www\.)?slowden\.com\//i.test(document.referrer);
- const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':'fgStand';
+ const fromYok=via==='yokily'||/^https:\/\/(www\.)?yokily\.com\//i.test(document.referrer);
+ const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':'fgStand';
  const link=document.querySelector('#app a.store');
  if(link){
   const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
@@ -101,13 +102,55 @@ if(page===2){
   }
  }
  if(window.self!==window.top)document.body.classList.add('in-player');
+
+ let interval=null;
+ function stopQuiet(){
+  if(interval!==null)clearInterval(interval);
+  interval=null;
+  if(el('quiet'))el('quiet').hidden=true;
+ }
+ function lastPrayer(p){
+  if(!el('quiet')||!link)return;
+  const start=el('quiet-start'),clock=el('quiet-clock'),next=el('quiet-next'),exit=el('quiet-store');
+  el('quiet').hidden=false;next.hidden=true;clock.hidden=true;
+  txt('quiet-words',p[9]);
+  txt('quiet-heading',duo?'Before you pass the phone back':'Before you shuffle again');
+  txt('quiet-start','Take a quiet minute');
+  txt('quiet-take',p[7]);
+  exit.href=link.href;
+  if(window.self!==window.top){exit.target='_blank';exit.rel='noopener'}
+  let left=60000,end=0;
+  function paint(){
+   const sec=Math.ceil(left/1000);
+   clock.textContent=sec===60?'1:00':'0:'+String(sec).padStart(2,'0');
+  }
+  function tick(){
+   left=Math.max(0,end-Date.now());paint();
+   if(!left){
+    clearInterval(interval);interval=null;
+    next.hidden=false;clock.hidden=true;
+    txt('quiet-start','Pray again');
+   }
+  }
+  start.onclick=()=>{
+   if(interval!==null){
+    tick();if(!left)return;
+    clearInterval(interval);interval=null;
+    txt('quiet-start','Resume');return;
+   }
+   if(!left)left=60000;
+   clock.hidden=false;next.hidden=true;paint();
+   txt('quiet-start','Pause');end=Date.now()+left;
+   interval=setInterval(tick,250);
+  }
+ }
  const mode=el('duo');
  let duo=!!mode&&params.get('players')==='2',open=[],busy=false,done=0,turns=0,run=0,points,player;
  function score(){
   txt('score',duo?'A '+points[0]+' · B '+points[1]+(done<6?'  /  '+(busy?'Pass to ':'Turn for ')+('AB'[player]):'  /  Final'):done+' of 6 pairs · '+turns+(turns===1?' turn':' turns'));
  }
  function deal(){
-  const token=++run;open=[];busy=false;done=turns=player=0;points=[0,0];answer('');score();
+  stopQuiet();const token=++run;open=[];busy=false;done=turns=player=0;points=[0,0];answer('');score();
   if(mode){
    mode.setAttribute('aria-pressed',String(duo));el('solo').setAttribute('aria-pressed',String(!duo));
    txt('rule',duo?'One try each, even after a match. Let both players see the cards before you pass.':'Flip two cards. Match each piece of armor to its meaning in six turns for a perfect round.');
@@ -138,6 +181,7 @@ if(page===2){
    if(done===6){
     const result=duo?(points[0]===points[1]?'A draw.':'Player '+(points[0]>points[1]?'A':'B')+' wins.'):'Six pairs in '+turns+' turns.';
     answer('<h2>'+result+'</h2>'+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
+    lastPrayer(p);
     action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. Can you beat that?',invite));
    }else if(duo){
     busy=true;player=1-player;
