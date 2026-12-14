@@ -34,7 +34,7 @@ if(page===1){
  }
  async function play(){
   let n=game;el('start').hidden=true;el('speed').disabled=true;
-  const speed=+el('speed').value;
+  const speed=balls[0].animate?+el('speed').value:0;
   let swaps=speed===0?0:speed===1100?4:8;
   let cur=idx;
   for(let k=0;k<swaps;k++){let a=k===0?idx:pick(slots),b=(a+1+Math.floor(2*Math.random()))%3;
@@ -50,10 +50,10 @@ if(page===1){
   else txt('notice','Where did the gold marble finish?')
   keys.forEach((b,i)=>{b.disabled=false;b.textContent=P[answers[i]][0];b.onclick=()=>{
    balls[idx].classList.add('lit');keys.forEach(x=>x.disabled=true);txt('notice',i===cur?'You found it.':'It was '+['on the left.','in the middle.','on the right.'][cur]);
-   const p=P[word];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[6]+'</p><p><b>'+p[7]+'</b></p>'+btn('Play again','hot')+' <a class="button" href="matching-game.html">Match all six</a>');out.querySelector('button').onclick=init;
+   const p=P[word];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[6]+'</p><p><b>'+p[7]+'</b></p>'+btn('Play again','hot')+' <a class="button" href="matching-game.html">Match all six</a>');out.querySelector('button').onclick=()=>{init();el('speed').onchange()};
   }})
  }
- init();if(matchMedia('(prefers-reduced-motion: reduce)').matches||!balls[0].animate)el('speed').value='0';action('start',play)
+ init();el('speed').onchange=()=>txt('notice',el('speed').value==='0'?'Match the word to the piece of armor. No movement.':'Watch the '+['left','middle','right'][idx]+' marble.');if(matchMedia('(prefers-reduced-motion: reduce)').matches||!balls[0].animate)el('speed').value='0';if(!balls[0].animate)el('speed').disabled=true;el('speed').onchange();action('start',play)
 }
 if(page===2){
  let open=[],busy=false,done=0,turns=0,run=0;
@@ -66,7 +66,7 @@ if(page===2){
    let a=open[0],first=all('#grid button')[a];turns++;
    if(data[a]%6===k%6){done++;b.disabled=first.disabled=true;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');open=[];let p=P[k%6];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[7]+'</p>'+(done===6?'<p>Six pairs in '+turns+' turns. Can a friend beat that?</p>':''));if(done===6)action('share',()=>share('Six pairs took me '+turns+' turns. Can you beat that?',here+'?via=friend'))}
    else{busy=true;setTimeout(()=>{if(token!==run)return;b.textContent=i+1;first.textContent=a+1;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');open=[];busy=false},1250)}
-   txt('score',done+' of 6 pairs · '+turns+' turns')
+   txt('score',done+' of 6 pairs · '+turns+(turns===1?' turn':' turns'))
   }
  });action('share',()=>share('Can you find six Bible pairs in fewer than 15 turns?',here+'?via=friend'))}
  action('reset',deal);deal()
@@ -78,7 +78,7 @@ if(page===3){
  const D=P.map(p=>[p[0],p[2],p[7]]).concat([['Prayer','6:18–20','Ask a friend what to pray for. Check back in a week.']]);
  const start=el('date');let saved=null;
  try{saved=localStorage.getItem('stand-start')}catch{}
- start.value=params.get('date')||saved||ymd(new Date());if(!start.value||!start.checkValidity())start.value=ymd(new Date());
+ start.value=params.get('date')||saved||ymd(new Date());if(!start.value||!start.validity.valid)start.value=ymd(new Date());
  function plan(){
  if(!start.value||!start.checkValidity()){start.reportValidity();el('save').hidden=true;return}
  let s=start.value,ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Stand Firm//EN','CALSCALE:GREGORIAN'];
@@ -160,4 +160,24 @@ if(page===10){
  function paint(){all('.mask button').forEach((b,i)=>{b.textContent=mask[i]?line[i].split(' ').map(w=>w[0]+'…').join(' '):line[i];b.setAttribute('aria-pressed',mask[i]);b.setAttribute('aria-label',mask[i]?'Reveal phrase '+(i+1):line[i]+', hide phrase')});txt('count',mask.filter(Boolean).length+' of 4 phrases covered')}
  all('.mask button').forEach((b,i)=>b.onclick=()=>{mask[i]=!mask[i];paint()});
  action('hide',()=>{mask.fill(true);paint()});action('show',()=>{mask.fill(false);paint()});paint()
+}
+if(page===11){
+ const dest=base+'marbles.html?via=partner';
+ const copy=[
+ 'Can you track one marble through eight swaps? Pause at ten seconds and pick a word before you read Ephesians 6:16. Try the free Stand Firm Bible game from Honest Little Apps. No account needed. '+dest,
+ 'Can you track the gold marble when it turns silver? Try a round before we meet. '+dest,
+ 'Read Ephesians 6:10–20. What does Paul want his friends to pray for while he is in chains? Check your answer in the free six-question quiz from Honest Little Apps. '+base+'bible-quiz.html?via=partner',
+ '<iframe src="'+dest+'&amp;compact=1" title="Follow the gold marble — Ephesians 6 game" loading="lazy" width="100%" height="790" style="border:0"></iframe>\\n<a href="'+dest+'">Open the free marble game in a new page</a>',
+ 'FORGED: Daily Bible for Men, from Honest Little Apps. Day 1, Bible Basics and Bible Words are free on iPhone and iPad. Days 2–90 require Premium. https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgStandRef&mt=8',
+ 'Bring a Bible and a story about a time someone else deserved the credit. We’ll look at Ephesians 6:14 and try one sentence you could say before the meeting ends. '+base+'give-credit.html?via=partner'
+ ];
+ function sync(){el('copy').value=copy[+el('format').value].replace('\\n','\n');txt('copied','')}
+ el('format').onchange=sync;sync();
+ action('copyButton',async()=>{try{await navigator.clipboard.writeText(el('copy').value);txt('copied','Copied.')}catch{el('copy').select();txt('copied','Select Copy to keep this text.')}})
+}
+if(typeof cam==='string'){
+ all('a[href]').forEach(a=>{const href=a.getAttribute('href');if(/^(?:[a-z0-9-]+\.html|\.\/)(?:\?|$)/.test(href)){const u=new URL(a.href);if(!u.searchParams.has('via'))u.searchParams.set('via',params.get('via'));a.href=u.toString()}})
+}
+if(page===1&&params.get('compact')==='1'&&window.self!==window.top){
+ document.body.classList.add('compact');all('a').forEach(a=>{a.target='_blank';a.rel='noopener'})
 }
