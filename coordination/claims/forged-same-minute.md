@@ -1,0 +1,4 @@
+# FORGED 6794772046 · Same minute
+Reserved 2026-12-13 19:39 Toronto, $0. Common Table silent-prayer-timer.html, its shelf tile, sitemap and timed friend invitation. Existing Joystumble quiz → Common Table and family walk → timer. Men who promised a friend they would pray can agree on one real minute across time zones without exchanging a prayer request on the site. No separate landing page.
+
+Compare Apple first-time downloads per eligible visitor to prior solo timer, equal windows where available. Baseline count and denominator unknown. Fallback to unique store exits per completion if observable. Existing ft26table and ft26share pools cannot isolate this update. Exclude internal tests, bots, previews and QA. Require five attributable first downloads plus a credible comparison before repeating. Delivery Dec 15, traffic Dec 20, download and paid review Dec 27–Jan 10 via Common Table checks.
