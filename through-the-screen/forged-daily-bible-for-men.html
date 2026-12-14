@@ -53,16 +53,47 @@
 <details id="neighbor-key"><summary>See the clue in verses 34–37</summary>
 <p>The Samaritan bandaged the man’s wounds, took him to an inn and paid for his care. Jesus turns the question around. The lawyer asks who his neighbor is. Jesus asks who <em>acted</em> as a neighbor. The answer is the one who showed mercy.</p>
 <p><strong>Before your next errand</strong>, think of someone who can’t get out today. Try a specific offer. “I’m heading to the store at four. Can I pick anything up for you?”</p></details>
+<details id="two-denarii" style="margin:1.2rem 0;border:1px solid #889578;border-radius:14px;padding:1rem;background:#fffdf4;scroll-margin-top:1rem">
+<summary style="cursor:pointer;font-size:1.12rem"><strong>How much did the Good Samaritan pay?</strong></summary>
+<p>In <a href="https://ebible.org/eng-web/LUK10.htm">Luke 10:35</a>, the innkeeper gets two denarii. A denarius was a Roman silver coin. In <a href="https://ebible.org/eng-web/MAT20.htm">Matthew 20:2</a>, a vineyard owner agrees to pay a worker one denarius for the day.</p>
+<p><strong>At that rate, how many days of work did the Samaritan leave on the counter?</strong></p>
+<div class="linkline" id="coin-choices" hidden><button type="button">Half a day</button><button type="button">Two days</button><button type="button">A week</button></div>
+<p role="status" id="coin-hint"></p>
+<details id="coin-answer"><summary style="cursor:pointer"><strong>Check the answer. Was the bill settled?</strong></summary>
+<p>Two days’ wages at the vineyard rate. Luke never gives the final bill. The Samaritan promises to come back and cover any extra cost. The two coins tell us what he left that morning. The promise tells us what he was willing to risk.</p>
+<p><strong>Before you say “let me know” today</strong>, pick a time to check back. “I can bring dinner tonight. Can I call Thursday to see what you still need?”</p>
+<p>For two readers, swap roles. One plays the innkeeper, the other the traveler. Which part of the arrangement would you want in writing?</p>
+</details>
+<p><a href="https://funappsworld.github.io/pocket-field-tools/through-the-screen/forged-daily-bible-for-men.html?via=two-readers#two-denarii">Question link for a reading partner ↗</a></p>
+</details>
+<script>
+(()=>{
+ const box=document.getElementById('two-denarii'), choices=document.getElementById('coin-choices'), solution=document.getElementById('coin-answer'), hint=document.getElementById('coin-hint');
+ const openFromLink=()=>{if(location.hash==='#two-denarii')box.open=true};
+ openFromLink();
+ window.addEventListener('hashchange',openFromLink);
+ choices.hidden=false;
+ choices.querySelectorAll('button').forEach((button,i)=>button.addEventListener('click',()=>{
+  solution.open=i===1;
+  hint.textContent=['Half a day would earn half a coin. How long for two whole coins?', 'Right. Now look at what he promises on his way out.', 'A week of seven paid days would earn seven coins. Try again.'][i];
+ }));
+})();
+</script>
 <div style="display:flex;gap:1rem;align-items:center;margin-top:1rem;flex-wrap:wrap">
 <img width="74" height="160" loading="lazy" style="max-width:74px;height:auto;border-radius:9px" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/27/c4/9d27c459-b3f2-341b-2001-13582e896449/02_the_brief_scripture.png/600x1300bb.webp" alt="The Scripture brief in FORGED on iPhone">
-<div style="flex:1 1 13rem"><strong>Stuck on a word in a FORGED lesson?</strong>
-<p>Tap it for a plain-English explanation. Bible Words has over 100 entries. Bible Basics and Day 1 are free too.</p>
-<a class="btn" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=sg-bible-words&amp;mt=8">Get FORGED for free on the App Store ↗</a>
+<div style="flex:1 1 13rem"><strong>What if the next word stops you mid-verse?</strong>
+<p>In FORGED, tap a Bible word in a lesson for a plain-English explanation. Bible Words includes over 100 entries. Try the free Day 1 lesson on Joshua 1:9.</p>
+<a class="btn" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=sg-bible-words&amp;mt=8">Start Day 1 free on the App Store ↗</a>
 <p><small>iPhone and iPad · Days 2–90 require Premium.</small></p>
-<details><summary>US and Canadian Premium prices</summary><p>US$10.99 monthly, US$69.99 annually or US$149.99 lifetime.<br>CA$14.99 monthly, CA$99.99 annually or CA$199.99 lifetime.</p></details></div></div></div>
+<details><summary>US and Canadian Premium prices</summary><p>US$10.99 monthly, US$69.99 annually or US$149.99 lifetime.<br>CA$14.99 monthly, CA$99.99 annually or CA$199.99 lifetime. Check your App Store for current prices.</p></details></div></div></div>
 </section>
 <script>
 (()=>{
+ if(location.hash==='#two-denarii' && new URLSearchParams(location.search).get('via')==='two-readers'){
+  const a=document.querySelector('#bible-words a.btn'), url=new URL(a.href);
+  url.searchParams.set('ct','fgTwoCoins');
+  a.href=url.href;
+ }
  const test=document.getElementById('neighbor-test'),key=document.getElementById('neighbor-key'),reply=document.getElementById('neighbor-reply');
  test.querySelectorAll('button').forEach((button,i)=>button.addEventListener('click',()=>{
   reply.textContent=i?'Yes. He made sure the man would still have help after he left.':'All three saw him. What did one of them arrange for the next day?';
