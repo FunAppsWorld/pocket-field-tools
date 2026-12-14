@@ -363,7 +363,45 @@ if(page===10){
  let line=['Finally,','be strong in the Lord','and in the strength','of his might.'],mask=[false,false,false,false];
  function paint(){all('.mask button').forEach((b,i)=>{b.textContent=mask[i]?line[i].split(' ').map(w=>w[0]+'…').join(' '):line[i];b.setAttribute('aria-pressed',mask[i]);b.setAttribute('aria-label',mask[i]?'Reveal phrase '+(i+1):line[i]+', hide phrase')});txt('count',mask.filter(Boolean).length+' of 4 phrases covered')}
  all('.mask button').forEach((b,i)=>b.onclick=()=>{mask[i]=!mask[i];paint()});
- action('hide',()=>{mask.fill(true);paint()});action('show',()=>{mask.fill(false);paint()});paint()
+ action('hide',()=>{mask.fill(true);paint()});action('show',()=>{mask.fill(false);paint()});paint() 
+ const exit=document.querySelector('#app a.store');
+ if(exit&&el('verse-codes')){
+  const source=location.origin==='https://rssamp.com'&&location.pathname==='/api/frame'&&[base+'verse-practice.html?via=reader',base+'verse-practice.html?via=reader#relay'].includes(params.get('u'))?'fgStandRSS':cam;
+  if(typeof source==='string'){
+   const u=new URL('https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgStand&mt=8');
+   u.searchParams.set('ct',source);
+   exit.href=u.href;
+   const png=JSON.parse(el('verse-codes').textContent)[source];
+   if(png&&el('qr')){el('qr').src=png;el('qr').alt='Scan to open FORGED in the App Store'}
+  }
+  if(window.top!==window.self){exit.target='_blank';exit.rel='noopener'}
+ }
+ if(el('relay-start')){
+  const rounds=[
+   ['Reader A starts','Read the opening aloud. Reader B, finish the verse before looking.','Finally, be strong in the Lord','and in the strength of his might.'],
+   ['Reader B starts','Read the ending first. Reader A, supply the missing opening.','and in the strength of his might.','Finally, be strong in the Lord'],
+   ['Both readers','Look away from the screen. Take turns saying the whole line. Listen for who gives the strength.','Ephesians 6:10',line.join(' ')]
+  ];
+  const practice=el('solo-verse'),start=el('relay-start'),leave=el('relay-exit');
+  function endRelay(){
+   answer('');practice.hidden=false;start.hidden=false;leave.hidden=true;
+   mask.fill(false);paint();start.focus()
+  }
+  function round(i){
+   const [title,task,cue,reply]=rounds[i];
+   answer('<p class="cap">Round '+(i+1)+' of 3 · '+title+'</p><p>'+task+'</p><blockquote>'+cue+'</blockquote>'+btn(i===2?'Check the whole verse':'Check the missing words','hot'),true);
+   out.querySelector('button').onclick=()=>{
+    const last=i===2;
+    answer('<p class="cap">'+(last?'Ephesians 6:10 · WEB':'Missing words')+'</p><blockquote>'+reply+'</blockquote>'+
+     (last?'<h2>Where do you need that strength today?</h2><p>Name one conversation you’re putting off. Ask your partner to pray for you before it starts.</p><p>On your own, bring that conversation to the quiet prayer on free Day 1 in FORGED. Days 2–90 require Premium.</p><a class="button hot" href="#app">See Day 1 and prices ↓</a>':btn(i===0?'Switch readers':'Try without hints','hot')),true);
+    if(!last)out.querySelector('button').onclick=()=>round(i+1);
+   }
+  }
+  start.onclick=()=>{practice.hidden=true;start.hidden=true;leave.hidden=false;round(0)};
+  leave.onclick=endRelay;
+  action('share',()=>share('Can you say Ephesians 6:10 from the ending alone? Let’s switch halves and try it together.',here+'?via=pair#relay'));
+ }
+
 }
 if(page===11){
  const date=el('meetingDate');
