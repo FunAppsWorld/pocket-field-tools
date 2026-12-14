@@ -1,0 +1,163 @@
+const P=[["Truth","Belt","6:14","A mistake at work","You said the file was with the client. It was still in your drafts. What can you say without making someone else chase the story?","I told you it went out. I was wrong. I’m sending it now and I’ll forward the receipt.","Paul fastens truth around the waist. Earlier he asks neighbours to speak truth because they belong to each other (4:25). Give the person making plans the fact they need.","Correct one detail before the next meeting.","Tell it straight.","Lord, give me the courage to correct the story while it still costs me something."],["Righteousness","Breastplate","6:14","Credit went to me","The team congratulates you for a fix a quieter colleague found. Nobody else was on the call. What could you put on the record?","The fix came from Sam. I ran the final test. Sam, would you show us how you spotted it?","The breastplate points to righteousness. In 4:24, Paul connects doing right to a renewed life. Giving credit in the same room where you received it makes the correction visible.","Give the right person credit where others heard the praise.","Give credit back.","God, help me do right by the person who may never find out what I said."],["Peace","Shoes","6:15","A cold silence","You and a friend have traded clipped messages since Saturday. You still disagree. Is there an opening for a conversation?","I was sharp with you on Saturday. I’m sorry. Would a call after dinner work for you?","Paul pictures feet ready with the good news of peace. Ephesians 2:14–18 describes Christ making peace across a divide. Take responsibility for your part and leave the other person free to decline.","Offer one unhurried conversation if it is safe and welcome.","Leave room to listen.","Jesus, slow my first reply. Help me hear the part I missed."],["Faith","Shield","6:16","Still waiting","You asked for help. Three hours later the message still has no reply. How much of the story do you actually know?","I know I haven’t heard back. I don’t know why. I can pray for my friend while I wait.","The shield in verse 16 is faith. The prayer in 3:16–17 places trust in Christ. A quiet phone tells you very little about a friendship. Resist putting words in somebody else’s mouth.","Pray for the person once before checking for a reply.","Pray while you wait.","Lord, I trust you with what I cannot see. Look after my friend today."],["Salvation","Helmet","6:17","I missed a week","A week slipped by without opening your Bible. Now you feel you need to make up seven days before you can pray. Where do you begin?","God, I’m here. Thank you for meeting me today. Help me start with one passage.","Ephesians 2:8–10 puts grace before the good work that follows. The helmet names salvation. Read those verses once and notice who gives the gift.","Read Ephesians 2:8–10 before setting a new goal.","Begin with grace.","Father, thank you for grace. Show me one good thing I can do with this day."],["God’s word","Sword of the Spirit","6:17","An argument online","You have a verse ready to paste under a stranger’s post. Would the rest of the paragraph change how you use it?","I’m going to read the lines around that verse first. I may have missed your point.","Paul identifies the sword of the Spirit with God’s word. Verse 18 moves straight into prayer. Read 4:29 alongside the message you were about to send. Who would it help?","Read the whole paragraph before you quote a line.","Read the next line.","Holy Spirit, help me hear Scripture before I use it in a reply."]],Q=[["In chains, what does Paul specifically ask his readers to pray for?",["A shorter sentence","Words and boldness to speak","A visit from an old friend"],1,"6:19–20","He asks for the words and courage to make the good news known. The passage says nothing about shortening his sentence."],["Where does the opening line locate strength?",["In the Lord","In a longer streak","In the size of the group"],0,"6:10","Paul starts with the Lord’s strength. The list of things to put on comes later."],["What does Paul rule out as the enemy in verse 12?",["Evil","Spiritual forces","Flesh and blood"],2,"6:12","The person who annoyed you this morning is a human being. Paul describes a spiritual struggle."],["Which instruction keeps returning in verses 11, 13 and 14?",["Run","Stand","Hide"],1,"6:11–14","Watch how often the passage returns to holding your ground. Read those three verses aloud."],["Which two pieces appear together in a single verse?",["Helmet and sword","Shoes and belt","Shield and breastplate"],0,"6:17","Verse 17 names salvation and then the word of God. The shield appears one verse earlier."],["How wide is the circle of prayer in verse 18?",["Paul alone","Leaders alone","All the saints"],2,"6:18","Paul asks for persevering prayer for all the saints before mentioning his own particular request."]];
+'use strict';
+const el=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)],page=+document.body.dataset.page,work=el('tool'),out=el('result'),params=new URLSearchParams(location.search),base='https://funappsworld.github.io/pocket-field-tools/armor-of-god/',here=document.querySelector('link[rel=canonical]').href;
+const pick=(list)=>Math.floor(Math.random()*list.length),shuffle=arr=>{for(let i=arr.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[arr[j],arr[i]]=[arr[i],arr[j]]}return arr};
+const param=k=>Math.max(0,Math.min(5,parseInt(params.get(k),10)||0));
+const options=()=>P.map((p,i)=>'<option value="'+i+'">'+p[0]+' · '+p[2]+'</option>').join('');
+const btn=(txt,cls='')=>'<button type="button" class="'+cls+'">'+txt+'</button>';
+const answer=(html,focus=false)=>{out.innerHTML=html;if(focus)out.focus()};
+const txt=(id,value)=>el(id).textContent=value;
+const action=(id,fn)=>el(id).onclick=fn;
+function showShare(t,u){el('shareText').value=t+'\n'+u;el('shareBox').hidden=false;el('shareText').select()}
+async function share(t,u){try{if(navigator.share){await navigator.share({text:t,url:u});return}await navigator.clipboard.writeText(t+'\n'+u);txt('status','Copied. You can paste it into a message.')}catch(e){if(e.name!=='AbortError')showShare(t,u)}}
+const cam=({youtube:'fgStandYT',video:'fgStandYT',pair:'fgStandPair',friend:'fgStandPair',group:'fgStandPair',reader:'fgStandRSS',feed:'fgStandRSS',calendar:'fgStandCal',partner:'fgStandRef'})[params.get('via')];
+if(typeof cam==='string'){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',cam);a.href=u.toString()});if(el('qr'))el('qr').alt='Standard FORGED Day 1 App Store link'}
+action('share',()=>share(document.querySelector('h1').textContent+' Try this free Ephesians 6 activity with me.',here+'?via=friend'));
+const ref=(p)=>'<p class="cap">'+p[1]+' · Ephesians '+p[2]+'</p>';
+if(page===0){
+ function choose(i){
+  let p=P[i];all('.choices button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+  answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[4]+'</p><blockquote>“'+p[5]+'”</blockquote><p>'+p[6]+'</p><p><b>Try this today</b><br>'+p[7]+'</p><a href="phone-wallpaper.html?piece='+i+'">Save this reminder on your phone →</a>');
+  action('share',()=>share(p[4],base+'?piece='+i+'&via=friend'))
+ }
+ all('.choices button').forEach((b,i)=>b.onclick=()=>choose(i));choose(param('piece'))
+}
+if(page===1){
+ let slots,word,idx,order,fast,game=0;
+ const balls=all('.track i'),keys=all('.slots button'),xs=[16.67,50,83.33];
+ function position(ball,slot){ball.style.left=xs[slot]+'%';ball.style.top='50%'}
+ function init(){
+  ++game;slots=[0,1,2];order=shuffle([0,1,2,3,4,5]).slice(0,3);idx=pick(slots);word=order[idx];answer('');
+  balls.forEach((b,i)=>{position(b,i);b.classList.toggle('lit',idx===i)});
+  keys.forEach((b,i)=>{b.textContent=['Left','Middle','Right'][i];b.disabled=true});
+  txt('notice','Watch the '+['left','middle','right'][idx]+' marble.');el('start').hidden=false;el('speed').disabled=false;txt('start','Start round')
+ }
+ async function play(){
+  let n=game;el('start').hidden=true;el('speed').disabled=true;
+  const speed=+el('speed').value;
+  let swaps=speed===0?0:speed===1100?4:8;
+  let cur=idx;
+  for(let k=0;k<swaps;k++){let a=k===0?idx:pick(slots),b=(a+1+Math.floor(2*Math.random()))%3;
+   let A=balls[slots[a]],B=balls[slots[b]];
+   if(k===0){balls.forEach(v=>v.classList.remove('lit'))}
+   txt('notice','Swap '+(k+1)+' of '+swaps);
+   const arc=(ball,l,r,d)=>ball.animate(Array.from({length:25},(_,i)=>{let v=i/24;return {left:(xs[l]+v*(xs[r]-xs[l]))+'%',top:(50+d*30*Math.sin(Math.PI*v))+'%'}}),{duration:speed,easing:'ease-in-out'}).finished;
+   await Promise.all([arc(A,a,b,-1),arc(B,b,a,1)]);if(n!==game)return;
+   position(A,b);position(B,a);[slots[a],slots[b]]=[slots[b],slots[a]];cur=slots.indexOf(idx)
+  }
+  let answers=shuffle(order.slice());let loc=answers.indexOf(word);[answers[loc],answers[cur]]=[answers[cur],answers[loc]];
+  if(!swaps){balls.forEach(v=>v.classList.remove('lit'));txt('notice','Which word belongs with the '+P[word][1].toLowerCase()+'?')}
+  else txt('notice','Where did the gold marble finish?')
+  keys.forEach((b,i)=>{b.disabled=false;b.textContent=P[answers[i]][0];b.onclick=()=>{
+   balls[idx].classList.add('lit');keys.forEach(x=>x.disabled=true);txt('notice',i===cur?'You found it.':'It was '+['on the left.','in the middle.','on the right.'][cur]);
+   const p=P[word];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[6]+'</p><p><b>'+p[7]+'</b></p>'+btn('Play again','hot')+' <a class="button" href="matching-game.html">Match all six</a>');out.querySelector('button').onclick=init;
+  }})
+ }
+ init();if(matchMedia('(prefers-reduced-motion: reduce)').matches||!balls[0].animate)el('speed').value='0';action('start',play)
+}
+if(page===2){
+ let open=[],busy=false,done=0,turns=0,run=0;
+ function deal(){run++;let token=run;open=[];busy=false;done=turns=0;answer('');txt('score','0 pairs · 0 turns');
+ let data=shuffle(Array.from({length:12},(_,i)=>i));
+ el('grid').innerHTML=data.map((k,i)=>btn(String(i+1))).join('');
+ all('#grid button').forEach((b,i)=>b.onclick=()=>{
+  if(busy||open.includes(i)||b.disabled)return;let k=data[i];b.textContent=P[k%6][k<6?1:0];b.setAttribute('aria-pressed','true');open.push(i);
+  if(open.length===2){
+   let a=open[0],first=all('#grid button')[a];turns++;
+   if(data[a]%6===k%6){done++;b.disabled=first.disabled=true;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');open=[];let p=P[k%6];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[7]+'</p>'+(done===6?'<p>Six pairs in '+turns+' turns. Can a friend beat that?</p>':''));if(done===6)action('share',()=>share('Six pairs took me '+turns+' turns. Can you beat that?',here+'?via=friend'))}
+   else{busy=true;setTimeout(()=>{if(token!==run)return;b.textContent=i+1;first.textContent=a+1;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');open=[];busy=false},1250)}
+   txt('score',done+' of 6 pairs · '+turns+' turns')
+  }
+ });action('share',()=>share('Can you find six Bible pairs in fewer than 15 turns?',here+'?via=friend'))}
+ action('reset',deal);deal()
+}
+const pad=n=>('0'+n).slice(-2);
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const dateAt=(s,k)=>{let d=new Date(s+'T12:00:00');d.setDate(d.getDate()+k);return d};
+if(page===3){
+ const D=P.map(p=>[p[0],p[2],p[7]]).concat([['Prayer','6:18–20','Ask a friend what to pray for. Check back in a week.']]);
+ const start=el('date');let saved=null;
+ try{saved=localStorage.getItem('stand-start')}catch{}
+ start.value=params.get('date')||saved||ymd(new Date());if(!start.value||!start.checkValidity())start.value=ymd(new Date());
+ function plan(){
+ if(!start.value||!start.checkValidity()){start.reportValidity();el('save').hidden=true;return}
+ let s=start.value,ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Stand Firm//EN','CALSCALE:GREGORIAN'];
+ try{localStorage.setItem('stand-start',s)}catch{}
+ el('list').innerHTML=D.map(([title,verse,act],i)=>{
+  let d=dateAt(s,i),day=ymd(d).replace(/-/g,''),url=base+(i<6?'?via=calendar&piece='+i:'prayer.html?via=calendar');
+  ics.push('BEGIN:VEVENT','UID:stand'+day+'-'+i+'@funappsworld.github.io','DTSTAMP:20261214T060000Z','DTSTART;VALUE=DATE:'+day,'DTEND;VALUE=DATE:'+ymd(dateAt(s,i+1)).replace(/-/g,''),'TRANSP:TRANSPARENT','SUMMARY:Stand firm - '+title+' (Ephesians '+verse+')','DESCRIPTION:'+act.replaceAll(',','\\,')+'\\n'+url,'URL:'+url,'END:VEVENT');
+  return '<label class="day"><input type="checkbox"><span><span class="cap">'+d.toLocaleDateString('en',{weekday:'short',month:'short',day:'numeric'})+' · Ephesians '+verse+'</span><b>'+title+'</b><br>'+act+'</span></label>'
+ }).join('');ics.push('END:VCALENDAR');
+ let folds=ics.map(row=>{let acc='',line='';for(const c of row){if(new TextEncoder().encode(line+c).length>73){acc+=line+'\r\n ';line=''}line+=c}return acc+line});
+ if(el('save').href.startsWith('blob:'))URL.revokeObjectURL(el('save').href);
+ el('save').href=URL.createObjectURL(new Blob([folds.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));el('save').hidden=false;
+ all('#list input').forEach((a,i)=>{let k='stand-'+s+'-'+i;try{a.checked=localStorage.getItem(k)==='1'}catch{}a.onchange=()=>{try{localStorage.setItem(k,a.checked?'1':'0')}catch{txt('status','Your browser can only keep these marks for this session.')}score()}});score();
+ action('share',()=>share('Read Ephesians for a week with me, starting '+s+'?',here+'?via=friend&date='+s))
+ }
+ function score(){txt('progress',all('#list input:checked').length+' of 7 complete')}
+ start.onchange=plan;plan()
+}
+if(page===4){
+ let c=el('art'),ctx=c.getContext('2d');el('line').value=param('piece');
+ function draw(){
+ let p=P[+el('line').value],colors=[['#101115','#64351c','#ffc47e','#fff0d8'],['#08131c','#24445c','#a4d8ff','#ecf6ff'],['#161813','#3b513e','#d6d695','#fdfbe7']][+el('tone').value];
+ let g=ctx.createRadialGradient(645,1400,0,645,1400,1440);g.addColorStop(0,colors[1]);g.addColorStop(1,colors[0]);ctx.fillStyle=g;ctx.fillRect(0,0,1290,2796);ctx.textAlign='center';ctx.fillStyle=colors[2];ctx.strokeStyle=colors[2];ctx.lineWidth=3;
+ for(let i=0;i<15;i++){ctx.globalAlpha=.04+.019*i;ctx.beginPath();ctx.arc(645,1420,520+i*36,Math.PI*1.20,Math.PI*1.8);ctx.stroke()}
+ ctx.globalAlpha=1;ctx.font='bold 38px Arial';ctx.fillText(p[0].toUpperCase().split('').join(' '),645,1175);
+ let ww=p[8].split(' '),breakAt=ww.map((_,i)=>i).slice(1).sort((a,b)=>Math.abs(ww.slice(0,a).join(' ').length-ww.slice(a).join(' ').length)-Math.abs(ww.slice(0,b).join(' ').length-ww.slice(b).join(' ').length))[0];
+ ctx.font='132px Georgia,serif';ctx.fillStyle=colors[3];[ww.slice(0,breakAt),ww.slice(breakAt)].forEach((ln,j)=>ctx.fillText(ln.join(' '),645,1390+156*j,1050));
+ ctx.fillStyle=colors[2];ctx.fillRect(570,1690,150,3);ctx.font='40px Georgia,serif';ctx.fillText('Ephesians '+p[2],645,1800);
+ el('image').href=c.toDataURL('image/png');el('image').download='Stand-Firm-'+(+el('line').value+1)+'.png';txt('preview',p[8]+' · Ephesians '+p[2]+' · original reflection');action('share',()=>share(p[8],here+'?piece='+el('line').value+'&via=friend'))
+ }
+ el('line').onchange=el('tone').onchange=draw;draw()
+}
+if(page===5){
+ let handle,end,left;function set(){clearInterval(handle);handle=0;left=+el('length').value;txt('begin','Begin silence');txt('prayer',P[+el('line').value][9]);show(left)}
+ function show(n){txt('clock',Math.floor(n/60)+':'+pad(n%60))}
+ function tick(){left=Math.max(0,Math.ceil((end-Date.now())/1000));show(left);if(!left){clearInterval(handle);handle=0;txt('prayer','Amen. Who else could use a moment of prayer today?');txt('begin','Pray again')}}
+ el('line').value=param('piece');el('line').onchange=el('length').onchange=set;action('reset',set);
+ action('begin',()=>{if(handle){clearInterval(handle);handle=0;txt('begin','Resume');return}if(!left)set();txt('begin','Pause');end=Date.now()+left*1000;handle=setInterval(tick,250)});set()
+}
+if(page===6){
+ function agenda(){
+ let m=el('startTime').value||'19:00',mins=+m.slice(0,2)*60+ +m.slice(-2),length=+el('length').value;
+ let clock=i=>pad(Math.floor(i/60)%24)+':'+pad(i%60);
+ let segments=({15:[2,3,5,3,2],30:[4,6,9,6,5],45:[5,9,14,10,7]})[length];
+ const questions=[['Open','What would have made it easier to tell the truth this week? Let people pass.'],['Read Ephesians 6:10–20','Two voices. Switch after verse 14. Ask everyone to listen for a repeated instruction.'],['Notice','What changes when you read verse 12 before naming the person you’re upset with? Look back at 6:10 for the source of strength.'],['Try a sentence','Read the misplaced praise case. Each person gives a ten-second reply. Who would hear the correction?'],['Pray and close','Read 6:18–20 again. Ask for one specific prayer request, then agree on a day to check back.']];
+ let text='Ephesians 6 study · '+m+'–'+clock(mins+length)+' · '+length+' minutes\n';let html=questions.map(([label,q],i)=>{let a=clock(mins);mins+=segments[i];text+=a+' '+label+'\n'+q+'\n';return '<p class="cap">'+a+' – '+clock(mins)+'</p><h3>'+label+'</h3><p>'+q+'</p>'+(i===3?'<p><a href="give-credit.html">Open the case →</a></p>':'')}).join('');
+ answer(html);action('copyPlan',()=>share(text,here+'?via=group&t='+m+'&m='+length));action('share',()=>share('Join me at '+m+' for '+length+' minutes on Ephesians 6. Bring one example of a hard truth to tell.',here+'?via=group&t='+m+'&m='+length))
+ }
+ if(['15','30','45'].includes(params.get('m')))el('length').value=params.get('m');
+ if(/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(params.get('t')))el('startTime').value=params.get('t');
+ el('startTime').onchange=el('length').onchange=agenda;agenda()
+}
+if(page===7){
+ let n=0,total=0;
+ function ask(){let [question,choices,key,verse,why]=Q[n];txt('count','Question '+(n+1)+' of 6 · '+total+' correct');txt('question',question);el('answers').innerHTML=choices.map(v=>btn(v)).join('');answer('');
+ all('#answers button').forEach((b,i)=>b.onclick=()=>{
+ all('#answers button').forEach(x=>x.disabled=true);if(i===key)total++;txt('count','Question '+(n+1)+' of 6 · '+total+' correct');
+ answer('<p class="cap">Ephesians '+verse+'</p><h2>'+(key===i?'Exactly.':choices[key])+ '</h2><p>'+why+'</p>'+(n===5?'<p>You got '+total+' of 6. Ask a friend to try the question about Paul’s chains.</p>':'')+btn(n===5?'Play again':'Next question','hot'));
+ out.querySelector('button').onclick=()=>{n++;if(n===6){n=total=0}ask();el('question').focus()}})}
+ ask()
+}
+if(page===8){
+ let i=param('piece'),b=params.get('role')==='b';
+ function render(){let p=P[i];txt('round','Conversation '+(i+1)+' of 6');txt('flip',b?'Pass to reader A':'Pass to reader B');txt('reader',b?'Reader B · Ephesians '+p[2]:'Reader A · The situation');txt('clue',b?'Look up verse '+p[2]+'. Find the '+p[1].toLowerCase()+'. Which word does Paul connect with it? Say the word, then listen to the other clue.':p[4]);answer('');
+ action('send',()=>share('Can you find the word that goes with this clue? I have the situation. Tell me your answer first.',here+'?role=b&piece='+i+'&via=pair'));
+ el('send').hidden=b;action('reveal',()=>answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[4]+'</p><blockquote>“'+p[5]+'”</blockquote><p>'+p[6]+'</p><p>What would you say in your own words?</p>'))}
+ action('flip',()=>{b=!b;render()});action('next',()=>{i=(i+1)%6;b=false;render()});render()
+}
+if(page===9){
+ const start=()=>{answer('');txt('story','“Thanks for solving that before the deadline.” What do you say?');el('decisions').innerHTML=['“It was a team effort.”','“Sam found the fix. I tested it.”','Say nothing until after the meeting.'].map(s=>btn(s)).join('');
+ all('#decisions button').forEach((b,i)=>b.onclick=()=>{
+ txt('story',['Your manager nods. “Great. Can you show us how you came up with it?”','Your manager turns to Sam. “Can you walk us through it?” Sam looks caught off guard.','Your manager sends a team email naming you alone. Sam messages you privately. “That was my idea.”'][i]);
+ let choices=[['Explain what you tested and name Sam’s discovery.','Change the subject.'],['Let Sam decide whether to present now or later.','Speak for Sam and run the whole demo.'],['Thank Sam in private.','Correct the credit in a reply to the original group.']][i];
+ el('decisions').innerHTML=choices.map(s=>btn(s)).join('');all('#decisions button').forEach((c,j)=>c.onclick=()=>{
+ let good=j===(i===2?1:0);el('decisions').innerHTML='';txt('story',choices[j]);answer('<h2>'+(good?'The credit reaches the right person.':'There’s still a gap to close.')+'</h2><p>'+[['Now the team knows who found the answer and who tested it.','Your manager still thinks you found the solution. You can correct that today.'],['Sam gets the credit and a choice about speaking.','You named Sam, then took over the moment. Ask how Sam would like to share the work.'],['A private thank-you leaves the team with the wrong story.','The people who saw the praise can now see the correction.']][i][j]+'</p><blockquote>“'+(i===1?'Sam, would you like to show it now or send a short note later?':'I want to get the credit right. Sam found the fix. I ran the tests.')+'”</blockquote><p>Read Ephesians 4:25 and 6:14. Which part of the record would you want corrected if you were Sam?</p>'+btn('Try a different choice'));out.querySelector('button').onclick=start})})};start()
+}
+if(page===10){
+ let line=['Finally,','be strong in the Lord','and in the strength','of his might.'],mask=[false,false,false,false];
+ function paint(){all('.mask button').forEach((b,i)=>{b.textContent=mask[i]?line[i].split(' ').map(w=>w[0]+'…').join(' '):line[i];b.setAttribute('aria-pressed',mask[i]);b.setAttribute('aria-label',mask[i]?'Reveal phrase '+(i+1):line[i]+', hide phrase')});txt('count',mask.filter(Boolean).length+' of 4 phrases covered')}
+ all('.mask button').forEach((b,i)=>b.onclick=()=>{mask[i]=!mask[i];paint()});
+ action('hide',()=>{mask.fill(true);paint()});action('show',()=>{mask.fill(false);paint()});paint()
+}

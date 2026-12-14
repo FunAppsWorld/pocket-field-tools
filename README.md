@@ -1,5 +1,7 @@
 # Pocket Field Tools
 
+[Stand Firm](https://funappsworld.github.io/pocket-field-tools/armor-of-god/) · [Track a gold marble](https://funappsworld.github.io/pocket-field-tools/armor-of-god/marbles.html), [split a verse clue between two readers](https://funappsworld.github.io/pocket-field-tools/armor-of-god/two-readers.html) or [lead a timed Ephesians 6 study](https://funappsworld.github.io/pocket-field-tools/armor-of-god/small-group-study.html). The free activities work in a browser.
+
 [The Reading Desk](https://funappsworld.github.io/pocket-field-tools/reading-desk/) · One chapter every weekday from January 4 to December 31 covers the whole New Testament in 2027. [Save the dated calendar](https://funappsworld.github.io/pocket-field-tools/reading-desk/downloads.html) or [pick your own weekdays](https://funappsworld.github.io/pocket-field-tools/reading-desk/new-testament-custom-weekdays.html).
 
 [The Common Table](https://funappsworld.github.io/pocket-field-tools/christmas-table/) · Play six Christmas Bible questions, assign a reading to 2–5 people or plan a [men’s study of James 1](https://funappsworld.github.io/pocket-field-tools/christmas-table/james-bible-study-agenda.html). [Read three short reflections](https://funappsworld.github.io/pocket-field-tools/christmas-table/#read) or [share a free activity](https://funappsworld.github.io/pocket-field-tools/christmas-table/share.html).
