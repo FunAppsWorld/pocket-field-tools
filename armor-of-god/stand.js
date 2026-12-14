@@ -89,19 +89,66 @@ if(page===1){
  init(true);el('speed').onchange=()=>{setInvite();txt('notice',el('speed').value==='0'?'Match the word to the piece of armor. No movement.':'Watch the '+['left','middle','right'][idx]+' marble.')};if(matchMedia('(prefers-reduced-motion: reduce)').matches||!balls[0].animate)el('speed').value='0';if(!balls[0].animate)el('speed').disabled=true;el('speed').onchange();action('start',play)
 }
 if(page===2){
- let open=[],busy=false,done=0,turns=0,run=0;
- function deal(){run++;let token=run;open=[];busy=false;done=turns=0;answer('');txt('score','0 pairs · 0 turns');
- let data=shuffle(Array.from({length:12},(_,i)=>i));
- el('grid').innerHTML=data.map((k,i)=>btn(String(i+1))).join('');
- all('#grid button').forEach((b,i)=>b.onclick=()=>{
-  if(busy||open.includes(i)||b.disabled)return;let k=data[i];b.textContent=P[k%6][k<6?1:0];b.setAttribute('aria-pressed','true');open.push(i);
-  if(open.length===2){
-   let a=open[0],first=all('#grid button')[a];turns++;
-   if(data[a]%6===k%6){done++;b.disabled=first.disabled=true;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');open=[];let p=P[k%6];answer(ref(p)+'<h2>'+p[0]+'</h2><p>'+p[7]+'</p>'+(done===6?'<p>Six pairs in '+turns+' turns. Can a friend beat that?</p>':''));if(done===6)action('share',()=>share('Six pairs took me '+turns+' turns. Can you beat that?',here+'?via=friend'))}
-   else{busy=true;setTimeout(()=>{if(token!==run)return;b.textContent=i+1;first.textContent=a+1;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');open=[];busy=false},1250)}
-   txt('score',done+' of 6 pairs · '+turns+(turns===1?' turn':' turns'))
+ const via=params.get('via'), fromSlow=via==='slowden'||/^https:\/\/(www\.)?slowden\.com\//i.test(document.referrer);
+ const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':'fgStand';
+ const link=document.querySelector('#app a.store');
+ if(link){
+  const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
+  if(window.self!==window.top){link.target='_blank';link.rel='noopener'}
+  if(el('pair-codes')&&el('qr')){
+   const png=JSON.parse(el('pair-codes').textContent)[source];
+   if(png){el('qr').src=png;el('qr').alt='Scan to open FORGED in the App Store'}
   }
- });action('share',()=>share('Can you find six Bible pairs in fewer than 15 turns?',here+'?via=friend'))}
+ }
+ if(window.self!==window.top)document.body.classList.add('in-player');
+ const mode=el('duo');
+ let duo=!!mode&&params.get('players')==='2',open=[],busy=false,done=0,turns=0,run=0,points,player;
+ function score(){
+  txt('score',duo?'A '+points[0]+' · B '+points[1]+(done<6?'  /  '+(busy?'Pass to ':'Turn for ')+('AB'[player]):'  /  Final'):done+' of 6 pairs · '+turns+(turns===1?' turn':' turns'));
+ }
+ function deal(){
+  const token=++run;open=[];busy=false;done=turns=player=0;points=[0,0];answer('');score();
+  if(mode){
+   mode.setAttribute('aria-pressed',String(duo));el('solo').setAttribute('aria-pressed',String(!duo));
+   txt('rule',duo?'One try each, even after a match. Let both players see the cards before you pass.':'Flip two cards. Match each piece of armor to its meaning in six turns for a perfect round.');
+  }
+  el('shareBox').hidden=true;txt('status','');
+  const data=shuffle(Array.from({length:12},(_,i)=>i));
+  el('grid').innerHTML=data.map((k,i)=>btn(String(i+1))).join('');
+  const cards=all('#grid button');
+  const invite=here+'?via=friend'+(duo?'&players=2':'');
+  action('share',()=>share(duo?'Bring one phone. Can we match the six pieces in Ephesians 6 before dinner?':'Can you find six Bible pairs in fewer than 15 turns?',invite));
+  cards.forEach((b,i)=>b.onclick=()=>{
+   if(busy||open.includes(i)||b.disabled)return;
+   const k=data[i],p=P[k%6];
+   b.textContent=p[k<6?1:0];b.setAttribute('aria-pressed','true');open.push(i);
+   if(open.length!==2)return;
+   const a=open[0],first=cards[a],hit=data[a]%6===k%6;
+   turns++;open=[];
+   if(hit){
+    done++;points[player]++;b.disabled=first.disabled=true;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');
+   }
+   const hide=()=>{
+    if(token!==run)return;
+    if(!hit){b.textContent=i+1;first.textContent=a+1;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed')}
+    busy=false;
+    if(duo){answer('');score();cards.find(x=>!x.disabled).focus()}
+   };
+   const clue=hit?ref(p)+'<h2>'+p[0]+'</h2><p>'+p[7]+'</p>':'';
+   if(done===6){
+    const result=duo?(points[0]===points[1]?'A draw.':'Player '+(points[0]>points[1]?'A':'B')+' wins.'):'Six pairs in '+turns+' turns.';
+    answer('<h2>'+result+'</h2>'+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
+    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. Can you beat that?',invite));
+   }else if(duo){
+    busy=true;player=1-player;
+    answer((hit?clue:'<p>Different pairs. Remember those numbers.</p>')+btn('Pass to '+('AB'[player]),'hot'),true);
+    out.querySelector('button').onclick=hide;
+   }else if(hit)answer(clue);
+   else{busy=true;setTimeout(hide,1250)}
+   score()
+  })
+ }
+ if(mode){action('duo',()=>{if(!duo){duo=true;deal()}});action('solo',()=>{if(duo){duo=false;deal()}})}
  action('reset',deal);deal()
 }
 const pad=n=>('0'+n).slice(-2);
