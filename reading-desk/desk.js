@@ -8,6 +8,12 @@ const iso=d=>d.toISOString().slice(0,10),shift=(s,n)=>iso(new Date(Date.parse(s+
 function pack(arr){let out=[];for(let j=0;j<arr.length;){let a=j;while(j+1<arr.length&&arr[j].replace(/ [0-9]+$/,'')===arr[j+1].replace(/ [0-9]+$/,''))j++;out.push(arr[a]+(j>a?'-'+arr[j].split(' ').pop():''));j++}return out.join(', ')}
 function plan(i,d,v={}){let p=[],arr=nt,step=1,accept=()=>true,dir=1;
 if(i===0)accept=(_,k)=>k>0&&k<6;
+if(i===1 && v.rest>=1 && v.rest<=7){
+  // Use the same 90 calendar days, dividing the 260 chapters over the open dates.
+  const dates=Array.from({length:90},(_,j)=>shift(d,j)).filter(dt=>day(dt)!==v.rest%7);
+  const edge=k=>Math.floor(k*arr.length/dates.length);
+  return dates.map((dt,k)=>[dt,pack(arr.slice(edge(k),edge(k+1))),'']);
+}
 if(i===1)step=3;
 if(i===2){arr=books[1];accept=j=>(j%(v.on+v.off)<v.on)===(v.work===1)}
 if(i===3){arr=books[v.book];dir=-1;if(v.week)accept=(_,k)=>k>0&&k<6}
@@ -87,6 +93,14 @@ const copy=async x=>{try{await navigator.clipboard.writeText(x);$('message').tex
 let link=root+slug+'.html',message='',rows=[],pile=[],seed=int('round',1,1,99999),stage=1;
 if(mode<10){let input=form.querySelector('input');input.value=params.get('date')||input.defaultValue||today;if(!input.value||!input.checkValidity())input.value=today}
 let html='';
+const pauses=['Every day has a reading','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+if(mode===1){
+ html=opt('rest','Keep a day open for catch-up',pauses);
+ if(params.get('via')==='webfree'){
+   const cta=document.querySelector('#forged a.button'),qr=document.querySelector('#forged .qr img');
+   if(cta&&qr){cta.href=storeLink('fgFreeNT90');qr.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAABl0lEQVR4nO2XQW4kMQwDS4O5Uz/o/z/LP6BewD10AuQwGwSzAvYSXwwTBqGWKUpd4dWax0sYfvF1vKqa7qZrmK6qXuVXwvjMHKvv4+53VXMhX/RYUL3MDwzV07qm/o3nr3jj2KP88P5P8ScQGtNwNJ0OvcdfoUBfkAF5rX5JkkSxFSTfZy/yC+TIkQQBLfI/YXRghvY0qsw7PN/FLwiKQ0QAreaH4GApjgLOMr/BIUgBpO347ejeneB48X0rlBgMqHRoSO/p/wE2SdO0j4g17/G8XokiZCHHJki7+bfiSERCUcxu/SbRLZ0oSPFi/E9g8FBWlRqozf716T8GEMTSpv9wJ8ey5Fgh3tT//b4fmUfBsOkPD5Bx0eIAutb1byQpiWQLtKxPESu6B58k3u5fkox1m3/Quv5lfNG4M62Dl/uXFVlIAtj2/yTBkZ27Arb9H+ShrRENwOr8o+QzNw53sW3WF9UIj2JgSvUmzzf4AO4WQbM9/wM65T7uGtub8X/MzwfjwmqY9Kr+AUkGZOSs6r9+/6//K/4HMCtY118GBekAAAAASUVORK5CYII='}
+ }
+}
 if(mode===2)html=count('on','Days on',14,4)+count('off','Days off',14,4)+opt('work','Read on',['Days off','Workdays, after work']);
 if(mode===3)html=opt('book','Book',names.slice(0,4),1)+opt('week','Reading days',['Every day','Monday to Friday']);
 if(mode===4)html=opt('next','Next chapter',nt,books[0].length+16+24+21+9);
@@ -122,10 +136,14 @@ $('actions').hidden=false;rows=plan(mode,v.date,v);if(mode===0)weeklyPreview();c
 let more=mode===5?'<details><summary>Check the detail</summary><p>'+scenes[v.scene][5]+'</p></details>':'';
 if(mode===6)more='<p>Acts 1 begins '+nice(rows[24][0])+'. Compare Luke 24:50–53 with Acts 1:1–11.</p>';
 if(mode===3&&first[0]<today)more='<p>The start date has passed. Move the finish forward to keep one chapter per day.</p>';
-if(mode===1)more='<p>Shorter days '+rows.map((a,j)=>(j+1)%9===0?j+1:null).filter(Boolean).join(', ')+'.</p>';
+if(mode===1&&v.rest){
+ const count=90-rows.length, longer=260-3*rows.length;
+ const firstBreak=shift(v.date,(v.rest-day(v.date)+7)%7);
+ more='<div class="answer"><small>'+count+' open '+pauses[v.rest]+'s</small><strong>First catch-up day · '+nice(firstBreak)+'</strong><p>'+longer+' readings of four chapters and '+(rows.length-longer)+' of three. The 90-day window runs from '+nice(v.date)+' through '+nice(shift(v.date,89))+'. Open dates have no calendar event.</p></div>';
+}else if(mode===1)more='<p>Shorter days '+rows.map((a,j)=>(j+1)%9===0?j+1:null).filter(Boolean).join(', ')+'.</p>';
 let list=rows.map(([date,ref,prompt],j)=>'<li><time datetime="'+date+'">'+nice(date)+'</time><b>'+ref+'</b>'+(prompt?'<span>'+prompt+'</span>':'')+'</li>');
-result.innerHTML=card((mode===3?'Start by ':'First reading · ')+nice(first[0]),first[1])+'<p>'+rows.length+' '+(rows.length===1?'reading':'readings')+' · Finish '+nice(last[0])+' with '+last[1]+'.</p>'+more+'<ol>'+list.slice(0,mode===5?4:3).join('')+'</ol>'+(rows.length>(mode===5?4:3)?'<details><summary>View all '+rows.length+' readings</summary><ol>'+list.slice(3).join('')+'</ol></details>':'');
-message='Read with me? We’ll start with '+first[1]+' on '+nice(first[0])+'. Here’s the full schedule.';
+result.innerHTML=card((mode===3?'Start by ':'First reading · ')+nice(first[0]),first[1])+'<p>'+rows.length+' '+(rows.length===1?'reading':'readings')+' · Finish '+nice(last[0])+' with '+last[1]+'.</p>'+more+'<ol>'+list.slice(0,mode===5?4:3).join('')+'</ol>'+(rows.length>(mode===5?4:3)?'<details><summary>View all '+rows.length+' readings</summary>'+(mode===1?'<ol start="4">':'<ol>')+list.slice(3).join('')+'</ol></details>':'');
+message=mode===1&&v.rest?'Read the New Testament with me? We’ll keep '+pauses[v.rest]+'s open for catch-up. Start with '+first[1]+' on '+nice(first[0])+', finish on '+nice(last[0])+'.': 'Read with me? We’ll start with '+first[1]+' on '+nice(first[0])+'. Here’s the full schedule.';
 }else if(mode===10){let a=split[v.pair];result.innerHTML=[1,2].filter(k=>!v.role||v.role===k).map(k=>card('Reader '+(k===1?'A':'B')+' · '+a[k],a[k+2])+btn('Copy '+(k===1?'A':'B')+'’s invitation','reader'+k)).join('');message='Let’s read '+a[0]+' together. Only open your part until we talk.'}
 else if(mode===11){let cards=round(seed),right=cards.slice().sort((a,b)=>names.indexOf(a)-names.indexOf(b));let done=pile.length===5,win=done&&pile.every((x,k)=>x===right[k]);result.innerHTML='<small>Round '+seed+' · '+pile.length+' / 5</small><p>'+cards.map((x,k)=>pile.includes(x)?'':btn(x,'pick'+k)).join(' ')+'</p>'+card('Your order',pile.join(' → ')||'Tap the first book.')+(done?'<p>'+(win?'All five in order.':'Check your order against the table of contents.')+'</p><p>'+right.join(' → ')+'</p>':'')+(pile.length?btn('Undo','undo'):'')+btn('New round','next');message='Can you sort these five books of the New Testament? Try round '+seed+'.'}
 else if(mode===12){let a=slots(relay[v.text],v.voices);result.innerHTML=a.map(([r,t],j)=>card('Voice '+(j+1)+' · '+t,r)).join('');message=a.map(([r],j)=>'Voice '+(j+1)+' reads '+r).join('\n')}
