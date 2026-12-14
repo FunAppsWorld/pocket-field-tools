@@ -94,9 +94,10 @@ if(page===2){
  const fromMap=via==='newgamemap'||/^https:\/\/(www\.)?newgamemap\.com\//i.test(document.referrer);
  const fromOpen=via==='openplayer'||/^https:\/\/(www\.)?openplayer\.one\//i.test(document.referrer);
  const fromDle=via==='dledir'||/^https:\/\/(www\.)?dledir\.com\//i.test(document.referrer);
- const world=fromDle||params.get('daily')==='utc';
+ const fromKrill=via==='krillionverse'||/^https:\/\/(www\.)?krillionverse\.com\//i.test(document.referrer);
+ const world=fromDle||fromKrill||params.get('daily')==='utc';
  if(world&&el('day-rule'))txt('day-rule','Everyone on the world board gets the same layout. A new deal opens at midnight UTC.');
- const source=typeof cam==='string'?cam:fromDle?'fgDlePairs':fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
+ const source=typeof cam==='string'?cam:fromKrill?'fgKrillPairs':fromDle?'fgDlePairs':fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
  const link=document.querySelector('#app a.store');
  if(link){
   const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
@@ -179,6 +180,8 @@ if(page===2){
   return deck;
  }
  const incoming=params.get('board');
+ const rawTarget=params.get('turns')||'';
+ const target=via==='friend'&&validBoard(incoming)&&/^[1-9][0-9]{0,5}$/.test(rawTarget)&&Number(rawTarget)>=6?Number(rawTarget):0;
  let id=validBoard(incoming)?incoming:world||params.get('daily')==='1'?today():randomBoard();
  const label=()=>id.startsWith('r')?(id===incoming?'Friend’s board':'Practice board'):(world?'World board · UTC · ':'Daily board · ')+id;
  function deal(){
@@ -192,7 +195,9 @@ if(page===2){
   if(el('recall-pair'))el('recall-pair').hidden=true;
   el('grid').style.display='';out.style.display='';if(el('quiet'))el('quiet').style.display='';
   const data=layout(id);
-  if(el('board-label'))txt('board-label',label());
+  const rival=!duo&&id===incoming?target:0;
+  if(el('board-label'))txt('board-label',label()+(rival?(rival===6?' · Match a perfect 6':' · Beat '+rival+' turns'):''));
+  if(rival)txt('rule','Your friend took '+rival+' turns. Same cards, same places. Flip two at a time to match each piece with its meaning.');
   if(el('daily'))txt('daily',id===today()?'Replay today’s cards':'Today’s challenge');
   txt('share','Share this board ↗');
   el('grid').innerHTML=data.map((k,i)=>btn(String(i+1))).join('');
@@ -219,7 +224,9 @@ if(page===2){
    const clue=hit?ref(p)+'<h2>'+p[0]+'</h2><p>'+p[7]+'</p>':'';
    if(done===6){
     const result=duo?(points[0]===points[1]?'A draw.':'Player '+(points[0]>points[1]?'A':'B')+' wins.'):'Six pairs in '+turns+' turns.';
-    answer('<h2>'+result+'</h2>'+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
+    const gap=Math.abs(turns-rival);
+    const comparison=!rival?'':gap===0?(turns===6?'Two perfect rounds.':'You tied on the same board.'):(turns<rival?'You won by ':'Your friend won by ')+gap+(gap===1?' turn.':' turns.');
+    answer('<h2>'+result+'</h2>'+(comparison?'<p><strong>'+comparison+'</strong></p>':'')+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
     lastPrayer(p);
     if(el('recall-pair')){
      const max=Math.max(...misses);
@@ -240,8 +247,8 @@ if(page===2){
       solution.focus()
      };
     }
-    txt('share','Send the same cards ↗');
-    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. '+(turns===6?'Can you match a perfect round?':'Can you beat that on the same board?'),invite));
+    txt('share',duo?'Send the same cards ↗':'Send my score and cards ↗');
+    action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. '+(turns===6?'Can you match a perfect round?':'Can you beat that on the same board?'),duo?invite:invite+'&turns='+turns));
    }else if(duo){
     busy=true;player=1-player;
     answer((hit?clue:'<p>Different pairs. Remember those numbers.</p>')+btn('Pass to '+('AB'[player]),'hot'),true);
