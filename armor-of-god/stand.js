@@ -93,7 +93,10 @@ if(page===2){
  const fromYok=via==='yokily'||/^https:\/\/(www\.)?yokily\.com\//i.test(document.referrer);
  const fromMap=via==='newgamemap'||/^https:\/\/(www\.)?newgamemap\.com\//i.test(document.referrer);
  const fromOpen=via==='openplayer'||/^https:\/\/(www\.)?openplayer\.one\//i.test(document.referrer);
- const source=typeof cam==='string'?cam:fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
+ const fromDle=via==='dledir'||/^https:\/\/(www\.)?dledir\.com\//i.test(document.referrer);
+ const world=fromDle||params.get('daily')==='utc';
+ if(world&&el('day-rule'))txt('day-rule','Everyone on the world board gets the same layout. A new deal opens at midnight UTC.');
+ const source=typeof cam==='string'?cam:fromDle?'fgDlePairs':fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
  const link=document.querySelector('#app a.store');
  if(link){
   const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
@@ -154,6 +157,7 @@ if(page===2){
  // A link fixes the order, never the answers or game state.
  function today(){
   const now=new Date();
+  if(world)return now.toISOString().slice(0,10);
   return [now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
  }
  function validBoard(id){
@@ -175,8 +179,8 @@ if(page===2){
   return deck;
  }
  const incoming=params.get('board');
- let id=validBoard(incoming)?incoming:params.get('daily')==='1'?today():randomBoard();
- const label=()=>id.startsWith('r')?(id===incoming?'Friend’s board':'Practice board'):'Daily board · '+id;
+ let id=validBoard(incoming)?incoming:world||params.get('daily')==='1'?today():randomBoard();
+ const label=()=>id.startsWith('r')?(id===incoming?'Friend’s board':'Practice board'):(world?'World board · UTC · ':'Daily board · ')+id;
  function deal(){
   stopQuiet();const token=++run;open=[];busy=false;done=turns=player=0;points=[0,0];answer('');score();
   if(mode){
@@ -184,6 +188,9 @@ if(page===2){
    txt('rule',duo?'One try each, even after a match. Let both players see the cards before you pass.':'Flip two cards. Match each piece of armor to its meaning in six turns for a perfect round.');
   }
   el('shareBox').hidden=true;txt('status','');
+  const misses=Array(6).fill(0);
+  if(el('recall-pair'))el('recall-pair').hidden=true;
+  el('grid').style.display='';out.style.display='';if(el('quiet'))el('quiet').style.display='';
   const data=layout(id);
   if(el('board-label'))txt('board-label',label());
   if(el('daily'))txt('daily',id===today()?'Replay today’s cards':'Today’s challenge');
@@ -198,6 +205,7 @@ if(page===2){
    b.textContent=p[k<6?1:0];b.setAttribute('aria-pressed','true');open.push(i);
    if(open.length!==2)return;
    const a=open[0],first=cards[a],hit=data[a]%6===k%6;
+   if(!hit){misses[k%6]++;misses[data[a]%6]++}
    turns++;open=[];
    if(hit){
     done++;points[player]++;b.disabled=first.disabled=true;b.removeAttribute('aria-pressed');first.removeAttribute('aria-pressed');
@@ -213,6 +221,25 @@ if(page===2){
     const result=duo?(points[0]===points[1]?'A draw.':'Player '+(points[0]>points[1]?'A':'B')+' wins.'):'Six pairs in '+turns+' turns.';
     answer('<h2>'+result+'</h2>'+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
     lastPrayer(p);
+    if(el('recall-pair')){
+     const max=Math.max(...misses);
+     const test=P[max?misses.indexOf(max):data[0]%6];
+     const rec=el('recall-pair'),tryIt=el('try-recall'),check=el('check-recall'),cue=el('pair-cue'),solution=el('pair-answer');
+     rec.hidden=false;tryIt.hidden=false;check.hidden=cue.hidden=solution.hidden=true;
+     txt('try-recall',max?'Try a pair you missed without the cards':'One last test without the cards');
+     tryIt.onclick=()=>{
+      el('grid').style.display='none';out.style.display='none';el('quiet').style.display='none';tryIt.hidden=true;
+      txt('pair-cue',(max?'This pair came up in '+max+(max===1?' miss. ':' misses. '):'Perfect round. ')+test[1]+' • Ephesians '+test[2]+'. Which word goes with it? Say it aloud.');
+      cue.hidden=check.hidden=false;check.focus();
+     };
+     check.onclick=()=>{
+      check.hidden=true;solution.hidden=false;el('grid').style.display='';out.style.display='';el('quiet').style.display='';
+      txt('pair-word',test[1]+' · '+test[0]);txt('pair-case',test[4]);txt('pair-response','“'+test[5]+'”');
+      const go=el('pair-go');go.href=link.href;
+      if(window.self!==window.top){go.target='_blank';go.rel='noopener'}
+      solution.focus()
+     };
+    }
     txt('share','Send the same cards ↗');
     action('share',()=>share(duo?'Our Ephesians 6 match ended '+points.join('–')+'. Want a turn?':'Six pairs took me '+turns+' turns. '+(turns===6?'Can you match a perfect round?':'Can you beat that on the same board?'),invite));
    }else if(duo){
