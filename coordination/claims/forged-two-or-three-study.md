@@ -1,6 +1,6 @@
 # FORGED · Two or Three Study submission
 
-- **Claimed:** 2026-12-15 02:02 Toronto
+- **Claimed:** 2026-12-15 01:39 Toronto
 - **Status:** SUBMITTED · editorial decision/public listing pending
 - **App:** FORGED: Daily Bible for Men · Apple 6794772046 · developer 6787461080
 - **Outlet:** https://www.twoorthreestudy.com/blank-3
