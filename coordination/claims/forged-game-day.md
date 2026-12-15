@@ -1,0 +1,3 @@
+# FORGED · Game Day
+
+2026-12-14 Toronto. Reserve game-day/ for adult Christian athletes, rec captains, sports dads and coaches. 18 short sports devotionals, companion tools, referral formats and related placements. Reserve Sports Spectrum devotional submission for review. No commissions. Apple 6794772046, pooled ct fgGameRead, fgGameHost, fgGameTeam, fgGameTool and fgGameShare. No historic baseline or denominator for these new paths. Compare first-time downloads and product page views by channel over the first 14 full days and next 14. First test threshold of five reported first-time downloads in a channel and evidence of replication before expanding. Suppressed rows unknown. Exclude QA. Check delivery Dec 16, traffic Dec 21, downloads Dec 28 and Jan 11.
