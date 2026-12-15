@@ -1,0 +1,114 @@
+name: Test the live Next Play collection and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'coordination/next-play-release-14.txt'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            sideline
+            coordination/next-play-release-14.txt
+          sparse-checkout-cone-mode: false
+      - name: Verify deployed pages, feed, linked studies, cards and tagged store links
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures as cf, pathlib, os, time, urllib.request as u, xml.etree.ElementTree as et, json, re
+          base="https://funappsworld.github.io/pocket-field-tools/"
+          urls=[e.text for e in et.parse("sideline/sitemap.xml").findall(".//{*}loc")]
+          assert len(set(urls))==len(urls)==20 and all(x.startswith(base+'sideline/') for x in urls)
+          src=pathlib.Path('coordination/next-play-release-14.txt').read_text().strip().splitlines()
+          assert len(src)==18
+          def fetch(url):
+              req=u.Request(url+('?release='+os.environ['GITHUB_SHA'][:9]),headers={'User-Agent':'HonestLittleApps-publish-verification'})
+              with u.urlopen(req,timeout=15) as res:
+                  assert res.status==200 and res.url==req.full_url
+                  return res.read()
+          def check(path):
+              for i in range(10):
+                  try:
+                      raw=fetch(base+path)
+                      if path.startswith('sideline/'):
+                          assert raw==pathlib.Path(path+('index.html' if path.endswith('/') else '')).read_bytes()
+                          if base+path in urls:
+                              html=raw.decode()
+                              assert 'rel="canonical" href="'+base+path+'"' in html and 'noindex' not in html
+                              assert 'https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=np26team&amp;mt=8' in html
+                      elif path=='sitemap.xml':
+                          assert set(urls)<={e.text for e in et.fromstring(raw).findall('.//{*}loc')}
+                      elif path in src: assert (urls[2+src.index(path)][len(base):]+'?via=field').encode() in raw
+                      else: assert b'sideline/' in raw
+                      print("HTTP 200 verified",path,flush=True)
+                      return
+                  except Exception as e:
+                      if i==9: raise
+                      time.sleep(12)
+          check('sideline/')
+          assets=['sideline/'+p.name for p in pathlib.Path('sideline').iterdir() if p.suffix in ['.css','.js','.xml','.png']]
+          with cf.ThreadPoolExecutor(max_workers=5) as pool:
+              list(pool.map(check,[x[len(base):] for x in urls[1:]]+assets+src+['sitemap.xml','reading-desk/feed.xml','reading-desk/','']))
+          assert len(assets)>=27
+          key='22951b62ae5d49c39eaec1f664625328'
+          keyurl=base+key+'.txt'
+          assert u.urlopen(keyurl,timeout=15).read().decode().strip()==key
+          payload=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=keyurl,urlList=urls)).encode()
+          with u.urlopen(u.Request('https://api.indexnow.org/indexnow',data=payload,headers={'Content-Type':'application/json; charset=utf-8'}),timeout=30) as response:
+              assert response.status in [200,202]
+              msg='IndexNow HTTP '+str(response.status)+' for '+str(len(urls))+' URLs'
+          print(msg)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out: out.write(msg+'\n\n'+'\n'.join('- '+url for url in urls)+'\n')
+          PY
+      - name: Exercise the referral paths, votes, filters and timer in mobile Chrome
+        run: |
+          npm install --prefix "$RUNNER_TEMP/play" --ignore-scripts playwright-core@1.55.0
+          cd "$RUNNER_TEMP/play"
+          node <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict')
+          ;(async()=>{
+            const br=await chromium.launch({channel:'chrome'}),page=await br.newPage({viewport:{width:375,height:812},isMobile:true,hasTouch:true})
+            const home='https://funappsworld.github.io/pocket-field-tools/sideline/'
+            const errors=[]
+            page.on('pageerror',e=>errors.push(e.message))
+            await page.goto(home)
+            const links=await page.locator('[data-game]').evaluateAll(a=>a.map(el=>el.href))
+            assert.equal(links.length,18)
+            await page.locator('[data-filter=dad]').click()
+            assert.equal(await page.locator('[data-game]:visible').count(),5)
+            await page.goto(home+'leaders.html')
+            assert.equal(await page.locator('[id^=kit]').count(),18)
+            const dest=await page.locator('a.primary[href*="partner"]').evaluateAll(a=>a.map(t=>t.href))
+            assert.equal(dest.length,18)
+            for(const [i,url] of links.entries()){
+              const response=await page.goto(url+'?via=field'+(i+1))
+              assert.equal(response.status(),200)
+              assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)
+              assert.match(await page.locator('.apple').getAttribute('href'),/6794772046\?pt=129123876&ct=np26field&mt=8/)
+              const choices=page.locator('[data-choice]')
+              assert.equal(await choices.count(),2)
+              for(const c of [0,1]){await choices.nth(c).click();assert.equal(await page.locator('#reason').innerText(),await choices.nth(c).getAttribute('data-why'))}
+              await page.goto(dest[i])
+              assert.match(await page.locator('.apple').getAttribute('href'),/np26coach/)
+              assert.equal(await page.locator('#run').isVisible(),true)
+              await page.locator('#run').click()
+              await page.locator('#reset').click()
+              assert.equal(await page.locator('#timer').innerText(),'1:00')
+              const share=(await page.locator('#friend').inputValue()).split(' ').pop()
+              assert.ok(share.startsWith(url+'?via=share'))
+              await page.goto(share)
+              assert.match(await page.locator('.apple').getAttribute('href'),/np26send/)
+              console.log('Passed',url)
+            }
+            await page.goto(home)
+            assert.equal(await page.locator('#score').innerText(),'18 / 18 played')
+            assert.deepEqual(errors,[])
+            await br.close()
+          })().catch(err=>{console.error(err);process.exit(1)})
+          JS
