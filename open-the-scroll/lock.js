@@ -1,9 +1,15 @@
 'use strict';
 const one=s=>document.querySelector(s),many=s=>Array.from(document.querySelectorAll(s)),q=new URLSearchParams(location.search),me=document.body.dataset.room,track=q.get('via'),get=(k)=>{try{return localStorage.getItem('ots1-'+k)}catch{}},set=(k,v)=>{try{localStorage.setItem('ots1-'+k,v)}catch{}};
-const codes={host:'Host',pair:'Pair',next:'Next',play:'Play'},channel=Object.hasOwn(codes,track)?track:'play';
+const codes={host:'Host',pair:'Pair',next:'Next',play:'Play',gamespa:'GameSpa'};
+let fromGameSpa=false;
+try {
+  const source=new URL(document.referrer);
+  fromGameSpa=source.protocol==='https:'&&(source.hostname==='gamespa.games'||source.hostname==='www.gamespa.games');
+}catch{}
+const channel=Object.hasOwn(codes,track)?track:fromGameSpa?'gamespa':'play';
 function rewrite(c){
 many('[data-store]').forEach(a=>a.href='https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgLock'+codes[c]+'&mt=8');
-many('.qr').forEach(i=>i.src='qr'+codes[c]+'.png');
+many('.qr').forEach(i=>i.src='qr'+(c==='gamespa'?codes.play:codes[c])+'.png');
 many('[data-route]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('via',c);a.href=u});
 }
 rewrite(channel);
