@@ -8,7 +8,13 @@ const get=async url=>{
  let res=await fetch(url,{signal:AbortSignal.timeout(16000)})
  assert.equal(res.status,200,url);assert.equal(res.url,url);return res.text()
 }
-const map=await get(base+'sitemap.xml'),local=await get(root+'sitemap.xml')
+let map=''
+for(let i=0;i<16;i++){
+ map=await get(base+'sitemap.xml?publication=vk'+i)
+ if(urls.every(u=>map.includes(u)))break
+ await new Promise(resolve=>setTimeout(resolve,10000))
+}
+const local=await get(root+'sitemap.xml')
 for(let u of urls){
  const html=await get(u)
  assert(map.includes(u)&&local.includes(u),u)
@@ -16,7 +22,7 @@ for(let u of urls){
  assert(html.includes('id6794772046?pt=129123876&amp;ct=vk')&&!html.includes('noindex'))
  assert.equal(html,fs.readFileSync('verse-key/'+(u.slice(root.length)||'index.html'),'utf8'))
 }
-for(let s of sources)assert((await get(base+s)).includes('verse-key/'),s)
+for(let s of sources)assert((await get(base+s+'?publication=vk')).includes('verse-key/'),s)
 console.log('38 HTTP 200 canonical pages verified in both sitemaps. 18 related links verified.')
 let browser=await chromium.launch({channel:'chrome',headless:true})
 try{
@@ -42,7 +48,7 @@ console.log('Daily game tested',stamp)
 await visit(root+'pairs.html','vkHosts')
 assert.equal(await p.locator('.host').count(),18)
 for(let i=0;i<18;i++){
- let u=urls[2+i*2],n=String(i+1).padStart(2,'0'),ct='vkHost'+n
+ let u=urls[1+i*2],n=String(i+1).padStart(2,'0'),ct='vkHost'+n
  await visit(u+'?key=a',ct)
  let key=await p.locator('#givens').innerText()
  await visit(u+'?key=b',ct)
@@ -58,7 +64,7 @@ for(let i=0;i<18;i++){
  Array.from(document.querySelectorAll('.guess')).find(b=>b.textContent===answer[j]).click()
  }})
  assert(await p.locator('#complete').isVisible(),u)
- await visit(urls[3+i*2],'vkRecall')
+ await visit(urls[2+i*2],'vkRecall')
  await p.evaluate(()=>{
  for(let word of document.querySelector('#model').textContent.split(' '))Array.from(document.querySelectorAll('#pile button')).find(b=>b.textContent===word).click()
  document.querySelector('[data-best=y]').click()
