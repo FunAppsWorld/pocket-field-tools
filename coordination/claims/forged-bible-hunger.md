@@ -1,0 +1,2 @@
+# FORGED · Bible Hunger
+Dec 14 Toronto. Reserved one invited two-arks quiz topic suggestion at https://biblehunger.com/contact with the free Bible to Scale question. No prior mail, submission or listing located. Hold until native outcome recorded.
