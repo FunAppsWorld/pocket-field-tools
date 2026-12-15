@@ -37,7 +37,7 @@ if($('#filters'))$('#filters').addEventListener('click',e=>{
  if(!e.target.matches('button'))return;let f=e.target.dataset.filter;
  $$('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(e.target===b)));
  $$('.card').forEach(b=>b.hidden=f!=='all'&&!b.dataset.group.split(' ').includes(f));
- $('#matches').textContent=$$('.card:not([hidden])').length+' studies';
+ const total=$('.card:not([hidden])').length;$('#matches').textContent=total+(total===1?' study':' studies');
 });
 if($('#selector')){
  let slides=$$('.activity'), select=$('#selector');
