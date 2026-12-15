@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Russian · Genesis	<bdi lang="ru">Бытие</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Exodus	<bdi lang="ru">Исход</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Leviticus	<bdi lang="ru">Левит</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Numbers	<bdi lang="ru">Числа</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Deuteronomy	<bdi lang="ru">Второзаконие</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Joshua	<bdi lang="ru">Иисуса Навина</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Judges	<bdi lang="ru">Судей</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Ruth	<bdi lang="ru">Руфь</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Samuel	<bdi lang="ru">1-я Царств</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Samuel	<bdi lang="ru">2-я Царств</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Kings	<bdi lang="ru">3-я Царств</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Kings	<bdi lang="ru">4-я Царств</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Chronicles	<bdi lang="ru">1-я Паралипоменон</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Chronicles	<bdi lang="ru">2-я Паралипоменон</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Ezra	<bdi lang="ru">Ездры</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Nehemiah	<bdi lang="ru">Неемии</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Esther	<bdi lang="ru">Есфирь</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Job	<bdi lang="ru">Иов</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Psalms	<bdi lang="ru">Псалтирь</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Proverbs	<bdi lang="ru">Притчи</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Ecclesiastes	<bdi lang="ru">Екклесиаст</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Song of Songs	<bdi lang="ru">Песнь Песней</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Isaiah	<bdi lang="ru">Исаия</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Jeremiah	<bdi lang="ru">Иеремия</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Lamentations	<bdi lang="ru">Плач Иеремии</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Ezekiel	<bdi lang="ru">Иезекииль</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Daniel	<bdi lang="ru">Даниил</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Hosea	<bdi lang="ru">Осия</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Joel	<bdi lang="ru">Иоиль</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Amos	<bdi lang="ru">Амос</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Obadiah	<bdi lang="ru">Авдий</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Jonah	<bdi lang="ru">Иона</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Micah	<bdi lang="ru">Михей</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Nahum	<bdi lang="ru">Наум</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Habakkuk	<bdi lang="ru">Аввакум</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Zephaniah	<bdi lang="ru">Софония</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Haggai	<bdi lang="ru">Аггей</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Zechariah	<bdi lang="ru">Захария</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Malachi	<bdi lang="ru">Малахия</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Matthew	<bdi lang="ru">Матфей</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Mark	<bdi lang="ru">Марк</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Luke	<bdi lang="ru">Лука</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · John	<bdi lang="ru">Иоанн</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Acts	<bdi lang="ru">Деяния</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Romans	<bdi lang="ru">Римлянам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Corinthians	<bdi lang="ru">1-е Коринфянам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Corinthians	<bdi lang="ru">2-е Коринфянам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Galatians	<bdi lang="ru">Галатам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Ephesians	<bdi lang="ru">Ефесянам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Philippians	<bdi lang="ru">Филиппийцам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Colossians	<bdi lang="ru">Колоссянам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Thessalonians	<bdi lang="ru">1-е Фессалоникийцам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Thessalonians	<bdi lang="ru">2-е Фессалоникийцам</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Timothy	<bdi lang="ru">1-е Тимофею</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Timothy	<bdi lang="ru">2-е Тимофею</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Titus	<bdi lang="ru">Титу</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Philemon	<bdi lang="ru">Филимону</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Hebrews	<bdi lang="ru">Евреям</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · James	<bdi lang="ru">Иакову</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 Peter	<bdi lang="ru">1-е Петру</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 Peter	<bdi lang="ru">2-е Петру</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 1 John	<bdi lang="ru">1-е Иоанну</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 2 John	<bdi lang="ru">2-е Иоанну</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · 3 John	<bdi lang="ru">3-е Иоанну</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Jude	<bdi lang="ru">Иуде</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Russian · Revelation	<bdi lang="ru">Откровение</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/russian.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

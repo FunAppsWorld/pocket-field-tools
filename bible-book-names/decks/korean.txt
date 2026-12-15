@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Korean · Genesis	<bdi lang="ko">창세기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Exodus	<bdi lang="ko">출애굽기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Leviticus	<bdi lang="ko">레위기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Numbers	<bdi lang="ko">민수기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Deuteronomy	<bdi lang="ko">신명기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Joshua	<bdi lang="ko">여호수아</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Judges	<bdi lang="ko">사사기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Ruth	<bdi lang="ko">룻기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Samuel	<bdi lang="ko">사무엘상</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Samuel	<bdi lang="ko">사무엘하</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Kings	<bdi lang="ko">열왕기상</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Kings	<bdi lang="ko">열왕기하</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Chronicles	<bdi lang="ko">역대상</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Chronicles	<bdi lang="ko">역대하</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Ezra	<bdi lang="ko">에스라</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Nehemiah	<bdi lang="ko">느헤미야</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Esther	<bdi lang="ko">에스더</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Job	<bdi lang="ko">욥기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Psalms	<bdi lang="ko">시편</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Proverbs	<bdi lang="ko">잠언</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Ecclesiastes	<bdi lang="ko">전도서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Song of Songs	<bdi lang="ko">아가</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Isaiah	<bdi lang="ko">이사야</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Jeremiah	<bdi lang="ko">예레미야</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Lamentations	<bdi lang="ko">예레미야 애가</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Ezekiel	<bdi lang="ko">에스겔</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Daniel	<bdi lang="ko">다니엘</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Hosea	<bdi lang="ko">호세아</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Joel	<bdi lang="ko">요엘</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Amos	<bdi lang="ko">아모스</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Obadiah	<bdi lang="ko">오바댜</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Jonah	<bdi lang="ko">요나</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Micah	<bdi lang="ko">미가</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Nahum	<bdi lang="ko">나훔</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Habakkuk	<bdi lang="ko">하박국</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Zephaniah	<bdi lang="ko">스바냐</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Haggai	<bdi lang="ko">학개</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Zechariah	<bdi lang="ko">스가랴</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Malachi	<bdi lang="ko">말라기</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Matthew	<bdi lang="ko">마태복음</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Mark	<bdi lang="ko">마가복음</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Luke	<bdi lang="ko">누가복음</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · John	<bdi lang="ko">요한복음</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Acts	<bdi lang="ko">사도행전</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Romans	<bdi lang="ko">로마서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Corinthians	<bdi lang="ko">고린도전서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Corinthians	<bdi lang="ko">고린도후서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Galatians	<bdi lang="ko">갈라디아서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Ephesians	<bdi lang="ko">에베소서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Philippians	<bdi lang="ko">빌립보서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Colossians	<bdi lang="ko">골로새서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Thessalonians	<bdi lang="ko">데살로니가전서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Thessalonians	<bdi lang="ko">데살로니가후서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Timothy	<bdi lang="ko">디모데전서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Timothy	<bdi lang="ko">디모데후서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Titus	<bdi lang="ko">디도서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Philemon	<bdi lang="ko">빌레몬서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Hebrews	<bdi lang="ko">히브리서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · James	<bdi lang="ko">야고보서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 Peter	<bdi lang="ko">베드로전서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 Peter	<bdi lang="ko">베드로후서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 1 John	<bdi lang="ko">요한일서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 2 John	<bdi lang="ko">요한이서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · 3 John	<bdi lang="ko">요한삼서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Jude	<bdi lang="ko">유다서</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Korean · Revelation	<bdi lang="ko">요한계시록</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/korean.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

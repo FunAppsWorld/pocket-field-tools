@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Czech · Genesis	<bdi lang="cs">Genesis</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Exodus	<bdi lang="cs">Exodus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Leviticus	<bdi lang="cs">Leviticus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Numbers	<bdi lang="cs">Numeri</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Deuteronomy	<bdi lang="cs">Deuteronomium</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Joshua	<bdi lang="cs">Jozue</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Judges	<bdi lang="cs">Soudců</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Ruth	<bdi lang="cs">Rút</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Samuel	<bdi lang="cs">1 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Samuel	<bdi lang="cs">2 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Kings	<bdi lang="cs">1 Královská</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Kings	<bdi lang="cs">2 Královská</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Chronicles	<bdi lang="cs">1 Paralipomenon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Chronicles	<bdi lang="cs">2 Paralipomenon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Ezra	<bdi lang="cs">Ezdráš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Nehemiah	<bdi lang="cs">Nehemjáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Esther	<bdi lang="cs">Ester</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Job	<bdi lang="cs">Job</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Psalms	<bdi lang="cs">Žalmy</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Proverbs	<bdi lang="cs">Přísloví</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Ecclesiastes	<bdi lang="cs">Kazatel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Song of Songs	<bdi lang="cs">Píseň písní</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Isaiah	<bdi lang="cs">Izajáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Jeremiah	<bdi lang="cs">Jeremjáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Lamentations	<bdi lang="cs">Pláč Jeremjášův</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Ezekiel	<bdi lang="cs">Ezechiel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Daniel	<bdi lang="cs">Daniel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Hosea	<bdi lang="cs">Ozeáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Joel	<bdi lang="cs">Joel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Amos	<bdi lang="cs">Amos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Obadiah	<bdi lang="cs">Abdijáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Jonah	<bdi lang="cs">Jonáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Micah	<bdi lang="cs">Micheáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Nahum	<bdi lang="cs">Nahum</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Habakkuk	<bdi lang="cs">Habakuk</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Zephaniah	<bdi lang="cs">Sofonjáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Haggai	<bdi lang="cs">Haggeus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Zechariah	<bdi lang="cs">Zacharjáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Malachi	<bdi lang="cs">Malachiáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Matthew	<bdi lang="cs">Matouš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Mark	<bdi lang="cs">Markus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Luke	<bdi lang="cs">Lukáš</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · John	<bdi lang="cs">Jan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Acts	<bdi lang="cs">Skutky apoštolské</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Romans	<bdi lang="cs">Římanům</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Corinthians	<bdi lang="cs">1 Korintským</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Corinthians	<bdi lang="cs">2 Korintským</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Galatians	<bdi lang="cs">Galaťanům</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Ephesians	<bdi lang="cs">Efezským</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Philippians	<bdi lang="cs">Filipským</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Colossians	<bdi lang="cs">Koloským</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Thessalonians	<bdi lang="cs">1 Tesalonickým</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Thessalonians	<bdi lang="cs">2 Tesalonickým</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Timothy	<bdi lang="cs">1 Timoteovi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Timothy	<bdi lang="cs">2 Timoteovi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Titus	<bdi lang="cs">Titovi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Philemon	<bdi lang="cs">Filemonovi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Hebrews	<bdi lang="cs">Židům</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · James	<bdi lang="cs">Jakub</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 Peter	<bdi lang="cs">1 Petr</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 Peter	<bdi lang="cs">2 Petr</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 1 John	<bdi lang="cs">1 Jan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 2 John	<bdi lang="cs">2 Jan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · 3 John	<bdi lang="cs">3 Jan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Jude	<bdi lang="cs">Juda</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Czech · Revelation	<bdi lang="cs">Zjevení</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/czech.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>
