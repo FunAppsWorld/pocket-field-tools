@@ -18,7 +18,7 @@
 
 ## App Store handoff improvement
 
-- **Status:** LIVE · deployed and verified publicly on 2026-12-15 01:46 Toronto
+- **Status:** LIVE · deployed and verified publicly on 2026-12-15 Toronto
 - **Previous path:** the arcade page previously exposed one generic tracked Apple URL. It resolved to the correct U.S. product 6794772046 in the browser, but the final visible Apple URL omitted the campaign query; attribution could not be confirmed from that surface.
 - **Change:** commit `3674e012bcd3710672cfc6822a15392406af3d18` added regional link support without changing other generic exits. Commit `c1272e64cb5fec76d6d189e2586d9f7916cd8ec5` added explicit U.S. and Canada buttons to the existing Verse Switch page.
 - **Verified live path:** https://funappsworld.github.io/pocket-field-tools/greek-word-study/?via=arcade renders “Try free Day 1 · U.S.” and “Canada App Store”.
