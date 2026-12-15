@@ -3,8 +3,17 @@ const $=id=>document.getElementById(id);
 const base='https://funappsworld.github.io/pocket-field-tools/greek-word-study/';
 const param=new URLSearchParams(location.search), via=param.get('via');
 const lane=standalone?'file':window.top!==window.self?'embed':['partner','arcade','peer','group','directory','feed'].includes(via)?via:topic<0?'daily':'study';
-const app='https://apps.apple.com/app/id6794772046?pt=129123876&ct=fg-switch-'+lane+'&mt=8';
-document.querySelectorAll('[data-apple]').forEach(a=>a.href=app);
+const campaign='fg-switch-'+lane;
+const appleQuery='?pt=129123876&ct='+encodeURIComponent(campaign)+'&mt=8';
+document.querySelectorAll('[data-apple]').forEach(a=>{
+ const store=a.dataset.store;
+ const base=store==='us'
+  ?'https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046'
+  :store==='ca'
+   ?'https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046'
+   :'https://apps.apple.com/app/id6794772046';
+ a.href=base+appleQuery;
+});
 if(lane==='embed')document.querySelectorAll('[data-a]').forEach(a=>a.target='_blank');
 const day=Math.floor(Date.now()/86400000);
 let state=day,deck=[],historyCards=[],step=0,locked=false,practice=false;
