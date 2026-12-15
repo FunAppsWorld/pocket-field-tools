@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Chinese · Genesis	<bdi lang="zh-Hans">创世记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Exodus	<bdi lang="zh-Hans">出埃及记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Leviticus	<bdi lang="zh-Hans">利未记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Numbers	<bdi lang="zh-Hans">民数记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Deuteronomy	<bdi lang="zh-Hans">申命记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Joshua	<bdi lang="zh-Hans">约书亚记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Judges	<bdi lang="zh-Hans">士师记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Ruth	<bdi lang="zh-Hans">路得记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Samuel	<bdi lang="zh-Hans">撒母耳记上</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Samuel	<bdi lang="zh-Hans">撒母耳记下</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Kings	<bdi lang="zh-Hans">列王纪上</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Kings	<bdi lang="zh-Hans">列王纪下</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Chronicles	<bdi lang="zh-Hans">历代志上</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Chronicles	<bdi lang="zh-Hans">历代志下</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Ezra	<bdi lang="zh-Hans">以斯拉记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Nehemiah	<bdi lang="zh-Hans">尼希米记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Esther	<bdi lang="zh-Hans">以斯帖记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Job	<bdi lang="zh-Hans">约伯记</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Psalms	<bdi lang="zh-Hans">诗篇</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Proverbs	<bdi lang="zh-Hans">箴言</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Ecclesiastes	<bdi lang="zh-Hans">传道书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Song of Songs	<bdi lang="zh-Hans">雅歌</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Isaiah	<bdi lang="zh-Hans">以赛亚书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Jeremiah	<bdi lang="zh-Hans">耶利米书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Lamentations	<bdi lang="zh-Hans">耶利米哀歌</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Ezekiel	<bdi lang="zh-Hans">以西结书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Daniel	<bdi lang="zh-Hans">但以理书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Hosea	<bdi lang="zh-Hans">何西阿书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Joel	<bdi lang="zh-Hans">约珥书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Amos	<bdi lang="zh-Hans">阿摩司书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Obadiah	<bdi lang="zh-Hans">俄巴底亚书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Jonah	<bdi lang="zh-Hans">约拿书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Micah	<bdi lang="zh-Hans">弥迦书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Nahum	<bdi lang="zh-Hans">那鸿书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Habakkuk	<bdi lang="zh-Hans">哈巴谷书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Zephaniah	<bdi lang="zh-Hans">西番雅书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Haggai	<bdi lang="zh-Hans">哈该书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Zechariah	<bdi lang="zh-Hans">撒迦利亚书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Malachi	<bdi lang="zh-Hans">玛拉基书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Matthew	<bdi lang="zh-Hans">马太福音</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Mark	<bdi lang="zh-Hans">马可福音</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Luke	<bdi lang="zh-Hans">路加福音</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · John	<bdi lang="zh-Hans">约翰福音</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Acts	<bdi lang="zh-Hans">使徒行传</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Romans	<bdi lang="zh-Hans">罗马书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Corinthians	<bdi lang="zh-Hans">哥林多前书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Corinthians	<bdi lang="zh-Hans">哥林多后书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Galatians	<bdi lang="zh-Hans">加拉太书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Ephesians	<bdi lang="zh-Hans">以弗所书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Philippians	<bdi lang="zh-Hans">腓立比书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Colossians	<bdi lang="zh-Hans">歌罗西书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Thessalonians	<bdi lang="zh-Hans">帖撒罗尼迦前书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Thessalonians	<bdi lang="zh-Hans">帖撒罗尼迦后书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Timothy	<bdi lang="zh-Hans">提摩太前书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Timothy	<bdi lang="zh-Hans">提摩太后书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Titus	<bdi lang="zh-Hans">提多书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Philemon	<bdi lang="zh-Hans">腓利门书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Hebrews	<bdi lang="zh-Hans">希伯来书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · James	<bdi lang="zh-Hans">雅各书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 Peter	<bdi lang="zh-Hans">彼得前书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 Peter	<bdi lang="zh-Hans">彼得后书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 1 John	<bdi lang="zh-Hans">约翰一书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 2 John	<bdi lang="zh-Hans">约翰二书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · 3 John	<bdi lang="zh-Hans">约翰三书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Jude	<bdi lang="zh-Hans">犹大书</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Chinese · Revelation	<bdi lang="zh-Hans">启示录</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/chinese.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

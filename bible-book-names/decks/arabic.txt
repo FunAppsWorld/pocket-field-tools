@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Arabic · Genesis	<bdi lang="ar">تكوين</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Exodus	<bdi lang="ar">خروج</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Leviticus	<bdi lang="ar">لاويين</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Numbers	<bdi lang="ar">عدد</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Deuteronomy	<bdi lang="ar">تثنية</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Joshua	<bdi lang="ar">يشوع</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Judges	<bdi lang="ar">القضاة</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Ruth	<bdi lang="ar">راعوث</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Samuel	<bdi lang="ar">1 صموئيل</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Samuel	<bdi lang="ar">2 صموئيل</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Kings	<bdi lang="ar">1 الملوك</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Kings	<bdi lang="ar">2 الملوك</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Chronicles	<bdi lang="ar">1 أخبار الأيام</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Chronicles	<bdi lang="ar">2 أخبار الأيام</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Ezra	<bdi lang="ar">عزرا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Nehemiah	<bdi lang="ar">نحميا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Esther	<bdi lang="ar">أستير</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Job	<bdi lang="ar">أيوب</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Psalms	<bdi lang="ar">المزامير</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Proverbs	<bdi lang="ar">الأمثال</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Ecclesiastes	<bdi lang="ar">الجامعة</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Song of Songs	<bdi lang="ar">نشيد الأنشاد</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Isaiah	<bdi lang="ar">إشعياء</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Jeremiah	<bdi lang="ar">إرميا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Lamentations	<bdi lang="ar">مراثي إرميا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Ezekiel	<bdi lang="ar">حزقيال</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Daniel	<bdi lang="ar">دانيال</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Hosea	<bdi lang="ar">هوشع</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Joel	<bdi lang="ar">يوئيل</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Amos	<bdi lang="ar">عاموس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Obadiah	<bdi lang="ar">عوبديا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Jonah	<bdi lang="ar">يونان</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Micah	<bdi lang="ar">ميخا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Nahum	<bdi lang="ar">ناحوم</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Habakkuk	<bdi lang="ar">حبقوق</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Zephaniah	<bdi lang="ar">صفنيا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Haggai	<bdi lang="ar">حجي</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Zechariah	<bdi lang="ar">زكريا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Malachi	<bdi lang="ar">ملاخي</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Matthew	<bdi lang="ar">متى</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Mark	<bdi lang="ar">مرقس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Luke	<bdi lang="ar">لوقا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · John	<bdi lang="ar">يوحنا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Acts	<bdi lang="ar">أعمال الرسل</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Romans	<bdi lang="ar">رومية</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Corinthians	<bdi lang="ar">1 كورنثوس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Corinthians	<bdi lang="ar">2 كورنثوس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Galatians	<bdi lang="ar">غلاطية</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Ephesians	<bdi lang="ar">أفسس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Philippians	<bdi lang="ar">فيليبي</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Colossians	<bdi lang="ar">كولوسي</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Thessalonians	<bdi lang="ar">1 تسالونيكي</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Thessalonians	<bdi lang="ar">2 تسالونيكي</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Timothy	<bdi lang="ar">1 تيموثاوس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Timothy	<bdi lang="ar">2 تيموثاوس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Titus	<bdi lang="ar">تيطس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Philemon	<bdi lang="ar">فليمون</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Hebrews	<bdi lang="ar">عبرانيين</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · James	<bdi lang="ar">يعقوب</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 Peter	<bdi lang="ar">1 بطرس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 Peter	<bdi lang="ar">2 بطرس</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 1 John	<bdi lang="ar">1 يوحنا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 2 John	<bdi lang="ar">2 يوحنا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · 3 John	<bdi lang="ar">3 يوحنا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Jude	<bdi lang="ar">يهوذا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Arabic · Revelation	<bdi lang="ar">الرؤيا</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/arabic.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>
