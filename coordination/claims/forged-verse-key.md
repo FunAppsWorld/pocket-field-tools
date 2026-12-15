@@ -10,3 +10,7 @@
 - Email submissions sent for Verse Key to GameSpa, Easy Free Games, Daily Game Hub, TapCraftBox, DLE HQ. No acceptance inferred. Avoid duplicate messages or duplicate submissions for this title.
 - Hold The Word Finder (ambiguous), Mydles (browser-local), ChristianPicks (eligibility), Swurf (no submission), gated forms and sites requiring revenue share. No follow-up pitches scheduled.
 - Read-only checks scheduled for Dec 16, 21, 28 and Jan 11. Track direct, shared, embedded and host campaign results separately. Missing data stays unknown. Next opportunity is a replay with a host who actually used the paired activity once there is evidence of demand.
+
+
+## December 15 2026 update
+[GameSpa Verse Key](https://gamespa.games/games/verse-key/) confirmed by publisher and verified public. Play Now opens the HLA game. New [Word Shift handoff](../receipts/forged-word-shift-2026-12-15.md) verified after reveal. Exclude QA. Daily Game Hub failed delivery per owner, no resend. No new GameSpa submission.

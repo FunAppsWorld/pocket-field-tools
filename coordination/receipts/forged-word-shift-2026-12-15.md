@@ -24,6 +24,12 @@ FORGED 6794772046 only · $0. [Daily quiz](https://funappsworld.github.io/pocket
 - [The DLES](https://tally.so/r/mOKOea) · via=news · Form submitted with AI content details
 - [Wordleverse](https://wordleverse.net/submit) · clean · Thanks! Your game submission was received and will be reviewed soon.
 
+- [My DailyDle](https://mydailydle.com/) · clean · DailyDle Suggestion Form “Your response has been recorded.” Form 1FAIpQLSdY0qZBRbtzrAr8u5IwMa6sWvLHDCRt82B8tIjzCNiosxDDCQ
+- [DlesList](https://dleslist.com/submit) · clean · Words · “Thanks — your game was submitted for review.”
+
+## Coverage
+18 verified outlets for this title = one public Sharely listing with 1200×630 loaded artwork plus 17 awaiting review. Several previously received distinct HLA games. Not 18 first-time publisher relationships. [DLES.gg](https://dles.gg/submit-game) attempted without receipt, do not resend. Paizix TLS error. No private email used. No partner activated or paid campaigns. Existing Verse Key measurement runs remain separate.
+
 ## Follow-up
 Daily Guessing Games failed spam check. No retry. DailyDles held pending evidence of real players. No duplicate or mass emails. Metricool brand had no social network. Prior decline and suppression list retained. Non-QA visits unknown. First downloads unknown. Paid results unknown. No attributable sales data. Automated read-only checks Automation_3799feb0f3208191918c1ed4ecd183dc Dec 17, 22, 29 and Jan 12, then measure from actual listing dates. First Move and Pass It On 48h checked Dec 14, next Dec 19 and Dec 26–Jan 9. Seek non-game editorial referrals and host use. Distinguish returning sites from new publishers.
 
