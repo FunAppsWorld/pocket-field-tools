@@ -30,7 +30,7 @@ case 16:{let q=Math.floor(a/b),r=a%b;title=Math.ceil(a/b)+' at most per session'
 }
 return {title,items,prompts,events}
 }
-const $=id=>document.getElementById(id),tag=new URLSearchParams(location.search).get('via'),via=['host','share','print','embed','editor','offline','feed','note'].includes(tag)?tag:'web'
+const $=id=>document.getElementById(id),tag=new URLSearchParams(location.search).get('via'),via=['pin','host','share','print','embed','editor','offline','feed','note'].includes(tag)?tag:'web'
 if(via==='embed')document.body.classList.add('embed')
 document.querySelectorAll('[data-store]').forEach(t=>{t.href=t.href.replace('toast26web','toast26'+via);if(via==='embed')t.target='_blank'})
 if($('qr'))$('qr').src='qr/'+via+'.svg'
