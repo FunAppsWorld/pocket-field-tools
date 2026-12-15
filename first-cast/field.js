@@ -27,6 +27,27 @@ const update=()=>{let fields=[...calc.querySelectorAll('input,select')];$('#sum'
 calc.addEventListener('input',update);calc.addEventListener('change',update);calc.onsubmit=e=>e.preventDefault();calc.onreset=()=>setTimeout(update);update();
 }
 if($('#timer')){let end,t=0,show=()=>{let left=Math.max(0,Math.ceil((end-Date.now())/1000));$('#time').textContent=left?left+'s':'Time for your next step.';if(!left){clearInterval(t);t=0;$('#timer').textContent='Start again'}};$('#timer').onclick=()=>{if(t){clearInterval(t);t=0;$('#timer').textContent='Restart a quiet minute';$('#time').textContent='Stopped';return}end=Date.now()+60000;$('#timer').textContent='End early';t=setInterval(show,400);show()}}
+if($('#note')){
+  const note=$('#note'),panel=document.createElement('details');
+  panel.innerHTML='<summary>Already have a FORGED creator code?</summary><p>Use only a public referral code the publisher assigned to you. Never enter private access, purchase or password details. The page cannot issue or check codes. Details stay in your browser until you share the text.</p><label>Your existing public code<input id="code" autocomplete="off" maxlength="40" spellcheck="false"></label><label>How are you connected to FORGED?<input id="relation" autocomplete="off" maxlength="220" placeholder="Describe any benefit or compensation clearly"></label><p class="quiet">Describe your actual arrangement. Do not imply savings or benefits that have not been confirmed.</p><button id="addcode" type="button">Add to the invitation</button> <button class="alt" type="button" id="undo">Remove code and disclosure</button><p id="feedback" role="status"></p>';
+  note.before(panel);
+  let before=null,after=null;
+  function updateCode(remove){
+    let code=$('#code').value.trim(),connection=$('#relation').value.trim(),feed=$('#feedback');
+    if(after!==null&&note.value!==after){feed.textContent='Your invitation has changed. Remove or edit the code and disclosure directly in the message below.';return}
+    if(remove){if(before!==null)note.value=before;before=after=null;$('#code').value='';$('#relation').value='';feed.textContent='Creator fields cleared.';return}
+    if(!/^[a-zA-Z0-9_-]{1,40}$/.test(code)||connection.length<8){feed.textContent='Add a public code and explain the relationship. For codes with special characters, edit the message directly.';return}
+    if(before===null)before=note.value;
+    after=connection+'\n\n'+before+'\n\nIf you try FORGED, my creator code is '+code+'. Enter it under Settings → Enter a code in the app.\nhttps://apps.apple.com/app/id6794772046?pt=129123876&ct=fgCastCrew&mt=8';
+    note.value=after;feed.textContent='Check the disclosure, invitation and code below before sharing.';
+  }
+  $('#addcode').onclick=()=>updateCode(false);$('#undo').onclick=()=>updateCode(true);
+  if(typeof navigator.share==='function'){
+    const share=document.createElement('button');share.className='alt';share.type='button';share.textContent='Share…';
+    share.onclick=async()=>{try{await navigator.share({text:note.value})}catch(e){if(e.name!=='AbortError')$('#msg').textContent='Use Copy invitation and link instead.'}};
+    $('#copy').after(share);
+  }
+}
 if($('#copy'))$('#copy').onclick=async()=>{let x=$('#note');try{await navigator.clipboard.writeText(x.value);$('#msg').textContent='Copied. Check the wording before sharing.'}catch{ x.focus();x.select();$('#msg').textContent='Selected. Use Copy on your device.'}};
 if($('#filter')){$('#filter').oninput=()=>{let n=0;all('.card').forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes($('#filter').value.trim().toLowerCase());if(!c.hidden)n++});$('#hits').textContent=n?n+' of 18':'No matches. Try “club”, “cast” or “John”.'}}
 all('[data-print]').forEach(b=>b.onclick=()=>print());
