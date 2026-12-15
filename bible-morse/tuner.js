@@ -8,7 +8,7 @@ const [goal,other]=words[index], id=String(index+1).padStart(2,'0'),url='https:/
 const link=url+'listen-'+id+'.html';
 const fmt=w=>[...w].map(c=>abc[c]).join(' ');
 const via=arg.get('via')||'';
-if($('apple')){let campaign=via.startsWith('host')?'fgCWHost':via==='friend'?'fgCWSend':$('length')?'fgCWKey':'fgCWRead';$('apple').href='https://apps.apple.com/app/id6794772046?pt=129123876&ct='+campaign+'&mt=8'}
+if($('apple')){let campaign=(j===-2||via.startsWith('host'))?'fgCWHost':via==='friend'?'fgCWSend':$('length')?'fgCWKey':'fgCWRead';$('apple').href='https://apps.apple.com/app/id6794772046?pt=129123876&ct='+campaign+'&mt=8'}
 let context,playing,timer,answer,shown=false,tries=0;
 function makeTone(word,speed){
  const unit=1.2/speed,rate=16000,parts=[];let time=0;
