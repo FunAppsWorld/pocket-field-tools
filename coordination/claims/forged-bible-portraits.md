@@ -1,0 +1,2 @@
+# FORGED · Men of the Bible
+Dec 14 2026 Toronto. Reserve /men-of-the-bible/ for 18 Scripture character decisions, anonymous referral packs, digital sharing and independent venue checks. Browser sample distinct from app. No contact reserved. New source paths have no prior traffic. Compare first-time Apple downloads by channel against existing solo and group routes at 14–28 days if reported. Delivery Dec 16, traffic Dec 21, Apple Dec 28 to Jan 11. Require repeat qualified traffic and five first-time downloads before scaling. No spend or commission.
