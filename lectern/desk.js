@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)], fmt=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
-const via=new URLSearchParams(location.search).get('via'),src={rss:'Feed',choir:'Choir',desk:'Desk',table:'Table',eve:'Eve',peer:'Peer',host:'Host',tools:'Tool',dir:'List'};
+const via=location.hostname==='rssamp.com'?'rss':new URLSearchParams(location.search).get('via'),src={rss:'Feed',choir:'Choir',desk:'Desk',table:'Table',eve:'Eve',peer:'Peer',host:'Host',tools:'Tool',dir:'List'};
 const suffix=Object.hasOwn(src,via)?src[via]:'Web';
 function campaign(which){all('[data-store]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','fgRead'+document.body.dataset.tag+which);a.href=u})}
 campaign(suffix);
@@ -7,8 +7,8 @@ if($('total')){
  const lines=all('.line');
  const update=()=>{let n=0,secs=0;const speed=+$('speed').value,pause=Math.max(0,Math.min(120,Math.round(+$('gap').value||0)));for(let l of lines){let t=Math.round(+l.dataset.words*60/speed);l.querySelector('.duration').textContent=fmt(t);if(l.querySelector('input').checked){secs+=t;n++}}
  $('total').textContent=n+' selected · '+fmt(secs+Math.max(0,n-1)*pause)+' including handovers';
- $('plan').value=lines.filter(l=>l.querySelector('input').checked).map((l,i)=>(i+1)+'. '+l.querySelector('strong').textContent+' · '+l.querySelector('.duration').textContent+'\n'+l.querySelector('a').href.split('?')[0]+'?via=host').join('\n\n')};
- if(Object.hasOwn(src,via))lines.forEach(l=>l.querySelector('a').href+='?via='+via);
+ $('plan').value=lines.filter(l=>l.querySelector('input').checked).map((l,i)=>(i+1)+'. '+l.querySelector('strong').textContent+' · '+l.querySelector('.duration').textContent+'\n'+'https://funappsworld.github.io/pocket-field-tools/lectern/'+l.querySelector('a').dataset.reading+'?via=host').join('\n\n')};
+ if(Object.hasOwn(src,via)&&location.hostname!=='rssamp.com')lines.forEach(l=>l.querySelector('a').href+='?via='+via);
  all('input,select').forEach(t=>t.oninput=update);
  all('[data-set]').forEach(b=>b.onclick=()=>{lines.forEach((l,i)=>l.querySelector('input').checked=b.dataset.set==='nine'?i<9:b.dataset.set==='home'?i>=9:false);update()});update();
 }else{
@@ -22,7 +22,7 @@ if($('total')){
  $('reset').onclick=()=>{pause();elapsed=0;tick();$('begin').textContent='Start';$('done').disabled=true;$('result').hidden=true};
  for(const sign of [-1,1])$(sign<0?'minus':'plus').onclick=()=>{scale=Math.max(.85,Math.min(1.7,scale+sign*.12));$('passage').style.fontSize=(1.45*scale)+'rem'};
  const original=$('plan').value;
- $('peer').onclick=()=>{$('plan').value=$('peer').dataset.msg+' '+location.origin+location.pathname+'?via=peer';$('notice').textContent='Friend invitation ready to review.'};
+ $('peer').onclick=()=>{$('plan').value=$('peer').dataset.msg+' '+'https://funappsworld.github.io/pocket-field-tools/lectern/'+document.body.dataset.reading+'?via=peer';$('notice').textContent='Friend invitation ready to review.'};
  $('host').onclick=()=>{$('plan').value=original;$('notice').textContent='Reader invitation restored.'};
 }
 $('copy').onclick=async()=>{let t=$('plan');if(!t.value){$('notice').textContent='Choose a reading first.';return}try{await navigator.clipboard.writeText(t.value);$('notice').textContent='Copied. Share only with an invited reader.'}catch{t.select();$('notice').textContent='Use Copy on your device.'}};
