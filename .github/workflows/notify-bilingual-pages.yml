@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-trades-2026-12-14.txt"
       - "coordination/indexnow-forged-gospel-art-2026-12-14.txt"
       - 'coordination/indexnow-bible-men-2026-12-14.txt'
       - "gospel-art/*.html"
@@ -139,6 +140,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "tools-of-the-trade/index.html": return base + "tools-of-the-trade/"
               if path == "men-of-the-bible/index.html": return base + "men-of-the-bible/"
               if path == "gospel-art/index.html": return base + "gospel-art/"
               if path == "armor-of-god/index.html": return base + "armor-of-god/"
@@ -204,6 +206,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-trades-2026-12-14.txt": set(["tools-of-the-trade/index.html","tools-of-the-trade/potter.html","tools-of-the-trade/carpenter.html","tools-of-the-trade/fishermen.html","tools-of-the-trade/tentmaker.html","tools-of-the-trade/shepherd.html","tools-of-the-trade/vine.html","tools-of-the-trade/gleaners.html","tools-of-the-trade/builder.html","tools-of-the-trade/physician.html","tools-of-the-trade/merchant.html","tools-of-the-trade/breakfast.html","tools-of-the-trade/metalworker.html","tools-of-the-trade/runner.html","tools-of-the-trade/musician.html","tools-of-the-trade/tax-collector.html","tools-of-the-trade/teacher.html","tools-of-the-trade/sailors.html","tools-of-the-trade/gatekeepers.html","tools-of-the-trade/partners.html"]),
               "coordination/indexnow-forged-gospel-art-2026-12-14.txt": set(["gospel-art/paintings.html","gospel-art/joseph-at-bethlehem.html","gospel-art/jesus-in-the-temple.html","gospel-art/nathanael-fig-tree.html","gospel-art/nicodemus-at-night.html","gospel-art/sent-two-by-two.html","gospel-art/jesus-asleep-in-the-storm.html","gospel-art/peter-walks-on-water.html","gospel-art/child-in-the-middle.html","gospel-art/come-away-and-rest.html","gospel-art/mary-and-martha.html","gospel-art/jesus-wept.html","gospel-art/jesus-reads-isaiah.html","gospel-art/jesus-prays-alone.html","gospel-art/centurions-faith.html","gospel-art/breakfast-by-the-sea.html","gospel-art/feed-my-sheep.html","gospel-art/supper-at-emmaus.html","gospel-art/mary-in-the-garden.html","gospel-art/index.html","gospel-art/partners.html"]),
               "coordination/indexnow-bible-men-2026-12-14.txt": set(["men-of-the-bible/index.html","men-of-the-bible/jethro-advice-to-moses.html","men-of-the-bible/bezalel-and-oholiab.html","men-of-the-bible/caleb-report-promised-land.html","men-of-the-bible/barak-asks-deborah.html","men-of-the-bible/boaz-leaves-grain-for-ruth.html","men-of-the-bible/samuel-hears-god-eli.html","men-of-the-bible/david-mephibosheth-table.html","men-of-the-bible/naaman-servants-question.html","men-of-the-bible/nehemiah-night-inspection.html","men-of-the-bible/daniel-ten-day-test.html","men-of-the-bible/joseph-before-the-dream.html","men-of-the-bible/zacchaeus-fourfold-repayment.html","men-of-the-bible/thomas-eight-days-later.html","men-of-the-bible/barnabas-introduces-saul.html","men-of-the-bible/apollos-priscilla-aquila.html","men-of-the-bible/epaphroditus-distressed.html","men-of-the-bible/onesiphorus-finds-paul.html","men-of-the-bible/gaius-hospitality-strangers.html","men-of-the-bible/leaders.html","men-of-the-bible/cards.html","men-of-the-bible/calendar.html"]),
               "coordination/indexnow-forged-vote-2026-12-14.txt": {"mens-bible-study-scenarios.html"},
