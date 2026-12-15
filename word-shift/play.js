@@ -24,7 +24,7 @@ function render(){
  }
  }}
 }
-$('#continue').onclick=()=>{i++;render();$('#word').focus()};
+$('#continue').onclick=()=>{if($('#continue').hidden||i>=round.length-1)return;i++;render();$('#word').focus()};
 if(!single){$('#date').textContent=new Date(day*86400000).toISOString().slice(0,10)+(day===now?' · Next set at midnight UTC':' · Saved round');}
 campaign(single||'Start');render()
 })();
