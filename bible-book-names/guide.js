@@ -9,6 +9,7 @@ document.querySelectorAll('[data-apple]').forEach(link => {
   link.href = target.href;
 });
 const simple = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s.'’\-]/g,'').replaceAll('ł','l').replaceAll('đ','d');
+const sourceTag = /^[a-z0-9-]{1,32}$/.test(params.get('ref')||'') && channel===route && route!=='lookup' ? params.get('ref') : '';
 const paramsBook = Number(params.get('book'));
 const hasBook = Number.isInteger(paramsBook) && paramsBook>0 && paramsBook<=66;
 const catalog = byId('languages');
@@ -20,6 +21,7 @@ if (catalog) {
       const u=new URL(tile.href);
       if(book)u.searchParams.set('book',book);else u.searchParams.delete('book');
       if(route!=='lookup')u.searchParams.set('via',route);
+      if(sourceTag)u.searchParams.set('ref',sourceTag);
       tile.href=u.href;
       const names=JSON.parse(tile.dataset.names);
       tile.querySelector('span').textContent=book ? names[Number(book)-1] : tile.dataset.example;
@@ -61,7 +63,7 @@ if(byId('names')){
     byId('position').textContent=(n<=39?'Old Testament':'New Testament')+' · '+(n<=39?n:n-39)+' of '+(n<=39?39:27)+' in this list';
     byId('neighbours').textContent=[n>1?'Before — '+pair(n-1):'',n<66?'After — '+pair(n+1):''].filter(Boolean).join('\n');
     byId('previous').disabled=n===1;byId('following').disabled=n===66;
-    byId('other').href='./?book='+n+'&via='+route+'#choose';
+    byId('other').href='./?book='+n+'&via='+route+(sourceTag?'&ref='+sourceTag:'')+'#choose';
     byId('notice').textContent='';
     byId('show').textContent=pair(n);
   }
