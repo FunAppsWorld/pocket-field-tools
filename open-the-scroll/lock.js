@@ -1,0 +1,64 @@
+'use strict';
+const one=s=>document.querySelector(s),many=s=>Array.from(document.querySelectorAll(s)),q=new URLSearchParams(location.search),me=document.body.dataset.room,track=q.get('via'),get=(k)=>{try{return localStorage.getItem('ots1-'+k)}catch{}},set=(k,v)=>{try{localStorage.setItem('ots1-'+k,v)}catch{}};
+const codes={host:'Host',pair:'Pair',next:'Next',play:'Play'},channel=Object.hasOwn(codes,track)?track:'play';
+function rewrite(c){
+many('[data-store]').forEach(a=>a.href='https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgLock'+codes[c]+'&mt=8');
+many('.qr').forEach(i=>i.src='qr'+codes[c]+'.png');
+many('[data-route]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('via',c);a.href=u});
+}
+rewrite(channel);
+const order='roof nets jars watch well wall manna cloak fire road night grain tree storm loaves coin tent gate'.split(' '),sentence='LOVEINDEEDANDTRUTH';
+function refresh(){
+let letters=order.map((id,i)=>get(id)?sentence[i]:'_'),count=letters.filter(x=>x!='_').length;
+if(one('#strip')){one('#strip').textContent=letters.join('').replace(/(.{4})(.{2})(.{4})(.{3})(.{5})/,'$1 $2 $3 $4 $5');one('#score').textContent=count+' / 18 seals';one('#final').hidden=count!==18}
+many('[data-id]').forEach(a=>{if(get(a.dataset.id))a.querySelector('em').textContent='✓ Opened · '+get(a.dataset.id)});
+}
+refresh();
+for(let b of many('button[data-copy]'))b.onclick=async()=>{let field=document.getElementById(b.dataset.copy),txt=field.value||field.href;
+if(b.hasAttribute('data-share')&&navigator.share){try{await navigator.share({title:'Open the Scroll',text:txt});return}catch(e){if(e.name==='AbortError')return}}
+try{await navigator.clipboard.writeText(txt);b.textContent='Copied ✓'}catch{if(field.select){field.hidden=false;field.focus();field.select()}b.textContent='Select & copy below'}};
+let trial=0;
+const form=one('form'),win=one('#win');
+let solution=document.body.dataset.code;
+if(me==='daily'){
+let d=new Date(),day=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);
+let seed=(day*17389)>>>0;
+function rand(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(seed/4294967296*n)}
+let cells=Array.from('123456789');
+for(let i=8;i>0;i--){let j=rand(i+1);[cells[i],cells[j]]=[cells[j],cells[i]]}
+let path=[rand(9)],arrows=[],words=[];
+for(let n=0;n<4;n++){let x=path.at(-1),m=[[-3,'↑','up'],[3,'↓','down'],[-1,'←','left'],[1,'→','right']].filter(([a])=>x+a>=0&&x+a<9&&!(a==-1&&x%3==0)&&!(a==1&&x%3==2)&&x+a!==path.at(-2));let [step,arrow,word]=m[rand(m.length)];arrows.push(arrow);words.push(word);path.push(x+step)}
+solution=path.slice(1).map(i=>cells[i]).join('');
+one('#disk').innerHTML=cells.map((v,i)=>'<span class="'+(i===path[0]?'orb':'')+'">'+v+'</span>').join('');
+one('#route').innerHTML=arrows.map(v=>'<b>'+v+'</b>').join('');
+one('#route').setAttribute('aria-label',words.join(', '));
+one('#start').textContent='Start on '+cells[path[0]]+'.';
+one('#hint').textContent='Move '+words[0]+' from '+cells[path[0]]+'. Your first digit is '+solution[0]+'. Follow each remaining arrow from the previous landing.';
+one('#date').textContent=d.toLocaleDateString('en-US',{month:'long',day:'numeric'});
+one('#dailyRoom').href=order[day%18]+'.html?via='+channel;
+one('#out').textContent='From '+cells[path[0]]+' move '+words.join(', ')+'. You land on '+solution.split('').join(' → ')+'.';
+}
+if(form){
+let field=one('input'),feedback=one('#feedback'),hinted=false;one('#tip').ontoggle=()=>{if(one('#tip').open)hinted=true};
+form.onsubmit=e=>{e.preventDefault();let val=field.value.trim();
+if(!/^[0-9]{4}$/.test(val)){feedback.textContent='Enter exactly four digits.';field.focus();return}
+trial++;
+if(val!==solution){
+let match=Array.from(val,(c,i)=>c===solution[i]?'●':'○');
+feedback.textContent=match.join(' ')+'  ·  '+match.filter(m=>m==='●').length+' in the right spot. Try again.';field.select();if(trial>=2)one('#tip').open=true;return}
+one('#play').hidden=true;win.hidden=false;
+if(me!=='daily'){set(me,sentence[order.indexOf(me)]);refresh()}
+one('#result').textContent=(trial===1?'First try':trial+' tries')+(hinted?' · with a hint':' · no hints');
+one('#share').value='Open the Scroll • '+(me==='daily'?one('#date').textContent:one('h1').textContent)+' • '+one('#result').textContent+'. Can you open it? '+location.origin+location.pathname+'?via=pair';
+win.focus();win.scrollIntoView({block:'nearest'});
+};
+}
+if(one('#split')){
+let side=q.get('side');const split=s=>{one('#facts').hidden=s==='b';one('#rule').hidden=s==='a';one('#partner').hidden=!s;one('#split').textContent=s?'Show both clues':'Split clues with a friend';one('#split').setAttribute('aria-expanded',String(!!s));one('#inv').value='I have half of a lock. Tell me what your half says. '+location.origin+location.pathname+'?side='+(s==='b'?'a':'b')+'&via=pair';one('#role').textContent=s==='b'?'You have the rule. Ask for the evidence.':'Keep the evidence here. Send the rule to a friend.'};split(['a','b'].includes(side)?side:'');one('#split').onclick=()=>split(one('#partner').hidden?'a':'');
+}
+if(one('#again'))one('#again').onclick=()=>{win.hidden=true;one('#play').hidden=false;form.reset();trial=0;one('#feedback').textContent='';one('#tip').open=false;one('input').focus()};
+if(one('#saveDate'))one('#saveDate').onclick=()=>{
+let tm=new Date();tm.setDate(tm.getDate()+1);tm.setHours(9,0,0,0);let stamp=t=>t.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',url=location.origin+location.pathname+'?via=next#act';
+let s=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Open the Scroll//EN','BEGIN:VEVENT','UID:'+me+'-'+stamp(tm)+'@funappsworld.github.io','DTSTAMP:'+stamp(new Date()),'DTSTART:'+stamp(tm),'DTEND:'+stamp(new Date(+tm+600000)),'SUMMARY:One small action - '+one('h1').textContent,'DESCRIPTION:'+one('#action').textContent.replace(/([,;])/g,'\\$1')+'\\n'+url,'URL:'+url,'END:VEVENT','END:VCALENDAR'].map(l=>l.replace(/(.{65})(?=.)/g,'$1\r\n ')).join('\r\n')+'\r\n';
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar;charset=utf-8'}));a.download='tomorrow-'+me+'.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)};
+if(location.hash==='#act'&&one('#act'))one('#act').scrollIntoView();
