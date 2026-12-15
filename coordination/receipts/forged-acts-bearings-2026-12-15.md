@@ -32,3 +32,8 @@ Non-QA visits unknown. First downloads unknown. Paid conversions unknown. Exclud
 - Farewell gathering · [Miletus](https://funappsworld.github.io/pocket-field-tools/acts-map/miletus-in-acts.html) · Acts 20:15–18 · Why the elders came to the coast · fgActsPlace16Host / fgActsPlace16Peer
 - Sailing club Bible study · [Syracuse](https://funappsworld.github.io/pocket-field-tools/acts-map/syracuse-in-acts.html) · Acts 28:11–13 · Three days on Sicily · fgActsPlace17Host / fgActsPlace17Peer
 - Support partner · [Rome](https://funappsworld.github.io/pocket-field-tools/acts-map/rome-in-acts.html) · Acts 28:14–16 · A welcome on the road into town · fgActsPlace18Host / fgActsPlace18Peer
+
+## 15 Dec 2026 13:43 ET · Two additional pending reviews
+- [DleGamesHub](https://dlegameshub.com/submit/) via=geo. “Got it.” Game will be played and checked before inclusion.
+- [Krillionverse](https://krillionverse.com/submit) clean URL, Geography, Daily puzzle, creator disclosed. “Thanks — your game is in the review queue!”
+Separate from earlier three title submissions. Do not resend. Include both in existing Acts measurement Dec 17/22/29 and Jan 12. No new proved visits, downloads or purchases.
