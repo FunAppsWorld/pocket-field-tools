@@ -1,0 +1,2 @@
+# FORGED · Worship guitar rehearsal room
+December 14, 2026 Toronto. Reserve /worship-guitar/ for playable original rhythm and chord transition drills with a short Scripture reflection, free practice tracks, and church musician referral links. No recordings of existing songs. Independent web experience from Honest Little Apps. No partner approval, commission or spend implied. Measure Apple first-time downloads separately from public distribution.
