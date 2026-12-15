@@ -34,3 +34,43 @@ Read-only checks Dec 17, 22, 29 and Jan 12. Check Dec 16 first downloads separat
 - [Retreat leaders](https://funappsworld.github.io/pocket-field-tools/gospel-art/mary-and-martha.html#notice-together) · Luke 10:38–42 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=16&via=host)
 - [Food bank volunteers](https://funappsworld.github.io/pocket-field-tools/bible-in-numbers/feeding-5000-and-4000.html#notice-together) · John 6:8–13 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=17&via=host)
 - [Neighbourhood dinner group](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/david-mephibosheth-table.html#notice-together) · 2 Samuel 9:7–13 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=18&via=host)
+
+## Dec 15 Toronto · additional One Copper placements and Verse Key referrals
+
+Two public game listings with Play links verified to the exact One Copper index. [Mydles](https://mydles.com/games/one-copper-mxp7k5uw) Art & Color and [Dles](https://dles.today/games/one-copper) Pictures & art. Dles ownership confirmed on the game page alone. Directory browsing exposure unmeasured. Returning outlets for new game, no affiliate agreements.
+
+11 additional native review receipts, do not resubmit.
+- [Listdle](https://listdle.com/submit) Color · Thanks for your submission
+- [Dledex](https://dledex.com/submit) In review
+- [Dledir](https://dledir.com/submit) Standard free Color · Thank you for submitting One Copper
+- [just1more](https://just1more.games/submit) Mallo playtest acknowledged
+- [Today’s Dailies](https://todaysdailies.com/submit) Visual · in queue
+- [DLE Games](https://dlegames.gg/submit/) Art & Colors · check acknowledged
+- [DleGamesHub](https://dlegameshub.com/submit/) Got it, pending play
+- [Everdle](https://everdle.com/submit) One Copper in queue
+- [Rando](https://rando.gg/submit) queued for embed check
+- [Puzzled](https://puzzled.online/submit.html) Spatial · awaiting verification after setting difficulty
+- [Dailies](https://dailies.games/submit) Submission received for One Copper
+
+Cumulative 3 public, 16 in review, DailyDoku unconfirmed. No paid activity. No new YouTube publication. Exact draft approval outstanding. No verified non-operator visits, first downloads or paid results. Review alongside the scheduled checks above.
+
+## Two Voices · FORGED 6794772046
+[Verse Key reading menu](https://funappsworld.github.io/pocket-field-tools/verse-key/index.html#duets) adds 18 links to existing memory games. New second-reader reveal, 18 invitations, 18 practical exercises. Overlapping functions on the same surfaces. No implied partner placement. Existing GameSpa referral to Verse Key. Pages run 49650493058 succeeded. Public menu showed all 18 links. Colossians reveal showed fgVoice10 with pt=129123876 and mt=8. Partner invitations use via=reader and fgVoicePeer. Compare fgVoice and fgVoicePeer separately from vkRecall in Dec 17, 22, 29 and Jan 12 checks. No Search Console page rows Nov 16–Dec 14. Indexing unknown. Avoid treating links as actual users. No new resends or charge.
+- [Men’s breakfast](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-1-corinthians.html#two-voices) · Who cleans the grill after everyone leaves?
+- [New believers](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-1-john.html#two-voices) · Who welcomed you before you knew anyone’s name?
+- [Hosts](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-1-peter.html#two-voices) · What do guests hear from the kitchen?
+- [Study partners](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-1-thessalonians.html#two-voices) · Would you forward that verse graphic without checking it?
+- [Apprentices](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-2-timothy.html#two-voices) · Which question felt too awkward to ask on day one?
+- [Dads](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-colossians.html#two-voices) · What would your son hear first after a bad game?
+- [Roommates](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-ephesians.html#two-voices) · Can the dishes wait while the apology happens?
+- [Caregivers](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-galatians.html#two-voices) · What can you take off his calendar this week?
+- [Old friends](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-hebrews.html#two-voices) · Who used to be on every group call?
+- [Sermon partners](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-james.html#two-voices) · What changed since Sunday besides the page in your notebook?
+- [Welcome teams](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-john.html#two-voices) · What would someone learn by watching us disagree?
+- [Team captains](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-luke.html#two-voices) · Who hears about a lineup change last?
+- [Fathers in prayer](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-mark.html#two-voices) · Which half of this prayer is harder to say?
+- [Mediators](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-matthew.html#two-voices) · What would you say before both sides start talking?
+- [Managers](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-philippians.html#two-voices) · How does that one-line email sound when read aloud?
+- [Married couples](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-proverbs.html#two-voices) · Which word in your last reply raised the temperature?
+- [Night shift partners](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-psalms.html#two-voices) · What stays on your mind after clocking out?
+- [Walking partners](https://funappsworld.github.io/pocket-field-tools/verse-key/rebuild-romans.html#two-voices) · Can you listen to good news and bad news on the same walk?
