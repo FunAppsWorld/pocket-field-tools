@@ -1,0 +1,4 @@
+# FORGED · Bible to Scale
+Dec 14, 2026 Toronto. Reserve bible-to-scale/ for 18 visual measurement studies, scaled drawings, prediction questions for groups and voluntary referral formats. Reserve one original Reading Desk item about the two arks and one contextual related link from an existing hub. No outlet, affiliate agreement or publisher contact reserved. Only 6794772046. $0.
+
+No previous URL baseline. Search Console site prefix Nov 16–Dec 13 returned no page rows. Compare eligible visits, Apple first downloads and paid starts separately Dec 15–Jan 11 against prior 28 days where measurable. Exclude QA and bots. At least five attributable first downloads in a channel with an eligible denominator and replication before expanding. Review deployment Dec 16, referrals Dec 21 and downloads and paid outcomes Dec 28–Jan 11.
