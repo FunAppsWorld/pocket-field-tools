@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-tune-2026-12-14.txt"
       - "coordination/indexnow-forged-toast-2026-12-14.txt"
       - "coordination/indexnow-forged-guitar-ready-2026-12-14.txt"
       - "coordination/indexnow-forged-readers-2026-12-14.txt"
@@ -146,6 +147,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "name-that-hymn/index.html": return base + "name-that-hymn/"
               if path == "before-the-toast/index.html": return base + "before-the-toast/"
               if path == "worship-guitar/index.html": return base + "worship-guitar/"
               if path == "wedding-readings/index.html": return base + "wedding-readings/"
@@ -217,6 +219,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-tune-2026-12-14.txt": set(["name-that-hymn/index.html","name-that-hymn/round-01.html","name-that-hymn/round-02.html","name-that-hymn/round-03.html","name-that-hymn/round-04.html","name-that-hymn/round-05.html","name-that-hymn/round-06.html","name-that-hymn/round-07.html","name-that-hymn/round-08.html","name-that-hymn/round-09.html","name-that-hymn/round-10.html","name-that-hymn/round-11.html","name-that-hymn/round-12.html","name-that-hymn/round-13.html","name-that-hymn/round-14.html","name-that-hymn/round-15.html","name-that-hymn/round-16.html","name-that-hymn/round-17.html","name-that-hymn/round-18.html","name-that-hymn/host.html"]),
               "coordination/indexnow-forged-toast-2026-12-14.txt": set(["before-the-toast/index.html","before-the-toast/best-man-speech-timer.html","before-the-toast/groom-thank-you-speech.html","before-the-toast/father-of-the-bride-speech.html","before-the-toast/joint-wedding-speech.html","before-the-toast/wedding-vow-length.html","before-the-toast/wedding-reading-teleprompter.html","before-the-toast/bible-readings-for-weddings.html","before-the-toast/church-wedding-rehearsal-checklist.html","before-the-toast/groom-wedding-morning-timeline.html","before-the-toast/wedding-day-prayer-for-groom.html","before-the-toast/wedding-processional-song-length.html","before-the-toast/wedding-toast-order.html","before-the-toast/wedding-mc-name-pronunciation.html","before-the-toast/first-100-days-of-marriage.html","before-the-toast/weekly-marriage-check-in.html","before-the-toast/premarital-questions-for-christian-couples.html","before-the-toast/wedding-thank-you-note-planner.html","before-the-toast/newlywed-bible-study.html","before-the-toast/partners.html"]),
               "coordination/indexnow-forged-guitar-ready-2026-12-14.txt": set(["worship-guitar/index.html","worship-guitar/g-to-cadd9.html","worship-guitar/em7-to-dsus4.html","worship-guitar/worship-downstrokes.html","worship-guitar/rest-on-beat-four.html","worship-guitar/six-eight-worship-strumming.html","worship-guitar/three-four-guitar.html","worship-guitar/quiet-fingerpicking.html","worship-guitar/two-guitarists.html","worship-guitar/capo-two-key-of-a.html","worship-guitar/key-of-b-flat-capo.html","worship-guitar/slow-guitar-count-in.html","worship-guitar/offbeat-upstrokes.html","worship-guitar/d-sus4-resolution.html","worship-guitar/g-over-b-walk-up.html","worship-guitar/fmaj7-no-barre.html","worship-guitar/build-a-chorus.html","worship-guitar/missed-chord-recovery.html","worship-guitar/acoustic-worship-ending.html","worship-guitar/ear-training.html","worship-guitar/team.html"]),
               "coordination/indexnow-forged-readers-five-2026-12-14.txt": set(["wedding-readings/ecclesiastes-4.html","wedding-readings/ruth-1.html","wedding-readings/1-corinthians-13.html","wedding-readings/colossians-3.html","wedding-readings/romans-12.html"]),
