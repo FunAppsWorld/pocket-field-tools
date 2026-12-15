@@ -2,7 +2,7 @@ const bank=[["four-men-through-the-roof","Did all four men go through the roof?"
 'use strict';
 const $=id=>document.getElementById(id), all=s=>Array.from(document.querySelectorAll(s));
 const via=new URLSearchParams(location.search).get("via"), day=Math.floor(Date.now()/86400000), idx=Number(document.body.dataset.page);
-const codes={room:"Room",host:"Host",pair:"Pair",desk:"Desk",gg:"GG",dgh:"Hub",dle:"Dle",link:"Link"};
+const codes={room:"Room",host:"Host",pair:"Pair",desk:"Desk",slowden:"Slow",relay:"Relay",web:"Web",quiz:"Quiz",gg:"GG",dgh:"Hub",dle:"Dle",link:"Link"};
 const channel=Object.hasOwn(codes,via)?codes[via]:idx===-1?"Daily":"Read";
 for (const a of all('[data-store]')) {let u=new URL(a.href);u.searchParams.set('ct','fgMargin'+channel);a.href=u}
 for(const a of all('[data-carry]'))if(Object.hasOwn(codes,via)){let u=new URL(a.href);u.searchParams.set('via',via);a.href=u}
@@ -36,7 +36,7 @@ if(idx<0){
  function finish(k){
    buttons.forEach((b,i)=>{b.disabled=true;if(i===wrong)b.classList.add('good');else if(i===k)b.classList.add('bad')});
    reveal(k===wrong,buttons[wrong].querySelector('span').textContent,bank[deck[wrong]][6]);
-   deck.slice(0,3).forEach((i,n)=>{let a=document.createElement('a');a.href=bank[i][0]+'.html';a.textContent='ABC'[n]+' · '+bank[i][1];paragraph($('compare'),'').appendChild(a)});
+   deck.slice(0,3).forEach((i,n)=>{let a=document.createElement('a');a.href=bank[i][0]+'.html';if(Object.hasOwn(codes,via))a.href+='?via='+via;a.textContent='ABC'[n]+' · '+bank[i][1];paragraph($('compare'),'').appendChild(a)});
    $('sharetext').value='Margin of Error · '+date+' · '+(k===wrong?'I caught the extra detail.':'One detail fooled me.')+' Can you catch it before the next UTC round? '+base+'?via=pair';$('sharing').hidden=false;
  }
  let prev=recall('daily');if(prev&&prev.split('/')[0]===date&&/^[012]$/.test(prev.split('/')[1]))finish(+prev.split('/')[1]);
