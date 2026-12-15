@@ -26,3 +26,6 @@ Public games and receipt log. Do not submit these entries again.
 - DLE Games · review pending
 
 No confirmation at Quoxra or Vector Labs. Dreambit and RSS.mobi returned errors. Hold all four and check before any retry. No outreach to Zadely in this release record.
+## VibeGameBox accepted · Dec 14, 2026 Toronto
+
+Claim the publisher's invited badge exposure test. The listing is public at https://vibegamebox.com/games/verse-switch/ and embeds the game without ads or sign-up. Baseline before verification: 0 unique players, 0 sessions; one QA launch after verification is excluded. Add the exact optional VibeGameBox badge to the existing game page, then reply to the acceptance thread with that page for manual boost review. No payment, commission or new account. Primary outcome: attributable first downloads; nearest step: non-QA unique players and store exits. Require five attributable first downloads plus replication before expansion. Review delivery Dec 16, exposure and qualified players Dec 21, first downloads and paid results separately Dec 29–Jan 12. Do not duplicate the directory submission.
