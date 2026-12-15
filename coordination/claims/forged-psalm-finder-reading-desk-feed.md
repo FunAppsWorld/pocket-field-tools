@@ -12,4 +12,9 @@ Reserved and released December 15, 2026 at 03:38 Toronto for FORGED 6794772046 o
 - **Measurement:** baseline is unknown. Exclude deployment and verification. Review non-QA visits separately from Apple first-time downloads and paid outcomes at 48 hours (Dec 17), 7 days (Dec 22), and 14–28 days (Dec 29–Jan 12). Do not infer attribution if Apple drops visible campaign parameters.
 - **No-repeat:** do not add a second Psalm finder item to this feed until the first measurement window is reviewed.
 
-Status: public feed commit `1b2896937072718163bf9639bfad36d58575b079`; deployment verification pending.
+Status: **live and publicly verified** December 15, 2026 at 03:44 Toronto. Feed commit `1b2896937072718163bf9639bfad36d58575b079`; first item title, destination, GUID, publication date, audience category and free/Premium disclosure all rendered in the public XML.
+
+
+## Store-copy blocker
+
+The live U.S. and Canadian Apple descriptions still contain expired November promotion language. This route does not repeat it. No App Store metadata was changed in this round; the stale copy remains an owner-side blocker because it conflicts with honest urgency and can weaken trust.
