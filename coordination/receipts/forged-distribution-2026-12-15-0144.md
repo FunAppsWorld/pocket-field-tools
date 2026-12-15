@@ -1,4 +1,4 @@
-# FORGED distribution receipt · 2026-12-15 01:36–01:44 Toronto
+# FORGED distribution receipt · 2026-12-15 Toronto
 
 ## Catalog reconciliation
 
@@ -18,7 +18,7 @@
 - **Status:** LIVE
 - **Public path:** https://funappsworld.github.io/pocket-field-tools/greek-word-study/?via=arcade
 - **Audience:** VibeGameBox puzzle readers and direct Greek-word-study visitors.
-- **Change verified at 01:46 Toronto:** explicit U.S. and Canada buttons rendered publicly.
+- **Change verified this round:** explicit U.S. and Canada buttons rendered publicly.
 - **U.S. exit:** https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fg-switch-arcade&mt=8
 - **Canada exit:** https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fg-switch-arcade&mt=8
 - **Disclosure:** live page says Day 1, Bible Basics and the glossary are free; Days 2–90 require Premium.
