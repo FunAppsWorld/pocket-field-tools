@@ -1,2 +1,2 @@
 # Acts Bearings · FORGED 6794772046
-Reserved Dec 15 2026 Toronto. /acts-map/ daily map quiz and 18 Acts practice routes. Reserve ryviuszero/awesome-daily-games public submission, geography channels and specific crosslinks. No commissions.
+Closed Dec 15 2026. See [receipts](../receipts/forged-acts-bearings-2026-12-15.md). No duplicate submissions.
