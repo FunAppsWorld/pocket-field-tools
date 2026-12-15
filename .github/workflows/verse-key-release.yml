@@ -1,0 +1,22 @@
+name: Verify Verse Key on mobile and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['checks/verse-key-release.mjs']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            checks
+            verse-key
+      - name: Check 38 public pages, paired keys, puzzles and store routes
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          node checks/verse-key-release.mjs
