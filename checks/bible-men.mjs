@@ -11,7 +11,7 @@ const mobile=async()=>assert.ok(await page.evaluate(()=>document.documentElement
 const checkStore=async code=>{const u=new URL(await page.locator('aside .store').getAttribute('href'));assert.equal(u.origin,'https://apps.apple.com');assert.equal(u.pathname,'/app/id6794772046');assert.equal(u.searchParams.get('pt'),'129123876');assert.equal(u.searchParams.get('ct'),'mb'+code)};
 try{
 const all=fs.readdirSync('men-of-the-bible');
-let sitemap='';for(let i=0;i<10;i++){const res=await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href);sitemap=await res.text();console.log('Sitemap',res.status(),sitemap.length,sitemap.split('men-of-the-bible/').length-1);if(sitemap.includes('men-of-the-bible/'))break;await page.waitForTimeout(10000)}
+let sitemap='';for(let i=0;i<10;i++){const res=await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href);sitemap=await res.text();console.log('Sitemap',res.status(),sitemap.length,sitemap.split('men-of-the-bible/').length-1);if(sitemap.includes('men-of-the-bible/share.html'))break;await page.waitForTimeout(10000)}
 for(let i=0;i<all.length;i+=5){
 await Promise.all(all.slice(i,i+5).map(async f=>{
 const url=root+(f==='index.html'?'':f);
@@ -53,5 +53,16 @@ console.log('PASS',mode,count,'unique questions to score')
 await page.goto(root+'?embed=1');await checkStore('embed');assert.ok(!await page.locator('header').isVisible());
 await page.goto(root+'calendar.html');await mobile();await page.locator('#begin').fill('2028-02-28');const when=page.waitForEvent('download');await page.locator('form button').click();const cal=fs.readFileSync(await (await when).path(),'utf8');assert.equal(cal.match(/BEGIN:VEVENT/g).length,18);assert.ok(cal.includes('20280229')&&cal.includes('20280317'));
 await page.goto(root+'leaders.html');await mobile();await page.goto(root+'cards.html');await mobile();
+await page.goto(root+'share.html?check='+Date.now());await mobile();
+assert.equal(await page.locator('canvas').count(),18);
+await page.addScriptTag({path:'node_modules/jsqr/dist/jsQR.js'});
+const decoded=await page.locator('canvas').evaluateAll(cs=>cs.map(c=>{
+const pixels=c.getContext('2d').getImageData(510,740,570,520);
+return window.jsQR(pixels.data,pixels.width,pixels.height)?.data
+}));
+for(const [i,f] of stories.entries())assert.equal(decoded[i],root+f+'?via=p'+String(i+1).padStart(2,'0'),f);
+console.log('PASS 18 independently decoded QR codes matching canonical story paths and campaign labels');
+const down=page.waitForEvent('download');await page.locator('.download').first().click();const sample=await down;assert.match(sample.suggestedFilename(),/vote.png$/);
+await page.goto(root+'?via=d05');await checkStore('d05');await page.locator('[data-i="0"]').click();await checkStore('d05');assert.equal(new URL(page.url()).searchParams.get('via'),'d05');console.log('PASS QR download and referral passthrough');
 assert.deepEqual(errors,[]);console.log('PASS embedded mode, leap-day calendar, leaders, print deck, no JS errors');
 }finally{await browser.close()}
