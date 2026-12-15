@@ -1,0 +1,36 @@
+# FORGED · One Copper · December 15, 2026 Toronto
+
+[Daily game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html) · [video file](https://funappsworld.github.io/pocket-field-tools/one-copper/one-copper.mp4) · [marble referral](https://funappsworld.github.io/pocket-field-tools/armor-of-god/marbles.html). Original game, artwork and sound. Honest Little Apps discloses FORGED. Visual search with optional Bible observation for groups. Three boards daily, clock optional. One shared game, 18 upgraded existing pages, 18 group invitations and 18 challenges. No partner agreements, commissions, paid services or paid distribution. Video saved as a draft for YouTube pending approval, no social publication claimed.
+
+## Directory evidence
+- PUBLIC [Sharely Games](https://sharely.awpge.com/link?id=sh_43c260c10ae1) verified in directory and detail page with Visit Link to the game via=spot. Returning publisher.
+- Review only [PlayNewt](https://playnewt.com/submit/) “Thanks, we got it.” In review.
+- Review only [Games Like Krillion](https://games-like-krillion.org/submit) 95ed9615-07ec-42ff-9c6e-aa5a58cb57e0 awaiting review.
+- Review only [GamesDataHub](https://gamesdatahub.com/submit/) 55c6dd26-e5f1-4571-b125-0fc9ec3b46c3 queued.
+- Review only [Best Daily Games](https://bestdaily.games/submission/fd50fe33-b583-4284-9fec-c8c1f5f804ab/) visual and perception, queued.
+- Review only [DLE Directory](https://dledirectory.com/submit) Color, saved for review.
+- [DailyDoku](https://www.daily-doku.com/puzzles) Suggest clicked, form closed, no receipt observed. Unconfirmed. Do not resend. No Daily Game Hub activity.
+
+## Measurement
+Three rounds completed in production. Both US and CA opened app 6794772046 developer 6787461080. Day 1, Bible Basics and Sermon Notes free, Days 2–90 Premium. pt=129123876 mt=8 ct=fgCuDoneWeb13 observed on outgoing links, US retained pt and ct, Canada redirected to clean URL. Track fgCuOpen, fgCuRead and fgCuDone variants separately from fgCopperShort if published. Exclude operator activity. No verified visits, first downloads or paid conversions attributable yet. All three unknown. IndexNow HTTP 200 for 20 URLs, run 49623223997. Google inspection unknown for game and all 18 readings. No ranking or traffic implied.
+Read-only checks Dec 17, 22, 29 and Jan 12. Check Dec 16 first downloads separately, directory acceptance, search impressions, non-test visits, downloads, purchases. fgFirstMove and fgPassItOn 48h previously reviewed, Dec 19 and Dec 26–Jan 9 outstanding. Prioritize independent audience evidence before more variants. No claim of 18 independent publishers or affiliate placements.
+
+## Existing reading pages and new group routes
+- [Men’s breakfast](https://funappsworld.github.io/pocket-field-tools/bible-in-numbers/lost-sheep.html#notice-together) · Luke 15:3–7 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=1&via=host)
+- [Hospitality crew](https://funappsworld.github.io/pocket-field-tools/gospel-art/breakfast-by-the-sea.html#notice-together) · John 21:9–13 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=2&via=host)
+- [Workplace mentors](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/boaz-leaves-grain-for-ruth.html#notice-together) · Ruth 2:15–16 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=3&via=host)
+- [Volunteer coordinators](https://funappsworld.github.io/pocket-field-tools/parable-plays/good-samaritan-skit.html#notice-together) · Luke 10:33–35 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=4&via=host)
+- [Fathers’ group](https://funappsworld.github.io/pocket-field-tools/gospel-art/child-in-the-middle.html#notice-together) · Mark 9:33–37 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=5&via=host)
+- [Team leads](https://funappsworld.github.io/pocket-field-tools/bible-in-numbers/lost-coin.html#notice-together) · Luke 15:8–10 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=6&via=host)
+- [Shift supervisors](https://funappsworld.github.io/pocket-field-tools/gospel-art/come-away-and-rest.html#notice-together) · Mark 6:30–32 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=7&via=host)
+- [New member hosts](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/barnabas-introduces-saul.html#notice-together) · Acts 9:26–28 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=8&via=host)
+- [Brothers’ study](https://funappsworld.github.io/pocket-field-tools/parable-plays/prodigal-son-skit.html#notice-together) · Luke 15:25–32 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=9&via=host)
+- [Welcome team](https://funappsworld.github.io/pocket-field-tools/gospel-art/mary-in-the-garden.html#notice-together) · John 20:14–18 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=10&via=host)
+- [Walking group](https://funappsworld.github.io/pocket-field-tools/bible-in-numbers/road-to-emmaus.html#notice-together) · Luke 24:28–32 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=11&via=host)
+- [Church board](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/jethro-advice-to-moses.html#notice-together) · Exodus 18:13–18 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=12&via=host)
+- [Bereavement companions](https://funappsworld.github.io/pocket-field-tools/gospel-art/jesus-wept.html#notice-together) · John 11:32–37 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=13&via=host)
+- [Community supper hosts](https://funappsworld.github.io/pocket-field-tools/parable-plays/great-banquet-skit.html#notice-together) · Luke 14:21–23 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=14&via=host)
+- [Care visitors](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/onesiphorus-finds-paul.html#notice-together) · 2 Timothy 1:16–18 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=15&via=host)
+- [Retreat leaders](https://funappsworld.github.io/pocket-field-tools/gospel-art/mary-and-martha.html#notice-together) · Luke 10:38–42 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=16&via=host)
+- [Food bank volunteers](https://funappsworld.github.io/pocket-field-tools/bible-in-numbers/feeding-5000-and-4000.html#notice-together) · John 6:8–13 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=17&via=host)
+- [Neighbourhood dinner group](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/david-mephibosheth-table.html#notice-together) · 2 Samuel 9:7–13 · [group game](https://funappsworld.github.io/pocket-field-tools/one-copper/index.html?study=18&via=host)
