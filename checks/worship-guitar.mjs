@@ -10,7 +10,7 @@ const mobile=async()=>assert.ok(await page.evaluate(()=>document.documentElement
 const apple=async label=>{let u=new URL(await page.locator('aside a').getAttribute('href'));assert.equal(u.hostname,'apps.apple.com');assert.equal(u.pathname,'/app/id6794772046');assert.equal(u.searchParams.get('pt'),'129123876');assert.equal(u.searchParams.get('ct'),'wg'+label)}
 try{
 let sitemap;
-for(let j=0;j<9;j++){sitemap=await (await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href)).text();if(sitemap.includes('worship-guitar/two-takes.html'))break;await page.waitForTimeout(9000)}
+for(let j=0;j<17;j++){sitemap=await (await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href)).text();if(sitemap.includes('<loc>'+root+'two-takes.html</loc>'))break;await page.waitForTimeout(9000)}
 for(let i=0;i<files.length;i+=4)await Promise.all(files.slice(i,i+4).map(async name=>{
 const u=root+(name==='index.html'?'':name);let r=await ctx.request.get(u+'?check='+Date.now());assert.equal(r.status(),200,u);assert.ok((await r.body()).equals(fs.readFileSync(f+name)),name);if(name.endsWith('.html')){let s=await r.text();assert.ok(s.includes('rel="canonical" href="'+u+'"'));assert.ok(sitemap.includes('<loc>'+u+'</loc>'),u);assert.ok(!/noindex/i.test(s+(r.headers()['x-robots-tag']||'')));assert.ok(s.includes('id6794772046?pt=129123876&amp;ct=wg'))}
 }));
