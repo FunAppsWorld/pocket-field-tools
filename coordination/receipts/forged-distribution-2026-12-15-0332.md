@@ -7,7 +7,7 @@
 - Public URL: https://funappsworld.github.io/pocket-field-tools/reading-desk/feed.xml
 - Exact destination: https://funappsworld.github.io/pocket-field-tools/which-psalm-to-pray.html?via=deskfeed#parent
 - Feed commit: `1b2896937072718163bf9639bfad36d58575b079`.
-- Status at record creation: pending GitHub Pages deployment verification.
+- Status: **live and publicly verified** December 15, 2026 at 03:44 Toronto. The feed rendered the new item first with the correct title, destination, GUID `rd-psalm127-father-20261215`, publication date, `Christian fathers` category and free/Premium disclosure.
 
 ## Storefront and offer reconciliation
 
@@ -33,3 +33,7 @@
 - Provable paid results: unknown.
 - `fgFirstMove` / `fgPassItOn`: no new review window due. Next shared reviews remain Dec 19 and Dec 26–Jan 9.
 - Review this feed route Dec 17, Dec 22 and Dec 29–Jan 12. Report visits, first-time downloads and paid results separately. Do not count deployment checks.
+
+## Material blocker
+
+- The live U.S. and Canadian Apple descriptions still display expired November promotion language. It was not used in this work and no App Store metadata was edited. The stale copy is an unresolved trust/conversion risk for the owner to correct through the normal App Store metadata process.
