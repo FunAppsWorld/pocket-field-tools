@@ -1,5 +1,7 @@
 # Pocket Field Tools
 
+[Men of the Bible daily quiz](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/) · [18 Scripture questions](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/#stories), [two teams](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/?mode=teams), [printable deck](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/cards.html), [group study kit](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/leaders.html) and [personal reading calendar](https://funappsworld.github.io/pocket-field-tools/men-of-the-bible/calendar.html).
+
 [Stand Firm](https://funappsworld.github.io/pocket-field-tools/armor-of-god/) · [Track a gold marble](https://funappsworld.github.io/pocket-field-tools/armor-of-god/marbles.html), [split a verse clue between two readers](https://funappsworld.github.io/pocket-field-tools/armor-of-god/two-readers.html) or [lead a timed Ephesians 6 study](https://funappsworld.github.io/pocket-field-tools/armor-of-god/small-group-study.html). The free activities work in a browser.
 
 [The Reading Desk](https://funappsworld.github.io/pocket-field-tools/reading-desk/) · One chapter every weekday from January 4 to December 31 covers the whole New Testament in 2027. [Save the dated calendar](https://funappsworld.github.io/pocket-field-tools/reading-desk/downloads.html) or [pick your own weekdays](https://funappsworld.github.io/pocket-field-tools/reading-desk/new-testament-custom-weekdays.html).
