@@ -12,3 +12,11 @@ Verified public game pages
 No repeat submissions for this game: Mydles, Dles.Today, Playlin, DlesList, Rando.gg, Dledir, DLE Arena, Game16, DLES.gg, Puzzled, WackyWebs, Odd Sites, BoredomBash, Daily Guessing Games, Cool77, GameSpa, BunaGames, Zadely, YalGames, Games For God, gospel.to. Keep decision history and correspondence private. Confirm listings independently before treating as published. No commissions or affiliate agreements.
 
 Read-only reviews scheduled Dec 21 and 28, Jan 4 and 11. Outcome data unavailable at launch.
+
+## Games For God decision · December 14, 2026 21:58 Toronto
+
+- **Decision:** declined. The editor said Open the Scroll would not be listed because of what they described as “predatory monetization practices.”
+- **Receipt:** [publisher reply](https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a277a2f915a3a28)
+- **Distribution state:** no Games For God listing and no public placement credit.
+- **Metrics:** visits unknown; downloads unknown; paid results unknown.
+- **Next work:** hard no-resend for Games For God. Do not argue, follow up or repackage the same submission. This decision closes only that outlet; the free Open the Scroll resource and verified listings above remain live.
