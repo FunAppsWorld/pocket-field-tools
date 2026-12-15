@@ -1,7 +1,8 @@
 # FORGED → Poppa University fatherhood resource submission
 
-- **Status:** CLAIMED — native resource submission by email prepared; not yet public
+- **Status:** SUBMITTED — pending publisher review; not public placement
 - **Claimed:** 2026-12-15 02:32 America/Toronto
+- **Submitted:** 2026-12-15 02:36 America/Toronto
 - **App:** FORGED: Daily Bible for Men (Apple 6794772046; developer 6787461080)
 - **Outlet:** Poppa University / Fathers Incorporated
 - **Official invitation:** https://www.poppauniversity.com/make-a-submission/
@@ -13,8 +14,10 @@
 - **Apple campaign tracking preserved:** page campaign `ft26table`; post-calendar reveal `fgDadFour`; provider token `129123876`
 - **Commercial disclosure on resource:** Day 1 free; separate Fatherhood focus and Days 2–90 require Premium; US and Canadian prices shown
 - **Rights/account:** original Honest Little Apps resource on the owned GitHub Pages site; brand email account authorized for individual invited submissions
-- **Collision check:** no Gmail messages to/from the official contact and no shared claim naming Poppa University or the contact as of claim time
+- **Collision check:** no Gmail messages to/from the official contact and no shared claim naming Poppa University or the contact before submission
 - **Cost/obligation:** $0; no commission, payment, membership, or exclusivity
-- **Receipt:** pending
-- **Attributable metrics:** none yet; do not infer downloads or paid conversions
-- **Next work:** submit once, record native receipt, then wait for publisher review; do not resend while pending
+- **Native receipt:** Gmail message `1a278a1ed1d3915b`
+- **Receipt URL:** https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a278a1ed1d3915b
+- **Attributable metrics:** none yet; no provable visits, App Store downloads, or paid conversions
+- **Review state:** pending; do not count as public placement and do not resend
+- **Next work:** wait for publisher response; if accepted, verify the public directory URL and campaign route before recording placement
