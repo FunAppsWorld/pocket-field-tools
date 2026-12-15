@@ -8,7 +8,14 @@ function shuffle(a,random=false){for(let i=a.length-1;i>0;i--){let j=Math.floor(
 let pool=shuffle(d.map((_,i)=>i)),daily=pool.slice(day%6*3,day%6*3+3);
 let order,round,mode,correct,finished;
 const share=async(msg,el)=>{try{await navigator.clipboard.writeText(msg);let b=el.textContent;el.textContent='Copied ✓';setTimeout(()=>el.textContent=b,2300)}catch{window.prompt("Copy this text",msg)}};
-function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','mb'+(/^(p|d)(0[1-9]|1[0-8])$/.test(via)?via:embed?'embed':code));a.href=u})}
+const tagged=/^(p|d|s)(0[1-9]|1[0-8])$/.test(via)||['calendar','share','feed','deck','wall'].includes(via);
+function persistLinks(){
+ if(!tagged)return;
+ all("main a[href],header a[href]").forEach(el=>{let u=new URL(el.href);
+ if(!u.href.startsWith(root)||u.searchParams.has("via")||!(/\.html$|\/$/.test(u.pathname)))return;
+ u.searchParams.set("via",via);el.href=u.href})
+}
+function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','mb'+(tagged?via:embed?'embed':code));a.href=u})}
 function start(m){
 mode=m;round=0;correct=[];finished=false;
 order=idx>=0?[idx]:m==='daily'?daily.slice():shuffle(pool.slice(),true).slice(0,m==='teams'?6:18);
@@ -27,6 +34,7 @@ if('speechSynthesis' in window)speechSynthesis.cancel();
 all('.choice').forEach((b,j)=>{b.disabled=true;if(choices[j]===0)b.classList.add('good');else if(j===k)b.classList.add('bad')});
 correct.push(n===0);
 $('#result').innerHTML=`<p class="feature"><strong>${n===0?'You got it.':'The answer is '+ 'ABC'[choices.indexOf(0)]+'.'}</strong> ${s[7]}</p><p>${s[10]}</p><p><a target="_blank" rel="noopener" href="${s[13]}">Read ${s[2]} ↗</a></p>`+(idx<0?`<div class="row"><button class="solid" id="next">${round+1===order.length?'See your score':'Next question →'}</button><a href="${s[0]}.html" target="_blank" rel="noopener">Discussion guide</a></div>`:'<a class="btn solid" href="#action">Try the challenge ↓</a>');
+persistLinks();
 if($('#next'))$('#next').onclick=()=>{round++;if(round===order.length)finish();else show();panel.scrollIntoView({block:'start'});panel.querySelector('h2').focus({preventScroll:true})}
 };$('.choices').appendChild(btn)});
 if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#listen').onclick=()=>{if(speechSynthesis.speaking){speechSynthesis.cancel();return}let u=new SpeechSynthesisUtterance(s[6]+' '+choices.map((n,k)=>'ABC'[k]+'. '+s[7+n]+'.').join(" "));u.lang="en-US";speechSynthesis.speak(u)}}else $('#listen').hidden=true
@@ -35,21 +43,26 @@ function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
 $('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try Day 1 in FORGED ↗</a><small>Free to start on iPhone · Optional paid content</small>`;
-$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+(mode==='daily'?'':'?mode='+mode),$('#score'));
+persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'':'&mode='+mode),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }
 all('[data-mode]').forEach(el=>el.onclick=()=>start(el.dataset.mode));
 const key='mb-actions-v1';
 function get(){try{return JSON.parse(localStorage.getItem(key))||[]}catch{return []}}
-function refresh(){if($('#save'))$('#save').textContent=get().includes(idx)?'Marked done ✓  ·  Undo':'Mark this action done';if($('#counter'))$('#counter').textContent=get().length+' of 18 actions done on this device';all('[data-i]').forEach(el=>{el.querySelector('small').textContent=get().includes(+el.dataset.i)?'✓ Done here':'Open story →'})}
+function refresh(){if($('#follow'))$('#follow').hidden=!get().includes(idx);if($('#save'))$('#save').textContent=get().includes(idx)?'Marked done ✓  ·  Undo':'Mark this action done';if($('#counter'))$('#counter').textContent=get().length+' of 18 actions done on this device';all('[data-i]').forEach(el=>{el.querySelector('small').textContent=get().includes(+el.dataset.i)?'✓ Done here':'Open story →'})}
+if($('#save')){
+ const follow=document.createElement('div');follow.id='follow';follow.className='panel';follow.hidden=true;
+ follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Start the first free day in FORGED with a passage and a practical challenge. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Get FORGED for iPhone ↗</a><a href="./">Play the daily three</a></div><small>Optional paid content · No account required for Day 1</small>';
+ $('#save').closest('section').appendChild(follow)
+}
 if($('#save'))$('#save').onclick=()=>{const ar=get();try{localStorage.setItem(key,JSON.stringify(ar.includes(idx)?ar.filter(x=>x!==idx):[...ar,idx]));refresh()}catch{$('#save').textContent='Local saving unavailable'}};
 if($('#clear'))$('#clear').onclick=()=>{try{localStorage.removeItem(key);refresh()}catch{}};
 if($('#topic'))$('#topic').onchange=()=>all('[data-topic]').forEach(el=>el.hidden=$('#topic').value!=='All'&&el.dataset.topic!==$('#topic').value);
-if($('#copy'))$('#copy').onclick=()=>share(d[idx][5]+'\n'+d[idx][6]+'\nVote before you check the passage. '+location.href.split(/[?#]/)[0],$('#copy'));
+if($('#copy'))$('#copy').onclick=()=>share(d[idx][5]+'\n'+d[idx][6]+'\nVote before you check the passage. '+location.href.split(/[?#]/)[0]+'?via=share',$('#copy'));
 if($('#image'))$('#image').onclick=()=>{
 let c=document.createElement('canvas');c.width=1080;c.height=1350;let g=c.getContext('2d'),s=d[idx];
 g.fillStyle='#101718';g.fillRect(0,0,1080,1350);g.strokeStyle='#b37b40';g.lineWidth=3;g.strokeRect(38,38,1004,1274);g.fillStyle='#edb673';g.font='bold 32px monospace';g.fillText('MEN OF THE BIBLE    /    '+pad(idx),100,145);
 g.font='84px Georgia';g.fillStyle='#fff4dd';let y=318,line='';for(let w of s[6].split(' ')){if(g.measureText(line+w).width>862){g.fillText(line,100,y);line='';y+=99}line+=w+' '}g.fillText(line,100,y);g.fillStyle='#edb673';g.font='bold 44px Georgia';g.fillText(s[2],100,1020);g.font='33px system-ui';g.fillText('Take a guess before you look.',100,1100);g.font='bold 28px monospace';g.fillText('FORGED   /   DAILY BIBLE FOR MEN',100,1240);const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download=s[0]+'.png';a.click()
 };
-refresh();window.addEventListener('pageshow',refresh);start(['teams','practice'].includes(params.get('mode'))?params.get('mode'):'daily')
+persistLinks();refresh();window.addEventListener('pageshow',refresh);start(['teams','practice'].includes(params.get('mode'))?params.get('mode'):'daily')
 })();
