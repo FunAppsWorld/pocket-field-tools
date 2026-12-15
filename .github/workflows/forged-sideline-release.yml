@@ -3,20 +3,20 @@ on:
   push:
     branches: [main]
     paths:
-      - 'coordination/next-play-release-14.txt'
+      - 'coordination/next-play-replays-14.txt'
 permissions:
   contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 17
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
           sparse-checkout: |
             sideline
-            coordination/next-play-release-14.txt
+            coordination/next-play-replays-14.txt
           sparse-checkout-cone-mode: false
       - name: Verify deployed pages, feed, linked studies, cards and tagged store links
         run: |
@@ -25,7 +25,7 @@ jobs:
           base="https://funappsworld.github.io/pocket-field-tools/"
           urls=[e.text for e in et.parse("sideline/sitemap.xml").findall(".//{*}loc")]
           assert len(set(urls))==len(urls)==20 and all(x.startswith(base+'sideline/') for x in urls)
-          src=pathlib.Path('coordination/next-play-release-14.txt').read_text().strip().splitlines()
+          src=pathlib.Path('coordination/next-play-replays-14.txt').read_text().strip().splitlines()
           assert len(src)==18
           def fetch(url):
               req=u.Request(url+('?release='+os.environ['GITHUB_SHA'][:9]),headers={'User-Agent':'HonestLittleApps-publish-verification'})
@@ -33,7 +33,7 @@ jobs:
                   assert res.status==200 and res.url==req.full_url
                   return res.read()
           def check(path):
-              for i in range(10):
+              for i in range(25):
                   try:
                       raw=fetch(base+path)
                       if path.startswith('sideline/'):
@@ -49,10 +49,10 @@ jobs:
                       print("HTTP 200 verified",path,flush=True)
                       return
                   except Exception as e:
-                      if i==9: raise
+                      if i==24: raise
                       time.sleep(12)
           check('sideline/')
-          assets=['sideline/'+p.name for p in pathlib.Path('sideline').iterdir() if p.suffix in ['.css','.js','.xml','.png']]
+          assets=['sideline/'+p.name for p in pathlib.Path('sideline').iterdir() if p.suffix in ['.css','.js','.xml','.png','.mp4']]
           with cf.ThreadPoolExecutor(max_workers=5) as pool:
               list(pool.map(check,[x[len(base):] for x in urls[1:]]+assets+src+['sitemap.xml','reading-desk/feed.xml','reading-desk/','']))
           assert len(assets)>=27
@@ -90,12 +90,15 @@ jobs:
               const response=await page.goto(url+'?via=field'+(i+1))
               assert.equal(response.status(),200)
               assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)
-              assert.match(await page.locator('.apple').getAttribute('href'),/6794772046\?pt=129123876&ct=np26field&mt=8/)
+              assert.match(await page.locator('.store .apple').getAttribute('href'),/6794772046\?pt=129123876&ct=np26field&mt=8/)
               const choices=page.locator('[data-choice]')
               assert.equal(await choices.count(),2)
               for(const c of [0,1]){await choices.nth(c).click();assert.equal(await page.locator('#reason').innerText(),await choices.nth(c).getAttribute('data-why'))}
+              const second=page.locator('[data-second]')
+              assert.equal(await second.count(),2)
+              for(const c of [0,1]){await second.nth(c).click();assert.ok(await page.locator('#second').isVisible())}
               await page.goto(dest[i])
-              assert.match(await page.locator('.apple').getAttribute('href'),/np26coach/)
+              assert.match(await page.locator('.store .apple').getAttribute('href'),/np26coach/)
               assert.equal(await page.locator('#run').isVisible(),true)
               await page.locator('#run').click()
               await page.locator('#reset').click()
@@ -103,7 +106,7 @@ jobs:
               const share=(await page.locator('#friend').inputValue()).split(' ').pop()
               assert.ok(share.startsWith(url+'?via=share'))
               await page.goto(share)
-              assert.match(await page.locator('.apple').getAttribute('href'),/np26send/)
+              assert.match(await page.locator('.store .apple').getAttribute('href'),/np26send/)
               console.log('Passed',url)
             }
             await page.goto(home)
