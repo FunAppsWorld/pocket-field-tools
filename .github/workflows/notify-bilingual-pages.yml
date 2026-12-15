@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "gospel-art/*.html"
       - "coordination/indexnow-forged-vote-2026-12-14.txt"
       - "armor-of-god/*.html"
       - "coordination/indexnow-forged-stand-2026-12-14.txt"
@@ -109,6 +110,7 @@ jobs:
           focused = ["contour-interval-practice.html","pause-text-with-return-time.html","chords-in-c-major.html","rotating-family-call-planner.html","screen-time-reality-check.html","next-step/material-cost-quote-contingency-calculator.html"]
           focused.extend(["prayer-before-work.html","reading-desk/index.html","reading-desk/shift-work-bible-reading-plan.html","reading-desk/rotating-shifts-and-mark.html","practice-shelf/activities/forged/plan-a-ten-minute-devotional-before-work.html","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html","through-the-screen/forged-sharing-kit.html"])
           focused.extend(["armor-of-god/index.html","armor-of-god/marbles.html","armor-of-god/matching-game.html","armor-of-god/seven-day-plan.html","armor-of-god/phone-wallpaper.html","armor-of-god/prayer.html","armor-of-god/small-group-study.html","armor-of-god/bible-quiz.html","armor-of-god/two-readers.html","armor-of-god/give-credit.html","armor-of-god/verse-practice.html","armor-of-god/group-kit.html","armor-of-god/watch.html","christmas-table/share.html","christmas-table/group-bible-study-slides.html"])
+          focused.extend(["gospel-art/paintings.html","gospel-art/joseph-at-bethlehem.html","gospel-art/jesus-in-the-temple.html","gospel-art/nathanael-fig-tree.html","gospel-art/nicodemus-at-night.html","gospel-art/sent-two-by-two.html","gospel-art/jesus-asleep-in-the-storm.html","gospel-art/peter-walks-on-water.html","gospel-art/child-in-the-middle.html","gospel-art/come-away-and-rest.html","gospel-art/mary-and-martha.html","gospel-art/jesus-wept.html","gospel-art/jesus-reads-isaiah.html","gospel-art/jesus-prays-alone.html","gospel-art/centurions-faith.html","gospel-art/breakfast-by-the-sea.html","gospel-art/feed-my-sheep.html","gospel-art/supper-at-emmaus.html","gospel-art/mary-in-the-garden.html","gospel-art/index.html","gospel-art/partners.html"])
           def page(path):
               if path in focused: return True
               if path == "oficina-br/" or re.fullmatch(r"oficina-br/[a-z0-9-]+\.html", path): return True
@@ -135,6 +137,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "gospel-art/index.html": return base + "gospel-art/"
               if path == "armor-of-god/index.html": return base + "armor-of-god/"
               if path == "mens-bible-challenges/index.html": return base + "mens-bible-challenges/"
               if path == "reading-desk/index.html": return base + "reading-desk/"
