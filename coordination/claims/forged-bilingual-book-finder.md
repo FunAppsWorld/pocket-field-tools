@@ -1,1 +1,7 @@
 December 14 Toronto · FORGED 6794772046. Reserve /bible-book-names/ for English–second language Bible book finders, partner introductions, beginner study decks and contextual referral links. No paid terms. No editor reserved. Baseline is a new route with no historical denominator. Measure channel-pooled Apple first downloads after seven, 14 and 28 complete live days. Require five reported first downloads and replication before scaling. Exclude QA.
+
+Live Dec 14 Toronto • [Book finder](https://funappsworld.github.io/pocket-field-tools/bible-book-names/) • [Group kit](https://funappsworld.github.io/pocket-field-tools/bible-book-names/share.html) • [Printable practice](https://funappsworld.github.io/pocket-field-tools/bible-book-names/print.html). 18 guides, group invitations, decks and contextual entrances on owned pages. 20 canonical pages sent together to IndexNow, HTTP 200. The print view is excluded from search.
+
+Do not resubmit to LingoFinds, AGMF Resource or MLML. Each form acknowledged receipt, with no placement or downloads verified. No duplicate pitch to Gospel.to. Referral kits are unpaid. Keep private prospect names out of this log.
+
+Report fg-books-lookup, fg-books-partner, fg-books-group, fg-books-peer, fg-books-deck, fg-books-outlet and fg-books-directory separately. Provider 129123876. A label on a link does not prove an external visit. Complete-day checks Dec 21, Dec 28, Jan 11 after close. Start independent exposure at verified publication. Unreported data unknown.
