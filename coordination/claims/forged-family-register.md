@@ -1,2 +1,8 @@
 # FORGED • The Family Register
 December 14, Toronto. Reserve /family-register/ for family Bible transcription exercises, record calculators and adult history workshop links. Reserve invited genealogy society resource submissions. Do not duplicate previous family interview pitches. Apple 6794772046, campaigns fgRegStudy, fgRegHost, fgRegDesk, fgRegShare. No new spending, payouts, email collection, uploads or storage of visitor records. Primary goal is first downloads per channel against observable visits, comparing days 1–14 with 15–28. No pre-launch traffic for new URLs. Five reported first downloads to justify further testing, no result assigned to missing data. Review Dec 16, Dec 21, Dec 28, Jan 11. Keep recipients private.
+
+## Release check, December 14, 2026
+
+Published [The Family Register](https://funappsworld.github.io/pocket-field-tools/family-register/) in PR #53. The [38-page sitemap](https://funappsworld.github.io/pocket-field-tools/family-register/sitemap.xml) covers 18 case studies, 18 standalone tools, one group kit page with 18 distinct workshop links and the collection index. The public check and [IndexNow receipt](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49456801960) completed with HTTP 200 for 39 URLs including the updated Reading Desk. No claim of indexing.
+
+Submitted 18 invited editorial requests with sent evidence after excluding three delivery failures. No external placements or installs verified at launch. Keep individual addresses and receipt links private. Do not repeat requests for this collection. Read-only review scheduled on the four dates above.
