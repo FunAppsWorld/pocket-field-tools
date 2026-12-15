@@ -8,6 +8,7 @@ function start(){route(rounds.find(r=>'#'+r.id===location.hash))}
 start();addEventListener('hashchange',start);
 for(const el of rounds){
  const result=el.querySelector('.result'),form=el.querySelector('form'),field=result.querySelector('textarea');
+ result.querySelector('a[href="#day"]').addEventListener('click',()=>route(el));
  form.onsubmit=e=>{
  e.preventDefault();route(el);
  let score=0;
