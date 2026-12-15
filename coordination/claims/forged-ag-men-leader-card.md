@@ -1,16 +1,19 @@
 # FORGED · Assemblies of God Men's Ministries leader card
 
-- **Status:** HELD · code merged; production campaign route not yet deployed; no submission sent
+- **Status:** SUBMITTED · publisher review pending; public first-party resource live
 - **Claimed:** 2026-12-14 22:42 Toronto
-- **Last checked:** 2026-12-14 22:44 Toronto
+- **Production verified:** 2026-12-14 23:35 Toronto
+- **Submitted:** 2026-12-14 23:36 Toronto
 - **App:** FORGED: Daily Bible for Men · Apple 6794772046 · developer 6787461080
 - **Outlet:** U.S. Assemblies of God National Men's Ministries · invited suggested-resource email at men@ag.org
 - **Audience:** national and district men's-ministry leaders looking for practical discipleship tools
-- **Asset candidate:** existing public [Small-group Bible study leader card](https://funappsworld.github.io/pocket-field-tools/small-group-bible-study-questions.html?via=agmen#leader-card)
-- **Reason for fit:** the official District Access page invites suggested resources for the national team. The card gives volunteer leaders a concrete way to recover a quiet or one-voice Bible study without requiring an account, app or payment.
-- **Production state:** main contains the `agmen → fg-ag-men` attribution map in commit `ecb605786aa90f8ce59397fb64fc098eb20bebb8`, but repeated live DOM checks still returned the fallback `ct=fw-quiet-room`. GitHub Pages had not deployed the route. Do not send until both US and Canada exits visibly return `pt=129123876&ct=fg-ag-men&mt=8`.
-- **Submission state:** not sent. This is not a placement and must not be counted as one.
-- **Baseline:** no repository receipt and no Gmail message to men@ag.org before this claim. Human visits, downloads and paid results unknown.
-- **Constraints:** one tailored submission only; no spend, commission, badge obligation, mass outreach or resubmission. Keep the resource free and disclose the optional paid FORGED continuation.
-- **Review windows after submission:** delivery within 48 hours; qualified traffic at 7 days; first downloads and paid results separately at 14–28 days. Exclude QA.
-- **Next work:** verify the deployed US and Canadian links, then send one tailored suggested-resource email if the campaign is correct. If another worker completes it first, do not duplicate.
+- **Public asset:** [Small-group Bible study leader card](https://funappsworld.github.io/pocket-field-tools/small-group-bible-study-questions.html?via=agmen#leader-card)
+- **Native receipt:** [Gmail SENT message 1a277fcf93f319ff](https://mail.google.com/mail/u/?authuser=simpletonfacts%40gmail.com#all/1a277fcf93f319ff)
+- **Reason for fit:** the official District Access page invites suggested resources for the national team. The card gives volunteer leaders a concrete way to recover a quiet, off-topic or one-voice Bible study without requiring an account, app or payment.
+- **Production verification:** live DOM checks showed the US and Canada Apple exits resolving to app 6794772046 with provider token `pt=129123876`, media type `mt=8` and campaign `ct=fg-ag-men`.
+- **Store destinations:** [US](https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fg-ag-men&mt=8) · [Canada](https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fg-ag-men&mt=8)
+- **Submission terms:** one tailored resource suggestion; no spend, commission, paid placement, reciprocal-link requirement or resubmission. The leader card is free. Day 1/Bible Basics/Bible Words/What Do You Need?/Sermon Notes/free daily verse are free; Days 2–90 and other Premium features are paid. U.S. prices disclosed as $10.99 monthly, $69.99 annually and $149.99 lifetime.
+- **Credit state:** the publisher listing is not public yet, so this is a native submission—not an independent placement. Do not count it as published until independently visible.
+- **Metrics at submission:** human visits unknown; first-time downloads unknown; paid results unknown. Browser verification excluded.
+- **Review windows:** delivery within 48 hours (Dec 16); qualified traffic Dec 21–22; first downloads and paid results separately Dec 29–Jan 12.
+- **Next work:** check reply/listing once in the windows above. If declined or silent, preserve the result and move to a different unsent outlet; do not resend.
