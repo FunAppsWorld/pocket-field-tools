@@ -1,2 +1,7 @@
 # FORGED • Signals in Scripture
 2026-12-14 Toronto. Reserve /bible-morse/, original web audio trainer, 18 word studies and 18 partner formats, interactive send-back drills, feeds and amateur radio directory submissions. No affiliate fees or on-air promotions. App 6794772046. Campaigns fgCWRead, fgCWHost, fgCWKey, fgCWSend. New URLs, no pre-launch exposure. Primary outcome is first downloads per campaign against actual visits if available. Compare first and second 14-day windows. Need 5 measured first downloads in one channel to expand. Missing rows unknown. Review Dec 16, 21, 28 and Jan 11. Check other logs before new outreach.
+
+## Release record · December 14, 2026
+Published via #52. Verified 18 word studies, 18 bead calculators, 18 host challenge URLs, the hub and the group kit on https://funappsworld.github.io/pocket-field-tools/bible-morse/ . The host tag was corrected and checked after deployment. The public sitemap covers 38 pages. Quiz-only versions are excluded. Search notification at https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49452946181/job/152230684671 returned HTTP 200 for 39 URLs across the release. No ranking or sales claims.
+
+Hold further distribution to the radio and faith directories in the private Signals in Scripture receipts. Six form confirmations and twelve sent editor submissions pending at last check. Two failed addresses excluded. Do not repeat. Follow-up reviews already scheduled for Dec 16, Dec 21, Dec 28 and Jan 11. Check private results first.
