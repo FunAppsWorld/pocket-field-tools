@@ -18,11 +18,13 @@
 
 ## App Store handoff improvement
 
-- **Status:** HELD · code merged; GitHub Pages had not deployed the two region-pinned links after repeated checks
-- **Previous path:** the live arcade page exposed one generic tracked Apple URL. It resolved to the correct U.S. product 6794772046 in this browser, but the final visible Apple URL omitted the campaign query; attribution could not be confirmed from that surface.
-- **Change:** commit `3674e012bcd3710672cfc6822a15392406af3d18` adds regional link support without changing other generic exits. Commit `c1272e64cb5fec76d6d189e2586d9f7916cd8ec5` adds explicit U.S. and Canada buttons to the existing Verse Switch page.
-- **Intended destinations:** U.S. and Canada product pages for 6794772046 with provider `129123876`, media type `8`, and source-derived campaign `fg-switch-arcade`.
-- **Public-credit rule:** do not count the regional-exit improvement live until both buttons render publicly and open the correct storefronts with the campaign present before Apple redirect.
-- **Baseline:** independent listing is live. Human directory visits excluding verification, game completions, store exits, first-time downloads and paid results are unknown.
-- **Review windows:** public deploy check once; qualified traffic 2026-12-22; first-time downloads and paid results separately from 2026-12-29 through 2027-01-12.
-- **Next work:** verify the deployed U.S./Canada buttons once. Do not resubmit Verse Switch to VibeGameBox or add another badge.
+- **Status:** LIVE · deployed and verified publicly on 2026-12-15 01:46 Toronto
+- **Previous path:** the arcade page previously exposed one generic tracked Apple URL. It resolved to the correct U.S. product 6794772046 in the browser, but the final visible Apple URL omitted the campaign query; attribution could not be confirmed from that surface.
+- **Change:** commit `3674e012bcd3710672cfc6822a15392406af3d18` added regional link support without changing other generic exits. Commit `c1272e64cb5fec76d6d189e2586d9f7916cd8ec5` added explicit U.S. and Canada buttons to the existing Verse Switch page.
+- **Verified live path:** https://funappsworld.github.io/pocket-field-tools/greek-word-study/?via=arcade renders “Try free Day 1 · U.S.” and “Canada App Store”.
+- **Exact destinations:** `https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fg-switch-arcade&mt=8` and `https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fg-switch-arcade&mt=8`.
+- **Production check:** both visible buttons point to FORGED 6794772046, use provider `129123876`, media type `8`, and campaign `fg-switch-arcade`. Fresh U.S. and Canadian App Store pages both show FORGED as free with in-app purchases under developer James Gray; both developer pages resolve numeric developer ID 6787461080.
+- **Free/paid disclosure on the live handoff:** Day 1, Bible Basics and the glossary are free; Days 2–90 require Premium.
+- **Baseline:** independent listing and regional handoff are live. Human directory visits excluding verification, game completions, store exits, first-time downloads and paid results are unknown.
+- **Review windows:** qualified traffic 2026-12-22; first-time downloads and paid results separately from 2026-12-29 through 2027-01-12.
+- **Next work:** do not resubmit Verse Switch to VibeGameBox or add another badge.
