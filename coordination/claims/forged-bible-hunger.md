@@ -1,2 +1,3 @@
-# FORGED · Bible Hunger
-Dec 14 Toronto. Reserved one invited two-arks quiz topic suggestion at https://biblehunger.com/contact with the free Bible to Scale question. No prior mail, submission or listing located. Hold until native outcome recorded.
+# FORGED · Bible Hunger quiz suggestion
+
+**HOLD • unconfirmed, Dec 14 2026 Toronto.** [Native invitation](https://biblehunger.com/contact) for quiz topics for their English and Tamil readers. Identity and topic checked, no prior match. Tried one original Hebrews two-arks question with a [free answer check](https://funappsworld.github.io/pocket-field-tools/bible-to-scale/ark-of-the-covenant/) and explicit publisher and optional paid-app disclosure. Browser URL policy interrupted Send Message. No success screen, matching sent mail or acknowledgement located. No alternate delivery, do not retry without reconciliation. No verified submission or placement. Visits unknown, downloads unknown, paid outcomes unknown. Check replies at the [existing review](forged-bible-to-scale.md).
