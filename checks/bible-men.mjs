@@ -11,7 +11,7 @@ const mobile=async()=>assert.ok(await page.evaluate(()=>document.documentElement
 const checkStore=async code=>{const u=new URL(await page.locator('aside .store').getAttribute('href'));assert.equal(u.origin,'https://apps.apple.com');assert.equal(u.pathname,'/app/id6794772046');assert.equal(u.searchParams.get('pt'),'129123876');assert.equal(u.searchParams.get('ct'),'mb'+code)};
 try{
 const all=fs.readdirSync('men-of-the-bible');
-const sitemap=await (await ctx.request.get(new URL('../sitemap.xml',root).href)).text();
+let sitemap='';for(let i=0;i<10;i++){const res=await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href);sitemap=await res.text();console.log('Sitemap',res.status(),sitemap.length,sitemap.split('men-of-the-bible/').length-1);if(sitemap.includes('men-of-the-bible/'))break;await page.waitForTimeout(10000)}
 for(let i=0;i<all.length;i+=5){
 await Promise.all(all.slice(i,i+5).map(async f=>{
 const url=root+(f==='index.html'?'':f);
@@ -26,7 +26,7 @@ assert.ok(!/noindex/i.test(s+(resp.headers()['x-robots-tag']||'')),f);
 }))
 }
 console.log('PASS',all.length,'public files byte-for-byte, live sitemap, canonicals, indexability and Apple links');
-for(const f of ['','reading-desk/','reading-desk/feed.xml'])assert.ok((await (await ctx.request.get(new URL('../'+f,root).href)).text()).includes('men-of-the-bible/'),f);
+for(const f of ['','reading-desk/','reading-desk/feed.xml'])assert.ok((await (await ctx.request.get(new URL('../'+f+'?build='+Date.now(),root).href)).text()).includes('men-of-the-bible/'),f);
 console.log('PASS links from homepage, reading desk and RSS');
 for(const [i,f] of stories.entries()){
 let via='p'+String(i+1).padStart(2,'0');
