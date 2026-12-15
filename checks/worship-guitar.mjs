@@ -10,9 +10,9 @@ const mobile=async()=>assert.ok(await page.evaluate(()=>document.documentElement
 const apple=async label=>{let u=new URL(await page.locator('aside a').getAttribute('href'));assert.equal(u.hostname,'apps.apple.com');assert.equal(u.pathname,'/app/id6794772046');assert.equal(u.searchParams.get('pt'),'129123876');assert.equal(u.searchParams.get('ct'),'wg'+label)}
 try{
 let sitemap;
-for(let j=0;j<9;j++){sitemap=await (await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href)).text();if(sitemap.includes('worship-guitar/team.html'))break;await page.waitForTimeout(9000)}
+for(let j=0;j<9;j++){sitemap=await (await ctx.request.get(new URL('../sitemap.xml?build='+Date.now(),root).href)).text();if(sitemap.includes('worship-guitar/two-takes.html'))break;await page.waitForTimeout(9000)}
 for(let i=0;i<files.length;i+=4)await Promise.all(files.slice(i,i+4).map(async name=>{
-const u=root+(name==='index.html'?'':name);let r=await ctx.request.get(u);assert.equal(r.status(),200,u);assert.ok((await r.body()).equals(fs.readFileSync(f+name)),name);if(name.endsWith('.html')){let s=await r.text();assert.ok(s.includes('rel="canonical" href="'+u+'"'));assert.ok(sitemap.includes('<loc>'+u+'</loc>'),u);assert.ok(!/noindex/i.test(s+(r.headers()['x-robots-tag']||'')));assert.ok(s.includes('id6794772046?pt=129123876&amp;ct=wg'))}
+const u=root+(name==='index.html'?'':name);let r=await ctx.request.get(u+'?check='+Date.now());assert.equal(r.status(),200,u);assert.ok((await r.body()).equals(fs.readFileSync(f+name)),name);if(name.endsWith('.html')){let s=await r.text();assert.ok(s.includes('rel="canonical" href="'+u+'"'));assert.ok(sitemap.includes('<loc>'+u+'</loc>'),u);assert.ok(!/noindex/i.test(s+(r.headers()['x-robots-tag']||'')));assert.ok(s.includes('id6794772046?pt=129123876&amp;ct=wg'))}
 }));
 console.log('PASS',files.length,'public files matched release and sitemap, Apple destination and canonical links');
 await page.goto(root);await mobile();await apple('home');assert.equal(await page.locator('.tile').count(),18);
@@ -31,5 +31,16 @@ for(let k=0;k<5;k++){await page.locator('#answers button').first().click();await
 assert.ok(await page.locator('#again').isVisible());await page.click('#challenge');let score=await page.evaluate(()=>navigator.clipboard.readText());assert.ok(score.includes('ear-training.html'));await page.click('#again');await mobile();
 await page.goto(root+'missed-chord-recovery.html');await page.locator('#tempo').fill('120');await page.click('#play');await page.locator('#finish').waitFor({state:'visible',timeout:24000});
 console.log('PASS Five Chords game, score copy, replay and the post-play Apple handoff')
+const correct=["B","A","A","B","B","A","B","A","A","B","B","A","B","A","B","A","A","B"];
+for(let k=0;k<18;k++){
+ const code='x'+String(k+1).padStart(2,'0'),link=root+'two-takes.html?via='+code;
+ await page.goto(link);await apple(code);await mobile();assert.equal(await page.locator('article').count(),18);
+ assert.equal(await page.locator('#roundno').textContent(),code.slice(1)+' / 18');
+ for(const take of 'AB'){await page.click('#play'+take);assert.equal(await page.locator('#play'+take).getAttribute('aria-pressed'),'true');await page.click('#stop')}
+ await page.click('#pick'+correct[k]);assert.ok((await page.locator('#status').innerText()).includes('You heard it'));await mobile();
+ assert.ok((await page.locator('#chart').getAttribute('href')).endsWith('?via='+code));
+ await page.click('#pass');assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).endsWith(link));
+}
+console.log('PASS 18 listening questions, 36 playback checks, answer reveals, mobile layout, unique shares and Apple tags')
 assert.deepEqual(errors,[]);console.log('PASS no browser errors')
 }finally{await browser.close()}
