@@ -1,0 +1,6 @@
+const root=new URL('./',self.location.href),name='hla-men-1',assets=["index.html","jethro-advice-to-moses.html","bezalel-and-oholiab.html","caleb-report-promised-land.html","barak-asks-deborah.html","boaz-leaves-grain-for-ruth.html","samuel-hears-god-eli.html","david-mephibosheth-table.html","naaman-servants-question.html","nehemiah-night-inspection.html","daniel-ten-day-test.html","joseph-before-the-dream.html","zacchaeus-fourfold-repayment.html","thomas-eight-days-later.html","barnabas-introduces-saul.html","apollos-priscilla-aquila.html","epaphroditus-distressed.html","onesiphorus-finds-paul.html","gaius-hospitality-strangers.html","journal.css","play.js","next.js","men.webmanifest","men192.png","men512.png"].map(p=>new URL(p,root).href);
+self.addEventListener('install',e=>e.waitUntil(caches.open(name).then(c=>c.addAll(assets)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(u.origin!==root.origin||e.request.method!=='GET')return;
+if(u.pathname===root.pathname)u.pathname+='index.html';if(u.pathname.endsWith('.html'))u.search='';
+if(assets.includes(u.href))e.respondWith(fetch(e.request).catch(()=>caches.open(name).then(c=>c.match(u.href))))});
