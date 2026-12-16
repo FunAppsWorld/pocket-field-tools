@@ -1,5 +1,5 @@
 (()=>{
-const $=id=>document.getElementById(id),via=new URLSearchParams(location.search).get('via'),ch=({host:'Host',peer:'Peer',rss:'RSS',desk:'Desk',mark:'Mark',list:'List',tools:'Tools',hub:'Hub',care:'Care',offline:'Offline',pwa:'PWA',follow:'Follow'})[via];
+const $=id=>document.getElementById(id),via=new URLSearchParams(location.search).get('via'),ch=({host:'Host',peer:'Peer',rss:'RSS',desk:'Desk',mark:'Mark',list:'List',tools:'Tools',hub:'Hub',guides:'Guides',care:'Care',offline:'Offline',pwa:'PWA',follow:'Follow'})[via];
 const channel=typeof ch==='string'?ch:'Web';
 function tag(step){document.querySelectorAll('[data-store]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','fgReturn'+step+channel);a.href=u.href})}
 tag('Read');
