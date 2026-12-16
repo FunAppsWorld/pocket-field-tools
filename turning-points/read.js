@@ -3,7 +3,7 @@
 const one=(s,p=document)=>p.querySelector(s), all=(s,p=document)=>[...p.querySelectorAll(s)];
 const source=new URLSearchParams(location.search).get("via");
 const formats=["counter","interview","roster","bench","retire","whistle","grain","bedtime","empty","draft","supper","mirror","chair","second","junior","restore","minutes","trial"];
-const known=formats.includes(source)||/^o(0[1-9]|1[0-8])$/.test(source);
+const known=formats.includes(source)||/^(pair|host)(0[1-9]|1[0-8])$/.test(source)||/^o(0[1-9]|1[0-8])$/.test(source);
 if(known){
   for(const a of all("a[data-app]")){let u=new URL(a.href);u.searchParams.set("ct","fgTP"+source);a.href=u.href}
   for(const a of all("a[data-next]")){let u=new URL(a.href);u.searchParams.set("via",source);a.href=u.href}
