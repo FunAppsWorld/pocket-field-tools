@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-listener-recheck-20261215.txt"
       - "coordination/indexnow-forged-listener-20261215.txt"
       - "coordination/indexnow-forged-reviewdesk-20261215.txt"
       - "coordination/indexnow-forged-feather-trail-20261215.txt"
@@ -257,6 +258,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-listener-recheck-20261215.txt": set(["listener-notes/index.html","listener-notes/home.html","listener-notes/brothers.html","listener-notes/work.html","listener-notes/outside.html"]),
               "coordination/indexnow-forged-listener-20261215.txt": set(["listener-notes/index.html","listener-notes/home.html","listener-notes/brothers.html","listener-notes/work.html","listener-notes/outside.html","listener-notes/prayer.html","listener-notes/study.html","listener-notes/lead.html","listener-notes/steady.html","index.html"]),
               "coordination/indexnow-forged-feather-trail-20261215.txt": set(["feather-trail/index.html","index.html"]),
               "coordination/indexnow-forged-las-posadas-20261215.txt": set(["las-posadas/index.html","las-posadas/es.html","index.html"]),
