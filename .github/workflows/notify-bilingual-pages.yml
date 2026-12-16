@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-second-line-20261216.txt"
       - "coordination/indexnow-forged-quiet-room-20261216.txt"
       - "coordination/indexnow-field-tests-20261216.txt"
       - "coordination/indexnow-forged-advent-four-20261216.txt"
@@ -191,6 +192,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "second-line/index.html": return base + "second-line/"
               if path == "quiet-room/index.html": return base + "quiet-room/"
               if path == "field-tests/index.html": return base + "field-tests/"
               if path == "two-gates/index.html": return base + "two-gates/"
@@ -284,6 +286,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-second-line-20261216.txt": set(["second-line/index.html","second-line/creators.html","second-line/christmas-card-for-dad.html","second-line/christmas-message-for-husband.html","second-line/christmas-card-for-adult-son.html","second-line/christmas-message-for-brother.html","second-line/christmas-card-for-grandpa.html","second-line/christmas-card-long-distance-friend.html","second-line/christmas-thank-you-pastor.html","second-line/christmas-thank-you-volunteers.html","second-line/christmas-message-sunday-school-teacher.html","second-line/christmas-card-christian-mentor.html","second-line/first-christmas-as-a-dad.html","second-line/christmas-message-working-night-shift.html","second-line/christmas-card-for-a-neighbour.html","second-line/new-year-prayer-for-my-son.html","second-line/new-year-bible-reading-invitation.html","second-line/adult-baptism-card-for-a-friend.html","second-line/confirmation-card-for-godson.html","second-line/christian-birthday-wishes-for-a-friend.html"]),
               "coordination/indexnow-forged-quiet-room-20261216.txt": set(["quiet-room/index.html","quiet-room/creators.html","quiet-room/galatians-1.html","quiet-room/galatians-2.html","quiet-room/galatians-3.html","quiet-room/galatians-4.html","quiet-room/galatians-5.html","quiet-room/galatians-6.html","quiet-room/ephesians-1.html","quiet-room/ephesians-2.html","quiet-room/ephesians-3.html","quiet-room/ephesians-4.html","quiet-room/ephesians-5.html","quiet-room/ephesians-6.html","quiet-room/1-timothy-1.html","quiet-room/1-timothy-2.html","quiet-room/1-timothy-3.html","quiet-room/1-timothy-4.html","quiet-room/1-timothy-5.html","quiet-room/1-timothy-6.html","index.html","open-chapter/galatians.html","open-chapter/ephesians.html","open-chapter/1-timothy.html"]),
               "coordination/indexnow-field-tests-20261216.txt": set(["field-tests/index.html","field-tests/ruth-2-gleaning-bible-study.html","field-tests/switchlight-gravity-game.html","field-tests/contractor-discount-profit-calculator.html","field-tests/two-minute-laundry-timer.html","field-tests/december-letter-to-future-self.html","field-tests/brass-dial-timing-game.html","field-tests/iphone-screen-time-exit-plan.html","field-tests/reverse-pattern-memory-game.html","field-tests/sun-azimuth-shadow-direction.html","field-tests/spanish-false-friends-quiz.html","index.html"]),
               "coordination/indexnow-forged-advent-four-20261216.txt": set(["advent-four/luke.html","advent-four/doors.html"]),
