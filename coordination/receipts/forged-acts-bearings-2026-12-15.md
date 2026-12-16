@@ -50,3 +50,6 @@ FORGED only. Two new public game pages for this title on previously used publish
 - [Dledir](https://dledir.com/submit) standard free Geography submission acknowledged. Editorial review pending. Different publisher from DLE Directory.
 - [Everdle](https://everdle.com/submit) queue confirmed after zero matches. Pending play review. DleHunt login required, no submission.
 - Audience includes daily puzzle players, history readers and Bible study groups. No verified human visits, first downloads or paid results. Exclude testing and crawlers. Check directory browse visibility and the pending decisions in the existing Dec 17, Dec 22, Dec 29 and Jan 12 reviews. Prior reviews remain outstanding unless a separate decision appears.
+
+### Publication check · Dec 15 Toronto
+Verified the [Mydles geography category](https://mydles.com/category/geography) includes Acts Bearings. The public listing led through three rounds to US and Canadian FORGED 6794772046 under developer 6787461080. US browser retained campaign parameters. Canada removed them after redirect. These were operator checks only. Dles.Today had the original blurb on public recheck, so the revised copy remains unconfirmed. Temporary verification tag removed and deployment succeeded. No new affiliate relationships or verified conversions.
