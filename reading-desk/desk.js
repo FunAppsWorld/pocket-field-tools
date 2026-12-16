@@ -61,7 +61,7 @@ function weeklyPreview(){
   $('week-save').href='data:text/markdown;charset=utf-8,'+encodeURIComponent($('week-note').value+'\n');
   $('note-tools').hidden=false;
 }
-function serialize(kind,p,slug,title,url){
+function serialize(kind,p,slug,title,url,{includePromo=true}={}){
 let foot='The Reading Desk by Honest Little Apps',promo='Optional separate devotional: FORGED for iPhone and iPad. Day 1 free, Days 2-90 paid. '+storeLink('rd27library');
 if(kind==='ini')return '[plan]\r\ntitle='+title.replaceAll('’',"'")+'\r\n\r\n[description]\r\n'+foot+'. One entry per session. Choose your own dates. '+root+slug+'.html\r\n\r\n[readings]\r\n'+p.map(a=>a[1]).join('\r\n')+'\r\n';
 if(kind==='md'&&slug==='new-testament-weekdays-2027'){
@@ -72,7 +72,7 @@ if(kind==='md')return '# '+title+'\n\n'+p.map(([d,r,t])=>'- [ ] '+d+' · '+r+(t?
 if(kind==='csv')return [['Date','Reading','Question or action','Plan','Optional devotional (separate)'],...p.map(([d,r,t],i)=>[d,r,t,i===0?url:'',i===0?promo:''])].map(row=>row.map(f=>'"'+f.replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n';
 const fold=s=>s.match(/.{1,73}/g).join('\r\n ');
 let lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Honest Little Apps//Reading Desk//EN','CALSCALE:GREGORIAN'];
-for(const [d,r,t] of p){const chapter=slug==='new-testament-weekdays-2027'?webChapterLinks.get(r):null;lines.push('BEGIN:VEVENT','UID:'+slug+'-'+isoNum(d)+'-'+r.replace(/[^a-z0-9]/gi,'')+'@funappsworld.github.io','DTSTAMP:20261212T054000Z','DTSTART;VALUE=DATE:'+isoNum(d),'DTEND;VALUE=DATE:'+isoNum(shift(d,1)),'SUMMARY:'+clean('Read '+r),'DESCRIPTION:'+clean((chapter?'Read '+r+' (World English Bible): '+chapter+'\n':'')+(t?t+'\n':'')+foot+'\n'+url+(d===p[0][0]?'\n'+promo:'')),'URL:'+url,'TRANSP:TRANSPARENT','END:VEVENT');}
+for(const [d,r,t] of p){const chapter=slug==='new-testament-weekdays-2027'?webChapterLinks.get(r):null;lines.push('BEGIN:VEVENT','UID:'+slug+'-'+isoNum(d)+'-'+r.replace(/[^a-z0-9]/gi,'')+'@funappsworld.github.io','DTSTAMP:20261212T054000Z','DTSTART;VALUE=DATE:'+isoNum(d),'DTEND;VALUE=DATE:'+isoNum(shift(d,1)),'SUMMARY:'+clean('Read '+r),'DESCRIPTION:'+clean((chapter?'Read '+r+' (World English Bible): '+chapter+'\n':'')+(t?t+'\n':'')+foot+'\n'+url+(includePromo&&d===p[0][0]?'\n'+promo:'')),'URL:'+url,'TRANSP:TRANSPARENT','END:VEVENT');}
 return [...lines,'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
 const split=[['A roof comes apart','Mark 2:1-5','Mark 2:6-12','What do the friends seem to want? What does Jesus offer first?','Who questions the words, and what can they actually see by the end?'],['The road home','Luke 15:11-24','Luke 15:25-32','Whose problem looks solved by the end of your section?','Who is still outside? What does the passage leave unsettled?'],['A midday conversation','John 4:4-15','John 4:16-30','Who asks for water first, and who asks last?','What does the woman leave behind? What does she invite others to do?'],['A witness on the road','Acts 8:26-31','Acts 8:32-40','What question opens the conversation?','Which two questions move the story forward?']];
 const relay=[['Mark 4',[35,36,37,38,39,40,41,42],['The crossing','The boats','The storm','The question','The command','The reply','The last question']],['Luke 19',[1,3,5,7,8,9,11],['A name','The climb','An invitation','The crowd','The offer','The response']],['John 13',[1,3,4,6,10,12,16],['The hour','What Jesus knew','The towel','The objection','The reply','The example']],['Acts 16',[25,26,27,28,29,31,35],['Midnight','Open doors','The jailer wakes','A voice','The question','The household']]];
@@ -116,6 +116,19 @@ form.insertAdjacentHTML('beforeend',html);
 if($('note-week')){
   $('note-week').addEventListener('change',weeklyPreview);
   $('select-note').addEventListener('click',()=>{$('week-note').focus();$('week-note').select()});
+  const weekIcs=$('week-ics');
+  if(weekIcs)weekIcs.addEventListener('click',()=>{
+    if(!form.checkValidity()||rows.length!==260)return;
+    const n=Number($('note-week').value);
+    if(!Number.isInteger(n)||n<1||n>52)return;
+    const part=rows.slice((n-1)*5,n*5);
+    if(part.length!==5)return;
+    const exportLink=URL.createObjectURL(new Blob([serialize('ics',part,slug,title,link,{includePromo:false})],{type:'text/calendar;charset=utf-8'}));
+    const a=document.createElement('a');a.href=exportLink;a.download='reading-week-'+part[0][0]+'.ics';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(exportLink),30000);
+    const notice=$('week-ics-status');if(notice)notice.textContent='Five all-day readings prepared. Check your downloads.';
+  });
   if($('copy-week-friend'))$('copy-week-friend').addEventListener('click',async()=>{const field=$('week-friend'),status=$('week-friend-status'),value=field.value;if(!value||!form.checkValidity())return;try{await navigator.clipboard.writeText(value);if(field.value===value)status.textContent='Copied. Paste it into your message.';}catch{if(field.value!==value||!form.checkValidity())return;field.focus();field.select();status.textContent='Text selected. Use your device’s copy command.';}});
   if(params.get('via')==='workpad'){
     const button=document.querySelector('#forged a.button');
