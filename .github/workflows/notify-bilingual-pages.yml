@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-ps23guide-20261216.txt"
       - "coordination/indexnow-forged-thursday-20261216.txt"
       - "coordination/indexnow-forged-second-line-five-20261216.txt"
       - "coordination/indexnow-forged-second-line-20261216.txt"
@@ -196,6 +197,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "psalm-23/index.html": return base + "psalm-23/"
               if path == "quiet-room/thursday-check-in/index.html": return base + "quiet-room/thursday-check-in/"
               if path == "second-line/index.html": return base + "second-line/"
               if path == "quiet-room/index.html": return base + "quiet-room/"
@@ -291,6 +293,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-ps23guide-20261216.txt": set(["psalm-23/index.html","verse-screens/psalm-23-1-wallpaper.html","index.html"]),
               "coordination/indexnow-forged-thursday-20261216.txt": set(["quiet-room/thursday-check-in/index.html","quiet-room/index.html","index.html"]),
               "coordination/indexnow-forged-second-line-five-20261216.txt": set(["second-line/index.html","second-line/creators.html","second-line/christmas-card-for-dad.html","second-line/christmas-message-for-husband.html","second-line/christmas-card-for-adult-son.html"]),
               "coordination/indexnow-forged-second-line-20261216.txt": set(["second-line/index.html","second-line/creators.html","second-line/christmas-card-for-dad.html","second-line/christmas-message-for-husband.html","second-line/christmas-card-for-adult-son.html","second-line/christmas-message-for-brother.html","second-line/christmas-card-for-grandpa.html","second-line/christmas-card-long-distance-friend.html","second-line/christmas-thank-you-pastor.html","second-line/christmas-thank-you-volunteers.html","second-line/christmas-message-sunday-school-teacher.html","second-line/christmas-card-christian-mentor.html","second-line/first-christmas-as-a-dad.html","second-line/christmas-message-working-night-shift.html","second-line/christmas-card-for-a-neighbour.html","second-line/new-year-prayer-for-my-son.html","second-line/new-year-bible-reading-invitation.html","second-line/adult-baptism-card-for-a-friend.html","second-line/confirmation-card-for-godson.html","second-line/christian-birthday-wishes-for-a-friend.html"]),
