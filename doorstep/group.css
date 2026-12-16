@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+:root{color-scheme:light}
+body{background:#faf8f0;color:#182625;margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+header,main,footer{max-width:1060px;padding-inline:clamp(17px,4vw,50px);margin:auto}
+header,footer,nav,.line{display:flex;align-items:center;gap:.65rem 1.25rem;flex-wrap:wrap}
+header{justify-content:space-between;padding-block:18px}
+header a{color:var(--ink);font-weight:720;font-size:15px;text-decoration:none}
+header b,.label,small{font-weight:750;letter-spacing:.115em;font-size:12px;text-transform:uppercase}
+header b{letter-spacing:.14em;font-size:16px}
+a{color:var(--deep);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,summary:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #008fdd;outline-offset:3px}
+section,article{margin-bottom:30px;scroll-margin-top:20px}
+h1,h2,h3,.quote{font-family:Georgia,'Times New Roman',serif;line-height:1.12;letter-spacing:-.03em;text-wrap:balance}
+h1,h2,h3,p{margin:.4em 0 .7em}
+h1{font-size:clamp(39px,5vw,65px);margin:.3em 0}
+h2{font-size:clamp(28px,3vw,40px)}
+h3{font-size:27px}
+p{max-width:67ch}
+.hero,.app,.practice{padding:clamp(20px,3vw,40px);background:var(--ink);color:#fffdf6;border-radius:7px}
+.hero .label,.hero a,.app .label,.app a,.practice .label{color:var(--gold)}
+.hero .line{margin-top:21px;font-size:15px}
+.cta,button,summary{cursor:pointer;min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:15px;color:var(--ink);font-family:inherit;font-size:16px;font-weight:660;line-height:1.4}
+.cta,button{background:#fffdf7;padding:13px 17px;border:1px solid #b6b9b1;border-radius:5px;text-decoration:none}
+.hero .cta,.app .cta{color:var(--ink);background:var(--gold);border:0}
+.cta:hover,button:hover{filter:brightness(.95);text-decoration:none}
+.columns{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(22px,4vw,48px)}
+.label{color:var(--deep)}
+.choices{display:grid;gap:9px;margin-bottom:15px}
+.choices button{justify-content:flex-start;text-align:left;width:100%}
+.choices span{color:var(--deep);font:600 15px monospace}
+.choices button[aria-pressed=true]{outline:2px solid var(--ink);background:#f4e9cb}
+#result:not(:empty){border-left:4px solid var(--deep);padding-left:17px;margin:18px 0}
+details{border-block-start:1px solid #c7c9c1;padding:5px 0}
+summary{display:flex;justify-content:space-between;min-height:57px;font-size:17px}
+summary:after{content:'+';font-weight:400;font-size:24px}
+details[open]>summary:after{content:'−'}
+details p{margin:.15em 0 1.1em}
+aside{padding-top:6px}
+aside ol{padding-left:21px}
+aside li{padding:4px 0}
+.practice{background:#eae6d9;color:var(--ink);padding:24px}
+.practice .label{color:var(--deep)}
+.quote{font-size:24px;line-height:1.32;font-style:italic}
+.app{display:grid;grid-template-columns:1fr minmax(100px,160px);gap:24px;align-items:center;background:#101925;color:#fffefa}
+.app img{max-width:100%;height:auto;border-radius:15px}
+.app .line{margin:18px 0}
+.app p:last-child,footer,.sub{font-size:14px}
+footer{padding-block:25px 44px;border-top:1px solid #c6c8c1}
+textarea{width:100%;font:inherit;font-size:16px;color:inherit;border-radius:5px;background:#fffcf3;padding:14px;border:1px solid #b6b9b1;resize:vertical}
+#invite{overflow-wrap:anywhere;padding-top:18px}
+#copymsg{display:block;font-size:15px}
+#more a{display:block;border-top:1px solid #c6c8c1;padding:15px 0;text-decoration:none}
+#more span{display:block;color:var(--ink);font-size:16px}
+#more b{display:block;font-size:18px}
+#more a:hover b{text-decoration:underline}
+@media(max-width:735px){.columns{display:block}.hero .line{display:grid;align-items:start}.hero .cta{width:fit-content}.app{grid-template-columns:1fr}.app img{max-width:145px;justify-self:center}.app .cta{width:100%}header{gap:5px}header nav{gap:12px}.hero{margin-bottom:24px}}
+@media print{header,footer,button,aside,#more,.app,.hero .line,.apptease,#invite{display:none}body{font-size:11pt}.columns{display:block}.hero,.practice{color:black;background:white;padding:5px}h1{font-size:24pt}h2,h3{font-size:17pt}details{break-inside:avoid}summary{min-height:28px;font-size:11pt}details>p{display:block}section{margin-block:10px}}
+[hidden]{display:none!important}
