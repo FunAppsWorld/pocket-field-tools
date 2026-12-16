@@ -23,6 +23,7 @@ try {
 } catch {}
 const channel=role?'vkHost'+x.n:frame?'vkEmbed':via==='share'?'vkShare':via==='desk'?'vkDesk':via==='recall'?'vkRecall':daily?(wordleverse?'vkWordleverse':'vkDaily'):'vkStudy'
 $$('.apple').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',channel);a.href=u.href;if(frame){a.target='_blank';a.rel='noopener'}})
+if(channel==='vkWordleverse') $$('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('from','verse-key-wordleverse');a.href=u.href})
 const id=daily?'d'+date:'s'+x.n+role, link=base+(daily?'?day='+date+'&via=share':x.slug+'?via=share')
 let seed=daily?date:6301+Number(x.n)*103
 function random(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
