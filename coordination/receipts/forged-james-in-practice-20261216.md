@@ -1,0 +1,7 @@
+# James in Practice • December 16, 2026 • FORGED 6794772046
+[18 studies](https://funappsworld.github.io/pocket-field-tools/james-in-practice/) · [18 host activities](https://funappsworld.github.io/pocket-field-tools/james-in-practice/#hosts). 18 printable cases with Markdown download, discussion invitations, private action and quiz each. Overlapping assets. All 18 pages and both storefront links checked. Garden volunteers quiz, download and invitation worked. 18 host formats visible and job club copy passed fgJP1group to both links. Unpaid referrals only.
+- [Sharely Education](https://sharely.awpge.com/link?id=row_51) public collection page verified outbound fgJPHubgroup. Existing platform.
+- [RSSAmp](https://rssamp.com/the-reading-desk-honest-little-apps/read?p=rd-james-seating-20261216) refreshed Reading Desk, new public James 2 story in feed. Existing platform.
+- [Top Bible Studies](https://topbiblestudies.com/submit-a-bible-study/) submitted as creator with author disclosure and optional FORGED mention. Native acknowledgment “Thanks for contacting us! We will get in touch with you shortly.” Approval unknown. Do not resend.
+- [First IndexNow receipt](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49845186149) 15 URLs and [second](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49846004925) 5 URLs, both HTTP 200. Revised host section skipped in second batch but later verified live. Index status unknown.
+- Editorial outreach awaiting approval at time of record. No attributed installs or paid conversions established.
