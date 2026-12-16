@@ -1,9 +1,16 @@
 (()=>{
 const q=s=>document.querySelector(s), u=new URL(location.href),via=u.searchParams.get('from');
-const token=({host:'Host',friend:'Pair',rss:'RSS',home:'Home'})[via]||'Read';
-const code=['Host','Pair','RSS','Home'].includes(token)?token:'Read';
+const token=({host:'Host',friend:'Pair',rss:'RSS',home:'Home',study:'Study'})[via]||'Read';
+const code=['Host','Pair','RSS','Home','Study'].includes(token)?token:'Read';
 if(code!=='Read')document.querySelectorAll('a[href$="#next-line"]').forEach(a=>{const t=new URL(a.href);t.searchParams.set('from',via);a.href=t});
 document.querySelectorAll('[data-line]').forEach(a=>{const t=new URL(a.href);t.searchParams.set('ct','fgNext'+code);a.href=t});
+const destinations=[...document.querySelectorAll('[data-line]')];
+if(destinations.length){
+ const alt=document.createElement('details');const title=document.createElement('summary');title.textContent='Trouble opening Apple?';alt.append(title);
+ const links=document.createElement('div');links.className='row';
+ for(const a of destinations){const link=document.createElement('a'),u=new URL(a.href);u.search='';link.href=u;link.textContent=u.pathname.startsWith('/ca/')?'Canada direct':'US direct';links.append(link)}
+ alt.append(links);destinations[0].parentNode.parentNode.append(alt);
+}
 for(const btn of document.querySelectorAll('[data-grab]')){
 btn.hidden=false;
 btn.onclick=async()=>{
