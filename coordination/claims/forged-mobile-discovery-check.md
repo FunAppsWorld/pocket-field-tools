@@ -1,1 +1,2 @@
 FORGED 6794772046 only, December 15 Toronto. Check FindUpApp for direct official iOS listing and Ken Birks Bible Studies for free, relevant invitations. No duplicate submission, reciprocal link, payments or contact sharing without authority.
+FindUpApp already listed. Reserve men-of-the-bible/next.js to restore the precise two syndicated study panels when readers strip fragments. Preserve existing Apple campaigns. Check ForRSS and RSS Guru for Men of the Bible only if unsent and absent.
