@@ -1,1 +1,2 @@
 Dec 15 Toronto 2026. FORGED only. Reserve English open-the-scroll/lock.js for optional two-person follow-through after the existing 18 game rooms and a Day 1 preview on daily completion. Preserve prior Apple links and free gameplay. Check existing referrals, no resubmissions.
+Reserve RSS.mobi for The Reading Desk (reading-desk/feed.xml) only if absent in directory. No duplicate upload.
