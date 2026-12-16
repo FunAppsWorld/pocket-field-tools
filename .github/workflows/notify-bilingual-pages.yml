@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-sourcecheck-20261216.txt"
       - "coordination/indexnow-forged-keeper-cards-20261216.txt"
       - "coordination/indexnow-forged-keeper-20261216.txt"
       - "coordination/indexnow-forged-verse-detour-20261216.txt"
@@ -298,6 +299,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-sourcecheck-20261216.txt": set(["source-check/play.html","source-check/money.html","source-check/pride.html","source-check/fruit.html","source-check/magi.html","source-check/whale.html","source-check/ark.html","source-check/strength.html","source-check/plans.html","source-check/judge.html","source-check/temptation.html","source-check/still.html","source-check/two.html","source-check/time.html","source-check/heart.html","source-check/iron.html","source-check/work.html","source-check/peace.html","source-check/talents.html"]),
               "coordination/indexnow-forged-keeper-cards-20261216.txt": set(["open-the-scroll/deduction/index.html","open-the-scroll/hosts.html","open-the-scroll/deduction/creator-kit.html"]),
               "coordination/indexnow-forged-keeper-20261216.txt": set(["open-the-scroll/deduction/index.html","open-the-scroll/deduction/ja/index.html","open-the-scroll/index.html"]),
               "coordination/indexnow-forged-verse-detour-20261216.txt": set(["verse-detour/acts-bible-quiz.html","verse-detour/christmas-bible-quiz.html","verse-detour/daniel-bible-quiz.html","verse-detour/david-bible-quiz.html","verse-detour/index.html","verse-detour/joseph-bible-quiz.html","verse-detour/miracles-bible-quiz.html","verse-detour/moses-bible-quiz.html","verse-detour/parables-bible-quiz.html"]),
