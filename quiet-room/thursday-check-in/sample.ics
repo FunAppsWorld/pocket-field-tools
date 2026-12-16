@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Thursday Check-In//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Thursday Check-In
+X-WR-CALDESC:One weekly Scripture reading and a message to make your own. h
+ ttps://funappsworld.github.io/pocket-field-tools/quiet-room/thursday-check
+ -in/
+BEGIN:VEVENT
+UID:thu-2026-12-17@honestlittleapps.github.io
+DTSTAMP:20261216T212800Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Find the unfinished conversation · Proverbs 17:17
+DESCRIPTION:Read Proverbs 17:17. Open the thread that ended with “let’s
+  catch up.” Offer two real times.\n\nTry this in your own words\n“I me
+ ant it when I said we should catch up. Would tonight or Saturday morning w
+ ork for ten minutes?”\n\nRead the chapter\nhttps://biblehub.com/web/prov
+ erbs/17.htm\n\nCopy the message or try FORGED Day 1 free\nhttps://funappsw
+ orld.github.io/pocket-field-tools/quiet-room/thursday-check-in/?via=cal#we
+ ek-1
+URL:https://funappsworld.github.io/pocket-field-tools/quiet-room/thursday-c
+ heck-in/?via=cal#week-1
+END:VEVENT
+END:VCALENDAR
