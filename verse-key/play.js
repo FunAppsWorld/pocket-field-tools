@@ -16,7 +16,12 @@ let date=Number(params.get('day')); if(!Number.isInteger(date)||date<20700||date
 let idx=daily?((date*47+5)%d.length):0, x=d[idx], phrase=x.text.toUpperCase(), letters=[...new Set(phrase.replace(/[^A-Z]/g,''))]
 const role=['a','b'].includes(params.get('key'))&&!daily?params.get('key'):'',frame=self!==top,via=params.get('via')
 if(frame)document.body.classList.add('frame')
-const channel=role?'vkHost'+x.n:frame?'vkEmbed':via==='share'?'vkShare':via==='desk'?'vkDesk':via==='recall'?'vkRecall':daily?'vkDaily':'vkStudy'
+let wordleverse=false
+try {
+ const ref=new URL(document.referrer)
+ wordleverse=ref.protocol==='https:'&&['wordleverse.net','www.wordleverse.net'].includes(ref.hostname)
+} catch {}
+const channel=role?'vkHost'+x.n:frame?'vkEmbed':via==='share'?'vkShare':via==='desk'?'vkDesk':via==='recall'?'vkRecall':daily?(wordleverse?'vkWordleverse':'vkDaily'):'vkStudy'
 $$('.apple').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',channel);a.href=u.href;if(frame){a.target='_blank';a.rel='noopener'}})
 const id=daily?'d'+date:'s'+x.n+role, link=base+(daily?'?day='+date+'&via=share':x.slug+'?via=share')
 let seed=daily?date:6301+Number(x.n)*103
