@@ -20,6 +20,57 @@ if(one('#strip')){one('#strip').textContent=letters.join('').replace(/(.{4})(.{2
 many('[data-id]').forEach(a=>{if(get(a.dataset.id))a.querySelector('em').textContent='✓ Opened · '+get(a.dataset.id)});
 }
 refresh();
+
+// A private, editable invitation. No recipient details or message text in the URL.
+function offerPractice(){
+ const invitations={
+ cloak:"Could we trade five minutes tonight? One person talks, the other listens. Before we give advice, we each ask what would actually help.",
+ coin:"Someone’s missing from our usual table. Want to each send a simple ‘I missed you’ today? Let’s keep the names between us and the people we text.",
+ fire:"What’s one small promise we can each keep before bed? Let’s check in tonight with just ‘done’ or ‘still working on it’.",
+ gate:"Which good message did you smile at and forget to answer? Let’s both reply to one before our next coffee.",
+ grain:"Got ten minutes before the next meeting? Let’s each think of a quiet teammate and one real opportunity we can offer them.",
+ jars:"Before we buy anything this weekend, want to compare what we need with what we could lend each other?",
+ loaves:"Can we cover a gap at the next shared meal? I’ll ask the host what’s missing. Could you help me get it there?",
+ manna:"What’s one job you’re tired of doing every week? Let’s trade a chore for one week and compare notes on Sunday.",
+ nets:"Remember the shift we barely got through? Before the next one, let’s each thank someone for the exact thing they did.",
+ night:"Try a pause with me today. When someone stops mid-thought, count to five before jumping in. Did the rest of the story come out?",
+ road:"Could we swap one Bible sentence we find hard to understand? Let’s read the lines on either side before we try to explain it.",
+ roof:"Who might miss our next gathering because getting there is hard? I can offer a ride. Could you check which entrance is easiest to use?",
+ storm:"I owe someone a reply. Want to take two minutes now and clear one overdue message each? No screenshots needed.",
+ tent:"Want to swap a skill this week? I’ll show you one shortcut I use all the time, then you teach me one of yours.",
+ tree:"Do I still have something of yours? Let’s check our shelves tonight and agree on a time to bring things back.",
+ wall:"What’s the little thing everyone works around here? Let’s take a walk today, pick one issue and report it together.",
+ watch:"Before we start tomorrow, I’ll name the first step. Can you point out one thing that could trip us up?",
+ well:"Could we make room at lunch this week? I’ll send an invitation with the time and place. Could you save a seat if they say yes?"
+ };
+ if(!win)return;
+ const area=document.createElement('details');
+ area.id='practice';
+ area.innerHTML='<summary></summary><p class="sub">Edit this invitation before sharing. Nothing sends automatically.</p><textarea id="invitePractice" aria-label="Edit invitation" rows="7" style="display:block;width:100%;padding:10px;font:inherit;box-sizing:border-box"></textarea><div class="tools"><button type="button" data-copy="invitePractice" data-share>Share or copy invitation</button></div>';
+ let daily=me==='daily';
+ area.querySelector('summary').textContent=daily?'One more challenge before bed?':'Try this with a friend today';
+
+ area.querySelector('textarea').value=(daily?'Before bed, can we each do one thing for someone without waiting to be asked? Let’s check in tonight.':invitations[me])+'\n\n'+(daily?'Try today’s marble lock':'Try the story puzzle')+' • '+location.origin+location.pathname+'?via=pair';
+ if(daily)win.append(area);
+ else if(invitations[me]&&one('#act')){
+   one('#action').after(area);
+   const jump=document.createElement('a');
+   jump.href='#practice';jump.textContent='Make a two-person plan →';jump.style.display='block';jump.style.marginTop='14px';
+   jump.onclick=()=>{area.open=true};win.append(jump);
+ }
+ const preview=document.createElement('details');
+ preview.innerHTML=`<summary>What’s free in FORGED? See Day 1</summary>
+ <p class="eyebrow">Optional · Daily Bible for Men · iPhone &amp; iPad</p>
+ <h3>Who needs courage from you today?</h3>
+ <p>Start with Joshua 1:9 in FORGED. Choose a practical action, then set aside 3, 5 or 10 minutes for quiet prayer.</p>
+ <img loading="lazy" style="width:min(100%,210px);height:auto;display:block;margin:1rem auto;border-radius:14px" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/61/a5/6e61a5fb-5478-e565-e110-85dceda822af/01_today_hero_day_1.png/600x1300bb.webp" width="600" height="1300" alt="FORGED · Day 1">
+ <p>The browser puzzles stay free. In the separate app, Day 1, Sermon Notes, Bible Basics, Bible Words, the daily verse and What Do You Need? are free. Days 2–90 require Premium.</p>
+ <p class="sub">Monthly / annual / lifetime<br>US$10.99 / $69.99 / $149.99<br>CA$14.99 / $99.99 / $199.99<br>Check Apple for local prices.</p>
+ <a class="btn gold" target="_blank" rel="noopener">Get FORGED on the App Store ↗</a>`;
+ preview.querySelector('a').href='https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgSeal'+codes[channel]+(daily?'Daily':'Story')+'&mt=8';
+ win.append(preview);
+}
+offerPractice();
 for(let b of many('button[data-copy]'))b.onclick=async()=>{let field=document.getElementById(b.dataset.copy),txt=field.value||field.href;
 if(b.hasAttribute('data-share')&&navigator.share){try{await navigator.share({title:'Open the Scroll',text:txt});return}catch(e){if(e.name==='AbortError')return}}
 try{await navigator.clipboard.writeText(txt);b.textContent='Copied ✓'}catch{if(field.select){field.hidden=false;field.focus();field.select()}b.textContent='Select & copy below'}};
