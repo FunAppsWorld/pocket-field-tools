@@ -15,7 +15,13 @@ function persistLinks(){
  if(!u.href.startsWith(root)||u.searchParams.has("via")||!(/\.html$|\/$/.test(u.pathname)))return;
  u.searchParams.set("via",via);el.href=u.href})
 }
-function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','mb'+(tagged?via:embed?'embed':code));a.href=u})}
+let wordleverse=false;
+try {
+ const ref=new URL(document.referrer);
+ wordleverse=via==='d08'&&!embed&&self===top&&ref.protocol==='https:'&&['wordleverse.net','www.wordleverse.net'].includes(ref.hostname);
+} catch {}
+if(wordleverse) all('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('from','men-of-the-bible-wordleverse');a.href=u.href});
+function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',wordleverse?'mbWordleverse':'mb'+(tagged?via:embed?'embed':code));a.href=u})}
 function start(m){
 mode=m;round=0;correct=[];finished=false;
 order=idx>=0?[idx]:m==='daily'?daily.slice():shuffle(pool.slice(),true).slice(0,m==='teams'?6:18);
