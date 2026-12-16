@@ -1,1 +1,1 @@
-Dec 15 2026. Acts Bearings published on [Mydles](https://mydles.com/games/acts-bearings-mxphdzrg). Dles.Today received, ownership check underway. No repeat submissions.
+Closed Dec 15. [Two public pages and two editorial queues](../receipts/forged-acts-bearings-2026-12-15.md). No repeat submissions.

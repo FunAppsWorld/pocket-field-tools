@@ -42,3 +42,11 @@ Separate from earlier three title submissions. Do not resend. Include both in ex
 [Geography study](https://funappsworld.github.io/pocket-field-tools/acts-map/distance.html) published for Bible study leaders and map readers. The 18 city exercises include peer challenges, a [KML map](https://funappsworld.github.io/pocket-field-tools/acts-map/places.kml), [GeoJSON](https://funappsworld.github.io/pocket-field-tools/acts-map/places.geojson) and [RSS](https://funappsworld.github.io/pocket-field-tools/acts-map/distances.xml). These are formats of one collection. Both regional FORGED destinations verified. GeoJSON available inline. Desktop map import untested.
 
 [The Daily Geo](https://thedailygeo.com/submit/) game submission and [RSS Guru](https://www.rss-guru.org/en/submit) education feed submission await review. No repeat submissions. Check for public listings at the next scheduled review. No verified visitor, download or paid counts to report.
+
+## Dec 15 2026 Toronto · Geography directories
+FORGED only. Two new public game pages for this title on previously used publishers. Neither represents an affiliate agreement. $0. No resends.
+- [Mydles Geography](https://mydles.com/games/acts-bearings-mxphdzrg) public, reopened and Play points to [the daily game](https://funappsworld.github.io/pocket-field-tools/acts-map/index.html?via=quiz). Confirmed correct Corinth answer and both regional store links.
+- [Dles.Today](https://dles.today/games/acts-bearings) ownership verified, public game page and canonical Play link confirmed. Description edit saved. Browse and search approval pending. Canonical traffic cannot be isolated using the Apple tag alone.
+- [Dledir](https://dledir.com/submit) standard free Geography submission acknowledged. Editorial review pending. Different publisher from DLE Directory.
+- [Everdle](https://everdle.com/submit) queue confirmed after zero matches. Pending play review. DleHunt login required, no submission.
+- Audience includes daily puzzle players, history readers and Bible study groups. No verified human visits, first downloads or paid results. Exclude testing and crawlers. Check directory browse visibility and the pending decisions in the existing Dec 17, Dec 22, Dec 29 and Jan 12 reviews. Prior reviews remain outstanding unless a separate decision appears.
