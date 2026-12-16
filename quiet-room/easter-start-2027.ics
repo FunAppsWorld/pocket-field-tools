@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//90 Days to Easter 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:90 Days to Easter 2027
+BEGIN:VEVENT
+UID:hla-easter-2027-01@funappsworld.github.io
+DTSTAMP:20261216T203500Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Day 1 of 90 · Joshua 1:1–9
+DESCRIPTION:What responsibility has arrived before you feel ready for it?\
+ nRead the chapter: https://biblehub.com/web/joshua/1.htm\nReading plan: h
+ ttps://funappsworld.github.io/pocket-field-tools/quiet-room/easter-2027.h
+ tml?via=cal#day-1
+URL:https://funappsworld.github.io/pocket-field-tools/quiet-room/easter-20
+ 27.html?via=cal#day-1
+END:VEVENT
+END:VCALENDAR
