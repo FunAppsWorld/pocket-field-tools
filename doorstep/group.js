@@ -1,10 +1,14 @@
 'use strict';
 const el=id=>document.getElementById(id);
-const source=(new URLSearchParams(location.search).get('via')||'').toLowerCase();
-const allowed=new Map('pin print peer host rss desk radio john moody hope blue scc relish board ruth pulpit study share game'.split(' ').map(k=>[k,k[0].toUpperCase()+k.slice(1)]));
+const fromReader=location.hostname==='rssamp.com'||location.hostname==='www.rssamp.com';
+const source=fromReader?'rss':(new URLSearchParams(location.search).get('via')||'').toLowerCase();
+const allowed=new Map('pin print peer host rss desk radio john moody hope blue scc relish base31 bored links board ruth pulpit study share game'.split(' ').map(k=>[k,k[0].toUpperCase()+k.slice(1)]));
 const tag=allowed.get(source)||'Web';
 document.querySelectorAll('a[data-store]').forEach(a=>{
- const u=new URL(a.href);u.searchParams.set('ct','fgDoor'+document.body.dataset.book+tag);a.href=u.toString();
+ const u=new URL('https://apps.apple.com/'+(a.dataset.store==='ca'?'ca':'us')+'/app/forged-daily-bible-for-men/id6794772046');
+ u.search=new URLSearchParams({pt:'129123876',ct:'fgDoor'+document.body.dataset.book+tag,mt:'8'});
+ a.href=u.href;
+ if(fromReader){a.target='_blank';a.rel='noopener';}
 });
 const answers=Array.from(document.querySelectorAll('.choices button'));
 el('reveal').hidden=true;

@@ -57,3 +57,15 @@ textarea{width:100%;font:inherit;font-size:16px;color:inherit;border-radius:5px;
 @media(max-width:735px){.columns{display:block}.hero .line{display:grid;align-items:start}.hero .cta{width:fit-content}.app{grid-template-columns:1fr}.app img{max-width:145px;justify-self:center}.app .cta{width:100%}header{gap:5px}header nav{gap:12px}.hero{margin-bottom:24px}}
 @media print{header,footer,button,aside,#more,.app,.hero .line,.apptease,#invite{display:none}body{font-size:11pt}.columns{display:block}.hero,.practice{color:black;background:white;padding:5px}h1{font-size:24pt}h2,h3{font-size:17pt}details{break-inside:avoid}summary{min-height:28px;font-size:11pt}details>p{display:block}section{margin-block:10px}}
 [hidden]{display:none!important}
+#round{margin-top:15px;padding:clamp(20px,4vw,34px);border:2px solid var(--ink);background:#fffdf7;border-radius:8px;scroll-margin-top:15px}
+#round h2{max-width:30ch;font-size:clamp(25px,3vw,35px)}
+#challenge:focus{outline:0}
+#round button:disabled{color:#515857;cursor:default;opacity:1}
+#round button.good{background:#d7efdc;color:#133c28;border-color:#2c684c}
+#round button.miss{background:#ffe2cd;color:#633414;border-color:#9b4918}
+#next,#again{background:var(--ink);color:white}
+#challengeCard{padding-top:25px}
+#scoreMsg{margin-left:10px}
+#round p{font-size:17px}
+#gameActions{gap:14px}
+@media print{#round{display:none}}
