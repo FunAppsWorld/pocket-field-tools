@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-18@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:O Lord - Exodus 3:1–10
+TRANSP:TRANSPARENT
+DESCRIPTION:What made Moses stop walking?\nhttps://funapps
+ world.github.io/pocket-field-tools/evening-light/lord.html
+ ?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/lord.html?via=calendar
+END:VEVENT
+END:VCALENDAR

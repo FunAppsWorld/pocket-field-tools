@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-20@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:O Key of David - Isaiah 22:20–23
+TRANSP:TRANSPARENT
+DESCRIPTION:Who waits outside a door you can open?\nhttps:
+ //funappsworld.github.io/pocket-field-tools/evening-light/
+ key.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/key.html?via=calendar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2027-01-03@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Magi Bible study and Epiphany prayer - Matthew 2:1
+ –12
+TRANSP:TRANSPARENT
+DESCRIPTION:What changed on the way home?\nhttps://funapps
+ world.github.io/pocket-field-tools/evening-light/magi.html
+ ?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/magi.html?via=calendar
+END:VEVENT
+END:VCALENDAR

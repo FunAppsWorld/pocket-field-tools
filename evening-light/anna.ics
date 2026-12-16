@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-30@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Anna the prophetess Bible study - Luke 2:36–38
+TRANSP:TRANSPARENT
+DESCRIPTION:What did Anna do with good news?\nhttps://funa
+ ppsworld.github.io/pocket-field-tools/evening-light/anna.h
+ tml?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/anna.html?via=calendar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2027-01-01@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day family blessing - Numbers 6:22–27
+TRANSP:TRANSPARENT
+DESCRIPTION:Whose name will you say before listing your go
+ als?\nhttps://funappsworld.github.io/pocket-field-tools/ev
+ ening-light/blessing.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/blessing.html?via=calendar
+END:VEVENT
+END:VCALENDAR

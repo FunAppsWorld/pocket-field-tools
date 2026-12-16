@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-19@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:O Root of Jesse - Isaiah 11:1–3
+TRANSP:TRANSPARENT
+DESCRIPTION:Why picture a king as a shoot on a stump?\nhtt
+ ps://funappsworld.github.io/pocket-field-tools/evening-lig
+ ht/root.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/root.html?via=calendar
+END:VEVENT
+END:VCALENDAR
