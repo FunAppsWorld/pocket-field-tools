@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-feather-trail-20261215.txt"
       - "coordination/indexnow-forged-las-posadas-20261215.txt"
       - "coordination/indexnow-forged-mystery-language-20261215.txt"
       - "coordination/indexnow-forged-paired-studies-20261215.txt"
@@ -171,6 +172,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "feather-trail/index.html": return base + "feather-trail/"
               if path == "las-posadas/index.html": return base + "las-posadas/"
               if path == "index.html": return base
               if path == "margin-of-error/index.html": return base + "margin-of-error/"
@@ -252,6 +254,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-feather-trail-20261215.txt": set(["feather-trail/index.html","index.html"]),
               "coordination/indexnow-forged-las-posadas-20261215.txt": set(["las-posadas/index.html","las-posadas/es.html","index.html"]),
               "coordination/indexnow-forged-paired-studies-20261215.txt": set(["turning-points/abigail-david-anger.html","turning-points/bezalel-oholiab-teaching.html","turning-points/boaz-ruth-gleaning.html","turning-points/caleb-at-85.html","turning-points/daniel-ten-day-test.html","turning-points/david-mephibosheth.html","turning-points/eli-samuel-listening.html","turning-points/elijah-broom-tree.html","turning-points/esau-birthright.html","turning-points/gideon-ephraim.html","turning-points/jethro-delegation.html","turning-points/jonathan-encourages-david.html","turning-points/joseph-before-pharaoh.html","turning-points/mordecai-honoured.html","turning-points/naaman-servants.html","turning-points/nathan-confronts-david.html","turning-points/nehemiah-restitution.html","turning-points/solomon-wisdom.html"]),
               "coordination/indexnow-forged-mystery-language-20261215.txt": set(["bible-book-names/mystery.html","bible-book-names/afrikaans.html","bible-book-names/arabic.html","bible-book-names/chinese.html","bible-book-names/czech.html","bible-book-names/danish.html","bible-book-names/french.html","bible-book-names/german.html","bible-book-names/hungarian.html","bible-book-names/italian.html","bible-book-names/korean.html","bible-book-names/polish.html","bible-book-names/portuguese.html","bible-book-names/romanian.html","bible-book-names/russian.html","bible-book-names/spanish.html","bible-book-names/tagalog.html","bible-book-names/ukrainian.html","bible-book-names/vietnamese.html","bible-book-names/index.html"]),
