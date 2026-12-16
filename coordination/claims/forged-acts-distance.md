@@ -1,1 +1,1 @@
-Dec 15 ET. Acts Bearings distance challenges, map exports and RSS. Daily Geo submission SENT for Acts Bearings. Do not repeat.
+Closed December 15. See [the public geography resource and review statuses](../receipts/forged-acts-bearings-2026-12-15.md).

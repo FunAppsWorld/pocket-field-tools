@@ -37,3 +37,8 @@ Non-QA visits unknown. First downloads unknown. Paid conversions unknown. Exclud
 - [DleGamesHub](https://dlegameshub.com/submit/) via=geo. “Got it.” Game will be played and checked before inclusion.
 - [Krillionverse](https://krillionverse.com/submit) clean URL, Geography, Daily puzzle, creator disclosed. “Thanks — your game is in the review queue!”
 Separate from earlier three title submissions. Do not resend. Include both in existing Acts measurement Dec 17/22/29 and Jan 12. No new proved visits, downloads or purchases.
+
+## December 15, 2026 · Which city is closer?
+[Geography study](https://funappsworld.github.io/pocket-field-tools/acts-map/distance.html) published for Bible study leaders and map readers. The 18 city exercises include peer challenges, a [KML map](https://funappsworld.github.io/pocket-field-tools/acts-map/places.kml), [GeoJSON](https://funappsworld.github.io/pocket-field-tools/acts-map/places.geojson) and [RSS](https://funappsworld.github.io/pocket-field-tools/acts-map/distances.xml). These are formats of one collection. Both regional FORGED destinations verified. GeoJSON available inline. Desktop map import untested.
+
+[The Daily Geo](https://thedailygeo.com/submit/) game submission and [RSS Guru](https://www.rss-guru.org/en/submit) education feed submission await review. No repeat submissions. Check for public listings at the next scheduled review. No verified visitor, download or paid counts to report.
