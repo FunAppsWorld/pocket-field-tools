@@ -1,5 +1,11 @@
 (()=>{
 const q=s=>document.querySelector(s), u=new URL(location.href),via=u.searchParams.get('from');
+// Some readers preserve the source query but drop the section fragment.
+if(!u.hash){
+ const section = u.pathname.endsWith('/samuel-hears-god-eli.html') && via==='rss' ? 'next-line'
+   : u.pathname.endsWith('/bezalel-and-oholiab.html') && u.searchParams.get('origin')==='letter' ? 'after-reading' : null;
+ if(section && document.getElementById(section)) location.replace('#'+section);
+}
 const token=({host:'Host',friend:'Pair',rss:'RSS',home:'Home',study:'Study'})[via]||'Read';
 const code=['Host','Pair','RSS','Home','Study'].includes(token)?token:'Read';
 if(code!=='Read')document.querySelectorAll('a[href$="#next-line"]').forEach(a=>{const t=new URL(a.href);t.searchParams.set('from',via);a.href=t});
