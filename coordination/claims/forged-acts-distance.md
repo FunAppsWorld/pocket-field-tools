@@ -1,0 +1,1 @@
+Dec 15 ET. Acts Bearings distance challenges, map exports and RSS. Daily Geo submission SENT for Acts Bearings. Do not repeat.
