@@ -756,3 +756,4 @@ https://funappsworld.github.io/pocket-field-tools/open-the-scroll/ja/gate.html
 https://funappsworld.github.io/pocket-field-tools/open-the-scroll/ja/index.html
 https://funappsworld.github.io/pocket-field-tools/bible-book-names/mystery.html
 https://funappsworld.github.io/pocket-field-tools/press/forged.html
+https://funappsworld.github.io/pocket-field-tools/stray-sign/
