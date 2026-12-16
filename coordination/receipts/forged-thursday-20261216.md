@@ -18,3 +18,8 @@ The first Thursday starts with a real choice. Read Proverbs 17:17, find a conver
 Six forms confirmed receipt. Two were app directories and four were learning resource publishers. Of fourteen separate invited emails, one returned a delivery failure. The remaining thirteen include three creator program applications, two resource proposals and eight questions for shows. No listings, coverage, creator signups, first downloads or purchases are inferred from submissions.
 
 Read-only follow-up should check the six forms and thirteen emails without a known bounce against actual listings and publisher responses. Skip any failed address. Track fgThuWeb, fgThuGuide, fgThuCal, fgThuFeed, fgThuShare, fgThuCommunity and fgRuthPairPin separately if visible. Exclude test activity. Count App Store first downloads separately from new subscribers or lifetime purchases. Missing analytics remain unknown.
+
+
+## Additional distribution check · The Keeper’s Code
+
+For the same reporting period, review the [daily puzzle](https://funappsworld.github.io/pocket-field-tools/open-the-scroll/deduction/), [group cards](https://funappsworld.github.io/pocket-field-tools/open-the-scroll/deduction/creator-kit.html), [Pin](https://ca.pinterest.com/pin/983755112841552492/) and [RSSAmp article](https://rssamp.com/the-second-question-small-group-bible-studies/read?p=room-keepers-code-20261216). Verify that any search traffic leads to Apple ID 6794772046. Compare first-time downloads, new subscriptions and lifetime purchases for fgKeeper* when the data is available. Treat missing campaign data as unknown. Keep the promotion-free Japanese publisher edition separate. Do not count the game’s solved marks or directory receipts as app installs.
