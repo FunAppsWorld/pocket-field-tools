@@ -37,13 +37,26 @@ function chapterNote([date,ref]){
 function weekNote(part,n){
   return '## Week '+n+' · '+part[0][0]+'\n\n'+part.map(chapterNote).join('\n')+'\n\nOne line I want to remember —\n\nOne thing I will try before next week — ';
 }
-function weekFriend(part){return ['Want to read five New Testament chapters together? Here are the dates and free links. No app needed.','',...part.map(([date,ref])=>nice(date)+' — '+ref+': '+webChapterLinks.get(ref)), '', 'After the last chapter, let’s each share one line we want to remember.'].join('\n');}
+function requestedReadingWeek(q){
+  const values=q.getAll('readingWeek');
+  return values.length===1&&/^(?:[1-9]|[1-4][0-9]|5[0-2])$/.test(values[0])?values[0]:'1';
+}
+function readingWeekUrl(planUrl,n){
+  const u=new URL(planUrl);
+  u.searchParams.set('readingWeek',String(n));
+  u.hash='preview-week';
+  return u.href;
+}
+function weekFriend(part,n,planUrl){
+  return ['Want to read five New Testament chapters together? Here are the dates and free links. No app needed.','',...part.map(([date,ref])=>nice(date)+' — '+ref+': '+webChapterLinks.get(ref)), '', 'Open this exact week: '+readingWeekUrl(planUrl,n), 'After the last chapter, let’s each share one line we want to remember.'].join('\n');
+}
 function weeklyPreview(){
   const pick=$('note-week');
   if(!pick)return;
   $('chooseweek').hidden=false;
   if(!pick.options.length){
     for(let i=1;i<=52;i++)pick.add(new Option('Week '+i,i));
+    pick.value=requestedReadingWeek(params);
   }
   const n=Number(pick.value);
   const part=rows.slice((n-1)*5,n*5);
@@ -56,7 +69,7 @@ function weeklyPreview(){
     return li;
   }));
   $('week-note').value=weekNote(part,n);
-  if($('week-friend')){$('week-friend').value=weekFriend(part);$('week-friend-status').textContent='';}
+  if($('week-friend')){$('week-friend').value=weekFriend(part,n,link);$('week-friend-status').textContent='';}
   $('week-save').download='readings-'+part[0][0]+'.md';
   $('week-save').href='data:text/markdown;charset=utf-8,'+encodeURIComponent($('week-note').value+'\n');
   $('note-tools').hidden=false;
