@@ -1,0 +1,9 @@
+after-the-shift/front-door.html
+after-the-shift/overtime.html
+after-the-shift/night-shift.html
+after-the-shift/last-email.html
+after-the-shift/unseen-work.html
+after-the-shift/bad-handoff.html
+after-the-shift/empty-house.html
+after-the-shift/index.html
+index.html
