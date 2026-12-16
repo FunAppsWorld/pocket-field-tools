@@ -23,6 +23,7 @@ refresh();
 
 // A private, editable invitation. No recipient details or message text in the URL.
 function offerPractice(){
+ const win=one('#win');
  const invitations={
  cloak:"Could we trade five minutes tonight? One person talks, the other listens. Before we give advice, we each ask what would actually help.",
  coin:"Someone’s missing from our usual table. Want to each send a simple ‘I missed you’ today? Let’s keep the names between us and the people we text.",
