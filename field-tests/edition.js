@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
 const $=id=>document.getElementById(id),key=document.body.dataset.key,via=new URL(location.href).searchParams.get('via'),host=(()=>{try{return new URL(document.referrer).hostname}catch{return ''}})();
-const channel={pin:'Pin',slowden:'Slow',joy:'Joy',publictools:'Tools',feed:'Feed',friend:'Share',article:'Read',app:'Guide',directory:'List',weekly:'Weekly',game:'Arcade',social:'Social'}[via]||(/(^|\.)slowden\.com$/.test(host)?'Slow':/(^|\.)joystumble\.com$/.test(host)?'Joy':/pinterest\./.test(host)?'Pin':'Web');
+const channel={films:'Films',pin:'Pin',slowden:'Slow',joy:'Joy',publictools:'Tools',feed:'Feed',friend:'Share',article:'Read',app:'Guide',directory:'List',weekly:'Weekly',game:'Arcade',social:'Social'}[via]||(/(^|\.)slowden\.com$/.test(host)?'Slow':/(^|\.)joystumble\.com$/.test(host)?'Joy':/pinterest\./.test(host)?'Pin':'Web');
 for (const a of document.querySelectorAll('[data-store]')){const url=new URL(a.href);url.searchParams.set('ct','ft26'+key+channel);a.href=url.href}
 const on=(id,fn)=>$(id).addEventListener('click',fn);
 const say=s=>$('msg').textContent=s;
