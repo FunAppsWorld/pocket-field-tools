@@ -1,0 +1,8 @@
+# After the Episode • December 15 2026 Toronto • FORGED 6794772046
+[Live selector](https://funappsworld.github.io/pocket-field-tools/listener-notes/) · [Sharely Education](https://sharely.awpge.com/link?id=sh_df7d7a99605a) · [Common Table RSS](https://funappsworld.github.io/pocket-field-tools/christmas-table/readings.xml)
+
+Verified all eight published guides, each with five original exercises, checkboxes, invitations, and two regional links to app ID 6794772046. RSS item hla-listener-home-20261216 links to home.html#r0. Sharely is a returning platform, with a new permanent listing and direct link to the hub. No third-party podcast feature or commission agreement confirmed. No unsolicited bulk messages. The Crosswalk Podcast question not sent, requires contact email. RSSAmp pickup unverified.
+
+[Initial verification](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49715376936) and [five skipped URLs rechecked](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49715705051) returned IndexNow HTTP 200 for 5 URLs each. Google Search Console reported all nine new URLs unknown at inspection.
+
+Private research list has 800 different Apple Podcasts IDs and proposed codes. These are prospects only. The 20 suggested presentation formats recur across the list. All 800 exercise anchors and campaign calculations checked in a local test, one sample p001r1 checked on public page. No attribution or install counts confirmed. Exclude QA. Never treat codes as active partners. No new paid promotion.
