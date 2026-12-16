@@ -21,3 +21,5 @@ Reserve these existing thematic reading paths only for one related conversation 
 - pray-and-return/prayer-for-caregiver.html
 - pray-and-return/prayer-for-moving-away.html
 - before-the-toast/church-wedding-rehearsal-checklist.html
+
+Reserve Men of the Bible daily quiz for the Mydles Trivia and Dles.Today checks and its distinct reading feed for Feedle. Returning platforms, inspect for duplicates before any submission. No new publisher mail.
