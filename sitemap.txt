@@ -734,3 +734,4 @@ https://funappsworld.github.io/pocket-field-tools/pass-notes/listen-for-the-deta
 https://funappsworld.github.io/pocket-field-tools/vowel-vigil/index.html
 https://funappsworld.github.io/pocket-field-tools/reading-desk/letters.html
 https://funappsworld.github.io/pocket-field-tools/acts-map/distance.html
+https://funappsworld.github.io/pocket-field-tools/lectern/two-readers.html

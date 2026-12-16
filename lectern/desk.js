@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)], fmt=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
-const via=location.hostname==='rssamp.com'?'rss':new URLSearchParams(location.search).get('via'),src={rss:'Feed',choir:'Choir',desk:'Desk',table:'Table',eve:'Eve',peer:'Peer',host:'Host',tools:'Tool',dir:'List'};
+const via=location.hostname==='rssamp.com'?'rss':new URLSearchParams(location.search).get('via'),src={duet:'Duet',second:'Second',church:'Church',rss:'Feed',choir:'Choir',desk:'Desk',table:'Table',eve:'Eve',peer:'Peer',host:'Host',tools:'Tool',dir:'List'};
 const suffix=Object.hasOwn(src,via)?src[via]:'Web';
 function campaign(which){all('[data-store]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','fgRead'+document.body.dataset.tag+which);a.href=u})}
 campaign(suffix);
@@ -26,3 +26,9 @@ if($('total')){
  $('host').onclick=()=>{$('plan').value=original;$('notice').textContent='Reader invitation restored.'};
 }
 $('copy').onclick=async()=>{let t=$('plan');if(!t.value){$('notice').textContent='Choose a reading first.';return}try{await navigator.clipboard.writeText(t.value);$('notice').textContent='Copied. Share only with an invited reader.'}catch{t.select();$('notice').textContent='Use Copy on your device.'}};
+if($('handover')){
+ const choose=v=>{all('[data-voice]').forEach(p=>p.classList.toggle('marked',p.dataset.voice===v));all('[data-part]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.part===v)))};
+ if(location.hash==='#handover'||via==='second'){ $('handover').open=true;choose(via==='second'?'2':'1') }
+ all('[data-part]').forEach(b=>b.onclick=()=>choose(b.dataset.part));
+ $('duocopy').onclick=async()=>{let t=$('duotext');t.select();try{await navigator.clipboard.writeText(t.value);$('duonote').textContent=' Copied'}catch{$('duonote').textContent=' Select and copy the cue.'}};
+}

@@ -1,0 +1,1 @@
+Dec 15 2026. Two-reader rehearsal cues. Reserve Small Church Index for At the Lectern. Check receipt before outreach.
