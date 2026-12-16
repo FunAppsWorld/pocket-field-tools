@@ -51,4 +51,21 @@ $('#cal').addEventListener('click',()=>{
  $('#calendarstatus').textContent='Open read-both-week.ics in your calendar to review and add the seven days.';
 });
 }
+
+const sponsor=$('#creator');
+if(sponsor){
+ const field=$('#creatorurl'),ready=$('#ready'),result=$('#promotext'),info=$('#promostatus');
+ const expand=()=>{if(location.hash==='#creator')sponsor.open=true};
+ if(typeof window!=='undefined'){expand();window.addEventListener('hashchange',expand)}
+ field.addEventListener('input',()=>{ready.hidden=true;result.value='';info.textContent='';$('#takepromo').textContent='Copy recommendation'});
+ $('#formatpromo').addEventListener('click',()=>{
+  ready.hidden=true;result.value='';
+  const value=field.value.trim();
+  if(!/^https:\/\/(?:www\.)?influ\.to\/forged\/[a-z0-9_-]{2,80}\/?$/i.test(value)||/\/(yourcode|example|your-code)\/?$/i.test(value)){
+   info.textContent='Use your public https://influ.to/forged/… link. If InfluTo issued a different format, add it manually to your own disclosed post.';return
+  }
+  result.value=['Ad · I may earn a commission if you subscribe to FORGED through my link.',$('#pitch').textContent,'Try the free two-verse decision '+base+'?via=host','Start Day 1 of FORGED free on iPhone or iPad. Days 2–90 require Premium. My affiliate link '+value].join('\n\n');
+  ready.hidden=false;info.textContent='Review the wording and check your own link before sharing.'
+ })
+}
 })();
