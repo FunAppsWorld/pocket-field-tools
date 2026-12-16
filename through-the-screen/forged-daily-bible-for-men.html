@@ -281,6 +281,22 @@
     }
     const previewTags = new Map([['first-reading','fw-first-reading'],['wayfold-day1','fw-wayfold-day1'],['lampstep-day1','fw-lampstep-day1'],['sermon-followup','fw-sermon-followup'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin'],['faith-choice','fw-faith-choice'],['mark2-host','fw-mark2-host'],['partner-case','fw-partner-case'],['time-map','fw-time-map'],['recall-step','fw-recall-step'],['video-step','fw-video-step'],['nehemiah-lead','fw-nehemiah-lead'],['read-pause','fw-read-pause'],['restart-easy','fw-restart-easy'],['price-reader','fw-price-reader'],['one-action','fw-one-action'],['atlas-apply','fw-atlas-apply'],['fruit-rhythm','fw-fruit-rhythm'],['story-to-day','fw-story-to-day'],['device-fit','fw-device-fit'],['tool-to-app','fw-tool-to-app'],['feed-beginner','fw-feed-beginner'],['feed-morning','fw-feed-morning'],['feed-missed','fw-feed-missed'],['feed-listen','fw-feed-listen'],['feed-leader','fw-feed-leader'],['one-word','fw-one-word'],['two-notes','fw-two-notes'],['partner-clues','fw-partner-clues'],['device-preflight','fw-device-preflight'],['four-accounts','fw-four-accounts'],['chapter-thread','fw-chapter-thread'],['show-the-line','fw-show-the-line'],['bartimaeus-listen','fw-bartimaeus-listen'],['remember-next','fw-remember-next'],['room-airtime','fw-room-airtime'],['reader-ready','fw-reader-ready'],['quiet-reply','fw-quiet-reply'],['iphone-first-note','fw-iphone-first-note'],['lost-coin-detail','fw-lost-coin-detail'],['last-minute','fw-last-minute'],['quiet-room','fw-quiet-room'],['quiet-coleader','fw-quiet-coleader'],['quiet-group','fw-quiet-group'],['quiet-church-email','fw-quiet-church-email'],['quiet-church-web','fw-quiet-church-web']]);
     const tag = source === 'devotional-friend' ? 'sg-forged-friend' : previewTags.get(source);
+    const puzzleTags = new Map([['verse-key-wordleverse',['verse-key','vkWordleverse']],['men-of-the-bible-wordleverse',['men-of-the-bible','mbWordleverse']]]);
+    const puzzle = puzzleTags.get(source);
+    if (puzzle && params.getAll('from').length === 1) {
+      try {
+        const ref = new URL(document.referrer);
+        const expected = new URL('../' + puzzle[0] + '/', location.href);
+        if (ref.origin === expected.origin && [expected.pathname, expected.pathname + 'index.html'].includes(ref.pathname)) {
+          document.querySelectorAll('#day-one-preview .day-cta a, #day-one-preview .day-cta + .day-fine a').forEach(a => {
+            const url = new URL(a.href);
+            if (url.origin !== 'https://apps.apple.com' || !url.pathname.endsWith('/id6794772046')) return;
+            url.searchParams.set('ct', puzzle[1]);
+            a.href = url.href;
+          });
+        }
+      } catch {}
+    }
     previewQR.src = codes[tag] || defaultQR;
     finishQR.src = codes[tag] || codes['sg-forged-day1'];
     finishQR.parentElement.hidden = false;
