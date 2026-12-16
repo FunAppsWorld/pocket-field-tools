@@ -183,7 +183,7 @@
 <li><strong>Pray about that moment.</strong> Keep it to one sentence if that’s what you have time for.</li>
 </ol>
 <details><summary>See a worked example from James 1:19</summary><p>James tells his readers to be quick to hear and slow to speak or get angry. At dinner tonight, let the other person finish and ask one question before giving your side. A short prayer: “God, help me hear what they’re saying before I answer.”</p><p><a href="../workbench/james-1-19-27-small-group-questions.html#verse-recall">Practice recalling James 1:19 without looking</a>.</p></details>
-<p class="day-fine">This works with the audio Bible you already listen to. It isn’t an audio feature of FORGED. For a guided reading with a passage, a practical action and quiet prayer, <a href="#day-one-preview">see the real Day 1 preview</a>.</p>
+<p class="day-fine">This works with the audio Bible you already listen to. It isn’t an audio feature of FORGED. For a guided reading with a passage, a practical action and quiet prayer, <a id="audio-day-one-preview-link" href="?from=audio-exercise#day-one-preview">see the real Day 1 preview</a>.</p>
 <div class="day-cta"><a href="https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;ct=fw-after-audio&amp;mt=8">Start Day 1 free · U.S. App Store</a><a href="https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046?pt=129123876&amp;ct=fw-after-audio&amp;mt=8">Start Day 1 free · Canada App Store</a></div>
 <p class="day-fine">For iPhone and iPad. Day 1 is free; Days 2–90 are paid.</p>
 </section>
@@ -283,13 +283,20 @@
     const direct = location.hash === '#three-minute-devotional';
     if (direct) sample.open = true;
     const source = params.get('from');
-    if (source === 'chapter-podcast') {
-      const podcastLinks = document.querySelectorAll('#after-listening-to-audio-bible .day-cta a[href*="id6794772046"], #day-one-preview .day-cta a[href*="id6794772046"]');
+    if (params.getAll('from').length === 1 && (source === 'chapter-podcast' || source === 'audio-exercise')) {
+      const podcastTag = source === 'chapter-podcast' ? 'fw-chapter-podcast' : 'fw-after-audio';
+      const podcastLinks = [
+        ...previewLinks,
+        ...document.querySelectorAll('#after-listening-to-audio-bible .day-cta a[href*="id6794772046"], #day-one-preview .day-cta + .day-fine a[href*="id6794772046"]')
+      ];
       podcastLinks.forEach(a => {
         const url = new URL(a.href);
-        url.searchParams.set('ct', 'fw-chapter-podcast');
+        if (url.origin !== 'https://apps.apple.com' || !url.pathname.endsWith('/id6794772046')) return;
+        url.searchParams.set('ct', podcastTag);
         a.href = url.href;
       });
+      const audioPreviewLink = document.getElementById('audio-day-one-preview-link');
+      if (audioPreviewLink && source === 'chapter-podcast') audioPreviewLink.href = '#day-one-preview';
     }
     const previewTags = new Map([['first-reading','fw-first-reading'],['wayfold-day1','fw-wayfold-day1'],['lampstep-day1','fw-lampstep-day1'],['sermon-followup','fw-sermon-followup'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin'],['faith-choice','fw-faith-choice'],['mark2-host','fw-mark2-host'],['partner-case','fw-partner-case'],['time-map','fw-time-map'],['recall-step','fw-recall-step'],['video-step','fw-video-step'],['nehemiah-lead','fw-nehemiah-lead'],['read-pause','fw-read-pause'],['restart-easy','fw-restart-easy'],['price-reader','fw-price-reader'],['one-action','fw-one-action'],['atlas-apply','fw-atlas-apply'],['fruit-rhythm','fw-fruit-rhythm'],['story-to-day','fw-story-to-day'],['device-fit','fw-device-fit'],['tool-to-app','fw-tool-to-app'],['feed-beginner','fw-feed-beginner'],['feed-morning','fw-feed-morning'],['feed-missed','fw-feed-missed'],['feed-listen','fw-feed-listen'],['feed-leader','fw-feed-leader'],['one-word','fw-one-word'],['two-notes','fw-two-notes'],['partner-clues','fw-partner-clues'],['device-preflight','fw-device-preflight'],['four-accounts','fw-four-accounts'],['chapter-thread','fw-chapter-thread'],['show-the-line','fw-show-the-line'],['bartimaeus-listen','fw-bartimaeus-listen'],['remember-next','fw-remember-next'],['room-airtime','fw-room-airtime'],['reader-ready','fw-reader-ready'],['quiet-reply','fw-quiet-reply'],['iphone-first-note','fw-iphone-first-note'],['lost-coin-detail','fw-lost-coin-detail'],['last-minute','fw-last-minute'],['quiet-room','fw-quiet-room'],['quiet-coleader','fw-quiet-coleader'],['quiet-group','fw-quiet-group'],['quiet-church-email','fw-quiet-church-email'],['quiet-church-web','fw-quiet-church-web']]);
     const tag = source === 'devotional-friend' ? 'sg-forged-friend' : previewTags.get(source);
