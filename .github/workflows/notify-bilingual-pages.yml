@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-verse-detour-20261216.txt"
       - "coordination/indexnow-forged-ps23guide-20261216.txt"
       - "coordination/indexnow-forged-thursday-20261216.txt"
       - "coordination/indexnow-forged-second-line-five-20261216.txt"
@@ -197,6 +198,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "verse-detour/index.html": return base + "verse-detour/"
               if path == "psalm-23/index.html": return base + "psalm-23/"
               if path == "quiet-room/thursday-check-in/index.html": return base + "quiet-room/thursday-check-in/"
               if path == "second-line/index.html": return base + "second-line/"
@@ -293,6 +295,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-verse-detour-20261216.txt": set(["verse-detour/acts-bible-quiz.html","verse-detour/christmas-bible-quiz.html","verse-detour/daniel-bible-quiz.html","verse-detour/david-bible-quiz.html","verse-detour/index.html","verse-detour/joseph-bible-quiz.html","verse-detour/miracles-bible-quiz.html","verse-detour/moses-bible-quiz.html","verse-detour/parables-bible-quiz.html"]),
               "coordination/indexnow-forged-ps23guide-20261216.txt": set(["psalm-23/index.html","verse-screens/psalm-23-1-wallpaper.html","index.html"]),
               "coordination/indexnow-forged-thursday-20261216.txt": set(["quiet-room/thursday-check-in/index.html","quiet-room/index.html","index.html"]),
               "coordination/indexnow-forged-second-line-five-20261216.txt": set(["second-line/index.html","second-line/creators.html","second-line/christmas-card-for-dad.html","second-line/christmas-message-for-husband.html","second-line/christmas-card-for-adult-son.html"]),

@@ -1,0 +1,9 @@
+verse-detour/acts-bible-quiz.html
+verse-detour/christmas-bible-quiz.html
+verse-detour/daniel-bible-quiz.html
+verse-detour/david-bible-quiz.html
+verse-detour/index.html
+verse-detour/joseph-bible-quiz.html
+verse-detour/miracles-bible-quiz.html
+verse-detour/moses-bible-quiz.html
+verse-detour/parables-bible-quiz.html
