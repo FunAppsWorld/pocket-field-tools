@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-hidden-signs-20261216.txt"
       - "coordination/indexnow-forged-sourcecheck-20261216.txt"
       - "coordination/indexnow-forged-keeper-cards-20261216.txt"
       - "coordination/indexnow-forged-keeper-20261216.txt"
@@ -201,6 +202,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "hidden-signs/index.html": return base + "hidden-signs/"
               if path in ("open-the-scroll/deduction/index.html","open-the-scroll/deduction/ja/index.html"): return base + path[:-10]
               if path == "verse-detour/index.html": return base + "verse-detour/"
               if path == "psalm-23/index.html": return base + "psalm-23/"
@@ -299,6 +301,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-hidden-signs-20261216.txt": set(["hidden-signs/star-bible-nonogram.html","hidden-signs/lamp-bible-nonogram.html","hidden-signs/boat-bible-nonogram.html","hidden-signs/fish-bible-nonogram.html","hidden-signs/bread-bible-nonogram.html","hidden-signs/cup-bible-nonogram.html","hidden-signs/house-bible-nonogram.html","hidden-signs/tree-bible-nonogram.html","hidden-signs/crown-bible-nonogram.html","hidden-signs/heart-bible-nonogram.html","hidden-signs/gate-bible-nonogram.html","hidden-signs/key-bible-nonogram.html","hidden-signs/mountain-bible-nonogram.html","hidden-signs/scroll-bible-nonogram.html","hidden-signs/anchor-bible-nonogram.html","hidden-signs/ladder-bible-nonogram.html","hidden-signs/basket-bible-nonogram.html","hidden-signs/cross-bible-nonogram.html","hidden-signs/index.html","hidden-signs/creators.html"]),
               "coordination/indexnow-forged-sourcecheck-20261216.txt": set(["source-check/play.html","source-check/money.html","source-check/pride.html","source-check/fruit.html","source-check/magi.html","source-check/whale.html","source-check/ark.html","source-check/strength.html","source-check/plans.html","source-check/judge.html","source-check/temptation.html","source-check/still.html","source-check/two.html","source-check/time.html","source-check/heart.html","source-check/iron.html","source-check/work.html","source-check/peace.html","source-check/talents.html"]),
               "coordination/indexnow-forged-keeper-cards-20261216.txt": set(["open-the-scroll/deduction/index.html","open-the-scroll/hosts.html","open-the-scroll/deduction/creator-kit.html"]),
               "coordination/indexnow-forged-keeper-20261216.txt": set(["open-the-scroll/deduction/index.html","open-the-scroll/deduction/ja/index.html","open-the-scroll/index.html"]),
