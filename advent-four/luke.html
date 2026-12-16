@@ -20,10 +20,11 @@ footer{border-top:1px solid var(--line);margin-top:35px;padding-bottom:45px}.min
 @media(max-width:600px){header{grid-template-columns:1fr 24%;gap:12px;padding:22px 0 12px}header p{grid-column:1/-1;margin:0 0 7px}header h1{font-size:clamp(1.84rem,7.9vw,2.45rem)}header .cap{letter-spacing:.06em;font-size:11px}main,nav,footer{padding-inline:16px}nav{font-size:13px}nav strong{font-size:11px}.stripe{padding:13px 0}aside,.panel,.day{padding:17px}.day{display:block}.day img{width:73px;float:right;margin:0 0 10px 10px}.day h2{font-size:1.62rem}.day .btn{font-size:15px}h2{font-size:1.72rem}body{font-size:16px}.share{font-size:14px}section{margin:25px 0}.row{gap:9px}}
 @media(min-width:601px){header p{grid-column:1;grid-row:2;margin:-19px 0 0}header>img{grid-column:2;grid-row:1/3}.day img{grid-column:2;grid-row:1}.day>div{grid-row:1;grid-column:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.day .room-code{display:none}@media(min-width:740px){.day .room-code{display:flex;align-items:center;gap:18px;grid-column:1/-1;grid-row:2;padding-top:16px;border-top:1px solid #ffffff44}.room-code img{width:147px;height:auto;max-width:none;float:none;border:0;border-radius:4px}.room-code p{font-size:16px;font-weight:600;margin:0}}@media print{.day .room-code{display:flex;gap:14px}.day{break-inside:avoid}}
 </style></head>
 <body><nav><strong>FORGED &nbsp; ✦ &nbsp; Field notes</strong><a href="#day1">Free Day 1 ↓</a></nav>
 <main><header><div><span class="cap">Advent &nbsp; / &nbsp; 20 minutes</span><h1>Luke 1:26–38 Bible study questions</h1></div><img width="1024" height="1536" src="luke.jpg" alt="Olive branches and lilies frame an Advent guide above Nazareth."><p>What does Mary ask before she says yes? Try this opening with your group, then use the eight questions and leader’s key below.</p></header>
-<div class="stripe row"><a class="btn" href="#questions">Start the 8 questions ↓</a><a href="#plan">20-minute plan</a></div>
+<div class="stripe row"><a class="btn" href="#questions">Start the 8 questions ↓</a><a href="#plan">20-minute plan</a><a href="FORGED-Advent-Group-Cards.pdf#page=1" target="_blank" rel="noopener">Print group cards (PDF) ↗</a></div>
 <aside id="plan"><small>Leader’s opening line</small><h2>“Stop me when Mary first speaks.”</h2>
 <p>Read <a href="https://ebible.org/eng-web/LUK01.htm" target="_blank" rel="noopener">Luke 1:26–38</a> aloud. Close your Bible for a moment. Which words did your group expect to hear first? Now check verse 34. Leave a little silence before you read on.</p>
 <details><summary>Run the whole study in 20 minutes</summary>
@@ -37,8 +38,8 @@ footer{border-top:1px solid var(--line);margin-top:35px;padding-bottom:45px}.min
 <section class="day" id="day1"><img width="600" height="1300" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/61/a5/6e61a5fb-5478-e565-e110-85dceda822af/01_today_hero_day_1.png/600x1300bb.webp" alt="FORGED on iPhone showing the first day" loading="lazy"><div><small>FORGED · Daily Bible for Men</small><h2>What will you do with the reading tomorrow?</h2>
 <p>Start with Joshua 1:9. Choose a practical challenge, read the passage in plain English and take a few quiet minutes to pray.</p>
 <p><b>Day 1 is free.</b> No account needed. Days 2–90 require Premium. This group activity is free on the web.</p>
-<a class="btn" id="apple" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgAdventWeb&amp;mt=8">Try Day 1 on the App Store →</a><div>iPhone and iPad &nbsp; · &nbsp; In-app purchases</div></div></section>
-<div class="share"><button id="copy" hidden>Copy the group link</button><span role="status" id="msg"></span></div>
+<a class="btn" id="apple" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgAdventWeb&amp;mt=8">Try Day 1 on the App Store →</a><div>iPhone and iPad &nbsp; · &nbsp; In-app purchases</div></div><div class="room-code"><a href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgAdventRoom&amp;mt=8"><img src="room.svg" alt="Scan with an iPhone to view FORGED on the App Store" width="147" height="147" loading="lazy"></a><p>Sharing one screen?<br>Scan for FORGED on your own phone.</p></div></section>
+<div class="share"><button hidden id="send" type="button">Share with your group</button><button id="copy" hidden>Copy the group link</button><span role="status" id="msg"></span></div>
 <p class="minor">Next for your group &nbsp; <a href="doors.html" id="next">Play the Christmas Bible escape room →</a></p>
 </main>
 <footer><span>By Honest Little Apps, maker of FORGED.</span><a href="../price-notebook/forged-daily-bible-for-men.html">Free and paid features</a></footer>
@@ -49,7 +50,7 @@ const dest=new URL(document.getElementById('apple').href);
 dest.searchParams.set('ct',via==='pin'?'fgAdventPin':'fgAdventRead');document.getElementById('apple').href=dest.toString();
 document.getElementById('next').href+='?via='+via}
 const cp=document.getElementById('copy'),msg=document.getElementById('msg'),permalink=document.querySelector('link[rel=canonical]').href;
-cp.hidden=false;cp.onclick=async()=>{try{await navigator.clipboard.writeText(permalink);msg.textContent='Link copied. Everyone starts fresh.'}catch{msg.textContent=permalink}};
+const shareBtn=document.getElementById('send');if(typeof navigator.share==='function'){shareBtn.hidden=false;shareBtn.onclick=async()=>{try{await navigator.share({title:document.title,url:permalink})}catch(e){if(e.name!=='AbortError')msg.textContent='Use Copy the group link instead.'}}}cp.hidden=false;cp.onclick=async()=>{try{await navigator.clipboard.writeText(permalink);msg.textContent='Link copied. Everyone starts fresh.'}catch{msg.textContent=permalink}};
 const items=Array.from(document.querySelectorAll('.qa')),toggle=document.getElementById('all');
 toggle.hidden=false;
 function count(){const n=items.filter(d=>d.open).length;toggle.textContent=n===8?'Close the answer key':'Open the whole answer key';document.getElementById('count').textContent=n+' of 8 open'}
