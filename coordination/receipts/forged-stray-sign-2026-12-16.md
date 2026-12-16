@@ -36,6 +36,17 @@ Daily puzzle, trivia, indie and browser players. Prior publication of other titl
 - https://dledex.com/submit · will check game
 - https://dailies.games/submit · Stray Sign sent for review
 - https://dlegameshub.com/submit/ · got it, allow a few days
+- https://krillionverse.com/submit · in review queue
+- https://dledir.com/submit · standard free thank-you naming Stray Sign
+- https://dleslist.com/submit · submitted for review
+- https://dledirectory.com/submit · saved for review
+- https://gamesdatahub.com/submit/ · review queue f609331a-004a-4a1e-9b32-25a5475d9e9a
+- https://dlelist.com/submit?offer=standard · standard review 9fa4e11b-3f5b-41f1-8197-36dd674ba2aa
+- https://tally.so/r/mOKOea · The DLES (Aukspot), AI use disclosed, form submitted
+
+Total 1 public directory and 17 pending. No further submission to these outlets for this title. Directories in order above use via=guess,rando,today,games,puzzled,qorble,listdle,dex,dailies,hubgame,krill,dledir,dlex,atlas,data,daily,group respectively. Where preserved, ct is fgStray plus via value. 
 
 ## Measurement
 Pages success 49838620844. IndexNow run 49838622588 returned HTTP 200 for 20 URLs. Google inspection unknown for game. Search Console Nov 18–Dec 16 no usable page rows. QA excluded. Attributable visits, first downloads and paid outcomes each unknown. Check Dec 18, 23, Dec 30–Jan 13 for actual public approvals, Google discovery, non-QA referrals and Apple campaign results separately. Existing fgFirstMove and fgPassItOn follow-up Dec 19 and Dec 26–Jan 9. RSSAmp Men of the Bible prior listing excluded. Keep prior declines and bounces suppressed.
+
+20/20 tasks active. Added read-only Stray Sign review to Check FORGED search and downloads with original dates intact (Dec 19, Dec 26, Jan 2). The first two reviews trail exact 48-hour and 7-day dates. No dedicated Dec 18 or Dec 23 run.
