@@ -35,3 +35,10 @@ Claim the publisher's invited badge exposure test. The listing is public at http
 - Authorized contextual cross-link: [exact VibeGameBox badge](https://funappsworld.github.io/pocket-field-tools/greek-word-study/) is public beside the existing study and links back to the accepted listing. [Pages deployment](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/49448967911) succeeded. Existing `fg-switch-daily` App Store CTA and free/Premium disclosure remain intact.
 - Boost review submitted only after the badge was public. [Sent reply](https://mail.google.com/mail/u/0/#all/1a27795e55ca827b) in the publisher's acceptance thread; publisher verification and feed promotion remain pending. No payment, account, commission or required endorsement.
 - Search Console Nov 16–Dec 13 returned 0 page/query rows for the property. This predates the Dec 15 UTC listing. Indexing, non-QA players, store exits, first downloads and paid results are unknown. Review reply delivery Dec 16, VibeGameBox player/feed evidence Dec 21, and Apple first downloads plus paid results separately Dec 29–Jan 12. Do not resend the directory or badge request.
+
+### December 16, 2026 (Toronto) · Verse Switch distribution
+Do not repeat these three standard free submissions. No paid placement, contact email, badge promise or account was used. Each directory received the playable quiz with Honest Little Apps or FORGED disclosed. Publisher confirmations are receipts only.
+- https://dledir.com/submit · Trivia, ?via=directory · no name match before submission. “Thank you for submitting Verse Switch!” Editorial review pending.
+- https://krillionverse.com/submit · Trivia, daily and unlimited, ?via=arcade · “Thanks — your game is in the review queue!” Editorial review pending.
+- https://www.dailyguessinggames.com/submit · Trivia, ?via=directory · no name match before submission. “Thanks! We’ll take a look.” Editorial review pending.
+The App Store links use shared campaign labels. Do not credit a specific publisher with a download from a pooled label. Exclude QA. Check for listing decisions before requesting any updates.
