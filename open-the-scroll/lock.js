@@ -9,7 +9,7 @@ try {
 const channel=Object.hasOwn(codes,track)?track:fromGameSpa?'gamespa':'play';
 function rewrite(c){
 many('[data-store]').forEach(a=>a.href='https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgLock'+codes[c]+'&mt=8');
-many('.qr').forEach(i=>i.src='qr'+(c==='gamespa'?codes.play:codes[c])+'.png');
+many('.qr').forEach(i=>i.src=c==='gamespa'?'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAACO0lEQVR42u2bwYobQQxEq0L+/5dfDpK627kFZNhAeTEee3R6I6qlktboH16/lOhEJzrRif4Z0b8lyXWNsXD9SUiWOHdDcIu3aOoWkvH8JGHO3RDc4l2JLOG6YAAzl4TgJu9JZuGT5xyhCcHvRFstJWDLkvyJPASX8pvJ7zkgkWzwczcE13h3Eldh0m+Eee+G4EK0+eurT5o/52QIrvL2FNnUSXmfQwtMl+MhuBgNkt1luOmLk+CE4J6efCT4fOCT2m4tD8Et/b467i7DuVKDoie7/gnXMBHmpv1Rk/Tze9HjTMnVwFdGY+Sqwt3oQ3Al2lK1lFdmLBfiyuzysEJwR08YzcCj3ypR6c9p60NwJ9qFlNYWbLdb6LEMQ3DXH0S3Jhwt5/0egqt+1VQmt6svE6WOUqf+Xj4vJbBGQB4vhZk6hOBetKsmaauKmTcwY7b088v1iTm9ZFmx/QymCg/vVT3pkq8nDKbOSrpKwekvd/vLrkGoJgdVQajjoDjz4m3/u9dOKGWZ3z9HEiG4Fc207GfzxzJ9hjoEt/vLuwTRhsnJ7jpKHf3e3K/yye+eE1clyOd4JwTX+vnS77twUhVJPQMfEQ/Bpfr7eCQ9t2z7ao7P5PdX9mN1jkwX6i5WepYZguv7sYz9/RyZnNWrEFzej302Cc8OoZ8dqxDcjq6mfiY+dQXpL78SzenhVa2OXbQdgrvRMKyPNzj7mn7+qSQEd/yT28VzFyM8Ru31UkJweT82TBKd6EQn+j+J/gNXGiEBANcR/wAAAABJRU5ErkJggg==':'qr'+codes[c]+'.png');
 many('[data-route]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('via',c);a.href=u});
 }
 rewrite(channel);
