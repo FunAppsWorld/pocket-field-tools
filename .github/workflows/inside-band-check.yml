@@ -27,22 +27,36 @@ jobs:
           assert.equal(pages.length,39)
           const browser=await chromium.launch({channel:'chrome',headless:true})
           try{
-            const page=await browser.newPage({viewport:{width:375,height:812}})
+            const page=await browser.newPage({viewport:{width:375,height:812},permissions:['clipboard-read','clipboard-write']})
             const errors=[]
             page.on('pageerror',e=>errors.push(String(e)))
-            let n=0
+            const requests=[]
+            page.on('request',r=>requests.push(r.url()))
+            let n=0, proofs=0
             for(const file of pages){
               await page.goto(pathToFileURL(root+file).href+'?via=pin')
               const width=await page.evaluate(()=>document.documentElement.scrollWidth)
               assert(width<=375,file+' overflows by '+(width-375))
               assert((await page.locator('[data-app]').first().getAttribute('href')).includes('id6794772046?pt=129123876&ct=fgGiftSocial'))
+              if(file!=='creators.html')assert.equal(await page.locator('meta[name="apple-itunes-app"]').getAttribute('content'),'app-id=6794772046')
               if(file.includes('-bible-engraving')){
                 for(const b of await page.locator('[data-try]').all()){
                   await b.click()
                   assert(await page.locator('#copy').isEnabled(),file)
                   n++
                 }
+                const display=page.locator('#after-copy')
+                assert(await display.isHidden())
+                await page.locator('#words').fill('Jp7683')
+                await page.locator('#copy').click()
+                await display.waitFor({state:'visible',timeout:3000})
+                assert.equal(await display.locator('a').first().getAttribute('href'),'open-when-'+file.replace('-bible-engraving',''))
+                assert((await display.locator('a[data-app]').getAttribute('href')).includes('ct=fgGiftSocial'))
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=375))
+                assert(await page.evaluate(()=>Array.from(document.links).every(a=>!a.href.includes('Jp7683'))))
+                proofs++
                 await page.locator('#words').fill('A'.repeat(101))
+                assert(await display.isHidden())
                 assert(await page.locator('#copy').isDisabled(),file)
               }
               if(file==='creators.html'){
@@ -58,6 +72,9 @@ jobs:
             }
             assert.deepEqual(errors,[])
             assert.equal(n,54)
+            assert.equal(proofs,18)
+            assert(requests.every(u=>!u.includes('Jp7683')&&!u.includes('EXAMPLE')))
+            console.log('PASS 18 matching gift notes after copying, App Store ID tags across 38 pages, no test inscription or code in outgoing requests.')
             console.log('PASS 375px width across 39 pages, 54 inscriptions, 18 overflow rejections and 18 disclosed affiliate formats.')
           }finally{await browser.close()}
           JS

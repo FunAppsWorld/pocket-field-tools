@@ -5,7 +5,9 @@ const route=query.get('via')
 const camp=({pin:'Social',sub:'Social',post:'Social',link:'Social',feed:'Web',maker:'Partner',card:'Note',message:'Note'})[route]
 if(camp)all('[data-app]').forEach(a=>{let url=new URL(a.href);url.searchParams.set('ct','fgGift'+camp);a.href=url})
 async function copy(button,value){
- try{await navigator.clipboard.writeText(value);$('#status').textContent='Copied. '+button.dataset.done;button.focus();clearNotice()}
+ try{await navigator.clipboard.writeText(value);$('#status').textContent='Copied. '+button.dataset.done;button.focus();clearNotice()
+  const panel=$('#after-copy')
+  if(button.id==='copy'&&panel&&$('#words').value===value&&!button.disabled)panel.hidden=false}
  catch{let field=$('#fallback');field.hidden=false;field.value=value;field.focus();field.select();$('#status').textContent='Select and copy the text below.'}
 }
 if($('#words')){
@@ -14,6 +16,7 @@ if($('#words')){
  function render(){
   let list=words.value.split('\n'),width=limit.valueAsNumber,height=rows.valueAsNumber
   let okay=list.every(s=>s.trim()&&len(s)<=width)&&list.length<=height&&limit.validity.valid&&rows.validity.valid
+  if($('#after-copy'))$('#after-copy').hidden=true
   preview.textContent=words.value||'—'
   let hints=[]
   if(!limit.validity.valid||!rows.validity.valid)hints.push('Enter a limit of 1–100 and 1–8 lines.')
