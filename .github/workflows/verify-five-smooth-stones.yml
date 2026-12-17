@@ -30,7 +30,7 @@ jobs:
                       if attempt==2: raise
                       time.sleep(6)
           for i in range(21):
-              if b'fgSmoothFriend' in get(sl):
+              if b'FORGED-Three-Table-Games.pdf' in get(sl):
                   break
               time.sleep(8)
           for path in paths:
@@ -56,4 +56,10 @@ jobs:
           sm=ET.fromstring(get('sitemap.xml'))
           assert sum(node.text==base+sl for node in sm.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))==1
           print('Verified playable file bytes, poster, captions and video sitemap')
+          pdf=sl+'FORGED-Three-Table-Games.pdf'
+          assert hashlib.sha256(get(pdf)).hexdigest()=='94cc1ee1a43bb409585137b85920546861c459665a571ca8b74429a8b592d8a1'
+          for path in ["five-smooth-stones/","bible-swap/feeding-5000-vs-4000-mark-loaves-baskets.html","bible-swap/creators.html","name-that-hymn/","name-that-hymn/host.html"]:
+              assert (base+pdf).encode() in get(path),path
+              print('Live handout link', path)
+          print('Verified public handout SHA-256')
           PY
