@@ -24,6 +24,45 @@ if(el){
 const f=(title,t,def,min=0,max=1440)=>({title,t,def,min,max}),time=(t,d)=>f(t,'time',d),n=(t,d,min=0,max=1440)=>f(t,'number',d,min,max),sel=(t,...o)=>f(t,o,o[0]),word=(t,d)=>f(t,'text',d);
 const tm=(a,b=0)=>{let x=Number(a.slice(0,2))*60+Number(a.slice(3))+Number(b),h=Math.floor(x/60)%24;return (h%12||12)+':'+String(x%60).padStart(2,'0')+(h>=12?' pm':' am')+(x>=1440?' the next day':'')};
 let draws=['What tiny thing made today easier?','Who would you like to invite to dinner? Why?','What did you get a second chance to try?','What was the funniest thing you heard all day?','What would you teach us if you had five minutes?','Which part of tomorrow would you like company for?','Who did something kind when nobody was watching?'],draw=-1,interval;
+// Keep the invitation outside the text the reader copies. Preserve disclosed creator referrals.
+const resultPrompts={
+  "pickups": "Which pickup tomorrow deserves your full attention? Reserve one for a reading in FORGED.",
+  "morning-focus": "Give tomorrow’s quiet window a first passage. Day 1 of FORGED begins with Joshua 1:9.",
+  "move-one-app": "What belongs in that empty square? Try one day of FORGED before you decide.",
+  "badges": "The next time you check out of habit, open a short Bible challenge in FORGED.",
+  "app-limit": "Give the first ten minutes you save a purpose. Try the first reading and prayer in FORGED.",
+  "night-charger": "Put the phone down after your prayer. Tomorrow, start with a passage in FORGED.",
+  "dinner": "Before tomorrow’s dinner, try the first challenge in FORGED. Bring one story from your day to the table.",
+  "work-handoff": "Before work takes the first word tomorrow, read Joshua 1:9 in FORGED.",
+  "digital-sabbath": "When your break ends, choose the first thing you read. FORGED opens with a passage about courage.",
+  "sermon-mode": "What will you remember on Monday? Keep that passage and your next step in the free Sermon Notes in FORGED.",
+  "couple-check-in": "Give each other these ten minutes. Later, bring one thing you heard into prayer with FORGED.",
+  "group-chat": "When you come back, what deserves the first word? Start with a FORGED reading before the replies.",
+  "prayer-reminder": "When the reminder appears, open FORGED to read one passage and pray for the person on your mind.",
+  "news-break": "Give the last headline a stopping point. Let a passage in FORGED be your next read.",
+  "dad-phone-promise": "Keep the promise first. After the kids settle, make time for a reading and prayer in FORGED.",
+  "short-fast": "You made room for quiet. Take one practical challenge from FORGED into the rest of your day.",
+  "check-in": "Want a question for your next check-in? Try the first FORGED challenge and talk about what happened.",
+  "start-again": "You can start again with one verse. Day 1 of FORGED opens at Joshua 1:9."
+};
+const nextStep=document.createElement('div');
+nextStep.hidden=true;
+if($('store')&&resultPrompts[slug]){
+ const invite=document.createElement('p'), action=document.createElement('a'), price=document.createElement('p');
+ invite.className='space';
+ invite.textContent=resultPrompts[slug];
+ action.className='btn';
+ action.target='_blank';
+ action.rel='noopener noreferrer';
+ action.textContent=code?'Try Day 1 free via InfluTo ↗':'Try Day 1 free on iPhone ↗';
+ const destination=new URL($('store').href);
+ if(!code)destination.searchParams.set('ct','fgSwipeResult');
+ action.href=destination.href;
+ price.className='minor space';
+ price.textContent='Days 2–90 require Premium.'+(code?' The person who shared this link may earn a commission if you subscribe.':'');
+ nextStep.append(invite,price,action);
+ $('reply').append(nextStep);
+}
 const tools={
 'pickups':['Check your guess',[n('My guess',40,0,9999),n('Actual pickups','',0,9999)],'Reveal the gap',(a,b)=>a===b?'Exactly right. Which pickup was worth it?':Math.abs(b-a)+' '+(Math.abs(b-a)===1?'pickup':'pickups')+(b>a?' above':' below')+' your guess. '+(b?'Keep one you meant to make. Skip one habitual check tomorrow.':'Pick another complete day if reporting was off.')],
 'morning-focus':['Make a Focus window',[time('Start at','07:00'),n('Quiet minutes',10,1,120)],'Plan my morning',(a,b)=>tm(a)+' to '+tm(a,b)+'. Start with Mark 1:35. Pray for one person and decide how you will serve them. Leave essential calls available.'],
@@ -40,13 +79,13 @@ const tools={
 'prayer-reminder':['Write a reminder',[sel('My cue','First coffee','Lunch break','After school','Bedtime'),sel('Start with','gratitude','a need','joy')],'Create the first line',(t,p)=>t+' · '+({gratitude:'God, thank you for the person who…','a need':'God, please help me show up for…',joy:'God, help me notice one good thing about…'})[p]],
 'news-break':['Give the feed an ending',[sel('I opened it to…','check a claim','understand a decision','find a way to help')],'Choose my stopping rule',p=>({'check a claim':'Find the original statement and a separate reliable report. If you cannot confirm it, leave it unshared and close the feed.','understand a decision':'Read the actual decision. Write the one thing that changes for you. Stop when you can say it in a sentence.','find a way to help':'Open the organization’s own update. Choose one requested action or decide you cannot help today. Close the feed.'})[p]],
 'dad-phone-promise':['Make a promise',[n('Minutes I can give',5,1,90),sel('Together we could','read a story','play on the floor','make a snack','go for a walk','just sit together')],'Find the words',(d,s)=>'You have my next '+d+(d===1?' minute':' minutes')+'. We could '+s+' or do something you choose. If I have to answer a call, I’ll tell you and come back.'],
-'short-fast':['Try a silent pause',[sel('Length','3 minutes','1 minute','5 minutes')],'Start quiet timer',s=>{clearInterval(interval);let end=Date.now()+parseInt(s)*60000;let tick=()=>{let k=Math.max(0,Math.ceil((end-Date.now())/1000));if(!k){clearInterval(interval);$('stop').hidden=true;return 'Finished. Choose one thing to do before the next scroll.'}return Math.floor(k/60)+':'+String(k%60).padStart(2,'0')+'  ·  '+(k>120?'Name the distraction.':k>60?'Pray for one person.':'Be still.')};$('stop').hidden=false;interval=setInterval(()=>$('result').textContent=tick(),500);return tick()}],
+'short-fast':['Try a silent pause',[sel('Length','3 minutes','1 minute','5 minutes')],'Start quiet timer',s=>{clearInterval(interval);let end=Date.now()+parseInt(s)*60000;let tick=()=>{let k=Math.max(0,Math.ceil((end-Date.now())/1000));if(!k){nextStep.hidden=false;clearInterval(interval);$('stop').hidden=true;return 'Finished. Choose one thing to do before the next scroll.'}return Math.floor(k/60)+':'+String(k%60).padStart(2,'0')+'  ·  '+(k>120?'Name the distraction.':k>60?'Pray for one person.':'Be still.')};$('stop').hidden=false;interval=setInterval(()=>$('result').textContent=tick(),500);return tick()}],
 'check-in':['Ask for one check-in',[sel('Protect','the first ten minutes','one family meal','my evening prayer','a quiet study break'),sel('Follow up','tomorrow','on Friday','after church','next week')],'Write an invitation',(x,y)=>'I’m trying to protect '+x+' from scrolling. Would you ask me '+y+' what helped? One check-in is enough. It’s fine to pass.'],
 'start-again':['Pick today’s reading',[sel('I have','2 minutes','5 minutes','10 minutes')],'Give me a place to start',x=>({'2 minutes':'Mark 1:35–38 · What did Jesus make time for? Pick a quiet moment tomorrow.','5 minutes':'John 21:15–19 · Which request is repeated? Name one person you can care for today.','10 minutes':'Luke 15:11–32 · Read the homecoming twice. Notice both brothers. Who needs an invitation from you?'})[x]]
 };
 let [heading,fields,go,answer]=tools[slug];$('toolname').textContent=heading;$('go').textContent=go;
 let ins=fields.map(obj=>{let l=document.createElement('label'),select=Array.isArray(obj.t),i=document.createElement(select?'select':'input');l.textContent=obj.title;if(select)obj.t.forEach(v=>i.add(new Option(v,v)));else{i.type=obj.t;if(obj.t==='number'){i.min=obj.min;i.max=obj.max;i.step=1}else if(obj.t==='text'){i.maxLength=115;i.autocomplete='off'}}i.required=true;i.value=obj.def;l.append(i);el.append(l);return i});
-$('go').disabled=false;$('form').onsubmit=e=>{e.preventDefault();let args=ins.map((i,j)=>i.type==='number'?Number(i.value):i.value.trim()||fields[j].def);$('result').textContent=answer(...args);$('reply').hidden=false;if(slug==='short-fast'){$('save').hidden=true;$('result').setAttribute('aria-live','off')}};
+$('go').disabled=false;$('form').onsubmit=e=>{e.preventDefault();let args=ins.map((i,j)=>i.type==='number'?Number(i.value):i.value.trim()||fields[j].def);$('result').textContent=answer(...args);$('reply').hidden=false;nextStep.hidden=slug==='short-fast'||(slug==='app-limit'&&(args[0]-args[1]<10));if(slug==='short-fast'){$('save').hidden=true;$('result').setAttribute('aria-live','off')}};
 $('save').onclick=e=>copy($('result').textContent,e.currentTarget);$('stop').onclick=()=>{clearInterval(interval);$('result').textContent='Timer stopped.';$('stop').hidden=true};
 }
 if($('pick')){let l=$('pick');l.onchange=()=>{$('visit').href=l.value+(code?'#via='+code:'')};l.onchange()}

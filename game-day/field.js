@@ -1,7 +1,7 @@
 'use strict';
 const $=q=>document.querySelector(q), all=q=>Array.from(document.querySelectorAll(q)), src=new URLSearchParams(location.search).get("via");
 if(src==="embed")document.body.classList.add('embed');
-const source=({team:'Team',link:'Share',embed:'Host',post:'Share',note:'Share',rss:'Share',host:'Host',ss:'Host',video:'Share',directory:'Share'})[src];
+const source=({team:'Team',link:'Share',embed:'Host',post:'Share',note:'Share',rss:'Feed',host:'Host',ss:'Host',video:'Share',directory:'Share'})[src];
 if(typeof source==='string')all('[data-apple]').forEach(link=>{const u=new URL(link.href);u.searchParams.set('ct','fgGame'+source);link.href=u.href});
 all('a[data-keep]').forEach(a=>{if(typeof source==='string'){let u=new URL(a.href);u.searchParams.set('via',src);a.href=u.href}});
 const say=(msg,el)=>{let t=el.closest('section,article,aside,details,div.tool')?.querySelector('.notice')||$('.notice');if(t)t.textContent=msg};
