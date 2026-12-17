@@ -49,7 +49,7 @@ function draw(){
  $('finish').hidden=false;$('score').textContent=marks.filter(m=>m==='●').length+' / '+marks.length+'   '+marks.join(' ');
  $('scorelink').value=(one?target.hook+'. Can you put '+target.city+' on the map? '+root+target.slug+'?via=friend':'Acts Bearings · '+date+' · '+marks.join(' ')+'  Can you find the same three cities? '+root+'index.html?via=friend&day='+day);
  $('finish').after($('app'));if($('map-scan'))$('map-scan').hidden=false;track(one?'Place'+one:'Finish')}
- $('answer').focus({preventScroll:true});$('answer').scrollIntoView({block:'nearest'})
+ $('answer').focus({preventScroll:true});$('answer').scrollIntoView({block:n+1===round.length && matchMedia('(max-width:739px)').matches?'start':'nearest'})
  }
  })
 }
