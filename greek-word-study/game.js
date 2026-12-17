@@ -7,7 +7,7 @@ let fromBox=false;
 try{fromBox=/^https:\/\/(www\.)?vibegamebox\.com\//i.test(document.referrer)}catch{}
 const incoming=(param.get('utm_source')||'').toLowerCase();
 const directoryLane=()=>{if(standalone)return '';
- for(const host of ['qorble.com','listdle.com']){
+ for(const host of ['qorble.com','listdle.com','frontrow.games','webplaybox.com','aibrowsergames.net','everydaypuzzles.org','freepcgames.net','tinyjargames.com','raidcade.games','christiangaming.com','paraulogic.cc','krillionverse.com','joyantenna.com','openplaygd.vercel.app','playlin.io','game-loop.com','plaxzy.com','tabatu.com']){
   if(incoming===host||incoming===host.split('.')[0])return host.split('.')[0];
   try{if(new URL(document.referrer).hostname.replace(/^www\./,'')===host)return host.split('.')[0]}catch{}
  }
