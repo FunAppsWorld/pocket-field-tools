@@ -38,15 +38,45 @@ if(card){
 $$('.copy').forEach(b=>b.onclick=()=>copy(b.dataset.text,b));
 function randomSet(n){let seed=(n+1)*9973>>>0;function rng(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}let a=deck.map(d=>d.i);for(let i=17;i>0;i--){let j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.map(i=>i*2+Math.floor(rng()*2))}
 if($('#game')){
+ const actionByPhrase=[
+  "Name a warning sign you’ve been ignoring. Ask one person to check it with you.",
+  "Check in on someone who barely made it through a hard week.",
+  "Finish one extra task today without telling anyone you did it.",
+  "Thank someone whose small contribution made a real difference.",
+  "Check one detail everyone assumes somebody else has handled.",
+  "Next time something goes wrong, name your own part before blaming someone else.",
+  "Ask a trusted friend to point out one weakness in your plan.",
+  "Give someone arriving late a real part in the work.",
+  "Ask for one specific kind of help with a problem that keeps coming back.",
+  "Before recommending someone, check one promise against what they’ve done.",
+  "Put five minutes of a habit you’ve dropped back on tomorrow’s calendar.",
+  "Repeat one kindness for someone who may never repay you.",
+  "Tell someone exactly what they did that made your day easier.",
+  "Give ten minutes of undivided attention to someone you love.",
+  "Check your summary with the person you’re quoting before you pass it on.",
+  "When a decision changes, ask who made it before you repeat the story.",
+  "Follow through on an offer of help you’ve already made.",
+  "If you hand off a problem today, check that someone actually took it on."
+];
+ const promo=$('#forged'),heading=promo?.querySelector('h2'),description=promo?.querySelector('p'),link=promo?.querySelector('a.cta');
+ const savedIntro=[heading?.textContent,description?.textContent];
+ function setInvitation(id){
+  if(!heading||!description||!link)return;
+  if(!Number.isInteger(id)){[heading.textContent,description.textContent]=savedIntro;return}
+  const idx=Math.floor(id/2);
+  heading.textContent='Before tomorrow’s quiz';
+  description.textContent=actionByPhrase[idx]+' For a daily Bible reading, action and prayer, try the 90-day plan for men.';
+ }
  let game=$('#game'),mode,ids,cursor,points,misses;
  const qs=Number(params.get('day'));if(Number.isInteger(qs)&&qs>=20000&&qs<100000&&qs<=today)dayIndex=qs;
- function start(m){mode=m;cursor=0;points=[0,0];misses=[];$('#after').hidden=true;$('#sharemsg').textContent='';
+ function start(m){setInvitation();mode=m;cursor=0;points=[0,0];misses=[];$('#after').hidden=true;$('#sharemsg').textContent='';
   $$('.modes button').forEach(b=>{b.classList.toggle('chosen',b.dataset.mode===m);b.setAttribute('aria-pressed',String(b.dataset.mode===m))});
   ids=m==='review'?[...state.miss]:randomSet(dayIndex).slice(0,m==='day'?3:m==='duel'?6:18);render()
  }
  function render(){
   if(!ids.length){game.innerHTML='<h2>No missed questions yet.</h2><p>Any questions you miss in a round will appear here.</p><button class="cta">Start a daily round</button>';game.querySelector('button').onclick=()=>start('day');return}
   if(cursor===ids.length){
+   setInvitation(misses[0]??ids[0]);
    scoreText=mode==='duel'?'Player 1 • '+points[0]+' / 3   ·   Player 2 • '+points[1]+' / 3':points[0]+' / '+ids.length+' on Everyday Idioms';
    game.innerHTML='<div class="label">Round complete</div><h2>'+scoreText+'</h2><p>'+(misses.length?'The tricky ones are saved for a rematch.':'Every answer right. Can a friend match you?')+'</p><div class="actions">'+(misses.length?'<button id="again">Retry misses</button>':'')+'<a href="'+deck[Math.floor((misses[0]??ids[0])/2)].file+'">Read the context →</a></div>';
    if($('#again'))$('#again').onclick=()=>start('review');
