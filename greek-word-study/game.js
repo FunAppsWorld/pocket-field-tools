@@ -3,7 +3,10 @@ const $=id=>document.getElementById(id);
 const base='https://funappsworld.github.io/pocket-field-tools/greek-word-study/';
 const param=new URLSearchParams(location.search), via=param.get('via');
 const lane=standalone?'file':window.top!==window.self?'embed':['partner','arcade','peer','group','directory','feed'].includes(via)?via:topic<0?'daily':'study';
-const campaign='fg-switch-'+lane;
+let fromBox=false;
+try{fromBox=/^https:\/\/(www\.)?vibegamebox\.com\//i.test(document.referrer)}catch{}
+const sourceLane=fromBox?'vgb':lane;
+const campaign='fg-switch-'+sourceLane;
 const appleQuery='?pt=129123876&ct='+encodeURIComponent(campaign)+'&mt=8';
 const resultStore='https://apps.apple.com/app/id6794772046?pt=129123876&ct='+encodeURIComponent(campaign+'-result')+'&mt=8';
 document.querySelectorAll('[data-apple]').forEach(a=>{
@@ -18,6 +21,10 @@ document.querySelectorAll('[data-apple]').forEach(a=>{
 if(lane==='embed')document.querySelectorAll('[data-a]').forEach(a=>a.target='_blank');
 const day=Math.floor(Date.now()/86400000);
 const themes=new Map([
+["repair",["After an argument",[[7,1],[0,0],[6,0],[13,1],[3,0]],"You apologized. What would the other person actually see you do differently tomorrow?","Read Matthew 12:36 and Matthew 3:8. One passage takes ordinary words seriously. The other asks for fruit. Try finishing this sentence without adding “but” — “I was wrong to say ___. Next time I will ___.”"]],
+["bench",["When a friend goes quiet",[[17,0],[8,1],[5,1],[2,1],[0,1]],"Your friend has missed three Saturdays. What could you offer that he can answer with one word?","Compare 2 Corinthians 1:4 with James 2:17. Remember one thing someone did when you were struggling. Offer one specific version of it today. “I’m making dinner Thursday. Can I leave a plate at your door?”"]],
+["credit",["Who gets the credit?",[[11,0],[11,1],[1,1],[5,0],[13,0]],"The event went beautifully. Who stacked the last chair after everyone else went home?","Read Acts 6:1–4. Find the two tasks described with the same Greek noun. Which one would get a public thank-you in your group? Take a shift at the other one and learn the name of the person who usually does it."]],
+
  ['james',['James + Hebrews',[[13,0],[14,1],[2,1],[13,1],[12,1]],'Four clues from James and a tie-breaker from Hebrews. Which line would change the way you handle a hard week?']],
  ['team',['The team behind the meal',[[5,0],[11,0],[11,1],[5,1],[8,1]],'A meal goes missing. Whose work is it to notice? Compare Acts 2 and 6, then name one job your group could share.']],
  ['coach',['The endurance round',[[12,1],[12,0],[4,1],[14,1],[17,0]],'When someone falls behind, what could you say besides “keep going”? Try one sentence you would actually use.']]
@@ -63,7 +70,7 @@ function finish(){
  const review=historyCards.map(x=>{const v=data[x.i];return '<li>'+(x.ok?'✓ ':'Review · ')+'<a target="_blank" rel="noopener" href="'+base+v.slug+'.html?via='+lane+'#compare">'+v.name+' · '+v.refs[x.k]+'</a> — '+v.qs[x.k].a[0]+'</li>'}).join('');
  const title=active?active[0]:hasSeed&&!practice?'Friend challenge':topic<0?(practice?'Practice round':'Daily round · '+new Date(day*86400000).toISOString().slice(0,10)):w.name+' · Two readings';
  const share='Verse Switch · '+title+'\n'+marks+'  '+count+'/'+deck.length+'\n'+(topic<0?'Can you get five without looking them up?':w.hook)+'\n'+challengeURL();
- $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score + challenge link</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">Try this today · '+focusWord.name+'</p><p>'+focusWord.challenge+'</p><a target="_blank" rel="noopener" href="'+(active?resultStore.replace(campaign+'-result','fg-vs-'+themeKey+'-'+lane):resultStore)+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">FORGED is a daily Bible plan for men on iPhone and iPad. Start with Joshua 1:9, one act of courage and time to pray. Days 2–90 require Premium.</p><p><a target="_blank" rel="noopener" href="https://getforged.rork.app/forge">Preview the first day in your browser</a></p></div>';
+ $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score + challenge link</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">'+(active&&active[3]?'Take it into the week':'Try this today · '+focusWord.name)+'</p><p>'+(active&&active[3]||focusWord.challenge)+'</p><a target="_blank" rel="noopener" href="'+(active?resultStore.replace(campaign+'-result','fg-vs-'+themeKey+'-'+sourceLane):resultStore)+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">FORGED is a daily Bible plan for men on iPhone and iPad. Start with Joshua 1:9, one act of courage and time to pray. Days 2–90 require Premium.</p><p><a target="_blank" rel="noopener" href="https://getforged.rork.app/forge">Preview the first day in your browser</a></p></div>';
  if(typeof navigator!=='undefined'&&navigator.share){const send=document.createElement('button');send.textContent='Challenge a friend';send.onclick=async()=>{try{await navigator.share({title:'Verse Switch',text:share})}catch(e){if(e.name!=='AbortError')$('sharebox').textContent=share}};$('copy').after(send)}
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(share);$('sharebox').textContent='Score copied without spoilers.'}catch{$('sharebox').textContent=share}};
  $('again').onclick=()=>{start(true);moveFocus($('question'))};moveFocus($('end'));
