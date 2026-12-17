@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-jamesweek-live-20261216.txt"
       - "coordination/indexnow-forged-johntrack-20261216.txt"
       - "coordination/indexnow-nativity-props-20261216.txt"
       - "coordination/indexnow-forged-jamesweek-20261216.txt"
@@ -384,6 +385,7 @@ jobs:
               "coordination/indexnow-forged-studyentry-recheck-20261216.txt": set(["james-in-practice/index.html","after-the-shift/index.html","table-clues/index.html"]),
               "coordination/indexnow-forged-pairtimer-20261216.txt": set(["practice-shelf/activities/forged/plan-a-ten-minute-devotional-before-work.html"]),
               "coordination/indexnow-forged-jamesweek-20261216.txt": set(["reading-desk/james-five-day-challenge.html","verse-screens/james-1-19-wallpaper.html"]),
+              "coordination/indexnow-forged-jamesweek-live-20261216.txt": set(["reading-desk/james-five-day-challenge.html","verse-screens/james-1-19-wallpaper.html"]),
               "coordination/indexnow-forged-jamescases-20261216.txt": set(["james-in-practice/perseverance.html","james-in-practice/wisdom.html","james-in-practice/wealth.html","james-in-practice/temptation.html","james-in-practice/speech.html","james-in-practice/mirror.html","james-in-practice/care.html","james-in-practice/seating.html","james-in-practice/mercy.html","james-in-practice/needs.html","james-in-practice/examples.html","james-in-practice/rudder.html","james-in-practice/spring.html","james-in-practice/peace.html","james-in-practice/quarrels.html","james-in-practice/planning.html","james-in-practice/wages.html","james-in-practice/patience.html","james-in-practice/index.html","index.html"]),
               "coordination/indexnow-forged-tableclues-repaired-20261216.txt": set(["table-clues/esau.html","table-clues/abigail.html","table-clues/elijah.html","table-clues/jonathan.html","table-clues/daniel.html","table-clues/jesus.html","table-clues/peter.html","table-clues/abraham.html","table-clues/ruth.html","table-clues/manna.html","table-clues/cana.html","table-clues/egypt.html","table-clues/spies.html","table-clues/figs.html","table-clues/almonds.html","table-clues/salt.html","table-clues/oil.html","table-clues/bread.html","table-clues/index.html","index.html"]),
               "coordination/indexnow-forged-bells-20261215.txt": set(["bell-table/joy-to-the-world.html","bell-table/silent-night.html","bell-table/good-king-wenceslas.html","bell-table/jingle-bells.html","bell-table/index.html","index.html"]),
