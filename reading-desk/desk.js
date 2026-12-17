@@ -15,7 +15,7 @@ if(i===1 && v.rest>=1 && v.rest<=7){
   return dates.map((dt,k)=>[dt,pack(arr.slice(edge(k),edge(k+1))),'']);
 }
 if(i===1)step=3;
-if(i===2){arr=books[1];accept=j=>(j%(v.on+v.off)<v.on)===(v.work===1)}
+if(i===2){arr=books[1];accept=j=>(v.rotation===1?"11001110011000"[j%14]==="1":j%(v.on+v.off)<v.on)===(v.work===1)}
 if(i===3){arr=books[v.book];dir=-1;if(v.week)accept=(_,k)=>k>0&&k<6}
 if(i===4){arr=nt.slice(v.next);step=v.pace}
 if(i===5)return scenes[v.scene].slice(1,5).map((x,j)=>[shift(d,j),x,'Which detail is unique to this account?']);
@@ -114,7 +114,7 @@ if(mode===1){
    if(cta&&qr){cta.href=storeLink('fgFreeNT90');qr.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAABl0lEQVR4nO2XQW4kMQwDS4O5Uz/o/z/LP6BewD10AuQwGwSzAvYSXwwTBqGWKUpd4dWax0sYfvF1vKqa7qZrmK6qXuVXwvjMHKvv4+53VXMhX/RYUL3MDwzV07qm/o3nr3jj2KP88P5P8ScQGtNwNJ0OvcdfoUBfkAF5rX5JkkSxFSTfZy/yC+TIkQQBLfI/YXRghvY0qsw7PN/FLwiKQ0QAreaH4GApjgLOMr/BIUgBpO347ejeneB48X0rlBgMqHRoSO/p/wE2SdO0j4g17/G8XokiZCHHJki7+bfiSERCUcxu/SbRLZ0oSPFi/E9g8FBWlRqozf716T8GEMTSpv9wJ8ey5Fgh3tT//b4fmUfBsOkPD5Bx0eIAutb1byQpiWQLtKxPESu6B58k3u5fkox1m3/Quv5lfNG4M62Dl/uXFVlIAtj2/yTBkZ27Arb9H+ShrRENwOr8o+QzNw53sW3WF9UIj2JgSvUmzzf4AO4WQbM9/wM65T7uGtub8X/MzwfjwmqY9Kr+AUkGZOSs6r9+/6//K/4HMCtY118GBekAAAAASUVORK5CYII='}
  }
 }
-if(mode===2)html=count('on','Days on',14,4)+count('off','Days off',14,4)+opt('work','Read on',['Days off','Workdays, after work']);
+if(mode===2)html=opt('rotation','Roster',['Repeating block','2-2-3 · 14-day cycle'])+count('on','Days on',14,4)+count('off','Days off',14,4)+opt('work','Read on',['Days off','Workdays, after work']);
 if(mode===3)html=opt('book','Book',names.slice(0,4),1)+opt('week','Reading days',['Every day','Monday to Friday']);
 if(mode===4)html=opt('next','Next chapter',nt,books[0].length+16+24+21+9);
 if(mode===4||mode===9)html+=count('pace','Chapters per session',5,1);
@@ -151,6 +151,14 @@ if($('note-week')){
 function redraw(){
 if($('preview-week')&&$('note-week'))$('preview-week').hidden=!form.checkValidity();
 $('manual').hidden=true;$('message').textContent='';
+if(mode===2){
+ const cycle=form.elements.rotation.value==='1';
+ for(const key of ['on','off']){
+  const field=form.elements[key];field.disabled=cycle;field.closest('label').style.display=cycle?'none':'';
+ }
+ const btn=document.querySelector('#forged a.button');
+ if(btn)btn.href=storeLink(cycle?'fgMark223':'fgMarkShift');
+}
 let fd=new FormData(form),v={},query=new URLSearchParams();
 for(const [key,x] of fd)if(key!=='day'){v[key]=key==='date'?x:Number(x);query.set(key,x)}
 if(mode===9){v.days=fd.getAll('day').map(Number);query.set('days',v.days.join(''))}
@@ -160,6 +168,7 @@ if(mode<10){
 if(!form.checkValidity()||(mode===9&&!v.days.length)){rows=[];result.textContent='Choose a valid date and at least one reading day.';$('actions').hidden=true;return}
 $('actions').hidden=false;rows=plan(mode,v.date,v);if(mode===0)weeklyPreview();const first=rows[0],last=rows[rows.length-1];
 let more=mode===5?'<details><summary>Check the detail</summary><p>'+scenes[v.scene][5]+'</p></details>':'';
+if(mode===2&&v.rotation===1)more='<p>Start on the first of two workdays. The cycle runs 2 on, 2 off, 3 on, 2 off, 2 on, 3 off. The first reading falls on '+nice(first[0])+'.</p>';
 if(mode===6)more='<p>Acts 1 begins '+nice(rows[24][0])+'. Compare Luke 24:50–53 with Acts 1:1–11.</p>';
 if(mode===3&&first[0]<today)more='<p>The start date has passed. Move the finish forward to keep one chapter per day.</p>';
 if(mode===1&&v.rest){
