@@ -43,6 +43,35 @@ const dailyActions = [
   "Who has quietly fallen out of touch? Make the first call.",
   "What could you prepare before a stranger arrives?"
 ];
+// Keep the first screen focused on playing. Retain the role-play as a second path.
+const hero = $('.hero');
+const lesson = $('#game');
+if (hero && lesson && !embed) {
+  const sidePath = hero.querySelector('p a.btn');
+  if (sidePath) {
+    const paragraph = sidePath.closest('p');
+    sidePath.classList.remove('btn');
+    paragraph.classList.add('outside');
+    lesson.after(paragraph);
+  }
+  const opener = hero.querySelector('.intro');
+  const hooks = {
+    3: 'Deborah had a message for Barak. His answer began with one condition.',
+    5: 'A boy hears his name in the dark. Even Eli needs time to understand why.',
+    8: 'He slipped out with a few men. The officials had no idea where he went.'
+  };
+  if (opener && hooks[idx]) opener.textContent = hooks[idx];
+  if (idx === 4 && hero.querySelector('h1')) hero.querySelector('h1').textContent = 'What did Boaz tell his crew after lunch?';
+  if (idx === 13 && hero.querySelector('.meta')) hero.querySelector('.meta').textContent = '14 / 18 · Acts 9 · Friendship';
+  if (idx === -1) {
+    hero.querySelector('h1').textContent = 'Can you get all three right?';
+    if (opener) opener.textContent = 'Pick an answer to see the verse. Three new questions daily. No sign-up.';
+    const lead = $('aside h2 + p');
+    if (lead) lead.textContent = 'What have you been putting off because it takes courage? Spend ten minutes with Joshua 1:9, one practical challenge and quiet prayer.';
+    const install = $('aside a.store');
+    if (install) install.textContent = 'Try Day 1 free on iPhone or iPad ↗';
+  }
+}
 if (idx >= 0 && dailyActions[idx]) {
   const button = $('aside a.store');
   if (button) {
@@ -51,6 +80,23 @@ if (idx >= 0 && dailyActions[idx]) {
       intro.textContent = dailyActions[idx] + ' Start with Joshua 1:9 in FORGED, then choose one act of courage and take a minute to pray.';
     }
     button.textContent = 'Try Day 1 free on iPhone or iPad ↗';
+    const info = button.nextElementSibling;
+    if (info && info.tagName === 'SMALL') {
+      info.textContent = 'No account needed. Day 1 is free. Days 2–90 require Premium. The web quiz stays free.';
+      const prices = info.nextElementSibling;
+      if (prices && prices.tagName === 'SMALL' && prices.textContent.includes('lifetime')) {
+        const details = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = 'Premium plans and prices';
+        prices.before(details);
+        details.append(summary,prices);
+      }
+    }
+    const preview = document.createElement('a');
+    preview.href = '../through-the-screen/forged-daily-bible-for-men.html#day-one-preview';
+    preview.textContent = 'Preview Day 1 in your browser';
+    preview.style.margin = '0.8rem 0';
+    button.after(preview);
   }
 }
 function start(m){
@@ -71,7 +117,25 @@ if('speechSynthesis' in window)speechSynthesis.cancel();
 all('.choice').forEach((b,j)=>{b.disabled=true;if(choices[j]===0)b.classList.add('good');else if(j===k)b.classList.add('bad')});
 correct.push(n===0);
 $('#result').innerHTML=`<p class="feature"><strong>${n===0?'You got it.':'The answer is '+ 'ABC'[choices.indexOf(0)]+'.'}</strong> ${s[7]}</p><p>${s[10]}</p><p><a target="_blank" rel="noopener" href="${s[13]}">Read ${s[2]} ↗</a></p>`+(idx<0?`<div class="row"><button class="solid" id="next">${round+1===order.length?'See your score':'Next question →'}</button><a href="${s[0]}.html" target="_blank" rel="noopener">Discussion guide</a></div>`:'<a class="btn solid" href="#action">Try the challenge ↓</a>');
+// Give readers a practical next step immediately after the answer.
+if (idx >= 0) {
+  const action = $('#action .feature');
+  const shortcut = $('#result a[href="#action"]');
+  if (action && shortcut) {
+    const nextStep = document.createElement('p');
+    const label = document.createElement('strong');
+    label.textContent = 'Before tomorrow ';
+    nextStep.append(label, document.createElement('br'), action.textContent);
+    shortcut.before(nextStep);
+    shortcut.textContent = 'Track this action ↓';
+    shortcut.classList.remove('solid');
+  }
+}
 persistLinks();
+const answer = $('#result');
+if (answer.getBoundingClientRect().top > window.innerHeight - 135) {
+  answer.scrollIntoView({block:'start'});
+}
 if($('#next'))$('#next').onclick=()=>{round++;if(round===order.length)finish();else show();panel.scrollIntoView({block:'start'});panel.querySelector('h2').focus({preventScroll:true})}
 };$('.choices').appendChild(btn)});
 if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#listen').onclick=()=>{if(speechSynthesis.speaking){speechSynthesis.cancel();return}let u=new SpeechSynthesisUtterance(s[6]+' '+choices.map((n,k)=>'ABC'[k]+'. '+s[7+n]+'.').join(" "));u.lang="en-US";speechSynthesis.speak(u)}}else $('#listen').hidden=true
@@ -79,7 +143,7 @@ if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#list
 function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
-$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try Day 1 in FORGED ↗</a><small>Free to start on iPhone · Optional paid content</small>`;
+$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try Day 1 free in FORGED ↗</a><small>Joshua 1:9 · One act of courage · Quiet prayer<br>iPhone and iPad · Days 2–90 require Premium</small>`;
 persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'':'&mode='+mode),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }
@@ -89,7 +153,7 @@ function get(){try{return JSON.parse(localStorage.getItem(key))||[]}catch{return
 function refresh(){if($('#follow'))$('#follow').hidden=!get().includes(idx);if($('#save'))$('#save').textContent=get().includes(idx)?'Marked done ✓  ·  Undo':'Mark this action done';if($('#counter'))$('#counter').textContent=get().length+' of 18 actions done on this device';all('[data-i]').forEach(el=>{el.querySelector('small').textContent=get().includes(+el.dataset.i)?'✓ Done here':'Open story →'})}
 if($('#save')){
  const follow=document.createElement('div');follow.id='follow';follow.className='panel';follow.hidden=true;
- follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Start the first free day in FORGED with a passage and a practical challenge. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Get FORGED for iPhone ↗</a><a href="./">Play the daily three</a></div><small>Optional paid content · No account required for Day 1</small>';
+ follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Start the first free day in FORGED with a passage and a practical challenge. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Try Day 1 free ↗</a><a href="./">Play the daily three</a></div><small>No account needed · Days 2–90 require Premium</small>';
  $('#save').closest('section').appendChild(follow)
 }
 if($('#save'))$('#save').onclick=()=>{const ar=get();try{localStorage.setItem(key,JSON.stringify(ar.includes(idx)?ar.filter(x=>x!==idx):[...ar,idx]));refresh()}catch{$('#save').textContent='Local saving unavailable'}};
