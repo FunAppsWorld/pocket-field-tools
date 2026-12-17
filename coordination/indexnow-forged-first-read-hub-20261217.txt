@@ -1,0 +1,2 @@
+genesis-quiz/index.html
+index.html
