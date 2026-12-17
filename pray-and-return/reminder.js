@@ -1,6 +1,9 @@
 (()=>{
 const $=id=>document.getElementById(id),via=new URLSearchParams(location.search).get('via'),ch=({host:'Host',peer:'Peer',rss:'RSS',desk:'Desk',mark:'Mark',list:'List',tools:'Tools',hub:'Hub',guides:'Guides',care:'Care',offline:'Offline',pwa:'PWA',follow:'Follow'})[via];
-const channel=typeof ch==='string'?ch:'Web';
+const retirement=location.pathname.endsWith('/prayer-for-retirement.html');
+const source=new URLSearchParams(location.search).get('utm_source');
+const referral=new Map([['ministerialmanual','Manual'],['askralph','Ralph'],['askhilary','Hilary'],['meethope','Hope']]);
+const channel=retirement?(referral.get(source)||'Retire'+(typeof ch==='string'?ch:'Web')):(typeof ch==='string'?ch:'Web');
 function tag(step){document.querySelectorAll('[data-store]').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct','fgReturn'+step+channel);a.href=u.href})}
 tag('Read');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{$('off').textContent='Offline guide ready. You can read all 18 guides and make calendar files here without a connection.'}).catch(()=>{$('off').textContent='Offline saving unavailable here. Try opening in your main browser online.'});
