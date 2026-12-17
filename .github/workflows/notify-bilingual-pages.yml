@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-huddle-20261216.txt"
       - "coordination/indexnow-forged-studyentry-recheck-20261216.txt"
       - "coordination/indexnow-forged-studyentry-20261216.txt"
       - "coordination/indexnow-wisdom31-20261216.txt"
@@ -321,6 +322,7 @@ jobs:
           exact_batches = {
               "coordination/indexnow-wisdom31-20261216.txt": set(["daily-proverbs/index.html","open-chapter/proverbs.html","index.html"]),
               "coordination/indexnow-forged-tenmin-20261216.txt": set(["through-the-screen/forged-daily-bible-for-men.html"]),
+              "coordination/indexnow-forged-huddle-20261216.txt": set(["game-day/pregame-team-prayer.html","game-day/silent-prayer-timer.html"]),
               "coordination/indexnow-twotrails-20261216.txt": set(["two-trails/play.html","two-trails/case-1.html","two-trails/case-2.html","two-trails/case-3.html","two-trails/case-4.html","two-trails/case-5.html","two-trails/case-6.html","two-trails/case-7.html","two-trails/case-8.html","two-trails/case-9.html","two-trails/case-10.html","two-trails/case-11.html","two-trails/case-12.html","two-trails/case-13.html","two-trails/case-14.html","two-trails/case-15.html","two-trails/case-16.html","two-trails/case-17.html","two-trails/case-18.html"]),
               "coordination/indexnow-twotrails-verified-20261216.txt": set(["two-trails/play.html","two-trails/case-1.html","two-trails/case-2.html","two-trails/case-3.html","two-trails/case-4.html","two-trails/case-5.html","two-trails/case-6.html","two-trails/case-7.html","two-trails/case-8.html","two-trails/case-9.html","two-trails/case-10.html","two-trails/case-11.html","two-trails/case-12.html","two-trails/case-13.html","two-trails/case-14.html","two-trails/case-15.html","two-trails/case-16.html","two-trails/case-17.html","two-trails/case-18.html"]),
               "coordination/indexnow-workreply-20261216.txt": set(["work-replies/index.html","work-replies/credit.html","work-replies/deadline.html","work-replies/gossip.html","work-replies/sunday.html","work-replies/estimate.html","work-replies/promotion.html","work-replies/after-hours.html","work-replies/mistake.html","work-replies/discount.html","work-replies/meeting.html","work-replies/client.html","work-replies/bragging.html","work-replies/handoff.html","work-replies/feedback.html","work-replies/promise.html","work-replies/temptation.html","work-replies/rest.html","work-replies/prayer.html"]),
