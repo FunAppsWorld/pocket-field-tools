@@ -1,0 +1,101 @@
+name: Check the Advent IV study and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/advent4-reader-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check the published activity, card files, five links, feed and sitemap
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          import os, time, pathlib, hashlib, concurrent.futures, json
+          from xml.etree import ElementTree as ET
+          base='https://funappsworld.github.io/pocket-field-tools/'
+          top='advent-four/house.html'
+          paths=['advent-four/luke.html','lectern/luke-1-26-35-and-38.html','sermon-note-follow-up.html','christmas-table/','christmas-table/seven-night-advent-plan.html']
+          hashes={"advent-four/house-qr.png":"74e818608b1b65dd6282f37486c45ec89dcdbe097abefe865545bb44d3554688","advent-four/house.jpg":"217fc34f18d76cf17f487b72498ae85c95ee7ef1cd1a544249df343a6d4957bf","advent-four/house-share.jpg":"e3b301636c7d1308e48061bb20aa441cc5c93a1c26237bab7c04f758c495e635","advent-four/house.html":"683c95138bd391bec68cc100c1d7e8682aa94a75d08fa3b508f9ba4070d0cea4"}
+          def check(p):
+              try:
+                  url=base+p
+                  with urlopen(Request(url+'?check='+os.environ['GITHUB_SHA'][:12],headers={'User-Agent':'HonestLittleApps-PublicationCheck'}),timeout=12) as r:
+                      assert r.status==200 and r.geturl().split('?')[0]==url
+                      b=r.read()
+                  if p in hashes: assert hashlib.sha256(b).hexdigest()==hashes[p]
+                  if p==top:
+                      assert b'id6794772046?pt=129123876' in b and b'noindex' not in b
+                      assert ('rel="canonical" href="'+url+'"').encode() in b
+                      pathlib.Path('house.html').write_bytes(b)
+                  if p in paths: assert b'house.html?via=' in b
+                  if p=='christmas-table/readings.xml':
+                      assert any(i.text==base+top+'?via=read' for i in ET.fromstring(b).findall('channel/item/link'))
+                  if p=='sitemap.xml':
+                      assert [e.text for e in ET.fromstring(b).iter() if e.tag.endswith('}loc')].count(base+top)==1
+                  print('HTTP 200 verified',p,flush=True)
+                  return True
+              except Exception as e:
+                  print('pending',p,str(e)[:90],flush=True)
+                  return False
+          pending=list(hashes)+paths+['christmas-table/readings.xml','sitemap.xml']
+          for _ in range(20):
+              with concurrent.futures.ThreadPoolExecutor(4) as ex:
+                  pending=[p for p,result in zip(pending,ex.map(check,pending)) if not result]
+              if not pending: break
+              time.sleep(15)
+          assert not pending,pending
+          pathlib.Path('urls.json').write_text(json.dumps([base+p for p in [top]+paths]))
+          PY
+      - name: Exercise all three answers, narrow screens, sharing and App Store destinations
+        run: |
+          python3 -m pip install --quiet playwright==1.56.0
+          python3 -m http.server 8260 --bind 127.0.0.1 >/dev/null 2>&1 &
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import shutil
+          from urllib.parse import urlparse,parse_qs
+          with sync_playwright() as p:
+              browser=p.chromium.launch(executable_path=shutil.which('google-chrome'))
+              page=browser.new_page(permissions=['clipboard-read','clipboard-write'])
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              for i,(source,code) in enumerate(dict(pin='Pin',blog='Blog',share='Share',editor='Press',read='Read',post='Post',parish='Parish',study='Study',dir='List',group='Group',unknown='Web').items()):
+                  width=[320,375,412,768,1180][i%5]
+                  page.set_viewport_size({'width':width,'height':820})
+                  page.goto('http://127.0.0.1:8260/house.html?via='+source,wait_until='domcontentloaded')
+                  assert page.locator('#result').is_hidden()
+                  for answer in ['0','1','2']:
+                      page.locator('[data-i="'+answer+'"]').click()
+                      assert page.locator('#result').is_visible() and 'Luke 1:32' in page.locator('#result').inner_text()
+                      assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  for summary in page.locator('summary').all():summary.click()
+                  assert page.locator('details[open]').count()==3
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  link=urlparse(page.locator('#store').get_attribute('href'))
+                  assert link.hostname=='apps.apple.com' and link.path.endswith('/id6794772046')
+                  assert parse_qs(link.query)=={'pt':['129123876'],'ct':['fgHouse'+code],'mt':['8']}
+                  page.locator('#copy').click()
+                  page.locator('text=Copied with the study link.').wait_for(timeout=4000)
+                  assert page.evaluate('navigator.clipboard.readText()').endswith('house.html?via=share')
+                  print(width,source,parse_qs(link.query)['ct'],'verified')
+              assert not errors,errors
+              browser.close()
+          PY
+      - name: Notify IndexNow for six verified HTML pages
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from urllib.request import Request,urlopen
+          urls=json.load(open('urls.json'))
+          key='22951b62ae5d49c39eaec1f664625328'
+          key_url='https://funappsworld.github.io/pocket-field-tools/'+key+'.txt'
+          with urlopen(key_url,timeout=20) as r: assert r.read().decode().strip()==key
+          data=dict(host='funappsworld.github.io',key=key,keyLocation=key_url,urlList=urls)
+          with urlopen(Request('https://api.indexnow.org/indexnow',data=json.dumps(data).encode(),headers={'Content-Type':'application/json','User-Agent':'HonestLittleApps-Publisher'}),timeout=25) as resp:
+              assert resp.status in (200,202)
+              print('IndexNow HTTP',resp.status,len(urls),'pages',*urls,sep='\n')
+          PY
