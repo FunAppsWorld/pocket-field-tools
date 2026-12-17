@@ -59,6 +59,14 @@ The following three feeds were accepted by RSSAmp. The initial crawl exposed ten
 - [Game Day](https://rssamp.com/funappsworld-github-io) · [Who packed the cones after the lights went out?](https://rssamp.com/funappsworld-github-io/read?p=pc-leadership-17dec26)
 - [Before the Scroll](https://rssamp.com/funappsworld-github-io-2) · [Which gets your first thumbprint tomorrow?](https://rssamp.com/funappsworld-github-io-2/read?p=pc-self-control-17dec26)
 
-[Public link check](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50125759787/job/154559529800) matched 30 reader links to 29 distinct destinations. Twelve led to Pocket Chapters, including two different articles that reach the same leadership week. The remaining 18 led to other guides. All destination pages linked to Apple app 6794772046. These are article links on a single platform. Do not infer reader counts or installs.
+[Public link check](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50125759787/job/154559529800) matched 30 reader links to 29 destination URLs and 28 distinct pages. Two hockey stories use different links to the same guide. Twelve led to Pocket Chapters, including two different articles that reach the same leadership week. The remaining 18 led to other guides. All destination pages linked to Apple app 6794772046. These are article links on a single platform. Do not infer reader counts or installs.
 
 A free Pocket Chapters entry was submitted to PostLaunchKit for editorial review. Please check for a publication before attempting a second submission. No submission was made to MeWebLink.
+
+## Mobile conversion check
+
+[Game Day and Before the Scroll changes](https://github.com/FunAppsWorld/pocket-field-tools/commit/d8d7e7338d108fedcf4a417bf3a37fa30cb97f63) · [Live checks](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50127160801/job/154564456844)
+
+- 38 public Game Day pages include Smart App Banner metadata for FORGED. Safari determines display. The Game Day web button uses fgGameFeed on links with via=rss.
+- 18 Before the Scroll exercises include an optional invitation after a result. Direct app links use fgSwipeResult. Valid creator links retain their own destination and commission disclosure. Timer completion and time savings control the prompts in the relevant activities.
+- These updates affect existing pages. Count new inbound sources and attributed downloads separately.
