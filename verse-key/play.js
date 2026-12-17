@@ -169,6 +169,13 @@ function paint(msg=''){
  }
  if(win){
   offerDayOne()
+  const listen=$('#echo-after')
+  if(listen && daily){
+   listen.href='listen-and-repeat.html#v='+idx
+   listen.textContent='Practise '+x.ref+' aloud →'
+   listen.hidden=false
+   if(frame){listen.target='_blank';listen.rel='noopener'}
+  }
   $('#outcome').textContent=done.shown?'Key revealed':done.hints?'Cracked with hints':role?'Cracked together':'Cracked without hints'
   $('#verse').textContent=x.text;$('#passage').textContent=x.ref+' · World English Bible Updated'
   $('#context').href=x.source;$('#invite').textContent='Challenge a friend'
