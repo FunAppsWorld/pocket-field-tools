@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-close2-20261216.txt"
       - "coordination/indexnow-forged-threeweek-20261216.txt"
       - "coordination/indexnow-paper-or-phone-after-build-20261216.txt"
       - "coordination/indexnow-paper-or-phone-20261216.txt"
@@ -234,6 +235,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "last-two-minutes/index.html": return base + "last-two-minutes/"
               if path == "evening-light/index.html": return base + "evening-light/"
               if path in ("five-left/index.html", "sound-cues/index.html"): return base + path[:-10]
               if path == "prayer-paths/index.html": return base + "prayer-paths/"
@@ -394,6 +396,7 @@ jobs:
               "coordination/indexnow-forged-pairtimer-20261216.txt": set(["practice-shelf/activities/forged/plan-a-ten-minute-devotional-before-work.html"]),
               "coordination/indexnow-forged-jamesweek-20261216.txt": set(["reading-desk/james-five-day-challenge.html","verse-screens/james-1-19-wallpaper.html"]),
               "coordination/indexnow-forged-jamesweek-live-20261216.txt": set(["reading-desk/james-five-day-challenge.html","verse-screens/james-1-19-wallpaper.html"]),
+              "coordination/indexnow-forged-close2-20261216.txt": set(["last-two-minutes/index.html","bible-study-question-bookmark.html","small-group-bible-study-questions.html","seven-day-bible-plan-for-men.html"]),
               "coordination/indexnow-forged-threeweek-20261216.txt": set(["reading-desk/three-days-a-week.html","reading-desk/downloads.html"]),
               "coordination/indexnow-forged-jamescases-20261216.txt": set(["james-in-practice/perseverance.html","james-in-practice/wisdom.html","james-in-practice/wealth.html","james-in-practice/temptation.html","james-in-practice/speech.html","james-in-practice/mirror.html","james-in-practice/care.html","james-in-practice/seating.html","james-in-practice/mercy.html","james-in-practice/needs.html","james-in-practice/examples.html","james-in-practice/rudder.html","james-in-practice/spring.html","james-in-practice/peace.html","james-in-practice/quarrels.html","james-in-practice/planning.html","james-in-practice/wages.html","james-in-practice/patience.html","james-in-practice/index.html","index.html"]),
               "coordination/indexnow-forged-tableclues-repaired-20261216.txt": set(["table-clues/esau.html","table-clues/abigail.html","table-clues/elijah.html","table-clues/jonathan.html","table-clues/daniel.html","table-clues/jesus.html","table-clues/peter.html","table-clues/abraham.html","table-clues/ruth.html","table-clues/manna.html","table-clues/cana.html","table-clues/egypt.html","table-clues/spies.html","table-clues/figs.html","table-clues/almonds.html","table-clues/salt.html","table-clues/oil.html","table-clues/bread.html","table-clues/index.html","index.html"]),
