@@ -1,0 +1,110 @@
+name: Check the public game night and refresh the four updated URLs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/forged-word-groups-verify.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Check published canonical pages and create an isolated copy for testing
+        run: |
+          python3 - <<'PY'
+          import pathlib, json, concurrent.futures, time, os
+          from urllib.request import urlopen, Request
+          base='https://funappsworld.github.io/pocket-field-tools/'
+          pages={'christmas-table/bible-game-night.html':'fgSortNight','christmas-table/':'Run a five-game Bible night','doorstep/luke-2-christmas-bible-puzzle.html':'via=group#sorts','men-of-the-bible/leaders.html':'via=group#sling'}
+          assets=['christmas-table/table.css','christmas-table/table.js','doorstep/night.js','doorstep/group.js','doorstep/group.css','men-of-the-bible/journal.css']
+          def check(path):
+              try:
+                  url=base+path
+                  req=Request(url+'?check='+os.environ['GITHUB_SHA'][:10],headers={'User-Agent':'HonestLittleApps-SiteCheck'})
+                  with urlopen(req,timeout=12) as r:
+                      assert r.status==200 and r.geturl().split('?')[0]==url
+                      b=r.read()
+                  if path in pages:
+                      assert pages[path].encode() in b and b'noindex' not in b
+                      assert ('rel="canonical" href="'+url+'"').encode() in b
+                  dest=pathlib.Path('copy',path,'index.html') if path.endswith('/') else pathlib.Path('copy',path)
+                  dest.parent.mkdir(exist_ok=True,parents=True)
+                  dest.write_bytes(b)
+                  print('HTTP 200',path,len(b),flush=True)
+                  return True
+              except Exception as e:
+                  print('pending',path,type(e).__name__,flush=True)
+                  return False
+          todo=list(pages)+assets
+          for attempt in range(4):
+              with concurrent.futures.ThreadPoolExecutor(4) as pool:
+                  todo=[p for p,ok in zip(todo,pool.map(check,todo)) if not ok]
+              if not todo:break
+              time.sleep(10)
+          assert not todo,todo
+          pathlib.Path('pages.json').write_text(json.dumps([base+p for p in pages]))
+          PY
+      - name: Test only that isolated copy at mobile and desktop widths
+        run: |
+          python3 -m pip install --quiet playwright==1.56.0
+          python3 -m http.server 8260 --bind 127.0.0.1 --directory copy >/dev/null 2>&1 &
+          python3 - <<'PY'
+          import shutil
+          from urllib.parse import urlsplit,parse_qs
+          from playwright.sync_api import sync_playwright
+          base='http://127.0.0.1:8260/'
+          boards={'sorts':'https://connectionsplus.io/game/fq4J8i','sling':'https://connections.swellgarfo.com/game/-P93wCDy7siC3trY-Zhf'}
+          with sync_playwright() as p:
+              browser=p.chromium.launch(executable_path=shutil.which('google-chrome'))
+              page=browser.new_page()
+              page.set_default_timeout(4300)
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              for w in [320,390,768,1200]:
+                  page.set_viewport_size(dict(width=w,height=790))
+                  page.goto(base+'doorstep/luke-2-christmas-bible-puzzle.html?via=slowden#play')
+                  for i,ans in enumerate([1,0,2,1,0,2,0,1,2]):
+                      assert not page.locator('#challengeCard').is_visible()
+                      page.locator('#options button').nth(ans).click()
+                      page.locator('#next').click()
+                  assert '9 / 9' in page.locator('#challenge').inner_text()
+                  assert 'fgDoorNightSlowden' in page.locator('#practice').get_attribute('href')
+                  bonus=page.locator('#challengeCard a[href$="#sorts"]')
+                  assert bonus.is_visible() and bonus.get_attribute('target')=='_blank'
+                  first=bonus.evaluate('e=>e.href')
+                  page.goto(base+'men-of-the-bible/leaders.html')
+                  second=page.locator('a[href$="#sling"]').evaluate('e=>e.href')
+                  for key,link in zip(boards,[first,second]):
+                      assert link==base+'christmas-table/bible-game-night.html?via=group#'+key
+                      page.goto(link)
+                      panel=page.locator('#'+key)
+                      assert panel.locator('a.button').get_attribute('href')==boards[key]
+                      if not panel.locator('details').is_visible() or not panel.locator('details').evaluate('e=>e.open'):
+                          panel.locator('summary').click()
+                      assert panel.locator('li').count()==4
+                      btn=panel.locator('details a')
+                      assert btn.is_visible()
+                      u=urlsplit(btn.get_attribute('href'))
+                      assert u.hostname=='apps.apple.com' and u.path=='/app/id6794772046'
+                      assert parse_qs(u.query)==dict(ppid=['baea0fdf-c542-4dbf-8c03-fddb1ea59da4'],ct=['fgSortNight'],pt=['129123876'],mt=['8'])
+                      assert panel.evaluate('(el,w)=>Array.from(el.querySelectorAll("a,li,summary")).every(e=>e.getBoundingClientRect().right<=w+1)',w)
+                  print(w,'px 9/9, SlowDen tag preserved, both boards, 8 answers, correct FORGED links, controls within width')
+              browser.close()
+              assert not errors,errors[:2]
+          PY
+      - name: Notify IndexNow only for the four verified updates
+        run: |
+          python3 - <<'PY'
+          from urllib.request import urlopen,Request
+          import json
+          key='22951b62ae5d49c39eaec1f664625328'
+          key_url='https://funappsworld.github.io/pocket-field-tools/'+key+'.txt'
+          with urlopen(key_url,timeout=15) as r:assert r.read().decode().strip()==key
+          urls=json.load(open('pages.json'))
+          payload=dict(host='funappsworld.github.io',key=key,keyLocation=key_url,urlList=urls)
+          with urlopen(Request('https://api.indexnow.org/indexnow',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','User-Agent':'HonestLittleApps-Publisher'}),timeout=25) as r:
+              assert r.status in (200,202)
+              print('IndexNow HTTP',r.status,'for',len(urls),'updated canonical pages')
+          PY
