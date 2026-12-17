@@ -1,0 +1,3 @@
+# New free tool and puzzle directories · December 17
+
+Scope only the new Listen and Repeat Bible Verse Memorizer and Idle Game Upgrade Calculator, with one existing Verse Key daily browser game where no prior match exists. No paid listings or link trades. First targets for the calculator are NoSignupTools, Fewertools and Toolbox listings accepting free interactive calculators. For the memorizer check free study resources and browser tool directories. For Verse Key check Everdle, Today's Dailies and New Game Map. Exclude every existing submission, personal contact details and occupied routes. The initial exposure and attributed first downloads are unknown. Check publisher receipts separately from approval, dated site traffic and app activity. Keep current source tags.
