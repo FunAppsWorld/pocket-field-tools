@@ -2,11 +2,11 @@
 const $=id=>document.getElementById(id);
 const base='https://funappsworld.github.io/pocket-field-tools/greek-word-study/';
 const param=new URLSearchParams(location.search), via=param.get('via');
-const lane=standalone?'file':window.top!==window.self?'embed':['partner','arcade','peer','group','directory','feed'].includes(via)?via:topic<0?'daily':'study';
+const lane=standalone?'file':window.top!==window.self?'embed':['partner','arcade','peer','group','directory','feed','seminar','whatsapp','email'].includes(via)?via:topic<0?'daily':'study';
 let fromBox=false;
 try{fromBox=/^https:\/\/(www\.)?vibegamebox\.com\//i.test(document.referrer)}catch{}
 const sourceLane=fromBox?'vgb':lane;
-const campaign='fg-switch-'+sourceLane;
+const campaign=sourceLane==='seminar'?'logosSeminar':'fg-switch-'+sourceLane;
 const appleQuery='?pt=129123876&ct='+encodeURIComponent(campaign)+'&mt=8';
 const resultStore='https://apps.apple.com/app/id6794772046?pt=129123876&ct='+encodeURIComponent(campaign+'-result')+'&mt=8';
 document.querySelectorAll('[data-apple]').forEach(a=>{
@@ -72,6 +72,21 @@ function finish(){
  const share='Verse Switch · '+title+'\n'+marks+'  '+count+'/'+deck.length+'\n'+(topic<0?'Can you get five without looking them up?':w.hook)+'\n'+challengeURL();
  $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score + challenge link</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">'+(active&&active[3]?'Take it into the week':'Try this today · '+focusWord.name)+'</p><p>'+(active&&active[3]||focusWord.challenge)+'</p><a target="_blank" rel="noopener" href="'+(active?resultStore.replace(campaign+'-result','fg-vs-'+themeKey+'-'+sourceLane):resultStore)+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">FORGED is a daily Bible plan for men on iPhone and iPad. Start with Joshua 1:9, one act of courage and time to pray. Days 2–90 require Premium.</p><p><a target="_blank" rel="noopener" href="https://getforged.rork.app/forge">Preview the first day in your browser</a></p></div>';
  if(typeof navigator!=='undefined'&&navigator.share){const send=document.createElement('button');send.textContent='Challenge a friend';send.onclick=async()=>{try{await navigator.share({title:'Verse Switch',text:share})}catch(e){if(e.name!=='AbortError')$('sharebox').textContent=share}};$('copy').after(send)}
+ if(!standalone){
+  const tools=document.createElement('details');
+  const summary=document.createElement('summary');summary.textContent='Invite your group by WhatsApp or email';summary.style.cursor='pointer';tools.append(summary);
+  const links=document.createElement('div');links.className='buttons';
+  for(const source of ['whatsapp','email']){
+   const next=new URL(challengeURL());next.searchParams.set('via',source);
+   const hook=topic>=0?w.hook:active?active[1].length+' clues · '+active[0]:count===deck.length?'Can you match my perfect score?':'Can you beat my '+count+' out of '+deck.length+'?';
+   const invite=hook+'\n'+(topic>=0?'Two Bible passages, one Greek word.':'Try the same five Bible questions.')+' No Greek or sign-up needed.\n'+next.href;
+   const a=document.createElement('a');a.className='btn';a.rel='noopener noreferrer';
+   if(source==='whatsapp'){a.textContent='Open WhatsApp';a.target='_blank';a.href='https://wa.me/?text='+encodeURIComponent(invite)}
+   else{a.textContent='Draft email';a.href='mailto:?subject='+encodeURIComponent('Verse Switch · '+hook)+'&body='+encodeURIComponent(invite)}
+   links.append(a)
+  }
+  tools.append(links);$('sharebox').after(tools)
+ }
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(share);$('sharebox').textContent='Score copied without spoilers.'}catch{$('sharebox').textContent=share}};
  $('again').onclick=()=>{start(true);moveFocus($('question'))};moveFocus($('end'));
 }
