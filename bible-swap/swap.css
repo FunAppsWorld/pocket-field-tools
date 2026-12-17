@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+:root{--ink:#11291f;--paper:#f8f5ea;--deep:#194c3a;--gold:#ffcd69;--rule:#c7cebb}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 system-ui,sans-serif}
+header,main,footer{max-width:940px;margin:auto;padding:0 clamp(15px,4vw,38px)}
+header,nav,.controls,.choices,.offer,.pick,.logo{display:flex;align-items:center;gap:16px}
+header{justify-content:space-between;padding-block:16px;border-bottom:1px solid var(--rule)}
+a{color:var(--deep);font-weight:700;text-underline-offset:4px}
+header a,.gold,.lite,.pick{text-decoration:none}
+nav,footer,.note,.qr{font-size:14px}
+.logo{gap:9px;font:700 24px Georgia,serif;color:var(--ink)}
+.logo em{font:700 24px/1 system-ui;color:var(--gold);background:var(--ink);padding:5px 7px;border-radius:7px}
+h1,h2,h3,p{margin:0 0 12px}
+h1,h2{font-family:Georgia,serif;text-wrap:balance;line-height:1.07;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,4.8vw,3.8rem);margin:8px 0}
+h2{font-size:clamp(1.48rem,3vw,2rem)}
+p{max-width:67ch}
+.intro,.offer{background:var(--ink);color:var(--paper);padding:clamp(22px,5vw,46px);border-radius:19px;margin:22px 0 34px}
+.intro i,.intro small,.offer small{color:var(--gold)}
+.intro p{margin:22px 0}
+small{display:block;color:var(--deep);font:700 12px/1.45 ui-monospace,monospace;letter-spacing:.055em;margin-bottom:7px}
+.mast{margin:25px 0 13px}
+.rule{font-weight:650;margin:0 0 10px}
+.board,.shelf{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.stack{background:#e7ebdf;padding:18px;border-radius:15px}
+.stack+section{background:#f1e5cd}
+.stack h2{font-size:clamp(1.3rem,2.6vw,1.6rem)}
+button,.gold,.lite{cursor:pointer;display:inline-block;font:inherit;font-weight:700;color:var(--ink);border:1px solid #9caa99;background:#fffef9;padding:12px 18px;border-radius:10px;line-height:1.3;min-height:46px}
+.fact{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin-top:8px;font-size:16px;padding:10px 12px;font-weight:520;border-color:#0002}
+.fact b{font:700 13px/1.2 monospace;color:#426653}
+button[aria-pressed=true],button[aria-pressed=true] b{color:white;background:var(--deep)}
+button:disabled{cursor:default}
+button.gold:disabled{opacity:.56}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #927013;outline-offset:4px}
+@media(hover:hover){button:enabled:hover,.pick:hover,.lite:hover,.gold:hover{box-shadow:0 0 0 2px #a1792e}}
+.gold{background:var(--gold);border-color:#ae8533}
+.lite{background:transparent;color:inherit}
+.controls,.choices{margin:17px 0;gap:10px;flex-wrap:wrap}
+#status{font-weight:650;font-size:15px}
+details,.host,.reflection,.tool{margin-block:20px;padding:20px 0;border-top:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:700}
+details[open] summary{margin-bottom:16px}
+.pray{font:italic 21px/1.45 Georgia;border-left:3px solid #da9e37;padding:3px 16px}
+.offer{justify-content:space-between;margin:20px 0;padding:24px}
+.note{margin:10px 0 0}.qr{flex:none;text-align:center}
+.pick{border-top:1px solid var(--rule);padding:17px 8px;align-items:flex-start;gap:10px}
+.pick span{margin-left:auto}
+.pick p{font-weight:400;font-size:15px;margin:4px 0 0;color:#2e4439}
+.pick small{padding-top:4px}
+footer{padding-block:22px 48px;border-top:1px solid var(--rule)}
+input,select,textarea{padding:13px;width:100%;display:block;border:1px solid #7c8d80;border-radius:8px;margin:6px 0 16px;font:inherit;color:inherit;background:#fffef9}
+label{font-weight:700}textarea{font-size:16px}.embed .solo,[hidden]{display:none!important}
+#feedback{overflow-wrap:anywhere}
+@media(max-width:680px){body{font-size:16px}.board,.shelf{grid-template-columns:1fr;gap:10px}.qr{display:none}.fact{margin-top:5px;min-height:44px;padding:8px 10px;font-size:15px}.stack{padding:12px}.stack h2{margin-bottom:5px}.mast{margin-top:16px}.logo{font-size:20px}.logo em{font-size:20px}nav{gap:10px;font-size:13px}.intro a{margin:4px 0}.offer{padding:20px}.stack small{margin-bottom:3px}.controls button,.controls a{font-size:15px;padding:11px 13px}.choices button{width:100%}}
