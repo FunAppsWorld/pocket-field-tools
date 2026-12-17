@@ -1,0 +1,60 @@
+name: Verify Five Smooth Stones and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-five-smooth-stones.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify video, caption file, five referrals, three readings and sitemap
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, time
+          from urllib.request import Request, urlopen
+          from xml.etree import ElementTree as ET
+          host='funappsworld.github.io'
+          base='https://'+host+'/pocket-field-tools/'
+          paths=["five-smooth-stones/","five-left/david.html","bible-swap/david-and-goliath-vs-gideons-army.html","open-chapter/1-samuel.html","men-of-the-bible/david-mephibosheth-table.html","word-in-action/courage.html"]
+          sl=paths[0]
+          def get(path):
+              for attempt in range(3):
+                  try:
+                      with urlopen(Request(base+path,headers={'User-Agent':'FunAppsWorld release check'}),timeout=12) as response:
+                          assert response.status==200
+                          return response.read()
+                  except Exception:
+                      if attempt==2: raise
+                      time.sleep(6)
+          for path in paths:
+              raw=get(path)
+              if path==sl:
+                  assert raw.count(b'https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgSmoothStudy&amp;mt=8')==2
+                  assert b'require Premium' in raw
+              else:
+                  assert b'../five-smooth-stones/?via=' in raw
+              print('Verified',path)
+          assert hashlib.sha256(get(sl+'stones.mp4')).hexdigest()=='9553e6ce648b8d6f007b0fc07a815dd6ce451dfa88ff35088c1cd6136de4449a'
+          assert get(sl+'captions.vtt').startswith(b'WEBVTT')
+          assert get(sl+'cover.jpg')[:2]==b'\xff\xd8'
+          for feed,marker in [('men-of-the-bible','menfeed'),('word-in-action','wordfeed'),('bible-swap','swapfeed')]:
+              root=ET.fromstring(get(feed+'/feed.xml'))
+              rows=[i for i in root.findall('./channel/item') if i.findtext('guid')=='fg-five-stones-'+marker+'-20261217']
+              assert len(rows)==1 and rows[0].findtext('link').startswith(base+sl)
+              print('Verified feed',feed)
+          sm=ET.fromstring(get('sitemap.xml'))
+          assert sum(node.text==base+sl for node in sm.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))==1
+          print('Verified playable file bytes, poster, captions and video sitemap')
+          key='22951b62ae5d49c39eaec1f664625328'
+          assert get(key+'.txt').decode().strip()==key
+          body=json.dumps(dict(host=host,key=key,keyLocation=base+key+'.txt',urlList=[base+p for p in paths])).encode()
+          request=Request('https://api.indexnow.org/indexnow',data=body,headers={'Content-Type':'application/json; charset=utf-8','User-Agent':'FunAppsWorld-publisher'})
+          with urlopen(request,timeout=20) as response:
+              print('IndexNow status',response.status,'URLs',len(paths))
+              assert response.status in (200,202)
+              with open(__import__('os').environ['GITHUB_STEP_SUMMARY'],'a') as output:
+                  print('Public checks passed for the six pages, video, captions, poster, three RSS items and sitemap. IndexNow responded with HTTP',response.status,'for six URLs. This confirms receipt only.',file=output)
+          PY
