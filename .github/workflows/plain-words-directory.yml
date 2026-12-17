@@ -1,57 +1,69 @@
-name: Publish Plain Words to the Otra project directory
+name: Check Plain Words listing and group materials
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/plain-words-directory.yml']
+    paths: ['.github/workflows/plain-words-directory.yml', 'plain-words/leader-guide.html']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  publish:
+  verify:
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
-      - name: Verify ownership, validate the public listing and record its address
+      - name: Check the live listing, exercises, and group guide
         run: |
           python3 - <<'PY'
-          import time, json, os
           from urllib.request import Request,urlopen
-          from urllib.error import HTTPError
-          site="https://otra.city"
-          plot={"slug":"plain-words-forged","name":"Plain Words","url":"https://funappsworld.github.io/pocket-field-tools/plain-words/","description":"Compare two replies to a dating dilemma and practice a clearer answer with 18 free interactive exercises and short Bible reflections.","about":"You mean no to another date. Your message says this week is busy. Will someone still be holding Friday open? Try both replies and see what each one leaves unsaid.\n\nChoose a conversation, try a sentence and change the details. Practice with a quiet-hours planner, a two-city prayer clock or an agreement check. It works on the page without a login or a pasted chat history.\n\nA project built with Codex by Honest Little Apps. The free exercises are separate from FORGED, a Bible devotional for men on iPhone and iPad. Day 1 is free in the app. Days 2–90 require Premium.","category":"other","pricing":"free","builder":"OpenAI Codex","tags":["relationships","education","communication","faith"],"colors":{"primary":"#133a32","accent":"#ffc09a"},"changelog":"https://funappsworld.github.io/pocket-field-tools/plain-words/feed.xml"}
-          status=site+"/api/plots/"+plot["slug"]
-          def call(url,body=None):
-              headers={"User-Agent":"HonestLittleApps-PlainWords/1.0"}
-              if body is not None:headers["Content-Type"]="application/json"
-              req=Request(url,headers=headers,data=json.dumps(body).encode() if body is not None else None)
+          import json,time,os,subprocess,shutil,re
+          from xml.etree import ElementTree as ET
+          root='https://funappsworld.github.io/pocket-field-tools/'
+          hub=root+'plain-words/'
+          guide=hub+'leader-guide.html'
+          def read(url):
+              with urlopen(Request(url,headers={'User-Agent':'HonestLittleApps-PublicationCheck/1.0'}),timeout=16) as r:
+                  assert r.status==200
+                  return r.read().decode()
+          city='https://otra.city'
+          try:
+              data=json.loads(read(city+'/api/plots/plain-words-forged'))
+              print('Directory live:',data.get('live'),data.get('lot_url'),data.get('permalink'),flush=True)
+              lot=read(city+'/lot/boulevard-end-west-12')
+              print('Public lot 200, name visible:', 'Plain Words' in lot, 'destination valid:',hub in lot,flush=True)
+              print('Listing link:',re.findall(r'<a [^>]*href="https://funappsworld.github.io/pocket-field-tools/plain-words/[^"]*"[^>]*>',lot)[:1],flush=True)
+              directory=read(city+'/directory')
+              print("Directory 200, contains Plain Words:",'Plain Words' in directory,flush=True)
+          except Exception as e:print("Listing check incomplete:",str(e),flush=True)
+          for i in range(30):
               try:
-                  with urlopen(req,timeout=35) as resp:return resp.status,resp.read().decode("utf-8")
-              except HTTPError as err:return err.code,err.read().decode("utf-8")
-          code,details=call(status)
-          print("Directory check",code,details[:400],flush=True)
-          if code==200:
-              print("A record already exists. No submission made.")
-              raise SystemExit()
-          assert code==404
-          for wait in range(22):
-              code,doc=call(plot['url']+('?directory-check='+str(wait) if wait else ''))
-              if code==200 and 'https://otra.city/s/plain-words-forged' in doc and 'fgPlainWords' in doc and 'Day 1 is free' in doc:break
-              time.sleep(10)
-          else:raise RuntimeError("Directory ownership proof is not yet live")
-          print('Public page and App Store link verified',flush=True)
-          target=site+'/api/plots/submit'
-          code,txt=call(target,{'plot':plot,'dry':True})
-          print('Validation',code,txt[:1000],flush=True)
-          assert code==200 and json.loads(txt).get('ok',True) and not json.loads(txt).get('errors')
-          code,txt=call(target,{'plot':plot})
-          print('Directory submission',code,txt[:1200],flush=True)
-          assert code in [200,201,202]
-          for i in range(12):
-              time.sleep(10)
-              s,t=call(status)
-              if s==200 and json.loads(t).get('live')==True:
-                  record=json.loads(t)
-                  print("Published",record.get('lot_url'),record.get('permalink'),flush=True)
+                  suffix=('?verify='+str(i)) if i else ''
+                  guide_text=read(guide+suffix)
+                  assert guide_text.count('<article>')==18 and guide_text.count('<section id="week-')==6
+                  assert '<link rel="canonical" href="'+guide+'">' in guide_text and 'noindex' not in guide_text
+                  assert 'apps.apple.com' not in guide_text and 'influ.to' not in guide_text and 'No app, subscription or sign-up' in guide_text
+                  index=read(hub+suffix)
+                  assert 'leader-guide.html' in index and 'fgPlainWords' in index and 'otra.city/s/plain-words-forged' in index
+                  urls=[loc.text for loc in ET.fromstring(read(hub+'sitemap.xml'+suffix)).findall('.//{*}loc')]
+                  assert len(set(urls))==21 and guide in urls
                   break
-          else:print('Waiting for publication. Inspect the public listing before reporting it live.')
+              except Exception as e:
+                  if i==29:raise
+                  print('Waiting for publication',str(e),flush=True)
+                  time.sleep(11)
+          print('Live guide, 6 sessions / 18 cases, collection links and 21 canonical sitemap entries verified.',flush=True)
+          key='22951b62ae5d49c39eaec1f664625328'
+          assert read(root+key+'.txt').strip()==key
+          req=Request('https://api.indexnow.org/indexnow',data=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=root+key+'.txt',urlList=[guide])).encode(),headers={'User-Agent':'HonestLittleApps-publisher','Content-Type':'application/json'})
+          with urlopen(req,timeout=20) as r:
+              assert r.status in (200,202)
+              print('IndexNow HTTP',r.status,'for',guide,flush=True)
+          for size in ['Letter','A4']:
+              try:
+                  with open('proof.html','w') as f:f.write(guide_text.replace('@page{','@page{size:'+size+';'))
+                  subprocess.run(['google-chrome','--headless','--no-pdf-header-footer','--print-to-pdf=proof.pdf','file://'+os.path.abspath('proof.html')],check=True,timeout=25,stderr=subprocess.DEVNULL)
+                  pdf=open('proof.pdf','rb').read()
+                  pages=len(re.findall(rb'/Type\s*/Page\b',pdf))
+                  print('Printable copy',size,'page count:',pages,flush=True)
+                  if pages!=7:print('::warning::Review print pagination')
+              except Exception as e:print('Print check unavailable',str(e),flush=True)
           PY
