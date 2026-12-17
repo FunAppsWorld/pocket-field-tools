@@ -9,7 +9,12 @@ if(apple && channel){
 }
 const today=new Date().toISOString().slice(0,10),seed=Math.floor(Date.parse(today)/86400000);
 const mix=[11,8,14,0,13,10,17,16,1,15,3,7,5,9,12,6,4,2];
-function daily(){return [0,1,2].map(n=>mix[((seed-20804)*3+n+1800000)%18])}
+// Each block of six days uses all 18 questions. Rotate the second and third
+// columns independently so the same three questions do not recur for 216 days.
+function daily(day=seed){
+ const cycle=((day-20804)%216+216)%216, row=cycle%6;
+ return [mix[3*row],mix[3*((row+Math.floor(cycle/6))%6)+1],mix[3*((row+Math.floor(cycle/36))%6)+2]];
+}
 function state(){try{return JSON.parse(localStorage.getItem('museum.day.'+today))||{}}catch{return {}}}
 function note(id,yes){try{let st=state();if(st[id]===undefined){st[id]=yes;localStorage.setItem('museum.day.'+today,JSON.stringify(st))}}catch{}}
 function dayLink(){
@@ -36,7 +41,7 @@ function choose(b){
     let link=document.createElement('a');link.className='btn soft';link.textContent=more?'Next case · '+(idx+2)+' of 3 →':'See all 18 cases →';
     link.href=more?all[d[idx+1]]+'?daily=1'+(channel?'&via='+via:''):'./';
     msg.replaceChildren(link);
-    if(!more&&d.every(n=>typeof st[n]==='boolean')){let score=document.createElement('p');score.className='score';score.textContent='First try · '+d.filter(n=>st[n]).length+' of 3 today. The next set opens at midnight UTC.';msg.prepend(score)}
+    if(!more&&d.every(n=>typeof st[n]==='boolean')){let score=document.createElement('p');score.className='score';score.textContent='First try · '+d.filter(n=>st[n]).length+' of 3 today. The next set opens at midnight UTC.';msg.prepend(score);let race=document.createElement('div'),send=document.createElement('button'),feedback=document.createElement('output');race.className='flex';send.textContent='Share my score ↗';send.onclick=()=>copy('I got '+d.filter(n=>st[n]).length+'/3 on The Museum Label. Can you spot the stronger evidence? The three questions rotate at midnight UTC. '+host+'?via=share',send,true);race.append(send,feedback);msg.append(race)}
   }
  }
  res.scrollIntoView({block:'start'});
