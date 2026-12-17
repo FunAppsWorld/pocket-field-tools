@@ -1,0 +1,60 @@
+name: Confirm First Read pages and films
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/verify-first-read-genesis.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check 61 public files and notify IndexNow for 20 canonical URLs
+        shell: python
+        run: |
+          import os, json, hashlib, time
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request, urlopen
+          host = 'funappsworld.github.io'
+          root = 'https://' + host + '/pocket-field-tools/'
+          expected = {"genesis-quiz/sitemap.xml":"68fdea9352417372d049eb88c101f121360e487e","genesis-quiz/tower-of-babel.html":"5c99f47d80a156b6772d4666d3a0fe322362f76d","genesis-quiz/methuselah.html":"40efa44ff447fcec879712d9402ecd0b54157717","genesis-quiz/play.js":"a3e0be43f22fc1a73cabbca72645927a2dd62e8c","genesis-quiz/index.html":"c70472f364f1037ef907240d5aed08152f0b885a","genesis-quiz/judah-benjamin.html":"32a23581e18fafe7bf946bafec5663396d8fc203","genesis-quiz/cain-warning.html":"0bda9a525682bd7533dc5c43be9321ad789b8a08","genesis-quiz/hosts.html":"53df48b035fe2880cb6a618783818658fda35d0a","genesis-quiz/hagar.html":"aab788d9925437056ee634ab75225fefa177fdd5","genesis-quiz/abraham-burial.html":"378d60cd73675797f94b39946ca202b22604a1e3","genesis-quiz/jacob-limp.html":"89dd60a9d9ec4ca68a30652e64557cba9b27408a","genesis-quiz/noah-first-bird.html":"98d86414bc7bda71b528a78f85c4de087c43b999","genesis-quiz/esau-jacob.html":"a8d46eace3ddffafe867151311211f2ae0ab9958","genesis-quiz/day-four.html":"0c07a1cfedb760c4115c012a90e64baa9f81f98d","genesis-quiz/abraham-sarah-laugh.html":"ba60155fa0f4cd31f17d7210ba37209353395b1e","genesis-quiz/joseph-forgiveness.html":"88bd1cb98c6bccab7164d34137b476fc8439fda6","genesis-quiz/forbidden-fruit.html":"fb4c0101e1138a5a9ba49fba9953397135af3b84","genesis-quiz/abram-lot.html":"259ad8e049b92156ad99673043fe7cf073a26cbd","genesis-quiz/jacob-rachel.html":"9d405749f4ea14573a2efde21bb3b695e7c3451b","genesis-quiz/feed.xml":"f270bc9756ec13120b2726f718f332b7e7c37864","genesis-quiz/apple.png":"67d4eff8f33cfc07d87767014572515704722f5d","genesis-quiz/animal-names.html":"6ca764de2245a41cecebac210d277ceb8f066e1e","genesis-quiz/esau-birthright.html":"659d985114056129073d61c055bbd1af2174a645","genesis-quiz/rebekah-well.html":"9b39c50d7814592fd98d9f20d920af572b191463","genesis-quiz/first.css":"531d37eeeaf7e5f0b704426fffad8c3f071733b4","genesis-quiz/clips/noah-first-bird.mp4":"615866e330ac2d9ed3cb2c27c2f70e9f5139cd76","genesis-quiz/clips/abram-lot.mp4":"98344b5fc78e450b013ec9f4722c2ae7416d6900","genesis-quiz/clips/cain-warning.png":"918af7e371f7d4c71384d2f62bc8942f16af98fb","genesis-quiz/clips/judah-benjamin.png":"e1eccdeeaf2ee910ae2e5f32851801e6f05f4a88","genesis-quiz/clips/abraham-sarah-laugh.png":"e78aa7af10e53e574bb0226edf411afb7eb58bfb","genesis-quiz/clips/abram-lot.png":"43d7b2f6c119d84250737f153a6285d9aca8b060","genesis-quiz/clips/judah-benjamin.mp4":"f5d8497a4d2aa0e38a77654ca3bfd38b0ab0fd1b","genesis-quiz/clips/jacob-rachel.png":"0036675be4922951727bacc2b9e0d36927caa1a8","genesis-quiz/clips/animal-names.png":"f09e496407cc6f0cc8b41971d5ab9dfab0f31098","genesis-quiz/clips/rebekah-well.mp4":"20164750568a0e9318a639dcc69eb68cfb9451eb","genesis-quiz/clips/jacob-rachel.mp4":"71d648d41d9f55d86780f4adb3bb4c09c68d90ff","genesis-quiz/clips/rebekah-well.png":"b5d008439a74c5456137f4d3fa0a55fed3523b46","genesis-quiz/clips/jacob-limp.png":"a2e5e7fe7450e476b47bb2da41e3006cb0cb2304","genesis-quiz/clips/animal-names.mp4":"931613b21d18b6b02bba659bf19a28dbb1dbaa71","genesis-quiz/clips/day-four.mp4":"5b67f77cf8169c565e62f2bc9aa129bf0735dbaa","genesis-quiz/clips/methuselah.mp4":"9ce480c878505194eb783b5916fad43195c5e28f","genesis-quiz/clips/methuselah.png":"761c3820b99b024b789af06d9b937e093aa5aedf","genesis-quiz/clips/esau-jacob.png":"83cb3b4932a1967a6b0da8932435c35ed9523e50","genesis-quiz/clips/abraham-sarah-laugh.mp4":"d6e28a7f7f867397fa1f8e0d3d57111f00e2f012","genesis-quiz/clips/noah-first-bird.png":"b0ba2f4c3f02aa5bf53c72e7a0ff7c83470f57d0","genesis-quiz/clips/forbidden-fruit.mp4":"40375fc3fbd1089443ceacdae3dd02b732b79a34","genesis-quiz/clips/hagar.mp4":"438210f8c2f1b4d973058953c39c9c44265fa136","genesis-quiz/clips/cain-warning.mp4":"a62cd3084e253048eca992129c2c58028213ef58","genesis-quiz/clips/joseph-forgiveness.png":"4849f99aa44c404750ad85fafa793bf44195115b","genesis-quiz/clips/tower-of-babel.png":"08b3c5057ad9012548fd3a9e69bccd283b26a17c","genesis-quiz/clips/esau-birthright.png":"0526f21e15c7595343d1d9fe731e5eee3df076e1","genesis-quiz/clips/esau-birthright.mp4":"f22574a30c6a5051e2ff5c45ebfea5228023a1e4","genesis-quiz/clips/hagar.png":"8b1b8547c101333acbc58edd08c8ca6a6552b336","genesis-quiz/clips/esau-jacob.mp4":"f8d593de0fc6d1ab11b0b89e7addf0e6eb5b1042","genesis-quiz/clips/tower-of-babel.mp4":"0e39de9067bba769713ba929ec761abfe938587d","genesis-quiz/clips/joseph-forgiveness.mp4":"2cf01e38d2c6efec43a2f3be80494704000a0206","genesis-quiz/clips/jacob-limp.mp4":"5be0c713301bb870944816a8d5a6d490139deeb2","genesis-quiz/clips/forbidden-fruit.png":"d317ae5c414d198fb2157cc8636f04610d9646ef","genesis-quiz/clips/abraham-burial.png":"f967310060403ff17d7967eb97266292d3e5ed24","genesis-quiz/clips/abraham-burial.mp4":"e9b116e10fd68a6db01b47f9e6261cc43748f56c","genesis-quiz/clips/day-four.png":"7ca8a102dbe02d43c243babb628086dd4fb3a6de"}
+          def get(url):
+              with urlopen(Request(url, headers={'User-Agent':'HonestLittleApps-ReleaseCheck'}), timeout=15) as res:
+                  assert res.status == 200 and res.geturl() == url
+                  return res.read()
+          def public(path):
+              return root + (path[:-10] if path.endswith('/index.html') else path)
+          def check(path):
+              try:
+                  data=get(public(path)+'?deployment='+os.environ['GITHUB_SHA'])
+                  digest=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+                  if digest!=expected[path]:return False
+                  if path.endswith('.html'):
+                      assert b'rel="canonical" href="'+public(path).encode()+b'"' in data and b'noindex' not in data.lower()
+                      assert b'id6794772046' in data or path=='genesis-quiz/hosts.html'
+                  print('Verified', public(path),flush=True)
+                  return True
+              except Exception as err:
+                  print(path, str(err)[:130],flush=True)
+                  return False
+          remaining=list(expected)
+          for turn in range(18):
+              if turn:time.sleep(30)
+              if len(remaining)==61 and not check('genesis-quiz/index.html'):continue
+              with ThreadPoolExecutor(max_workers=5) as pool:
+                  remaining=[p for p,ok in zip(remaining,pool.map(check,remaining)) if not ok]
+              if not remaining:break
+          assert not remaining,remaining
+          key='22951b62ae5d49c39eaec1f664625328'
+          location=root+key+'.txt'
+          assert get(location).decode().strip()==key
+          pages=[public(p) for p in expected if p.endswith('.html')]
+          assert len(pages)==20
+          data=json.dumps(dict(host=host,key=key,keyLocation=location,urlList=pages)).encode()
+          req=Request('https://api.indexnow.org/indexnow', data=data,headers={'Content-Type':'application/json; charset=utf-8','User-Agent':'FunAppsWorld-publisher'})
+          with urlopen(req,timeout=35) as res:
+              assert res.status in (200,202)
+              receipt=f'Verified 61 files. IndexNow HTTP {res.status} for {len(pages)} pages.'
+              print(receipt)
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:print(receipt+'\n\n'+'\n'.join('- '+p for p in pages),file=out)
