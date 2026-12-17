@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-quizskit-20261216.txt"
       - "coordination/indexnow-forged-pairtimer-20261216.txt"
       - "coordination/indexnow-forged-huddle-20261216.txt"
       - "coordination/indexnow-forged-studyentry-recheck-20261216.txt"
@@ -324,6 +325,7 @@ jobs:
           exact_batches = {
               "coordination/indexnow-wisdom31-20261216.txt": set(["daily-proverbs/index.html","open-chapter/proverbs.html","index.html"]),
               "coordination/indexnow-forged-tenmin-20261216.txt": set(["through-the-screen/forged-daily-bible-for-men.html"]),
+              "coordination/indexnow-forged-quizskit-20261216.txt": set(["five-left/ark.html","five-left/cana.html","five-left/daniel.html","five-left/david.html","five-left/elijah.html","five-left/exodus.html","five-left/gifts.html","five-left/index.html","five-left/jonah.html","five-left/joseph.html","five-left/loaves.html","five-left/lost.html","five-left/nativity.html","five-left/neighbour.html","five-left/road.html","five-left/ruth.html","five-left/ship.html","five-left/shore.html","five-left/solomon.html","sound-cues/breakfast.html","sound-cues/cloak.html","sound-cues/coins.html","sound-cues/door.html","sound-cues/field.html","sound-cues/index.html","sound-cues/jars.html","sound-cues/knock.html","sound-cues/lamp.html","sound-cues/mantle.html","sound-cues/midnight.html","sound-cues/road.html","sound-cues/roof.html","sound-cues/scroll.html","sound-cues/stable.html","sound-cues/storm.html","sound-cues/tree.html","sound-cues/water.html","sound-cues/well.html"]),
               "coordination/indexnow-forged-huddle-20261216.txt": set(["game-day/pregame-team-prayer.html","game-day/silent-prayer-timer.html"]),
               "coordination/indexnow-twotrails-20261216.txt": set(["two-trails/play.html","two-trails/case-1.html","two-trails/case-2.html","two-trails/case-3.html","two-trails/case-4.html","two-trails/case-5.html","two-trails/case-6.html","two-trails/case-7.html","two-trails/case-8.html","two-trails/case-9.html","two-trails/case-10.html","two-trails/case-11.html","two-trails/case-12.html","two-trails/case-13.html","two-trails/case-14.html","two-trails/case-15.html","two-trails/case-16.html","two-trails/case-17.html","two-trails/case-18.html"]),
               "coordination/indexnow-twotrails-verified-20261216.txt": set(["two-trails/play.html","two-trails/case-1.html","two-trails/case-2.html","two-trails/case-3.html","two-trails/case-4.html","two-trails/case-5.html","two-trails/case-6.html","two-trails/case-7.html","two-trails/case-8.html","two-trails/case-9.html","two-trails/case-10.html","two-trails/case-11.html","two-trails/case-12.html","two-trails/case-13.html","two-trails/case-14.html","two-trails/case-15.html","two-trails/case-16.html","two-trails/case-17.html","two-trails/case-18.html"]),
