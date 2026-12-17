@@ -1,6 +1,6 @@
 "use strict";
 const $=id=>document.getElementById(id), params=new URLSearchParams(location.search);
-const ref=params.get("via"), labels={show:"Show",return:"Back",calendar:"Cal",buddy:"Buddy",feed:"Feed",pin:"Pin",creator:"Creator",reader:"Read",group:"Group",friend:"Share",sky:"Social",puzzle:"Play",study:"Study",note:"Social",directory:"Link",flip:"Social",lesson:"Read"};
+const ref=params.get("via"), labels={clip:"Film",show:"Show",return:"Back",calendar:"Cal",buddy:"Buddy",feed:"Feed",pin:"Pin",creator:"Creator",reader:"Read",group:"Group",friend:"Share",sky:"Social",puzzle:"Play",study:"Study",note:"Social",directory:"Link",flip:"Social",lesson:"Read"};
 const code=params.get("partner")||"",valid=x=>/^[A-Za-z0-9_-]{2,40}$/.test(x);
 const root="https://funappsworld.github.io/pocket-field-tools/matthew-register/";
 const referred=(()=>{try{return new URL(document.referrer).hostname==="dles.today"}catch{return false}})();
