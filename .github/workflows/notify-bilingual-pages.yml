@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-nativity-props-20261216.txt"
       - "coordination/indexnow-forged-jamesweek-20261216.txt"
       - "coordination/indexnow-forged-wordlookup-20261216.txt"
       - "coordination/indexnow-forged-quizskit-hubs-20261216.txt"
@@ -335,6 +336,7 @@ jobs:
               "coordination/indexnow-forged-prayerpaths-20261216.txt": set(["prayer-paths/forged-free-vs-premium.html","prayer-paths/birdsong.html","prayer-paths/riverbank.html","prayer-paths/rainwater.html","prayer-paths/park-bench.html","prayer-paths/street-trees.html","prayer-paths/bus-stop.html","prayer-paths/garden-gate.html","prayer-paths/night-sky.html","prayer-paths/doorstep.html","prayer-paths/winter-light.html","prayer-paths/bread.html","prayer-paths/shared-path.html","prayer-paths/seeds.html","prayer-paths/stone-path.html","prayer-paths/flowers.html","prayer-paths/orchard.html","prayer-paths/city-square.html","prayer-paths/new-year.html","prayer-paths/index.html"]),
               "coordination/indexnow-wisdom31-20261216.txt": set(["daily-proverbs/index.html","open-chapter/proverbs.html","index.html"]),
               "coordination/indexnow-forged-tenmin-20261216.txt": set(["through-the-screen/forged-daily-bible-for-men.html"]),
+              "coordination/indexnow-nativity-props-20261216.txt": set(["five-left/nativity-props.html"]),
               "coordination/indexnow-forged-quizskit-hubs-20261216.txt": set(["five-left/index.html","sound-cues/index.html"]),
               "coordination/indexnow-forged-quizskit-20261216.txt": set(["five-left/ark.html","five-left/cana.html","five-left/daniel.html","five-left/david.html","five-left/elijah.html","five-left/exodus.html","five-left/gifts.html","five-left/index.html","five-left/jonah.html","five-left/joseph.html","five-left/loaves.html","five-left/lost.html","five-left/nativity.html","five-left/neighbour.html","five-left/road.html","five-left/ruth.html","five-left/ship.html","five-left/shore.html","five-left/solomon.html","sound-cues/breakfast.html","sound-cues/cloak.html","sound-cues/coins.html","sound-cues/door.html","sound-cues/field.html","sound-cues/index.html","sound-cues/jars.html","sound-cues/knock.html","sound-cues/lamp.html","sound-cues/mantle.html","sound-cues/midnight.html","sound-cues/road.html","sound-cues/roof.html","sound-cues/scroll.html","sound-cues/stable.html","sound-cues/storm.html","sound-cues/tree.html","sound-cues/water.html","sound-cues/well.html"]),
               "coordination/indexnow-forged-huddle-20261216.txt": set(["game-day/pregame-team-prayer.html","game-day/silent-prayer-timer.html"]),
