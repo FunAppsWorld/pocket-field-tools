@@ -1,0 +1,45 @@
+(()=>{
+const id=x=>document.getElementById(x),canonical=document.querySelector('link[rel=canonical]').href;
+let referral=new URLSearchParams(location.hash.slice(1)).get('creator')||'';
+let partner=/^[A-Za-z0-9_-]{2,60}$/.test(referral)&&referral!=='YOURCODE';
+let page=canonical+(partner?'#creator='+referral:'');
+const info=partner?'Ad · The creator earns a commission on qualifying FORGED purchases.':'From Honest Little Apps, makers of FORGED.';
+if(partner){
+ document.querySelectorAll('nav a[href*="-bible-nonogram.html"]').forEach(a=>a.hash='creator='+referral);const direct='https://influ.to/forged/'+referral;
+ document.querySelectorAll('a[href*="apps.apple.com"]').forEach(a=>{a.href=direct;a.insertAdjacentElement('beforebegin',Object.assign(document.createElement('small'),{textContent:info,style:'display:block'}))});
+}
+id('credit').textContent=info;
+id('scan').href=page;
+id('sheet').hidden=!partner;
+let qr=qrcode(0,'M');qr.addData(page);qr.make();
+id('qr').innerHTML=qr.createSvgTag(3,12);
+const d=id('save');
+function makeCard(){
+ let el=document.createElement('canvas');el.width=1080;el.height=1500;
+ const c=el.getContext('2d'),ink='#143e39',paper='#fcf7ed',gold='#ffd487';
+ const rect=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
+ const write=(s,x,y,size,color=ink,align='center',face='Arial')=>{c.textAlign=align;c.textBaseline='middle';c.font='bold '+size+'px '+face;c.fillStyle=color;c.fillText(s,x,y)};
+ rect(0,0,1080,1500,paper);rect(0,0,1080,248,ink);
+ write('H I D D E N   S I G N S     /     '+document.querySelector('main small').textContent,540,63,27,gold);
+ write('Can you find the picture?',540,157,72,paper,'center','Georgia');
+ write('Fill each run. Leave a gap between runs. A zero means blank.',540,301,31);
+ const hints=Array.from(document.querySelectorAll('.grid span')).slice(1).map(n=>n.innerHTML.replace(/<br\s*\/?>/gi,' ').trim());
+ const size=98,left=246,top=505;
+ for(let i=0;i<7;i++){
+  hints[i].split(' ').reverse().forEach((v,j)=>write(v,left+i*size+49,top-37-j*46,37));
+  write(hints[i+7],left-32,top+i*size+49,37,ink,'right');
+  for(let j=0;j<7;j++)rect(left+i*size+2,top+j*size+2,94,94,'#fff');
+ }
+ for(let i=0;i<8;i++){rect(left+i*size-2,top-2,4,690,ink);rect(left-2,top+i*size-2,690,4,ink)}
+ rect(0,1240,1080,260,ink);
+ let n=qr.getModuleCount(),k=Math.floor(228/(n+8)),h=(n+8)*k,x=60,y=1370-Math.floor(h/2);
+ rect(x,y,h,h,'#fff');for(let r=0;r<n;r++)for(let l=0;l<n;l++)if(qr.isDark(r,l))rect(x+(l+4)*k,y+(r+4)*k,k,k,'#000');
+ write('Scan to solve or get a hint',314,1301,41,gold,'left');
+ write('FORGED · Daily Bible for Men',314,1364,36,paper,'left');
+ write('Day 1 free. Premium required for days 2–90.',314,1413,28,paper,'left');
+ write(info,314,1463,partner?19:24,gold,'left');
+ return el;
+}
+d.onclick=()=>{let a=document.createElement('a');a.href=makeCard().toDataURL('image/png');a.download='Hidden-Signs-'+canonical.split('/').pop().split('-')[0]+'.png';a.click()};
+id('invite').onclick=async()=>{let msg=(partner?info+' ':'')+document.querySelector('h1').innerText+' Try this free 7×7 Bible picture puzzle.';try{if(navigator.share)await navigator.share({text:msg,url:page});else {await navigator.clipboard.writeText(msg+' '+page);id('invite').textContent='Copied'}}catch(e){if(e.name!=='AbortError')prompt('Copy the invitation',msg+' '+page)}};
+})();
