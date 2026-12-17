@@ -1,4 +1,4 @@
-name: Check the Advent IV study and notify IndexNow
+name: Verify the Advent IV study and both FORGED links
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
           top='advent-four/house.html'
           paths=["men-of-the-bible/david-mephibosheth-table.html","matthew-register/jesse-king.html","bible-highlighting/luke-2-19.html","weekly-on-the-calendar/bible-reading-and-trivia-calendar.html"]
           feedmap={"men-of-the-bible/feed.xml":"fg-advent4-nathan-20261217","matthew-register/feed.xml":"fg-advent4-king-20261217","bible-highlighting/feed.xml":"fg-advent4-ink-20261217","publisher-relay/bible-reading.xml":"fg-advent4-weekend-20261217"}
-          hashes={"advent-four/house-qr.png":"74e818608b1b65dd6282f37486c45ec89dcdbe097abefe865545bb44d3554688","advent-four/house.jpg":"217fc34f18d76cf17f487b72498ae85c95ee7ef1cd1a544249df343a6d4957bf","advent-four/house-share.jpg":"e3b301636c7d1308e48061bb20aa441cc5c93a1c26237bab7c04f758c495e635","advent-four/house.html":"fad04f6c48d2742b27429b736d54b058c188d36103b8de0b7d08e615987bf707","advent-four/weekend.ics":"ed52dfed7201164b4a68de8ff82e70289e1a47e43f246ee75bbbd046f7f46663"}
+          hashes={"advent-four/house-qr.png":"74e818608b1b65dd6282f37486c45ec89dcdbe097abefe865545bb44d3554688","advent-four/house.jpg":"217fc34f18d76cf17f487b72498ae85c95ee7ef1cd1a544249df343a6d4957bf","advent-four/house-share.jpg":"e3b301636c7d1308e48061bb20aa441cc5c93a1c26237bab7c04f758c495e635","advent-four/house.html":"8bb3ba46740805e7350cc18718ce1eea86fdb35ffd899a0ae8d716c7271c4f8d","advent-four/weekend.ics":"ed52dfed7201164b4a68de8ff82e70289e1a47e43f246ee75bbbd046f7f46663"}
           def check(p):
               try:
                   url=base+p
@@ -74,10 +74,14 @@ jobs:
                   width=[320,375,412,768,1180][i%5]
                   page.set_viewport_size({'width':width,'height':820})
                   page.goto('http://127.0.0.1:8260/house.html?via='+source,wait_until='domcontentloaded')
-                  assert page.locator('#result').is_hidden()
+                  assert page.locator('#result').is_hidden() and page.locator('#answer-store').is_hidden()
+                  assert 'app-id=6794772046' in page.locator('meta[name=apple-itunes-app]').get_attribute('content')
                   assert page.locator('#weekend a').get_attribute('href')=='weekend.ics'
                   for answer in ['0','1','2']:
                       page.locator('[data-i="'+answer+'"]').click()
+                      assert page.locator('#answer-store').is_visible()
+                      assert page.locator('#answer-store').get_attribute('href')==page.locator('#store').get_attribute('href')
+                      assert 'Days 2–90 require Premium' in page.locator('#result').inner_text()
                       assert page.locator('#result').is_visible() and 'Luke 1:32' in page.locator('#result').inner_text()
                       assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
                   for summary in page.locator('summary').all():summary.click()
@@ -89,21 +93,7 @@ jobs:
                   page.locator('#copy').click()
                   page.locator('text=Copied with the study link.').wait_for(timeout=4000)
                   assert page.evaluate('navigator.clipboard.readText()').endswith('house.html?via=share')
-                  print(width,source,parse_qs(link.query)['ct'],'verified')
+                  print(width,source,parse_qs(link.query)['ct'],'verified both store links and terms')
               assert not errors,errors
               browser.close()
-          PY
-      - name: Notify IndexNow for five updated HTML pages
-        run: |
-          python3 - <<'PY'
-          import json,os
-          from urllib.request import Request,urlopen
-          urls=json.load(open('urls.json'))
-          key='22951b62ae5d49c39eaec1f664625328'
-          key_url='https://funappsworld.github.io/pocket-field-tools/'+key+'.txt'
-          with urlopen(key_url,timeout=20) as r: assert r.read().decode().strip()==key
-          data=dict(host='funappsworld.github.io',key=key,keyLocation=key_url,urlList=urls)
-          with urlopen(Request('https://api.indexnow.org/indexnow',data=json.dumps(data).encode(),headers={'Content-Type':'application/json','User-Agent':'HonestLittleApps-Publisher'}),timeout=25) as resp:
-              assert resp.status in (200,202)
-              print('IndexNow HTTP',resp.status,len(urls),'pages',*urls,sep='\n')
           PY
