@@ -1,0 +1,5 @@
+# Two new self-service practice tools · 17 December 2026
+
+Reserved for Honest Little Apps. Verse Key daily and individual study or memory pages will offer a paced read-back for the same passage. Add /verse-key/listen-and-repeat.html and preserve all existing puzzle, app and publisher tags. Cash Empire Clicker players can compare saving versus buying either of two upgrades at /idle-game-upgrade-calculator.html via Tiny Factory and related examples. Separate campaigns fgVerseLoop and ceNextGoal. No outside submissions, store metadata changes or fees are reserved here.
+
+Baseline for each new URL is no prior exposure. Prior external referrals and resulting downloads are unknown. Measure first downloads attributed to each campaign independently over 28 days and search clicks per impression against the preceding 28 days for the linked pages. At least five attributed first downloads per channel warrants a repeat. Check delivery Dec 19, search Dec 24 and first downloads Jan 14. No split test at low volume. Exclude previews. No private figures or user-entered text to be published.
