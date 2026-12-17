@@ -1,0 +1,3 @@
+# Two optional word sorts · December 17, 2026
+
+Reserve the new two-round addition on christmas-table/bible-game-night.html, its existing card in christmas-table/index.html, one contextual route after the ninth question in doorstep/luke-2-christmas-bible-puzzle.html and one leaders link on men-of-the-bible/leaders.html. Existing questions, layout order, experiment, game credits, subscription text and publisher-specific Apple destinations stay intact. Test opening both credited boards then returning to reveal passage references in the host page. Compare the tagged end-of-round app link on December 24 and 31. Do not submit any of those existing games again.
