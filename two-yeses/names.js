@@ -21,7 +21,9 @@ if(play){
    const line=node('div','','stager'),lab=node('label','Show'),sel=node('select','');lab.htmlFor='group';sel.id='group';
    for(const [v,s] of [['quick','Quick round · 6 names'],['all','All 36 names'],['boys','18 boy names'],['girls','18 girl names']]){const opt=node('option',s);opt.value=v;sel.append(opt)}
    sel.onchange=()=>{current=sel.value==='quick'?pairs.filter(p=>[0,9,17].includes(p.i)):sel.value==='boys'?pairs.slice(0,18):sel.value==='girls'?pairs.slice(18):pairs;renderChoices()};
-   current=pairs.filter(p=>[0,9,17].includes(p.i));line.append(lab,sel);play.append(line)
+   line.append(lab,sel);play.append(line);
+   const pick=new URLSearchParams(location.search).get('pick');
+   sel.value=['boys','girls'].includes(pick)?pick:'quick';sel.onchange();return
   }
   renderChoices()
  }
@@ -68,6 +70,7 @@ if($('#maker')){
   ctx.font='25px sans-serif';ctx.fillText('TWO YESES     /     HONEST LITTLE APPS',540,1212);
   c.setAttribute('aria-label',n+' — '+p+' Inspired by '+r);dl.download='promise-for-'+n.toLowerCase()+'.png';dl.href=c.toDataURL('image/png');$('#saved').textContent='';
  }
+ if(location.hash==='#name-'+row.names[1].toLowerCase())sel.value='1';
  sel.onchange=card;ALL('[data-pick]').forEach(a=>a.onclick=()=>{sel.value=a.dataset.pick;card()});
  $('#sendcard').onclick=async()=>{
   try{const blob=await new Promise(r=>c.toBlob(r));const file=new File([blob],dl.download,{type:'image/png'});if(!navigator.canShare?.({files:[file]}))throw Error();await navigator.share({files:[file],title:'A promise for '+row.names[+sel.value]})}catch(e){if(e.name!=='AbortError')$('#saved').textContent='Use Save PNG, then share it from your photos or files.'}
