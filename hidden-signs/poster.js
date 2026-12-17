@@ -40,6 +40,22 @@ function makeCard(){
  write(info,314,1463,partner?19:24,gold,'left');
  return el;
 }
-d.onclick=()=>{let a=document.createElement('a');a.href=makeCard().toDataURL('image/png');a.download='Hidden-Signs-'+canonical.split('/').pop().split('-')[0]+'.png';a.click()};
+d.textContent='Preview & save PNG';
+d.onclick=()=>{
+ let box=id('cardpreview');
+ if(!box){
+  box=document.createElement('div');box.id='cardpreview';
+  const a=document.createElement('a'),img=new Image();
+  img.alt='Blank seven by seven picture puzzle with row and column clues and QR code';
+  img.style.cssText='display:block;max-width:100%;width:420px;height:auto;margin:14px auto';
+  a.href=img.src=makeCard().toDataURL('image/png');
+  a.download='Hidden-Signs-'+canonical.split('/').pop().split('-')[0]+'.png';
+  a.className='btn';a.textContent='Download PNG';
+  const info=document.createElement('p');info.textContent='On a phone, you can also press and hold the image to save it.';
+  const close=document.createElement('button');close.textContent='Close preview';close.onclick=()=>{box.hidden=true;d.focus()};
+  box.append(img,a,close,info);d.parentElement.append(box);
+ }
+ box.hidden=false;box.scrollIntoView({block:'center'});
+};
 id('invite').onclick=async()=>{let msg=(partner?info+' ':'')+document.querySelector('h1').innerText+' Try this free 7×7 Bible picture puzzle.';try{if(navigator.share)await navigator.share({text:msg,url:page});else {await navigator.clipboard.writeText(msg+' '+page);id('invite').textContent='Copied'}}catch(e){if(e.name!=='AbortError')prompt('Copy the invitation',msg+' '+page)}};
 })();
