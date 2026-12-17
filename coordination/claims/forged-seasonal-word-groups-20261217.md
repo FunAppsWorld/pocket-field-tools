@@ -1,0 +1,3 @@
+# FORGED • New word sorting audiences • 17 December 2026
+
+Reserve one Christmas Story in 16 Words puzzle for the Connections Plus community, a separate Old Testament object sort on Swellgarfo if public creation is open, and a free Word in Sight submission to PlayNewt. Use native attribution, the studio’s original content and existing game. Check searchable entries and existing receipts first. No paid listings, editor emails or account changes. Count brand bylines separately from clickable referrals. Compare publisher-reported plays and the fgRebusGame group over seven days. Look for five attributable first-time downloads and a comparable audience before expansion. Review December 24 and 31. PlayNewt has handled a different game before. No resubmission of Verse Switch.
