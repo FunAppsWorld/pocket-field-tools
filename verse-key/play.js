@@ -105,6 +105,27 @@ function offerDayOne(){
  routePreview(panel.querySelector('a[href*="#day-one-preview"]'),campaign)
  phoneOption(panel)
  const old=$('#after-the-solve')
+ if(daily && $('#daily-questions')){
+  let prompt
+  try{prompt=JSON.parse($('#daily-questions').textContent)[x.ref]}catch{}
+  if(prompt){
+   const reflection=document.createElement('div')
+   reflection.className='vk-thought'
+   const label=document.createElement('div')
+   label.className='k'
+   label.textContent='Take it into today'
+   const question=document.createElement('p')
+   question.textContent=prompt
+   reflection.append(label,question)
+   panel.querySelector('p').textContent='Try ten minutes with Joshua 1:9. Choose an act of service or a physical challenge, read the passage and take a quiet moment to pray.'
+   panel.querySelector('small').textContent='iPhone & iPad · No account needed. Days 2–90 require Premium. The daily verse stays free.'
+   panel.querySelector('a').textContent='Get FORGED · Day 1 free ↗'
+   panel.querySelector('a[href*="#day-one-preview"]').textContent='See a sample first'
+   $('#passage').after(reflection,panel)
+   old?.remove()
+   return
+  }
+ }
  if(old)old.replaceWith(panel)
  else result.append(panel)
 }
@@ -116,7 +137,9 @@ function draw(){
   for(let c of word){
    if(!abc.includes(c)){let m=document.createElement('span');m.className='mark';m.textContent=c;w.append(m);continue}
    let b=document.createElement('button');b.className='tile';b.innerHTML='<small>'+enc(c)+'</small><b></b>'
-   b.onclick=()=>{if(!done.got.includes(c)){cur=c;paint()}}
+   b.onclick=()=>{if(!done.got.includes(c)){cur=c;paint()
+    if(daily && $('#keys').getBoundingClientRect().bottom>innerHeight)$('#keys').scrollIntoView({block:'nearest'})
+   }}
    tiles.push([b,c]);w.append(b)
   }
   $('#board').append(w)
@@ -136,13 +159,19 @@ function paint(msg=''){
  $('#bar').style.width=(done.got.length/letters.length*100)+'%'
  $('#score').textContent=done.got.length+' / '+letters.length+' letters'
  $('#stats').textContent='Misses '+done.mistakes+'  ·  Hints '+done.hints
- $('#feedback').textContent=win?'':msg||('Which letter goes under '+enc(cur)+'?')
+ $('#feedback').textContent=win?'':msg||(daily?'Guess the letter under '+enc(cur)+' or tap Hint.':'Which letter goes under '+enc(cur)+'?')
  $('#entry').hidden=win;$('#complete').hidden=!win
+ if(daily && $('#daily-questions')){
+  const general=$('#verse-key-store')?.closest('.cta')
+  if(general)general.hidden=win
+  const extra=$('#complete a[href*="word-shift/"]')
+  if(extra)extra.textContent='Try a Bible word puzzle →'
+ }
  if(win){
   offerDayOne()
   $('#outcome').textContent=done.shown?'Key revealed':done.hints?'Cracked with hints':role?'Cracked together':'Cracked without hints'
   $('#verse').textContent=x.text;$('#passage').textContent=x.ref+' · World English Bible Updated'
-  $('#context').href=x.source;$('#invite').textContent='Send this puzzle'
+  $('#context').href=x.source;$('#invite').textContent='Challenge a friend'
   if(!daily){$('#recall').hidden=false;$('#recall').href=x.game+'?via=recall'}
  }
  stash(id,done)
@@ -154,11 +183,11 @@ function choose(c,hint=false){
   paint(enc(cur)+' isn’t '+c+'. Try another letter.');return}
  if(hint)done.hints++
  done.got.push(c);cur=letters.find(k=>!done.got.includes(k));paint()
- if(!cur)$('#complete').scrollIntoView({block:'nearest'})
+ if(!cur)$('#complete').scrollIntoView({block:daily?'start':'nearest'})
 }
 $('#hint').onclick=()=>choose(cur,true)
-$('#reveal').onclick=()=>{done.shown=true;done.got=letters.slice();cur=null;paint();$('#complete').scrollIntoView({block:'nearest'})}
-$('#reset').onclick=()=>{done={got:sorted.slice(0,letters.length<8?1:2),mistakes:0,hints:0,miss:{},shown:false};cur=letters.find(c=>!done.got.includes(c));paint();$('#board').scrollIntoView({block:'nearest'})}
+$('#reveal').onclick=()=>{done.shown=true;done.got=letters.slice();cur=null;paint();$('#complete').scrollIntoView({block:daily?'start':'nearest'})}
+$('#reset').onclick=()=>{$('#invite').textContent='Challenge a friend';done={got:sorted.slice(0,letters.length<8?1:2),mistakes:0,hints:0,miss:{},shown:false};cur=letters.find(c=>!done.got.includes(c));paint();$('#board').scrollIntoView({block:'nearest'})}
 $('#invite').onclick=e=>{let finished=done.got.length===letters.length&&!done.shown;send('Verse Key'+(daily?' · '+new Date(date*86400000).toISOString().slice(0,10):' · '+x.ref)+'\n'+(finished?'Misses '+done.mistakes+' · Hints '+done.hints+(role?' · Pair round':'')+'\n':'')+'Can you crack the code without a hint? '+link,e.currentTarget,true)}
 document.addEventListener('keydown',e=>{if(!e.metaKey&&!e.ctrlKey&&!e.altKey&&/^[a-z]$/i.test(e.key)&&!e.target.matches('textarea,input'))choose(e.key.toUpperCase())})
 draw()
