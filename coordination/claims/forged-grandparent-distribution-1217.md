@@ -1,0 +1,3 @@
+# December 17 • FORGED · Grandparent calls
+
+Existing FORGED pages only. Insert a contextual option for grandparents in Second Line’s card for Grandpa, Long Distance Dad, the Father–Child Bible Walk, and the existing retirement passage at the Three Mornings Philippians activity. Add one different reader exercise per channel to The Common Table, Second Line and One in 100. Include a sitemap entry, a new audience test on Best Spinner Wheel, NoSignupTools and any confirmed free family or tool directory that allows these materials. No republishing prior assets. Check again for changes before editing shared files. Preserve the existing primary app links.
