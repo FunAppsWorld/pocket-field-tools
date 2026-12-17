@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-snow-angels-20261216.txt"
       - "coordination/indexnow-forged-close2-20261216.txt"
       - "coordination/indexnow-forged-threeweek-20261216.txt"
       - "coordination/indexnow-paper-or-phone-after-build-20261216.txt"
@@ -235,6 +236,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path in ("word-neighbors/index.html", "doorstep/index.html"): return base + path[:-10]
               if path == "last-two-minutes/index.html": return base + "last-two-minutes/"
               if path == "evening-light/index.html": return base + "evening-light/"
               if path in ("five-left/index.html", "sound-cues/index.html"): return base + path[:-10]
@@ -341,6 +343,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-snow-angels-20261216.txt": set(["word-neighbors/index.html","word-neighbors/leaders.html","word-neighbors/disciple-vs-apostle.html","word-neighbors/mercy-vs-grace.html","word-neighbors/proverb-vs-parable.html","word-neighbors/priest-vs-levite.html","word-neighbors/gospel-vs-epistle.html","word-neighbors/psalm-vs-hymn.html","word-neighbors/scribe-vs-pharisee.html","word-neighbors/tabernacle-vs-temple.html","word-neighbors/manna-vs-quail.html","word-neighbors/bethlehem-vs-nazareth.html","word-neighbors/magi-vs-shepherds.html","word-neighbors/angel-vs-prophet.html","word-neighbors/baptism-vs-circumcision.html","word-neighbors/tithe-vs-offering.html","word-neighbors/fast-vs-feast.html","word-neighbors/wisdom-vs-knowledge.html","word-neighbors/denial-vs-betrayal.html","word-neighbors/resurrection-vs-ascension.html","word-neighbors/christmas-bible-quiz.html","word-neighbors/six-clues.html","doorstep/index.html"]),
               "coordination/indexnow-forged-advent90-20261216.txt": set(["evening-light/index.html","evening-light/wisdom.html","evening-light/lord.html","evening-light/root.html","evening-light/key.html","evening-light/dawn.html","evening-light/king.html","evening-light/emmanuel.html","evening-light/christmas-eve.html","evening-light/shepherds.html","christmas-table/90-day-christian-challenge-dates.html","reading-desk/new-testament-in-90-days.html","stray-sign/index.html"]),
               "coordination/indexnow-forged-johntrack-20261216.txt": set(["through-the-screen/gospel-of-john-21-day-reading-plan.html","through-the-screen/forged-daily-bible-for-men.html"]),
               "coordination/indexnow-forged-prayerpaths-hub-20261216.txt": set(["prayer-paths/index.html"]),
