@@ -6,8 +6,29 @@ function mix(list){let a=list.slice();for(let k=a.length-1;k>0;k--){let i=Math.f
 const round=one?[cities[one-1]]:mix(cities).slice(0,3),date=new Date(day*86400000).toISOString().slice(0,10);
 let n=0,marks=[],active=true;
 function distance(a,b){let rad=Math.PI/180;return Math.round(12742*Math.asin(Math.sqrt(Math.sin((a.lat-b.lat)*rad/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin((a.lon-b.lon)*rad/2)**2)))}
-function track(stage){for(let a of document.querySelectorAll('[data-store]')){let u=new URL(a.href);u.searchParams.set('ct','fgActs'+stage+suffix);a.href=u.href}}
+function track(stage){for(let a of document.querySelectorAll('[data-store]')){let u=new URL(a.href);u.searchParams.set('ct','fgActs'+(a.dataset.stage||stage)+suffix);a.href=u.href}}
 function copy(b,t){if(!$(b))return;$(b).onclick=async()=>{let box=$(t);box.select();try{await navigator.clipboard.writeText(box.value);$(b).textContent='Copied'}catch{$(b).textContent='Select text and copy'}}}
+if(['mapcard','quiz','dlestoday'].includes(via)){
+ for (let a of document.querySelectorAll('a[href]')){
+  let h=a.getAttribute('href');
+  if (!/^[a-z0-9-]+\.html(?:#.*)?$/.test(h))continue;
+  let dest=new URL(a.href);dest.searchParams.set('via',via);a.href=dest.href;
+ }
+}
+if($('route-picks')){
+ let box=$('route-picks'),feedback=$('route-result');
+ box.hidden=false;
+ for (let b of box.querySelectorAll('button')){
+  b.onclick=()=>{
+   for(let item of box.querySelectorAll('button')){
+    item.className=item.dataset.key==='true'?'hit':(item===b?'miss':'');
+    item.setAttribute('aria-pressed',String(item===b));
+   }
+   feedback.textContent=(b.dataset.key==='true'?'Exactly. ':'The missing stops were Samothrace and Neapolis. ')+ 'They sailed to the island of Samothrace, reached Neapolis the next day and went inland to Philippi. Now try the map.';
+   $('route-map').textContent='Find Philippi on the map ↑';
+  };
+ }
+}
 copy('copy','scorelink');copy('send','invitation');
 function draw(){
  active=true;$('answer').hidden=true;$('next').hidden=true;$('pins').replaceChildren();$('options').replaceChildren();
