@@ -1,0 +1,1 @@
+17 December 2026 • FORGED • Keep the plan flexible, travel day FAQ only on bible-bookmark-plan.rubberducked.chatgpt.site. Existing travelers can use a short reading in two voices and choose a call time. Preserve existing plans and all current App Store links. Check Dec 24 and Dec 31 alongside Let Me Know. No private metrics.
