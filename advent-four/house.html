@@ -55,7 +55,7 @@ header img,.app img{display:block;width:100%;height:auto}h1,h2,h3{line-height:1.
 <p><a href="#day1">Try a personal challenge in FORGED ↓</a></p></div></div>
 <noscript><p>God promises a royal line. Look at the words about the kingdom and throne in verse 16. In Luke 1:32–33 Gabriel tells Mary that Jesus will receive David’s throne.</p></noscript>
 </section>
-<section class="story">
+<section class="story" id="readers">
 <span class="ey">Two readers &nbsp; / &nbsp; One minute</span>
 <h2>Listen for the change.</h2>
 <p>Give one person David’s story and the other Mary’s. Read the verses aloud, then open each question to compare answers.</p>
@@ -66,7 +66,7 @@ header img,.app img{display:block;width:100%;height:auto}h1,h2,h3{line-height:1.
 <div class="tools" hidden><button id="send" hidden>Share the study</button><button id="copy">Copy the two-reader prompt</button><a class="cta" href="house.jpg" download="Advent-IV-2026.jpg">Save the card</a></div>
 <div id="status" role="status" class="minor" style="overflow-wrap:anywhere;white-space:pre-line"></div>
 </section>
-</main>
+<section class="story" id="weekend"><span class="ey">Free iPhone calendar · December 18–20, 2026</span><h2>Take one question into each day.</h2><p><b>Friday · 2 Samuel 7:1–5</b><br>What would you change in a room someone else uses?</p><p><b>Saturday · 2 Samuel 7:11, 16</b><br>How would you draw a house without a roof?</p><p><b>Sunday · Luke 1:26–38</b><br>Whose throne does Gabriel name?</p><p><a class="cta" href="weekend.ics" download="Advent-weekend-2026.ics">Get the three readings (.ics)</a></p><p class="minor">Open the file and review the three all-day entries before adding them. This is a one-time import. The file sets no alarms and includes an optional FORGED link on Sunday.</p></section></main>
 <section class="app" id="day1" aria-labelledby="title1"><div class="wrap"><div>
 <span class="ey">FORGED · Daily Bible for Men</span>
 <h2 id="title1">One conversation you’ve been putting off?</h2>
@@ -84,7 +84,7 @@ header img,.app img{display:block;width:100%;height:auto}h1,h2,h3{line-height:1.
 <footer><div class="wrap">By Honest Little Apps, maker of FORGED. &nbsp; <a href="../christmas-table/">The Common Table</a></div></footer>
 <script>
 const one=s=>document.querySelector(s), params=new URLSearchParams(location.search), source=String(params.get('via')||'').toLowerCase();
-const routes=new Map(Object.entries({pin:'Pin',blog:'Blog',read:'Read',editor:'Press',share:'Share',group:'Group',post:'Post',dir:'List',parish:'Parish',study:'Study'}));
+const routes=new Map(Object.entries({pin:'Pin',blog:'Blog',read:'Read',editor:'Press',share:'Share',group:'Group',post:'Post',dir:'List',parish:'Parish',study:'Study',calendar:'Cal'}));
 const target=new URL(one('#store').href);
 if(routes.has(source)){target.searchParams.set('ct','fgHouse'+routes.get(source));one('#store').href=target.href}
 const msg=[
