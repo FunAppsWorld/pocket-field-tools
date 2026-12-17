@@ -345,6 +345,21 @@
             url.searchParams.set('ct', puzzle[1]);
             a.href = url.href;
           });
+          // Keep the sample and its cost in view before offering other reading plans.
+          if (puzzle[0] === 'verse-key') {
+            const main = document.querySelector('#day-one-preview .day-main');
+            const opener = main?.querySelector('#day-demo-title + p');
+            const handoff = main?.querySelector('.day-handoff');
+            const price = handoff?.querySelector('#before-you-install-forged');
+            if (opener && price) {
+              opener.textContent = 'Think of someone you’ve been meaning to call. Try the first sentence aloud. “I’ve been thinking about you. Is now a good time to talk?”';
+              price.textContent = 'Spend ten minutes with Joshua 1:9 in FORGED. Choose an act of service or a physical challenge, read the passage and pray. Day 1 is free without an account. Days 2–90 require Premium.';
+              const action = handoff.querySelector('.day-cta');
+              const device = price.nextElementSibling;
+              if (device?.querySelector('a[href="https://getforged.rork.app/forge"]') && action?.nextElementSibling) action.nextElementSibling.after(device);
+              opener.after(handoff);
+            }
+          }
         }
       } catch {}
     }
