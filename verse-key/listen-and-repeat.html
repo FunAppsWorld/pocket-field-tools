@@ -77,8 +77,11 @@ function goTo(k){
  $('manual').hidden=true;$('copied').textContent='';reset()
 }
 function readHash(){
- let n=/^#v=(\d{1,3})$/.exec(location.hash)
- if(n&&list[Number(n[1])])goTo(Number(n[1]));else goTo(14)
+ // Some readers remove the URL fragment from the Romans 12:15 exercise.
+ const query=new URLSearchParams(location.search)
+ const linked=/^#v=(\d{1,3})$/.exec(location.hash)?.[1] ?? query.get('v')
+ const fallback=query.get('via')==='reading-desk'?84:14
+ goTo(/^\d{1,3}$/.test(linked)&&list[Number(linked)]?Number(linked):fallback)
 }
 function replaceHash(k){try{history.replaceState(null,'',location.pathname+location.search+(k===-1?'':'#v='+k))}catch{}}
 function checkVoice(){
