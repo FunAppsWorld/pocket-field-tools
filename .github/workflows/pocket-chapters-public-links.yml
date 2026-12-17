@@ -1,0 +1,83 @@
+name: Check the public Pocket Chapters reader links
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pocket-chapters-public-links.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Match the three public RSSAmp lists to source pages and Apple links
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlsplit, parse_qs, quote, unquote
+          from xml.etree import ElementTree as ET
+          from collections import Counter
+          import time, json
+          rss='https://rssamp.com/'
+          base='https://pocket-chapters.rubberducked.chatgpt.site/'
+          root='https://funappsworld.github.io/pocket-field-tools/'
+          pages=["https://rssamp.com/pocket-chapters-rubberducked-chatgpt-site","https://rssamp.com/funappsworld-github-io","https://rssamp.com/funappsworld-github-io-2"]
+          feeds=[base+'feed.xml',root+'game-day/feed.xml',root+'before-the-scroll/feed.xml']
+          class Links(HTMLParser):
+           def __init__(self,where):
+            super().__init__()
+            self.where=where
+            self.links=[]
+            self.text=[]
+           def handle_starttag(self,tag,attrs):
+            if tag=='a' and dict(attrs).get('href'):
+             self.links.append(urljoin(self.where,dict(attrs)['href']))
+           def handle_data(self,data): self.text.append(data)
+          def public(url):
+           assert urlsplit(url).hostname in {'rssamp.com','pocket-chapters.rubberducked.chatgpt.site','funappsworld.github.io'} and url.startswith('https://')
+           req=Request(url,headers={'User-Agent':'HonestLittleApps/1.0 public link check'})
+           with urlopen(req,timeout=22) as r:
+            assert r.status==200
+            return r.read(3000000).decode('utf-8','replace')
+          def webpage(url):
+           p=Links(url)
+           p.feed(public(url))
+           return p
+          seen=set()
+          totals=Counter()
+          for i,(url,feed) in enumerate(zip(pages,feeds)):
+           listed=webpage(url)
+           rootnode=ET.fromstring(public(feed))
+           items=rootnode.findall('.//item')
+           articles={el.findtext('guid'):el for el in items}
+           byurl={el.findtext('link'):el for el in items}
+           raw=list(dict.fromkeys(link for link in listed.links if link.startswith(url+'/read?')))
+           title=rootnode.findtext('channel/title')
+           print('FEED',title,url,'title',title in ' '.join(listed.text),'reader links',len(raw), 'matching direct articles',len(set(listed.links)&set(byurl)))
+           if not raw:
+            print('LINK FORMAT',[p.split('?')[0] for p in listed.links if p.startswith(url)][:4])
+           for read in raw[:10]:
+            try:
+             k=parse_qs(urlsplit(read).query).get('p',[''])[0]
+             entry=articles.get(k)
+             if entry is None:entry=byurl.get(k)
+             if entry is None:continue
+             target=entry.findtext('link')
+             info={'feed':i,'reading':read,'target':target,'title':entry.findtext('title')}
+             reader=webpage(read)
+             info['open']=target in reader.links
+             if info['open']:
+              totals['linked']+=1
+              seen.add(target)
+              if target.startswith((base,root)):
+               html=webpage(target)
+               info['store']=any(urlsplit(a).hostname=='apps.apple.com' and 'id6794772046' in urlsplit(a).path for a in html.links)
+               totals['direct-store']+=int(info['store'])
+               totals['journal']+=int(target.startswith(base))
+               if target.startswith(base):totals['journal-with-app']+=int(info['store'])
+             print('ROUTE',json.dumps(info,ensure_ascii=False),flush=True)
+            except Exception as e: print('SKIP',read,str(e)[:90])
+            time.sleep(0.35)
+          print('UNIQUE',len(seen),'TOTALS',dict(totals))
+          PY
