@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-workreply-20261216.txt"
       - "coordination/indexnow-onein100-20261216.txt"
       - "coordination/indexnow-shelffive-lukeacts-20261216.txt"
       - "coordination/indexnow-shelffiveretry-20261216.txt"
@@ -308,6 +309,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-workreply-20261216.txt": set(["work-replies/index.html","work-replies/credit.html","work-replies/deadline.html","work-replies/gossip.html","work-replies/sunday.html","work-replies/estimate.html","work-replies/promotion.html","work-replies/after-hours.html","work-replies/mistake.html","work-replies/discount.html","work-replies/meeting.html","work-replies/client.html","work-replies/bragging.html","work-replies/handoff.html","work-replies/feedback.html","work-replies/promise.html","work-replies/temptation.html","work-replies/rest.html","work-replies/prayer.html"]),
               "coordination/indexnow-onein100-20261216.txt": set(["one-in-100/start.html","one-in-100/new-dad.html","one-in-100/empty-chair.html","one-in-100/night-worker.html","one-in-100/bereavement.html","one-in-100/moving.html","one-in-100/job-loss.html","one-in-100/injured-teammate.html","one-in-100/retiring.html","one-in-100/caregiver.html","one-in-100/newcomer.html","one-in-100/old-friend.html","one-in-100/apology.html","one-in-100/widower.html","one-in-100/college.html","one-in-100/volunteer.html","one-in-100/long-distance-dad.html","one-in-100/after-a-loss.html","one-in-100/mentor.html"]),
               "coordination/indexnow-shelffive-lukeacts-20261216.txt": set(["shelf-five/luke.html","shelf-five/acts.html"]),
               "coordination/indexnow-shelffiveretry-20261216.txt": set(["shelf-five/john.html","shelf-five/mark.html","shelf-five/daily.html"]),
