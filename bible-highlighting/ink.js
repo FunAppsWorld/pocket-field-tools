@@ -44,24 +44,59 @@ function render(){
 }
 if($('play')){
  const deck=JSON.parse($('deck').textContent),day=Math.floor(Date.now()/86400000);
+ const deadline=(day+1)*86400000, next=$('change');
+ function clock(){
+  const mins=Math.ceil((deadline-Date.now())/60000);
+  if(mins<=0){
+   const reload=document.createElement('a');reload.href=location.href.split('#')[0];reload.textContent='Open the next round →';
+   next.replaceChildren('A new set is ready. ',reload);return;
+  }
+  const h=Math.floor(mins/60);
+  next.textContent='New set in '+(h?h+'h ':'')+(mins%60)+'m. All 18 readings stay available.';
+ }
+ if(next){clock();setInterval(clock,60000)}
  const start=(day-20804)%18,interval=[1,5,7,11,13,17][Math.abs(Math.floor(day/18))%6];
  rounds=[0,1,2].map(i=>deck[((start+i*interval)%18+18)%18]);render();
  $('advance').onclick=()=>{if(++round<3){render();focusOn($('play'))}else{
  $('playing').hidden=true;$('finish').hidden=false;$('score').textContent=points+' / 3   '+code;
- $('share').dataset.note='One Mark · '+new Date().toISOString().slice(0,10)+' '+code+'   Which words would you mark?';focusOn($('finish'))}};
+ $('share').dataset.note='One Mark · '+new Date(day*86400000).toISOString().slice(0,10)+' '+code+'   Which words would you mark?';focusOn($('finish'))}};
  $('copylink').onclick=()=>copy(location.origin+location.pathname+'?via=pair','notice');
 }
 if(location.hash==='#situation'&&$('situation')){$('explain').hidden=false;focusOn($('situation'))}
+// A creator can attach their public code to ONE reading. No redirects or saved codes.
+function referralCode(text) {
+ const m=/^https:\/\/influ\.to\/forged\/([a-zA-Z0-9_-]{1,64})\/?$/.exec(text);
+ return m&&!/yourcode|example/i.test(m[1])?m[1]:'';
+}
+function referralURL(code){return 'https://influ.to/forged/'+code}
+function showPartner(){
+ const prior=$('creator-choice');
+ if(prior)prior.remove();
+ const direct=document.querySelector('#app a.apple');
+ const match=/^#creator=([a-zA-Z0-9_-]{1,64})$/.exec(location.hash);
+ if(!direct||!match||via!=='partner'||!$('situation'))return;
+ const ref=referralCode(referralURL(match[1]));
+ if(!ref)return;
+ const box=document.createElement('div');box.id='creator-choice';
+ const label=document.createElement('p');label.className='fine';
+ label.textContent='The creator who shared this reading may earn a commission if you buy FORGED using their link or code.';
+ const btn=document.createElement('a');btn.href=referralURL(ref);
+ btn.rel='sponsored nofollow noreferrer';btn.textContent='Use the creator’s FORGED link on InfluTo ↗';
+ const line=document.createElement('p');line.className='fine';line.style.overflowWrap='anywhere';
+ const strong=document.createElement('strong');strong.textContent=ref;
+ line.append('Or enter ',strong,' in the app before your first purchase. You can also go straight to Apple.');
+ box.append(label,btn,line);direct.before(box);
+}
+showPartner();window.addEventListener('hashchange',showPartner);
 if($('kits')){
  const kits=JSON.parse($('kits').textContent),picker=$('pick'),input=$('affiliate');
  function setKit(){
- const k=kits[picker.selectedIndex],s=input.value.trim();let issued=false;
- if(s){try{const u=new URL(s);issued=u.protocol==='https:'&&u.hostname==='influ.to'&&!u.username&&!u.password&&!u.port&&/^\/forged\/[\w-]+\/?$/.test(u.pathname)&&!u.search&&!u.hash&&!/yourcode|example/i.test(s)}catch{}}
+ const k=kits[picker.selectedIndex],s=input.value.trim(),issued=referralCode(s);
  $('error').textContent=s&&!issued?'Use only an issued link in the format shown. Other links are omitted.':'';
  $('hosttitle').textContent=k.format;$('plan').textContent=k.script;$('discuss').textContent=k.ask2;
- $('view').href=k.url+'?via=partner';$('get').href='cards/'+k.slug+'.png';$('art').src=$('get').href;$('art').alt=k.hook+' '+k.ask;
- const offer=issued?'I earn a commission if you buy FORGED through my link.\n\n':'';
- const ask=issued?'\n\nMy FORGED link for iPhone or iPad · '+s+'\nDay 1 and Bible Basics are free. Days 2–90 require Premium.':'';
+ $('view').href=k.url+'?via=partner'+(issued?'#creator='+issued:'');$('get').href='cards/'+k.slug+'.png';$('art').src=$('get').href;$('art').alt=k.hook+' '+k.ask;
+ const offer=issued?'I may earn a commission if you buy FORGED using my link or code.\n\n':'';
+ const ask=issued?'\n\nMy FORGED link for iPhone or iPad · '+referralURL(issued)+'\nOr enter my code '+issued+' before your first purchase.\nDay 1 and Bible Basics are free. Days 2–90 require Premium.':'';
  $('words').value=offer+k.hook+'\n'+k.ref+' · '+k.ask2+'\n\nTry the free One Mark exercise from the makers of FORGED.\n'+$('view').href+ask;
  $('caption').textContent=issued?'Partner copy with a disclosure':'Free resource copy · no commission';$('msg').textContent='';
  }
