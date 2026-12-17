@@ -46,7 +46,13 @@ p.on('pageerror',e=>errors.push(String(e)))
 async function visit(u,ct){
  await p.goto(u)
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),u)
- let url=new URL(await p.locator('.apple').getAttribute('href'))
+ const store=p.locator('.apple:not(#voice-store)')
+ if(ct==='vkRecall'){
+  const partner=new URL(await p.locator('#voice-store').getAttribute('href'))
+  assert.equal(partner.pathname,'/app/id6794772046')
+  assert.match(partner.searchParams.get('ct'),/^fgVoice\d{2}$/)
+ }
+ let url=new URL(await store.getAttribute('href'))
  assert.equal(url.pathname,'/app/id6794772046')
  assert.equal(url.searchParams.get('pt'),'129123876')
  assert.equal(url.searchParams.get('ct'),ct)
