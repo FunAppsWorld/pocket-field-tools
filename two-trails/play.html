@@ -31,8 +31,9 @@ if(by('create'))by('create').onclick=()=>{let u=by('ref').value.trim();by('capti
 const fixedLink=via=>location.origin+location.pathname+'?via='+via+'&board='+day;
 const friendly='Nine letters. Two Bible books. Can you trace both without a hint?';
 const fromJoy=params.get('utm_source')==='joystumble'||/^https:\/\/(www\.)?joystumble\.com\//i.test(document.referrer);
-const src=fromJoy?'Joy':({friend:'Friend',group:'Group',card:'Card'})[params.get('via')];
-if(typeof src==='string'&&['Joy','Friend','Group','Card'].includes(src)){
+const fromGameSpa=window.self===window.top&&/^https:\/\/(www\.)?gamespa\.games\//i.test(document.referrer);
+const src=fromJoy?'Joy':(({friend:'Friend',group:'Group',card:'Card'})[params.get('via')]||(fromGameSpa?'Spa':undefined));
+if(typeof src==='string'&&['Joy','Friend','Group','Card','Spa'].includes(src)){
 for(let id of ['initial','finish']){let link=by(id).querySelector('a'),url=new URL(link.href);url.searchParams.set('ct','fgTrail'+src+(id==='finish'?'Win':'Play'));link.href=url.href}}
 if(day!==today){document.querySelector('header span').textContent='CHALLENGE / '+day;by('returnDay').hidden=false}
 by('getBoard').onsubmit=e=>{e.preventDefault();const n=Number(by('code').value);if(Number.isInteger(n)&&n>=20803&&n<=today+1){location.assign(location.pathname+'?via=card&board='+n)}else by('feedback').textContent='Enter the five-digit number from a shared board.'};
