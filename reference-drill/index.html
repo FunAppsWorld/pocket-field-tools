@@ -16,8 +16,17 @@
 <p>FORGED is a Bible app for men. Start with 12 free Bible Basics lessons, or try Day 1 in about ten minutes with a passage in plain English, a practical challenge and time to pray.</p>
 <a class="cta" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgReferenceDrill&amp;mt=8">Get FORGED free on the App Store ↗</a>
 <footer>iPhone &amp; iPad · No account needed. Bible Basics and Day 1 are free. Days 2–90 require Premium.</footer></div>
-<a href="#card">Save the verse guide</a> · <a href="https://mensdailybibleplan.blogspot.com/2026/12/how-to-read-bible-verse-numbers-and.html">Practice with printable word cards</a>
+<a href="#card">View the verse guide</a> · <a href="https://mensdailybibleplan.blogspot.com/2026/12/how-to-read-bible-verse-numbers-and.html">Practice with printable word cards</a>
 </section><aside id="card"><a href="reference.png"><img width="1000" height="1500" src="reference.png" alt="1 John is the book, 4 is the chapter and 18 is the verse. John 4:18 and 1 John 4:18 are in different books."></a><a href="reference.png" download>Save the reference card</a></aside></main><script>
+const source=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
+const campaign=source==='pinterest'?'fgRefPin':source==='blogger'?'fgRefArticle':'';
+if(campaign){
+ const link=document.querySelector('a.cta');
+ const storeUrl=new URL(link.href);
+ storeUrl.searchParams.set('ct',campaign);
+ link.href=storeUrl.href;
+}
+
 const box=document.getElementById('choices'),reply=document.getElementById('reply');
 box.hidden=false;
 const options=Array.from(box.querySelectorAll('button'));
