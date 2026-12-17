@@ -1,0 +1,56 @@
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],params=new URLSearchParams(location.search),data=JSON.parse($('#data').textContent);
+const via=params.get('via'),tags={pin:'Pin',slide:'Slide',video:'Reel',social:'Social',pal:'Friend',blog:'Blog',feed:'Feed',quiz:'Quiz',editor:'Press',host:'Host',game:'Game',board:'Board'};
+const embedded=window.self!==window.top;
+if(embedded) document.body.classList.add('embed');
+for(const el of $$('a.store')){
+ const u=new URL(el.href);if(tags[via])u.searchParams.set('ct','fgRebus'+tags[via]);el.href=u.href
+}
+async function copy(s,b){
+ try{await navigator.clipboard.writeText(s);b.textContent='Copied ✓'}catch{prompt('Copy this text',s)}
+}
+if($('#round')){
+ const day=Math.floor(Date.now()/86400000),pick=Number(params.get('p')),pos=pick>=1&&pick<=18&&Number.isInteger(pick)?pick-1:((day-20804)%18+18)%18;
+ const v=data[pos],words=v.a.toUpperCase().split(' '),used=[],label=$('#status'),bank=$('#bank'),tray=$('#tray');
+ let tries=0,done=false,helped=false;
+ $('#deck').textContent=(pick===pos+1?'Open round':'Daily puzzle')+'   /   '+v.n+' of 18';$('#pic').src=v.n+'.svg';$('#pic').alt=v.alt;
+ const extras=['AND','DOWN','ON','OVER','IN','THE','WITH','AT','FOR','BY','TO','OF','OUT'].filter(w=>!words.includes(w));
+ let list=words.concat(extras[pos%extras.length],extras[(pos+3)%extras.length]);
+ for(let j=list.length-1;j>0;j--){let k=(pos*41+7*j*j+11)%(j+1);[list[j],list[k]]=[list[k],list[j]]}
+ const el=(s,fn,par)=>{let b=document.createElement('button');b.textContent=s;b.onclick=fn;par.appendChild(b);return b};
+ const draw=()=>{tray.replaceChildren();for(let b of used)el(b.textContent,()=>{if(done)return;used.splice(used.indexOf(b),1);b.disabled=false;label.textContent='';draw()},tray);
+ if(!used.length)tray.textContent='Tap '+words.length+' words in order';};
+ for(let w of list){let b=el(w,()=>{if(done)return;b.disabled=true;used.push(b);draw();label.textContent='';
+ if(used.length===words.length){
+ if(used.map(x=>x.textContent).join(' ')===words.join(' '))finish(true);
+ else{tries++;label.textContent='Try a different order. Tap a word above to remove it, or clear the row.';$$('#bank button').forEach(x=>x.disabled=true)}
+ }},bank)}
+ tray.addEventListener('click',()=>{if(!done)$$('#bank button').forEach(b=>b.disabled=used.includes(b))});draw();
+ $('#undo').onclick=()=>{used.length=0;$$('#bank button').forEach(b=>b.disabled=false);label.textContent='';draw()};
+ $('#hint').onclick=()=>{helped=true;label.textContent=v.hint+' Start with “'+words[0]+'”.'};
+ $('#reveal').onclick=()=>finish(false);
+ function finish(solved){
+ done=true;$('#controls').hidden=true;$('#result').hidden=false;
+ const score=solved?(helped?'Solved with a hint':tries?'Solved in '+(tries+1)+' tries':'First try!'):'Answer revealed';
+ $('#score').textContent=score+'   /   '+v.ref;$('#phrase').textContent=v.a;$('#brief').textContent=v.note;
+ $('#step').textContent=v.act;$('#study').href=v.slug+(tags[via]?'?via='+via:'');$('#study').textContent=v.q+' →';
+ $('#next').href='?p='+data[(pos+1)%18].n+(tags[via]?'&via='+via:'')+'#round';
+ $('#share').onclick=async e=>{let url=location.origin+location.pathname+'?p='+v.n+'&via=pal',text='Word in Sight '+v.n+' • '+score+'. Can you solve this Bible picture puzzle before using a hint?';try{if(navigator.share){await navigator.share({text,url});return}}catch(x){if(x.name==='AbortError')return}copy(text+' '+url,e.target)};
+ $('#phrase').focus({preventScroll:true});$('#result').scrollIntoView({block:'nearest'});
+ }
+}
+if($('#kits')){
+ const a=$('#kit'),code=$('#code'),link=$('#partner'),form=$('#caption');
+ const params2=location.hash.slice(1);if(data.some(v=>v.n===params2))a.value=params2;
+ function render(){
+ let v=data[Number(a.value)-1];$('#scan').src=v.n+'-scan.png';$('#how').textContent=v.how;$('#demo').poster=v.n+'.png';$('#demo').src=v.n+'.mp4';$('#download').href=v.n+'.mp4';$('#card').href=v.n+'.png';$('#alt').textContent=v.alt;
+ $('#solution').textContent=v.a+' • '+v.ref+'. '+v.note+' '+v.ask;
+ $('#quiz').href='./?p='+v.n+'&via=host';$('#learn').href=v.slug;
+ const c=code.value.trim(),l=link.value.trim(),valid=/^[a-zA-Z0-9_-]{2,48}$/.test(c)||/^https:\/\/influ\.to\/forged\/[A-Za-z0-9_-]+\/?$/.test(l);
+ const approved=$('#ad').checked;$('#fields').hidden=!approved;
+ const path=new URL('./',location.href).href+'?p='+v.n+'&via=host';
+ const hook='Can you name this Bible phrase in seven seconds? '+v.hint+' '+path+'\n\nAfter the reveal — '+v.hook;
+ form.value=approved?(valid?'Ad • I earn a commission on qualifying FORGED subscriptions and renewals through my link or code.\n\n'+hook+'\n\nTry Day 1 of FORGED: Daily Bible for Men free. Days 2–90 require Premium. '+(/^https:\/\/influ\.to\/forged\/[A-Za-z0-9_-]+\/?$/.test(l)?l:'Enter my code '+c+' in FORGED before your first purchase. https://apps.apple.com/app/id6794772046'):''):hook;
+ $('#invalid').hidden=!approved||valid;$('#copy').disabled=!form.value;$('#copy').textContent='Copy invitation';$('#copy').onclick=e=>copy(form.value,e.target)
+ }
+ for(let o of [a,code,link,$('#ad')])o.oninput=render;render();
+}
