@@ -1,0 +1,68 @@
+name: Verify Plain Words and submit the 20 canonical URLs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/plain-words-release.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check the public files and submit only the verified canonical set
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlparse,parse_qs
+          from xml.etree import ElementTree as ET
+          import time,json,hashlib,html,os,re
+          root='https://funappsworld.github.io/pocket-field-tools/'
+          base=root+'plain-words/'
+          files={"apologize-after-sharing-private-text.html":"e3bad9799ed27392a8ea3e289eb4e1ea1390dadc","ask-someone-out-at-church.html":"c2f65b32f8750bed73b5322f9cb523ffa8c15b7c","cancel-a-date-reschedule.html":"3b1af23ea6a979e5e18809c285a07ccde9c8f1be","christian-dating-profile-examples.html":"c0554d418ca84a83e7221a71eec5c8b07ddb646d","christmas-dating-meet-the-family.html":"b9b5630445ffe0dbcdd2bf16601a59ea4b4f15f6","creators.html":"af8165bdd255e97f4e65a355e773b00fc00bfdda","dating-different-denominations.html":"4bc6aa0545bbf161a55fa3905a8fde9b969cd7e6","decline-a-second-date-kindly.html":"c46235f1e4010c13b7a4128c7a3eae91fda3f82c","define-the-relationship.html":"7e9cd9bb7e59472a108f8965d35b3683aac571ac","feed.xml":"cb7f5e442b8e2b8900660d3ac65b387c59446fca","first-date-faith-questions.html":"4a57551537e9389944239d5241a8346bbd6cbc6d","god-told-me-to-marry-you.html":"6252eab5d4c4bba2898a4571b76c67e9801fb922","how-to-ask-to-pray-together.html":"b9dfa13a0fbde0abc34599a29d3df72641fb7b6f","index.html":"c128230ae3afc79fcc7f7906e9332ae26b508701","long-distance-prayer-ideas.html":"6b3727cb60df6c120e604892a16cd4e79ebdae4e","no-text-back-after-a-date.html":"8cc7baf4b4bdfff91fe133c058e6f97b5084b823","physical-boundaries-christian-dating.html":"1f1b290cea583b7f738572d71ae4dc727538dce2","practice.js":"30179b9273cd84e1481d3942352fe4237ebc0b65","respond-to-rejection-at-church.html":"279699ee9a27c104e8268e3ffd712f70f74ba1ff","sitemap.xml":"0dc0699564bcae531cef84a2ed36514dd0d77de2","slow-down-a-relationship.html":"319ba71727978846b2604bd6f3bfefc1f638a1ff","style.css":"cc8942cd020e47587c49eab7b4d52ac907f784e0","text-after-first-date.html":"3fd5fa4544ad61d3e562b6aa7b7b827e79ed8f6f","texting-boundaries-while-dating.html":"33e0cb50ec9f67560b30bd172b1ffa9ee0e99ea6"}
+          def fetch(url):
+              req=Request(url,headers={'User-Agent':'HonestLittleApps-ReleaseCheck/1.0'})
+              with urlopen(req,timeout=12) as r:
+                  assert r.status==200 and r.geturl()==url and 'noindex' not in r.headers.get('X-Robots-Tag','').lower()
+                  return r.read()
+          def check(f):
+              url=base+('' if f=='index.html' else f)
+              for attempt in range(10):
+                  try:
+                      raw=fetch(url if attempt==0 else url+'?check=publish'+str(attempt))
+                      assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes(1)+raw).hexdigest()==files[f]
+                      break
+                  except Exception:
+                      if attempt==9:raise
+                      time.sleep(10)
+              doc=raw.decode()
+              if f.endswith('.html'):
+                  assert '<link rel="canonical" href="'+url+'">' in doc and 'noindex' not in doc
+                  if f=='creators.html':
+                      assert doc.count('class="stripe pitch"')==18 and 'influ.to/join/f2ccbc/' in doc
+                  else:
+                      a=urlparse(html.unescape(re.search('id="apple" href="([^"]+)"',doc)[1]))
+                      assert a.scheme=='https' and a.netloc=='apps.apple.com' and a.path=='/app/id6794772046'
+                      assert parse_qs(a.query)=={'pt':['129123876'],'ct':['fgPlainWords'],'mt':['8']}
+                      assert 'Day 1 is free' in doc and 'Days 2–90 require Premium' in doc
+                      if f!='index.html':assert 'id="case"' in doc and doc.count('class="pick"')==2
+              if f=='feed.xml':assert len(ET.fromstring(raw).findall('.//item'))==18
+              if f=='sitemap.xml':assert len(ET.fromstring(raw).findall('.//{*}loc'))==20
+              print('Live 200 and content verified:',url,flush=True)
+              return url
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              urls=[u for f,u in zip(files,pool.map(check,files)) if f.endswith('.html')]
+          assert len(set(urls))==20
+          print('24 public files, 19 Apple links, 18 practice tools, 18 partner formats verified')
+          key='22951b62ae5d49c39eaec1f664625328'
+          key_url=root+key+'.txt'
+          assert fetch(key_url).decode().strip()==key
+          req=Request('https://api.indexnow.org/indexnow',data=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=key_url,urlList=urls)).encode(),headers={'User-Agent':'HonestLittleApps-publisher','Content-Type':'application/json'})
+          with urlopen(req,timeout=20) as r:
+              assert r.status in (200,202)
+              receipt=f'IndexNow HTTP {r.status} for {len(urls)} verified URLs'
+          print(receipt)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as s:s.write(receipt+'\n\n'+'\n'.join('- '+u for u in urls))
+          PY
