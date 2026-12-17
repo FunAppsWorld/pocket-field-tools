@@ -4,9 +4,13 @@ let referral=new URLSearchParams(location.hash.slice(1)).get('creator')||'';
 let partner=/^[A-Za-z0-9_-]{2,60}$/.test(referral)&&referral!=='YOURCODE';
 let page=canonical+(partner?'#creator='+referral:'');
 const info=partner?'Ad · The creator earns a commission on qualifying FORGED purchases.':'From Honest Little Apps, makers of FORGED.';
+if(location.search==='?embed=1'){
+let style=document.createElement('style');style.textContent='header,#send,#sheet,nav,footer,.controls button[onclick],main section{display:none!important}main{padding:10px!important;margin:0 auto!important}h1{font-size:1.35rem!important;margin:6px 0!important}.grid{max-width:370px!important;margin:12px auto!important}';document.head.append(style);
+let card=document.createElement('div');card.className='center';card.innerHTML='<p><a target="_blank" rel="noopener" href="'+page+'">Open full puzzle and reading ↗</a></p><small>'+info+'</small><p><a target="_blank" rel="noopener'+(partner?' sponsored':'')+'" class="btn" href="'+(partner?'https://influ.to/forged/'+referral:'https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgEmbed'+canonical.split('/').pop().split('-')[0]+'&mt=8')+'">Try FORGED Day 1 free ↗</a></p><small>Daily Bible for Men · iPhone and iPad · Days 2–90 require Premium.</small>';id('note').after(card);id('won').querySelector('a').hidden=true;card.before(id('won'));
+}
 if(partner){
  document.querySelectorAll('nav a[href*="-bible-nonogram.html"]').forEach(a=>a.hash='creator='+referral);const direct='https://influ.to/forged/'+referral;
- document.querySelectorAll('a[href*="apps.apple.com"]').forEach(a=>{a.href=direct;a.insertAdjacentElement('beforebegin',Object.assign(document.createElement('small'),{textContent:info,style:'display:block'}))});
+ document.querySelectorAll('a[href*="apps.apple.com"]').forEach(a=>{a.href=direct;a.target='_blank';a.rel='sponsored noopener';a.insertAdjacentElement('beforebegin',Object.assign(document.createElement('small'),{textContent:info,style:'display:block'}))});
 }
 id('credit').textContent=info;
 id('scan').href=page;
