@@ -1,0 +1,2 @@
+# Verse Key · free word games · Dec 16 Toronto
+Reserve BoredomBash and AI Browser Games for Verse Key only. Free review only, no contact details or duplicates. Check eligibility before listing. Attribute only observable referrals, with any generic daily download count shared across multiple sources. No audience denominator. Check with existing Verse Key reviews. Exclude QA and do not scale from submission counts.
