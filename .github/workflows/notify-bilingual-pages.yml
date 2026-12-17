@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-johntrack-20261216.txt"
       - "coordination/indexnow-nativity-props-20261216.txt"
       - "coordination/indexnow-forged-jamesweek-20261216.txt"
       - "coordination/indexnow-forged-wordlookup-20261216.txt"
@@ -332,6 +333,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-johntrack-20261216.txt": set(["through-the-screen/gospel-of-john-21-day-reading-plan.html","through-the-screen/forged-daily-bible-for-men.html"]),
               "coordination/indexnow-forged-prayerpaths-hub-20261216.txt": set(["prayer-paths/index.html"]),
               "coordination/indexnow-forged-prayerpaths-20261216.txt": set(["prayer-paths/forged-free-vs-premium.html","prayer-paths/birdsong.html","prayer-paths/riverbank.html","prayer-paths/rainwater.html","prayer-paths/park-bench.html","prayer-paths/street-trees.html","prayer-paths/bus-stop.html","prayer-paths/garden-gate.html","prayer-paths/night-sky.html","prayer-paths/doorstep.html","prayer-paths/winter-light.html","prayer-paths/bread.html","prayer-paths/shared-path.html","prayer-paths/seeds.html","prayer-paths/stone-path.html","prayer-paths/flowers.html","prayer-paths/orchard.html","prayer-paths/city-square.html","prayer-paths/new-year.html","prayer-paths/index.html"]),
               "coordination/indexnow-wisdom31-20261216.txt": set(["daily-proverbs/index.html","open-chapter/proverbs.html","index.html"]),
