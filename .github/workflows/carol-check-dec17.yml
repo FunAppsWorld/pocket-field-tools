@@ -1,0 +1,82 @@
+name: Check public Carol Check quizzes, clips and links and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/carol-check-dec17.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - name: Verify public bytes, source links and store campaigns before notifying search engines
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,time,re,html
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlparse, parse_qs
+          from concurrent.futures import ThreadPoolExecutor
+          import xml.etree.ElementTree as ET
+          root='https://funappsworld.github.io/pocket-field-tools/'
+          base=root+'carol-check/'
+          hashes={"sitemap.xml": "25c4465e8922c8f5a1fe2a900a4933b602e31f0b413f28307a3568fbb711c75a", "did-the-angels-sing-in-luke-2.html": "0097aa9c574881b08547fee4daee349960849139ca8db220c00316c95be1a15d", "play.js": "aa7dfec1d2976db6408f1f32d39d138c863191fc5d2fae89dcfb1e9df49ec68d", "little-drummer-boy-in-the-bible.html": "704c734cc095f16bedc89cc2883af112a95153632a25a027305167704ee772ac", "index.html": "09c4848b4b251f89fd926a6c1306b1640e09ef24a15e3201ebcdf836e4690e7f", "go-tell-it-shepherds.html": "65cb9344d9052edad133aa405020c57cbcd6374ac3498ab44e2ba63d2e494f67", "gloria-in-excelsis-deo-luke.html": "f81abd56b5ac3ba57c2d7d425e8fdcf8c2863a3b9e5d1ba3bbba712e6648a577", "good-king-wenceslas-stephen.html": "a8dd6389a5b5c349e666bcc3361cf9aa8b0c9d1fd0b6bd551b3dfbd71bcb0b97", "i-saw-three-ships-bible.html": "2aad7332737bbf3df58f8c4b0d52dfe6b4f1abf6904972573822f06159d1bbdc", "hosts.html": "1a8428e3a93352ccec8619f70860614e149ab4f22df7a588e86dc3c4083066f5", "joy-to-the-world-psalm-98.html": "61c4697e7eeb403e2947f6cc85b68a47a65b14353277902cc996961afb872aaf", "what-does-emmanuel-mean.html": "f71e35f91343ab576c7d0f029791bd793280f7d5bbd010e74f3ee44cf9a50d80", "bethlehem-micah-shepherd.html": "0cf23f825f6d04cad2c37972a7a25b04b326a67b3676c9439f618368e887ef90", "stage.css": "ed1704fbab024d20deb1f9510dfd13182ad318655e017125b8be3c75a452898b", "what-child-is-this-mary.html": "52bac27bfe805002cb17cc18d9760d9916eb7564dd02ff490aa2f896969b74fd", "how-many-wise-men.html": "76881ca96a510ecf77ca55a35287c3d9f42fc2607719684a034e5f05efa8a9de", "midnight-clear-angels-harps.html": "8d699fff15e49e06043ee844b9f227253b0f73f4052595c7abe3067084310a8c", "did-baby-jesus-cry.html": "8cf56adf72dd77ceaf168aaf766f9e4ac1038b21ec73b44968db4a31cd2d680a", "silent-night-shepherds.html": "face478e26ce556798f0b1d216910ae205e0f7e6c0459c8d83c743e3dbfc75b2", "feed.xml": "a95c680d551e941db0485bd9a438d80a78eaa8f04650d7fd94fcc1239dd3026d", "first-noel-shepherds-star.html": "9ed2d127f0a919632c93fbdb6bfc760ba7adf78162c60f4d76c6b2db67c4212f", "what-did-mary-know-gabriel.html": "976ed81d4aab884d8a977f5f108f035d16c6e36f80421cfb808e38d3bf7a8ce9", "did-it-snow-in-bethlehem.html": "420971eddc8fd52dd322b99232c0c4ad7b22c2de78347bb4c7dae6da3739da60", "god-rest-ye-merry-angel.html": "2e7dbe7c1715f31963fdf6070737a928092e6ff421970d0e9af83ece99a15d20", "clips/17.mp4": "488e524919756458fc028ce8740d7b3a799ca9dfa263d556f25e4edcd088ed26", "clips/12.mp4": "a0f52b3b32b634d0e7bf7a48206f6af4984a835d5cf5aff2d0b23fdc56e03588", "clips/05.mp4": "24c687e720e6fee203047397865e173e7d021406a736cc87e1a6824f7f8ccb56", "clips/03.mp4": "c08bc963f454030b11cb8a3d9e1c96b020471712d9110773ad68f6640f3bb6f8", "clips/17.jpg": "c9139d180d85ee4036778a37b856026cfb03546a764fa73de48cfeee19b8257a", "clips/11.jpg": "aefc3fc2b69f75a47d59514c05f36a8f3103896a76fd3eb4c1b1075b1e7bc750", "clips/02.mp4": "8976ee9bfbd9976283b36df22e03bdce5a3bd3fb4566c4f9dc59e29036a6d7de", "clips/06.mp4": "1edb201b0f55daacad7e36aa17d9e5b609acba800fca9294c3b0e121541a25b0", "clips/04.mp4": "f6aa9da96fe2c63a003fa2ccef49231ec9a50157f2ec6740ff0c2cb9c46bf6f3", "clips/14.mp4": "860916b105b603cd7e2e37e7c052b36538a487ed7c0f27cccfa5caa1d3a376ad", "clips/10.mp4": "4e3d734c6adc4f8fb8455e309d97394d2205ed25c5b0b0c94a0f1e6a33aa7df9", "clips/05.jpg": "7ff29eaac0fade968d2c9ba516f2d7bf14442f9c6e13f4b9d686ba0d16d31fd5", "clips/14.jpg": "cb47f8fc51e2c15a69c40ba04b75b76ef0f7e550f308fbd2c5e24f8c3acfa8c1", "clips/07.mp4": "01fbff499cf5bbd5c618ee142377c1582c808bd2ab71a92a1cd218a26277c0b5", "clips/18.mp4": "5a734ab25cbe11faf61bc0bed6827e6a3e329369a26a67082a0a8b976fcc64c8", "clips/04.jpg": "631f6b8eca8219209478028b680ef610dce09b5a9b7ceb7f151e142fd4ea7920", "clips/09.mp4": "ea861c67e98de8653d64e39a0035c4a54de219b77df3b18fe56ba72358a7ca81", "clips/15.mp4": "67c7510a763c9c42e869dea2b750c3199b3a4c841469ad86f687d154fff518e3", "clips/16.mp4": "e16cdae41c08308b7a22558f8254718104afd3c8430b89e1e598ed77e5facafa", "clips/12.jpg": "093b9080977fdadb13381d6f4be1bacaaa9864ebfc5d56d0f836ec74d14bffd2", "clips/02.jpg": "c157d3d8a68866c4cc5851cce1a88215fc65e310ce02a64e22a26e2485009ad9", "clips/01.mp4": "b0aa9dddbdec97eb0a0ed23d651b45a6064652142baa7e957704e7828fa58c42", "clips/06.jpg": "113e3088c6d97da0c726131d845260625da914d486047a18735fa8fcd9685e6e", "clips/16.jpg": "67f8aeaf9b3690060d14e80da93645a04ee4a7d6c55052bc4fa97bb6b3a3cddd", "clips/11.mp4": "3303d3b1950a02efa63fb9e9110358c9767262ca62f25e78887c9244eb4f4e5a", "clips/10.jpg": "6bcce4ba0baebd7a2f2c234415db3806b710014ba4a90ca4cac1cfaee6089b88", "clips/08.mp4": "9a3c90894ce0f010eb293776fe7ff5a3248c8afdbd9a3613e98efe4cb7ada586", "clips/09.jpg": "d30d79c2065f56b858cddbe8d74c2e1df3278636d5648974e67fdf31b50c7c49", "clips/07.jpg": "ab0cc100610d642fd1554f40956818532d9dd2df38c1b77b4d7ee82d7cfa55b6", "clips/01.jpg": "06c263bfd0522d88765eec070c1d01ea8f8899e212eacde546db329084c931ac", "clips/13.mp4": "b0ad3d43b40288312aca999e83301cbe841171b85dd3ecfa6ce8209ee8ea184c", "clips/08.jpg": "37ab7c527ac8a6640911ea4dc6c67d26cea7d07e295cdacf7f73739a7400199e", "clips/18.jpg": "3127973d0ca607ca24071c6ef6f9181cdf573e64eaff65c0579055235a61b1c3", "clips/15.jpg": "938321132034893bb542a63c231229c7519b88287fe26c243350ac28750a3250", "clips/03.jpg": "92e98068c1d5aa3a9b5192f53cb112bf43023ec154e21b3b630a2be0bff20b34", "clips/13.jpg": "56db6eedb9b9c6b7e9b9a6082b9c4473e0c659dfbcf7c833a51767360ee6f46f"}
+          senders=["name-that-hymn/round-02.html","name-that-hymn/round-11.html","name-that-hymn/round-09.html","name-that-hymn/round-10.html","name-that-hymn/","","name-that-hymn/round-08.html","name-that-hymn/round-05.html","name-that-hymn/round-03.html"]
+          def get(u):
+              req=Request(u,headers={'User-Agent':'HonestLittleApps-PublicCheck/1.0'})
+              with urlopen(req,timeout=15) as r:
+                  assert r.status==200 and r.geturl()==u and 'noindex' not in r.headers.get('X-Robots-Tag','').lower()
+                  return r.read()
+          def check(f):
+              url=base+('' if f=='index.html' else f)
+              for n in range(9):
+                  try:
+                      data=get(url+('?release='+str(n) if n else ''))
+                      assert hashlib.sha256(data).hexdigest()==hashes[f],url
+                      break
+                  except Exception:
+                      if n==8:raise
+                      time.sleep(9)
+              if f.endswith('.html'):
+                  s=data.decode()
+                  assert '<link rel="canonical" href="'+url+'">' in s and 'noindex' not in s
+                  if f=='hosts.html':
+                      assert s.count('class="kit"')==18 and 'influ.to/join/f2ccbc/' in s and 'id="partner"' in s
+                  else:
+                      links=re.findall('data-shop href="([^"]+)"',s)
+                      assert len(links)==(1 if f=='index.html' else 2)
+                      for a in links:
+                          b=urlparse(html.unescape(a))
+                          assert b.netloc=='apps.apple.com' and b.path=='/app/id6794772046'
+                          assert parse_qs(b.query)==dict(pt=['129123876'],ct=['fgCarolRead'],mt=['8'])
+                      assert 'Days 2–90 require Premium' in s
+                      if f!='index.html':assert s.count('class="pick"')==2 and '<video' in s
+                  print('Public and verified',url,flush=True)
+                  return url
+              if f=='feed.xml':assert len(ET.fromstring(data).findall('.//item'))==18
+          with ThreadPoolExecutor(max_workers=5) as pool:
+              pages=list(filter(None,pool.map(check,hashes)))
+          assert len(set(pages))==20
+          for n in range(12):
+              try:
+                  tail='?carols='+str(n) if n else ''
+                  main={x.text for x in ET.fromstring(get(root+'sitemap.xml'+tail)).findall('.//{*}loc')}
+                  assert set(pages)<=main
+                  for filename in senders:assert 'carol-check/' in get(root+filename+tail).decode()
+                  break
+              except Exception:
+                  if n==11:raise
+                  time.sleep(10)
+          print('Verified 60 public files including 18 video clips. Matches the site sitemap. Referring pages checked',len(senders))
+          key='22951b62ae5d49c39eaec1f664625328'
+          loc=root+key+'.txt'
+          assert get(loc).decode().strip()==key
+          urls=pages+[root+x for x in senders]
+          req=Request('https://api.indexnow.org/indexnow',data=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=loc,urlList=urls)).encode(),headers={'Content-Type':'application/json','User-Agent':'HonestLittleApps-publisher'})
+          with urlopen(req,timeout=20) as r:
+              assert r.status in (200,202)
+              note=f'IndexNow HTTP {r.status} for {len(urls)} pages'
+          print(note)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:print(note,*urls,sep=chr(10)+chr(10),file=summary)
+          PY
