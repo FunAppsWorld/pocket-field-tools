@@ -1,8 +1,8 @@
 'use strict';
 const el = id => document.getElementById(id);
 const param = new URLSearchParams(location.search).get('via');
-const channels = Object.assign(Object.create(null),{feed:'Read',men:'Men',pin:'Pin',player:'Play',friends:'Share',host:'Host',editor:'Edit',blog:'Post',partner:'Guide',mail:'Edit',social:'Social',arcade:'Play',group:'Group',puzzle:'Play'},{slowden:'Slow',lowtime:'Low',rando:'Rando',best:'Best',dailydles:'Dailies',daily:'Today',wordleverse:'Words',puzzled:'Puzzle',rssamp:'Read',dlelist:'List',orgdle:'Dle'});
-const sites={'slowden.com':'slowden','lowtimegames.com':'lowtime','rando.gg':'rando','pinterest.com':'pin','pinterest.ca':'pin','rssamp.com':'rssamp','bestdaily.games':'best','dailydles.com':'dailydles','todaysdailies.com':'daily','puzzled.online':'puzzled','wordleverse.net':'wordleverse','dlelist.com':'dlelist','dlegames.org':'orgdle'};
+const channels = Object.assign(Object.create(null),{feed:'Read',men:'Men',pin:'Pin',player:'Play',friends:'Share',host:'Host',editor:'Edit',blog:'Post',partner:'Guide',mail:'Edit',social:'Social',arcade:'Play',group:'Group',puzzle:'Play'},{slowden:'Slow',lowtime:'Low',rando:'Rando',best:'Best',dailydles:'Dailies',daily:'Today',wordleverse:'Words',puzzled:'Puzzle',rssamp:'Read',dlelist:'List',orgdle:'Dle',webplay:'Box',gggames:'GG',dles:'Dles'});
+const sites={'webplaybox.com':'webplay','gggames.cc':'gggames','dles.aukspot.com':'dles','mydailydle.com':'daily','slowden.com':'slowden','lowtimegames.com':'lowtime','rando.gg':'rando','pinterest.com':'pin','pinterest.ca':'pin','rssamp.com':'rssamp','bestdaily.games':'best','dailydles.com':'dailydles','todaysdailies.com':'daily','puzzled.online':'puzzled','wordleverse.net':'wordleverse','dlelist.com':'dlelist','dlegames.org':'orgdle'};
 let via='';
 try { via=sites[new URL(document.referrer).hostname.replace(/^(?:www|ca)\./,'')]||''; } catch {}
 const source=channels[param] && !['arcade','player','puzzle'].includes(param) ? param : via || (channels[param]?param:'');
