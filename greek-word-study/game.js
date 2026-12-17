@@ -5,7 +5,15 @@ const param=new URLSearchParams(location.search), via=param.get('via');
 const lane=standalone?'file':window.top!==window.self?'embed':['partner','arcade','peer','group','directory','feed','seminar','whatsapp','email'].includes(via)?via:topic<0?'daily':'study';
 let fromBox=false;
 try{fromBox=/^https:\/\/(www\.)?vibegamebox\.com\//i.test(document.referrer)}catch{}
-const sourceLane=fromBox?'vgb':lane;
+const incoming=(param.get('utm_source')||'').toLowerCase();
+const directoryLane=()=>{if(standalone)return '';
+ for(const host of ['qorble.com','listdle.com']){
+  if(incoming===host||incoming===host.split('.')[0])return host.split('.')[0];
+  try{if(new URL(document.referrer).hostname.replace(/^www\./,'')===host)return host.split('.')[0]}catch{}
+ }
+ return ''
+};
+const sourceLane=fromBox?'vgb':directoryLane()||lane;
 const campaign=sourceLane==='seminar'?'logosSeminar':'fg-switch-'+sourceLane;
 const appleQuery='?pt=129123876&ct='+encodeURIComponent(campaign)+'&mt=8';
 const resultStore='https://apps.apple.com/app/id6794772046?pt=129123876&ct='+encodeURIComponent(campaign+'-result')+'&mt=8';
