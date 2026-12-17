@@ -22,7 +22,8 @@ try {
  gameSpa=gameSpa || (ref.protocol==='https:' && ['gamespa.games','www.gamespa.games'].includes(ref.hostname))
  wordleverse=ref.protocol==='https:'&&['wordleverse.net','www.wordleverse.net'].includes(ref.hostname)
 } catch {}
-const channel=role?'vkHost'+x.n:gameSpa?'vkGameSpa':frame?'vkEmbed':via==='share'?'vkShare':via==='desk'?'vkDesk':via==='recall'?'vkRecall':daily?(wordleverse?'vkWordleverse':'vkDaily'):'vkStudy'
+const webAppsDirectory=via==='web-apps-directory'
+const channel=role?'vkHost'+x.n:gameSpa?'vkGameSpa':frame?'vkEmbed':via==='share'?'vkShare':webAppsDirectory?'vkWebApps':via==='desk'?'vkDesk':via==='recall'?'vkRecall':daily?(wordleverse?'vkWordleverse':'vkDaily'):'vkStudy'
 $$('.apple').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',channel);a.href=u.href;if(frame){a.target='_blank';a.rel='noopener'}})
 if(channel==='vkWordleverse') $$('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('from','verse-key-wordleverse');a.href=u.href})
 const id=daily?'d'+date:'s'+x.n+role, link=base+(daily?'?day='+date+'&via=share':x.slug+'?via=share')
@@ -73,7 +74,7 @@ function offerDayOne(){
  <a href="../through-the-screen/forged-daily-bible-for-men.html#day-one-preview">Preview Day 1</a></div>
  <small>iPhone &amp; iPad · No account needed. Days 2–90 are paid. Verse Key stays free.</small>`
  // Distinguish a friend-shared puzzle’s completed route from a direct daily visit.
- let campaign=gameSpa?'vkFinishSpa':via==='share'?'vkFinishShare':'vkFinish'
+ let campaign=gameSpa?'vkFinishSpa':via==='share'?'vkFinishShare':webAppsDirectory?'vkFinishWebApps':'vkFinish'
  try{
   const host=new URL(document.referrer).hostname
   if(['gamespa.games','www.gamespa.games'].includes(host))campaign='vkFinishSpa'
