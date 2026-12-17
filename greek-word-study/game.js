@@ -5,6 +5,7 @@ const param=new URLSearchParams(location.search), via=param.get('via');
 const lane=standalone?'file':window.top!==window.self?'embed':['partner','arcade','peer','group','directory','feed'].includes(via)?via:topic<0?'daily':'study';
 const campaign='fg-switch-'+lane;
 const appleQuery='?pt=129123876&ct='+encodeURIComponent(campaign)+'&mt=8';
+const resultStore='https://apps.apple.com/app/id6794772046?pt=129123876&ct='+encodeURIComponent(campaign+'-result')+'&mt=8';
 document.querySelectorAll('[data-apple]').forEach(a=>{
  const store=a.dataset.store;
  const base=store==='us'
@@ -43,10 +44,12 @@ function draw(focus){
 }
 function finish(){
  const count=historyCards.filter(x=>x.ok).length, marks=historyCards.map(x=>x.ok?'🟩':'🟧').join(''),w=data[deck[0][0]];
+ const missed=historyCards.find(x=>!x.ok),focusWord=missed?data[missed.i]:w;
  const review=historyCards.map(x=>{const v=data[x.i];return '<li>'+(x.ok?'✓ ':'Review · ')+'<a target="_blank" rel="noopener" href="'+base+v.slug+'.html?via='+lane+'#compare">'+v.name+' · '+v.refs[x.k]+'</a> — '+v.qs[x.k].a[0]+'</li>'}).join('');
  const title=topic<0?(practice?'Practice round':'Daily round · '+new Date(day*86400000).toISOString().slice(0,10)):w.name+' · Two readings';
  const share='Verse Switch · '+title+'\n'+marks+'  '+count+'/'+deck.length+'\n'+(topic<0?'Can you get five without looking them up?':w.hook)+'\n'+base+(topic<0?'':w.slug+'.html')+'?via=peer';
- $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">Take one action today</p><p>'+w.challenge+'</p><a target="_blank" rel="noopener" href="'+app+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">An English Bible plan for men on iPhone. A reading, an action and time to pray. Days 2–90 require Premium.</p></div>';
+ $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">Try this today · '+focusWord.name+'</p><p>'+focusWord.challenge+'</p><a target="_blank" rel="noopener" href="'+resultStore+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">FORGED is a daily Bible plan for men on iPhone and iPad. Start with Joshua 1:9, one act of courage and time to pray. Days 2–90 require Premium.</p><p><a target="_blank" rel="noopener" href="https://getforged.rork.app/forge">Preview the first day in your browser</a></p></div>';
+ if(typeof navigator!=='undefined'&&navigator.share){const send=document.createElement('button');send.textContent='Challenge a friend';send.onclick=async()=>{try{await navigator.share({title:'Verse Switch',text:share})}catch(e){if(e.name!=='AbortError')$('sharebox').textContent=share}};$('copy').after(send)}
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(share);$('sharebox').textContent='Score copied without spoilers.'}catch{$('sharebox').textContent=share}};
  $('again').onclick=()=>{start(true);moveFocus($('question'))};moveFocus($('end'));
 }
