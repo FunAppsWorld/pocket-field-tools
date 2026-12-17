@@ -22,10 +22,41 @@ try {
 } catch {}
 if(wordleverse) all('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('from','men-of-the-bible-wordleverse');a.href=u.href});
 function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',wordleverse?'mbWordleverse':'mb'+(tagged?via:embed?'embed':code));a.href=u})}
+// Keep existing referral campaigns intact. Give untagged study buttons a topic.
+const dailyActions = [
+  "Which task could you trust someone else to lead this week?",
+  "Whose work went unnoticed today? Thank them for one specific detail.",
+  "What fact would you speak up about if the room disagreed?",
+  "Who could you ask to stand beside you for a hard conversation?",
+  "How could you make room for someone to earn with dignity?",
+  "Who keeps asking the same question? Listen once more before you answer.",
+  "Who could use a regular seat at your table?",
+  "Whose advice have you dismissed because of their job title?",
+  "What do you need to see for yourself before offering a solution?",
+  "What small change could you test before asking others to commit?",
+  "Whose reputation could you protect by pausing before you speak?",
+  "What would it cost to repair a mistake you have already admitted?",
+  "Who deserves a second invitation, even with questions still open?",
+  "Whose work could you vouch for with a specific example?",
+  "Could you offer a correction in private today?",
+  "Who might need to hear that you are okay?",
+  "Who has quietly fallen out of touch? Make the first call.",
+  "What could you prepare before a stranger arrives?"
+];
+if (idx >= 0 && dailyActions[idx]) {
+  const button = $('aside a.store');
+  if (button) {
+    const intro = button.previousElementSibling;
+    if (intro && intro.tagName === 'P') {
+      intro.textContent = dailyActions[idx] + ' Start with Joshua 1:9 in FORGED, then choose one act of courage and take a minute to pray.';
+    }
+    button.textContent = 'Try Day 1 free on iPhone or iPad ↗';
+  }
+}
 function start(m){
 mode=m;round=0;correct=[];finished=false;
 order=idx>=0?[idx]:m==='daily'?daily.slice():shuffle(pool.slice(),true).slice(0,m==='teams'?6:18);
-tag(idx>=0?'study':m);
+tag(idx>=0?'Study'+pad(idx):m);
 all('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.mode===m)));
 show()
 }
