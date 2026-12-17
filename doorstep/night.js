@@ -12,6 +12,9 @@
  ['Who keeps these things and turns them over in her heart?',['Elizabeth','Anna','Mary'],2,'Luke 2:19 gives Mary a quiet response alongside the shepherds’ public praise in verse 20.']
  ];
  const by=id=>document.getElementById(id);
+ const store=new URL(by('practice').href);
+ store.pathname='/app/id6794772046';
+ by('practice').href=store.href;
  let at=0,points=0,locked=false;
  const show=()=>{
   const finished=at===cards.length;
@@ -39,7 +42,7 @@
    });
   }else{
    by('challenge').textContent=points+' / 9 on the Christmas round';
-   by('answer').textContent='Now think of someone who will be working on Christmas. What could you take off their plate before your next celebration?';
+   by('answer').textContent='Who will be working while you celebrate? Think of one person and offer something specific.';
    by('myScore').value='I got '+points+'/9 on the Luke 2 Christmas quiz. Which clue belongs to another Gospel? Try your round here: https://funappsworld.github.io/pocket-field-tools/doorstep/luke-2-christmas-bible-puzzle.html?via=game#play';
   }
   by('challenge').focus({preventScroll:true});by('round').scrollIntoView({block:'start'});
