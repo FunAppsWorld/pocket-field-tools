@@ -33,9 +33,17 @@
     get('comparison').hidden=!chosen.size;
     if(!chosen.size)return;
     const wrap=document.createElement('div');wrap.className='tablewrap';
+    wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','App comparison. Scroll across for all selections.');
     const table=document.createElement('table'),selected=[...chosen].map(id=>known.get(id));
     function row(cells,heading){const tr=table.insertRow();cells.forEach((x,i)=>{const cell=document.createElement(heading||i===0?'th':'td');if(heading||i===0)cell.scope=heading?'col':'row';if(typeof x==='string')cell.textContent=x;else cell.append(x);tr.append(cell);});}
+    table.style.setProperty('--chosen',String(selected.length));
     row(['Listing',...selected.map(el=>el.dataset.name)],true);
+    if(selected[0].querySelector('.scope')){
+      row(['Best for',...selected.map(el=>el.querySelector('.job').textContent)]);
+      row(['Download',...selected.map(el=>el.querySelector('.cost').textContent)]);
+      row(['Included',...selected.map(el=>el.querySelector('.base span').textContent)]);
+      row(['Optional extras',...selected.map(el=>el.querySelector('.extra span').textContent)]);
+    }
     const terms=[...selected[0].querySelectorAll('dt')].map(e=>e.textContent);
     terms.forEach((t,i)=>row([t,...selected.map(el=>el.querySelectorAll('dd')[i].textContent)]));
     row(['Store',...selected.map(el=>{const b=el.querySelector('.links').cloneNode(true);for(const a of b.querySelectorAll('a')){const u=new URL(a.href);u.searchParams.set('ct','fit-'+el.dataset.app+'-compare');a.href=u.href;}return b;})]);
@@ -43,13 +51,18 @@
     wrap.append(table);container.append(wrap);
   }
   function update(){
-    const q=get('query').value.trim().toLowerCase(),lim=get('size').value,os=get('ios').value,dev=get('device').value,price=get('price').value,lang=get('language').value;
+    const q=get('query').value.trim().toLowerCase().split(/[^a-z0-9À-ÿ]+/i).filter(Boolean),lim=get('size').value,os=get('ios').value,dev=get('device').value,price=get('price').value,lang=get('language').value;
     let count=0;
     for(const card of cards){
       const d=card.dataset;
-      card.hidden=!(!q||d.text.includes(q))||!!(dev&&!d[dev])||!!(os&&Number(d.ios)>Number(os))||!!(lim&&Number(d.size)>Number(lim))||!!(price&&((price==='free')!==(d.free==='true')))||!!(lang&&!d.languages.split('|').includes(lang));
+      card.hidden=!q.every(word=>d.text.includes(word))||!!(dev&&!d[dev])||!!(os&&Number(d.ios)>Number(os))||!!(lim&&Number(d.size)>Number(lim))||!!(price&&(price==='none'?d.iap!=='false':(price==='free')!==(d.free==='true')))||!!(lang&&!d.languages.split('|').includes(lang));
       if(!card.hidden)count++;
       const box=card.querySelector('input');box.checked=chosen.has(d.app);box.disabled=!box.checked&&chosen.size===3;
+    }
+    const jump=get('compare-now');
+    if(jump){
+      jump.hidden=!chosen.size;
+      jump.textContent=chosen.size===1?'View 1 selection':'Compare '+chosen.size+' apps';
     }
     get('empty').hidden=count>0;
     get('count').textContent=count+' of '+cards.length+' apps · '+chosen.size+' of 3 selected';
@@ -61,4 +74,10 @@
   get('reset').onclick=()=>{for(const k of filters)get(k).value='';update();};
   get('share').onclick=async()=>{const u=stateURL();u.searchParams.set('via','share');u.hash=chosen.size?'comparison':'find';try{await navigator.clipboard.writeText(u.href);get('share-msg').textContent='View link copied.';}catch{const el=get('share-url');el.value=u.href;el.hidden=false;el.focus();el.select();}};
   get('filters').hidden=false;update();
+  if(location.hash==='#comparison'&&chosen.size)get('comparison').scrollIntoView();
+  if(get('compare-now'))get('compare-now').onclick=e=>{
+    e.preventDefault();
+    get('comparison').focus({preventScroll:true});
+    get('comparison').scrollIntoView();
+  };
 })();
