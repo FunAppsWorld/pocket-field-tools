@@ -19,7 +19,7 @@
 <a href="#card">View the verse guide</a> · <a href="https://mensdailybibleplan.blogspot.com/2026/12/how-to-read-bible-verse-numbers-and.html">Practice with printable word cards</a>
 </section><aside id="card"><a href="reference.png"><img width="1000" height="1500" src="reference.png" alt="1 John is the book, 4 is the chapter and 18 is the verse. John 4:18 and 1 John 4:18 are in different books."></a><a href="reference.png" download>Save the reference card</a></aside></main><script>
 const source=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
-const campaign=source==='pinterest'?'fgRefPin':source==='blogger'?'fgRefArticle':'';
+const campaign=new Map([['pinterest','fgRefPin'],['blogger','fgRefArticle'],['bluesky','fgRefSky'],['wakelet','fgRefWake'],['flipboard','fgRefFlip']]).get(source);
 if(campaign){
  const link=document.querySelector('a.cta');
  const storeUrl=new URL(link.href);
