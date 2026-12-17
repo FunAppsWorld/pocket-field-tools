@@ -19,6 +19,7 @@ let w=speed();
 document.querySelectorAll('[data-words]').forEach(el=>el.textContent=duration(+el.dataset.words,w));
 if(!book){let size=Number($('minutes').value)*w;let r=window.list.filter(x=>x[2]<=size);$('count').textContent=r.length+' chapters fit. These come closest to your time limit.';$('pick').innerHTML=r.sort((a,b)=>b[2]-a[2]).slice(0,8).map(([name,url,n])=>'<a href="'+url+'">'+name+' · '+duration(n,w)+'</a>').join('');return}
 let c=book.chapters[Number($('chapter').value)-1],n=sum(c.w),parts=divide(c,Math.min(+$('readers').value,c.w.length));
+document.querySelectorAll('[data-cardbox]').forEach(box=>{box.hidden=Number(box.dataset.cardbox)!==c.n});
 $('reading').textContent=book.name+' '+c.n+' · '+duration(n,w);
 $('words').textContent=n+' words · '+c.w.length+' verse entries'+(c.nums?' · Verse numbering has a gap in this edition.':'');
 let lines=parts.map(([a,b,n],i)=>'Reader '+(i+1)+' · '+(a===b?'verse '+a:'verses '+a+'–'+b)+' · '+duration(n,w));
