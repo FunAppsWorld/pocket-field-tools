@@ -4,7 +4,7 @@
 
 ## Distribution receipts
 
-One public listing, six editorial receipts. Some publishers have covered other projects before. Do not submit again. No claim of search ranking, recruited affiliates, referral payments or downloads.
+One public listing, eight editorial receipts. Some publishers have covered other projects before. Do not submit again. No claim of search ranking, recruited affiliates, referral payments or downloads.
 
 - [Sharely Design](https://sharely.awpge.com/link?id=sh_61d30263a088) · Public in Explore. The individual listing has a working Visit Link to the collection.
 - [ForRSS](https://forrss.com/submit-feed) · Arts & Design. The editor queue acknowledged the titled feed.
@@ -14,11 +14,16 @@ One public listing, six editorial receipts. Some publishers have covered other p
 - [Broken Defaults](https://brokendefaults.com/submit/) · The site acknowledged a suggestion describing the tested row, cloth and personalization controls. Reply via My tickets.
 - [IAS Creator](https://iascreator.iasdigitalsolutions.site/submit) · Design & Creative. The free submission returned a review confirmation.
 
-No confirmation appeared for Craftisle or NoSignupTools. RSS.mobi could read the entries but returned a save error. Do not automatically resubmit. The primary FORGED app already had a FindUpApp listing and an earlier faith.tools receipt.
+- [Gospel.to](https://gospel.to/submit) · Acknowledged for web app review. The submission was for the standalone free bookmark tool. The earlier native app entry was left alone.
+- [FidesHunt](https://fideshunt.com/submit?track=product) · Its search found no matching Stitch & Read entry. A maintainer will review the free product under Bible & Study and Devotionals. The description discloses the optional, separate iOS app.
+
+Htrd already had the site. Excluded from this count. No confirmation appeared for Craftisle or NoSignupTools. RSS.mobi could read the entries but returned a save error. Do not automatically resubmit. The primary FORGED app already had a FindUpApp listing and an earlier faith.tools receipt.
 
 ## Publication checks
 
 [Site deployment](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50054015478) · [Verified 38 pages and IndexNow response](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50054016878) · [18 contextual links](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50056051781).
+
+The [desktop and gift update](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50058372269) is visible on the public site. The QR image loaded, the primary Day 1 button linked to Apple, and the star gift reading linked directly to app 6794772046 with fgStitchgift. All 19 QR codes decoded at three test sizes.
 
 IndexNow responded HTTP 200 for 38 verified canonical URLs. This response confirms delivery only. The 18 contextual links are on existing pages of the same site. Apple campaign names begin with fgStitch. Source markers cover web, gift, guide, host, share, rss and desktop QR. The web storefront opened FORGED. Campaign parameters were present in the outbound link but absent from the final browser address. Apple attribution is unconfirmed. Creator credit requires a valid partner link or code from [InfluTo](https://influ.to/join/f2ccbc/forged-daily-bible-for-men-creator-partner-program). Ordinary codes and Apple links are direct.
 
