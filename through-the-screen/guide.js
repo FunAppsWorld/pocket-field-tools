@@ -75,7 +75,9 @@
   const peer = params.get('from') === 'screen-share' && sharedScreen;
   const campaign = peer ? 'sg-screen-peer' : embed ? 'sg-embed' : tracked[params.get('from')] || 'sg-guide';
   document.querySelectorAll('[data-store]').forEach(a => {
-    const u = new URL(a.href); u.searchParams.set('ct',campaign); a.href = u.href;
+    const u = new URL(a.href);
+    if (campaign === 'sg-guide' && u.pathname.endsWith('/id6794772046') && u.searchParams.get('ct') === 'fg-ten-min-hero') return;
+    u.searchParams.set('ct',campaign); a.href = u.href;
   });
   document.querySelectorAll('[data-copy]').forEach(b => {
     b.hidden = false;
