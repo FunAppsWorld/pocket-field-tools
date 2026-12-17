@@ -9,6 +9,18 @@ const page=await ctx.newPage();
 const errors=[];
 page.on('pageerror',e=>errors.push(e.message));
 try {
+  // RSSAmp retains the article query but removes the URL fragment.
+  const exercise=new URL('../verse-key/listen-and-repeat.html?via=reading-desk',root);
+  for(const [suffix,ref] of [['','Romans 12:15'],['#v=3','James 1:19'],['&v=7','Proverbs 15:1']]){
+    await page.goto(exercise.href+suffix);
+    await page.waitForFunction(ref=>document.getElementById('choice')?.selectedOptions[0]?.textContent===ref,ref,{timeout:5000});
+    const store=new URL(await page.locator('#install').getAttribute('href'));
+    assert.equal(store.origin,'https://apps.apple.com');
+    assert.equal(store.pathname,'/app/id6794772046');
+    assert.equal(store.searchParams.get('ct'),'fgVerseLoop');
+    assert.equal(store.searchParams.get('ppid'),'baea0fdf-c542-4dbf-8c03-fddb1ea59da4');
+  }
+  console.log('PASS reader without fragment, verse overrides and FORGED beginner product page');
   const all=fs.readdirSync('reading-desk');
   let count=0;
   for(let start=0;start<all.length;start+=5){
