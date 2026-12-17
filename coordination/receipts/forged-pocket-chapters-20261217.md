@@ -50,3 +50,15 @@ The 19 free weeks each contain seven Bible references and seven original writing
 ## Read-only follow-up
 
 Check publication status and search discovery first. Apple campaign groups are fgFoldRead for standard visits, fgFoldHost for invitations, fgFoldPrint for paper, fgFoldShare for sharing, fgFoldPress for editorial links and fgFoldFeed for feeds. These are channel labels. Track first downloads, paid starts, renewals and creator participation separately. Exclude tests. Keep private results and correspondence off public pages. Do not change a listing or send follow-ups as part of a measurement check.
+
+## December 17 · additional syndication
+
+The following three feeds were accepted by RSSAmp. The initial crawl exposed ten articles per feed. Each title below opens an example.
+
+- [Pocket Chapters](https://rssamp.com/pocket-chapters-rubberducked-chatgpt-site) · [Before you hit send](https://rssamp.com/pocket-chapters-rubberducked-chatgpt-site/read?p=https%3A%2F%2Fpocket-chapters.rubberducked.chatgpt.site%2Fanger-bible-journal%2F)
+- [Game Day](https://rssamp.com/funappsworld-github-io) · [Who packed the cones after the lights went out?](https://rssamp.com/funappsworld-github-io/read?p=pc-leadership-17dec26)
+- [Before the Scroll](https://rssamp.com/funappsworld-github-io-2) · [Which gets your first thumbprint tomorrow?](https://rssamp.com/funappsworld-github-io-2/read?p=pc-self-control-17dec26)
+
+[Public link check](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/50125759787/job/154559529800) matched 30 reader links to 29 distinct destinations. Twelve led to Pocket Chapters, including two different articles that reach the same leadership week. The remaining 18 led to other guides. All destination pages linked to Apple app 6794772046. These are article links on a single platform. Do not infer reader counts or installs.
+
+A free Pocket Chapters entry was submitted to PostLaunchKit for editorial review. Please check for a publication before attempting a second submission. No submission was made to MeWebLink.
