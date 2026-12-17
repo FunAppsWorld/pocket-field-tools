@@ -1,0 +1,118 @@
+name: Two Cups family call guide publication check
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/forged-grandparent-calls-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify the public pages, all reader notes and sitemap
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          import os,json,time,concurrent.futures
+          root='https://funappsworld.github.io/pocket-field-tools/'
+          new='grandparent-calls/'
+          paths=["sitemap.xml","practice-shelf/activities/forged/three-mornings-with-the-same-bible-passage.html","second-line/christmas-card-for-grandpa.html","one-in-100/long-distance-dad.html","christmas-table/father-child-bible-walk.html","christmas-table/readings.xml","second-line/feed.xml","one-in-100/feed.xml"]
+          def check(k):
+              try:
+                  url=root+k
+                  with urlopen(Request(url+'?verify='+os.environ['GITHUB_SHA'][:11],headers={'User-Agent':'HonestLittleApps-SiteCheck'}),timeout=16) as r:
+                      assert r.status==200 and r.geturl().split('?')[0]==url
+                      data=r.read()
+                  if k=='sitemap.xml': assert sum(1 for i in ET.fromstring(data).iter() if i.text==root+new)==1
+                  elif k.endswith('.xml'): assert sum(new in i.text for i in ET.fromstring(data).findall('channel/item/link'))==1
+                  elif k in paths: assert b'grandparent-calls/?card=' in data
+                  else:
+                      file=Path('copy', k if k!=new else k+'index.html')
+                      file.parent.mkdir(exist_ok=True,parents=True)
+                      file.write_bytes(data)
+                      if k==new:
+                          assert ('rel="canonical" href="'+url+'"').encode() in data and data.count(b'<article id=')==18 and b'noindex' not in data
+                      if k.endswith('.png'):assert data.startswith(b'\x89PNG')
+                  print('HTTP 200',k,len(data),flush=True)
+                  return True
+              except Exception as e:
+                  print('Pending',k,type(e).__name__,flush=True)
+                  return False
+          todo=paths+[new+f for f in ['','call.js','call.css','two-cups.png']]
+          for _ in range(7):
+              with concurrent.futures.ThreadPoolExecutor(4) as ex:
+                  todo=[p for p,ok in zip(todo,ex.map(check,todo)) if not ok]
+              if not todo: break
+              time.sleep(13)
+          assert not todo,todo
+          Path('urls.json').write_text(json.dumps([root+p for p in [new]+paths[1:5]]))
+          PY
+      - name: Test the isolated copy on phones and desktop without counting visits
+        run: |
+          python3 -m pip install --quiet playwright==1.56.0
+          python3 -m http.server 8181 --directory copy --bind 127.0.0.1 >/dev/null 2>&1 &
+          python3 - <<'PY'
+          import shutil
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import urlsplit,parse_qs
+          with sync_playwright() as p:
+              b=p.chromium.launch(executable_path=shutil.which('google-chrome'))
+              t=b.new_page(permissions=['clipboard-read','clipboard-write'])
+              t.set_default_timeout(3000)
+              errs=[]
+              t.on('pageerror',lambda e:errs.append(str(e)))
+              base='http://127.0.0.1:8181/grandparent-calls/'
+              t.goto(base)
+              cards=t.locator('#all article').evaluate_all('els=>els.map(e=>[e.id,e.querySelector("p").textContent])')
+              assert len(cards)==18 and len(set(c[0] for c in cards))==18
+              for i,(slug,line) in enumerate(cards):
+                  w=[320,390,768,1280][i%4]
+                  t.set_viewport_size(dict(width=w,height=810))
+                  key,ct=[('editor','Editors'),('group','Readers'),('read','Readers'),('tool','Tools'),('family','Family'),('x','Home')][i%6]
+                  t.goto(base+'?card='+slug+'&via='+key+'#pick')
+                  assert t.locator('#line').text_content()==line
+                  assert t.evaluate('document.documentElement.scrollWidth')<=w
+                  a=urlsplit(t.locator('#apple').get_attribute('href'))
+                  assert a.hostname=='apps.apple.com' and a.path=='/app/id6794772046'
+                  assert parse_qs(a.query)=={'ppid':['baea0fdf-c542-4dbf-8c03-fddb1ea59da4'],'ct':['fgCall'+ct],'pt':['129123876'],'mt':['8']}
+                  t.locator('#share').click()
+                  t.locator('#notice').get_by_text('Link copied.',exact=False).or_(t.get_by_text('Link copied.',exact=False)).first.wait_for()
+                  assert t.evaluate('navigator.clipboard.readText()')=='https://funappsworld.github.io/pocket-field-tools/grandparent-calls/?card='+slug+'&via=family#pick'
+                  t.locator('#copy').click()
+                  t.get_by_text('Words copied.',exact=False).wait_for()
+                  assert t.evaluate('navigator.clipboard.readText()')==line[1:-1]
+                  t.locator('#next').click()
+                  assert t.locator('#line').text_content()!=line
+                  print('Playable',slug,w,'px',ct,flush=True)
+              t.goto(base+'?card=invalid&via=invalid')
+              assert t.locator('#heading').inner_text()=='What disappeared?'
+              for button in ['video','phone','voice']:
+                  t.locator('button[data-kind="'+button+'"]').click()
+                  assert t.locator('button[aria-pressed=true]').get_attribute('data-kind')==button
+              t.locator('#theme').select_option('story')
+              assert 'Christmas' in t.locator('#line').text_content()
+              t=b.new_page(java_script_enabled=False)
+              t.goto(base)
+              t.locator('#all summary').click()
+              assert t.locator('#all article:visible').count()==18
+              assert not errs,errs[:2]
+              print('18/18, 4 widths, 6 campaign inputs, next and copy buttons, invalid input and no-script versions passed')
+              b.close()
+          PY
+      - name: Notify IndexNow of new and updated HTML after verification
+        run: |
+          python3 - <<'PY'
+          import json
+          from urllib.request import Request,urlopen
+          key='22951b62ae5d49c39eaec1f664625328'
+          file='https://funappsworld.github.io/pocket-field-tools/'+key+'.txt'
+          with urlopen(file,timeout=15) as r:assert r.read().decode().strip()==key
+          urls=json.load(open('urls.json'))
+          data=dict(host='funappsworld.github.io',key=key,keyLocation=file,urlList=urls)
+          with urlopen(Request('https://api.indexnow.org/indexnow',data=json.dumps(data).encode(),headers={'Content-Type':'application/json','User-Agent':'HonestLittleApps-Publisher'}),timeout=25) as r:
+              assert r.status in (200,202)
+              print('IndexNow HTTP',r.status,'for',len(urls),'canonical URLs')
+          PY
