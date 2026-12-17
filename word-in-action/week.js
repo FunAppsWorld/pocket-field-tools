@@ -14,7 +14,7 @@ all('.choices button').forEach((b,i)=>b.onclick=()=>{
  all('.choices button').forEach(el=>el.setAttribute('aria-pressed',el===b?'true':'false'));
  const box=$('answers');box.replaceChildren();
  const p=document.createElement('p');p.className='note';p.textContent='Choose the line that sounds most familiar.';box.append(p);
- words.slice(i*3,i*3+3).forEach(el=>{const link=document.createElement('a');link.href=el.href;link.textContent=el.querySelector('span').textContent+' → '+el.querySelector('strong').textContent;box.append(link)});
+ words.slice(i*3,i*3+3).forEach(el=>{const link=document.createElement('a');link.href=el.href;link.textContent=el.querySelector('span').textContent+' '+el.querySelector('strong').textContent;box.append(link)});
  box.scrollIntoView({block:'nearest'});
 });
 if($('days')){
