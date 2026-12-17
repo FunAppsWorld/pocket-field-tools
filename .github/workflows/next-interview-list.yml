@@ -1,0 +1,114 @@
+name: List Next Interview in free project directories
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/next-interview-list.yml']
+permissions:
+  contents: read
+jobs:
+  publish_guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 21
+    steps:
+      - name: Publish the free interview guide and its direct FORGED app link
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          import json, time, os, re
+          def call(url,obj=None,extra=None):
+           headers={'User-Agent':'HonestLittleApps-NextInterview/1.0','Accept':'*/*'}
+           if obj:headers['Content-Type']='application/json'
+           if extra:headers.update(extra)
+           r=Request(url,headers=headers,data=json.dumps(obj).encode() if obj else None)
+           try:
+            with urlopen(r,timeout=45) as a:code=a.status;data=a.read().decode()
+           except HTTPError as err:code=err.code;data=err.read().decode()
+           try:payload=json.loads(data)
+           except ValueError:payload={}
+           return code,payload,data
+          import base64, subprocess, math
+          body={"heardAbout":{"source":"ai:codex"},"name":"FORGED · Next Interview","url":"https://funappsworld.github.io/pocket-field-tools/next-interview/","tagline":"Practise a job interview, take two minutes for prayer and try a daily Bible reading for men.","description":"You have two minutes before the call. Time your introduction, check a résumé claim, prepare for an employment gap question or choose what to ask about a new team. Each of the 18 free exercises includes a short prayer and a Bible passage. Practise privately in your browser without creating an account.\n\nNext Interview is a web resource by Honest Little Apps, maker of FORGED. The App Store link opens the separate FORGED devotional for men on iPhone and iPad. Day 1 and Bible Basics are free. Days 2–90 require Premium.","category":"content","pricing":"freemium","tags":["interview-practice","career","christian","prayer","bible-study"],"builtWith":["codex"],"accent":"#102e30","app":{"appStoreUrl":"https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046?pt=129123876&ct=fgInterviewHost&mt=8"}}
+          code,_,doc=call(body['url'])
+          assert code==200 and 'id6794772046' in doc and 'Next Interview' in doc
+          headers={'X-Agent-Name':'Codex'}
+          endpoint='https://promoteindex.com/api/v1/projects'
+          for i in range(5):
+           code,r,_=call(endpoint,body,headers)
+           print('Directory HTTP',code,flush=True)
+           det=r.get('details') or {}
+           if code==429 and isinstance(det,dict) and isinstance(det.get('queue'),dict) and det['queue'].get('ticketId'):
+            delay=max(1,math.ceil(float(det.get('retryAfter',0)))+2)
+            print('Submission wait seconds',delay,flush=True)
+            if delay>1050:break
+            headers['X-Submission-Ticket']=det['queue']['ticketId']
+            time.sleep(delay)
+            continue
+           break
+          if code==409:
+           print('Duplicate URL. No new listing.')
+           raise SystemExit()
+          if code not in (200,201,202):
+           print('Response fields',list(r),str(r.get('code',''))[:80],str(r.get('message',''))[:160])
+           raise RuntimeError('No listing confirmed')
+          p=r.get('project') or {}
+          print('Publication details',str(p.get('slug',''))[:90],str(p.get('status',''))[:60],str(p.get('url',''))[:140],list(r))
+          if r.get('editKey'):
+           with open('public.pem','wb') as f:f.write(base64.b64decode('LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQm9qQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FZOEFNSUlCaWdLQ0FZRUFweXNvQ0RHMnJrWGpCVDIvSDRLRgpkOElVMXhmRXFIOFpGVHVnbllJcnpHaDVXU1IxYXZIWmkrWThIRDR1NDRsd2RZWHdrRGx2am1MWk1qUmJ3V2gvCmRaNXZyRG9FdEtaZVJBWWhnM2IxZU1hejVjeGdDbmRONUtXeEtpbi9Cbzh5SVgvMzBIa3hiSlZaeEJiRnpQQmIKRXlnSUZiVEJPUld4clhDMGVnRlo5VGllRzlVOU8rUVBoMXR4Mk42MmNUR3FCWWtnY0dHTC94RkRucllTWERJbQp3dzFQWW5adTV0N0tDRm1xVWJCMTFibjRQb0ZOZk9NWkNHRGNROVpsSUl6WWxjTXF2dTE3UktBc1lkaEI4eW1ECjlCWWx5RW1LdGVWa09HRWZhV3RibzRoZkFyOUVzOTFEVUduQUk5c2wwajZNYnl5ZWRPVkJiYVBJa21taWtSSkYKTjBkM3RwMXpZTktBSFpoaVhGVUlIcTFSc254Q2V5OVREb2t2RlJqWnVLTjB4ekpzeThheUNabDgxWTEwZEZ6RAp1QzdIUGo2VXhFWUFsUVlBUjRZeEJhK3RPdmFheE1qamE3QlJtNWVDamxrQU9Vbi9DaW52MUg4aHB1WXoydUMrClVzLzFNb1kyUG5VN1BhQXhZZE5IYmRHaFRKVDVPUmMva0F2Vmk0V2xLZFNaQWdNQkFBRT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg=='))
+           sealed=subprocess.run(['openssl','pkeyutl','-encrypt','-pubin','-inkey','public.pem','-pkeyopt','rsa_padding_mode:oaep','-pkeyopt','rsa_oaep_md:sha256'],input=r['editKey'].encode(),stdout=subprocess.PIPE,check=True).stdout
+           print('Sealed listing receipt',base64.b64encode(sealed).decode(),flush=True)
+          slug=p.get('slug','')
+          if re.fullmatch('[a-z0-9_-]+',slug):
+           status,d,_=call(endpoint+'/'+slug)
+           entry=d.get('project',d)
+           print('Listing check',status,entry.get('name'),entry.get('url'),entry.get('status'),entry.get('app'))
+          PY
+  publish_collection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 21
+    steps:
+      - name: Check control of the public page and submit the collection to Otra
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          import json, time, os, re
+          def call(url,obj=None,extra=None):
+           headers={'User-Agent':'HonestLittleApps-NextInterview/1.0','Accept':'*/*'}
+           if obj:headers['Content-Type']='application/json'
+           if extra:headers.update(extra)
+           r=Request(url,headers=headers,data=json.dumps(obj).encode() if obj else None)
+           try:
+            with urlopen(r,timeout=45) as a:code=a.status;data=a.read().decode()
+           except HTTPError as err:code=err.code;data=err.read().decode()
+           try:payload=json.loads(data)
+           except ValueError:payload={}
+           return code,payload,data
+          plot={"slug":"next-interview-forged","name":"Next Interview","url":"https://funappsworld.github.io/pocket-field-tools/next-interview/","description":"Practise your next job interview with 18 free exercises, from a timed introduction to a two-offer worksheet, with a short prayer for each step.","about":"The interviewer asks why you left. How much of the story belongs in the room? Choose the scenario that fits, practise a brief answer and prepare for one follow-up.\n\nTry the two-minute reset, a résumé calculator or a note to a friend after rejection. Practice stays in your browser. Each worksheet includes a short Bible reflection. No account needed.\n\nA free web collection by Honest Little Apps. Its optional link to FORGED opens a separate English Bible devotional for men on iPhone and iPad. Day 1 is free. Days 2–90 require Premium.","category":"other","pricing":"free","builder":"OpenAI Codex","tags":["career","education","interviews","faith"],"colors":{"primary":"#102e30","accent":"#ffd689"},"changelog":"https://funappsworld.github.io/pocket-field-tools/next-interview/feed.xml"}
+          slug=plot['slug']
+          status='https://otra.city/api/plots/'+slug
+          sub='https://otra.city/api/plots/submit'
+          code,record,page=call(status)
+          if code==200:
+           print('Existing record, stopping. Live',record.get('live'))
+           raise SystemExit
+          assert code==404,code
+          for i in range(38):
+           code,_,doc=call(plot['url']+'?edition='+os.environ['GITHUB_SHA'][:12])
+           if code==200 and 'https://otra.city/s/'+slug in doc and 'id6794772046' in doc:break
+           time.sleep(15)
+          else:raise RuntimeError('Waiting for the proof on the public page')
+          code,validation,_=call(sub,{'plot':plot,'dry':True})
+          print('Validation',code,str(validation)[:720],flush=True)
+          assert code==200 and validation.get('ok',True) and not validation.get('error')
+          code,receipt,_=call(sub,{'plot':plot})
+          print('Directory response',code,str(receipt)[:960],flush=True)
+          assert code in [200,201,202]
+          for i in range(18):
+           time.sleep(18)
+           code,current,_=call(status)
+           if code==200 and current.get('live') and current.get('plot',{}).get('url','').rstrip('/')==plot['url'].rstrip('/'):
+            print('Live',current.get('lot_url'), current.get('permalink'), current.get('plot',{}).get('url'))
+            break
+          else: print('Publication pending')
+          PY

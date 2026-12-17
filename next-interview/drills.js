@@ -25,7 +25,7 @@ let share=here.href+'?via=reader'+(tag?'#via='+tag:'');
 if(tag||campaign==='fgInterviewHost'){
  document.querySelectorAll('a.keep').forEach(a=>{let u=new URL(a.href);if(u.origin===here.origin&&u.pathname.startsWith(here.pathname.split('next-interview/')[0]+'next-interview/')){if(tag)u.hash='via='+tag;else u.search='?via=reader';a.href=u.href}});
 }
-if(tag){$('store').href=base+tag;$('store').rel='sponsored noopener noreferrer';$('store').textContent='Try Day 1 through InfluTo ↗';$('disclosure').hidden=false;$('qr').hidden=true;}
+if(tag){$('store').href=base+tag;$('store').rel='sponsored noopener noreferrer';$('store').textContent='Try Day 1 through InfluTo ↗';$('disclosure').hidden=false;$('qr').hidden=true;$('card').hidden=true;}
 else if(source){let l=new URL($('store').href);l.searchParams.set('ct',campaign);$('store').href=l.href;}
 const lines=()=>(tag?sponsor+'\n':'')+$('share').dataset.line+'\n'+share;
 copy($('share'),lines);
