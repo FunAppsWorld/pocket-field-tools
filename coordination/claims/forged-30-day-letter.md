@@ -1,4 +1,5 @@
-# The 30-day letter • FORGED 6794772046 • 17 Dec 2026
-Reserve 30-day-letter/ for a Joshua 1:9 writing exercise to reopen in a month. Bridge a New Year letter audience to an actual question from men's daily Bible practice. Keep the text on the device. Include a blank group invitation, personal file, and calendar reminder without personal text. No email list. Keep existing articles and Apple links intact.
-Scope: add a relevant option to the year-end Evening Light prayer, Prayer Paths New Year walk, Joshua 1:9 wallpaper and Second Line New Year invitation. One original journal prompt for Pinterest and one new community post where accessible. Check distribution ledgers before posting. No direct outreach. 
-Primary metric: attributable Apple first-time downloads through fgLetter30, pooled across deliveries, 18–31 Dec vs a new code without a prior audience. Baseline count and denominator for this route unavailable. Compare web referrals and total downloads against Dec 3–16 after excluding self-tests where possible. A minimum of 5 reportable first-time downloads warrants replication, not proof of lift. Check delivery Dec 19, outbound clicks Dec 24, downloads Dec 31 and downstream quality Jan 14. No inference from missing rows.
+# The 30-Day Letter · December 17, 2026
+
+[Write a letter](https://funappsworld.github.io/pocket-field-tools/30-day-letter/) · [Lead a group](https://funappsworld.github.io/pocket-field-tools/30-day-letter/#group) · [Read three replies](https://funappsworld.github.io/pocket-field-tools/30-day-letter/ask-for-help.html)
+
+A free writing exercise from Honest Little Apps. The separate FORGED app offers a free first day. Days 2–90 require Premium.

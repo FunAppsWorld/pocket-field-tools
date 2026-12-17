@@ -140,7 +140,7 @@ $('start').onclick=()=>{
 }
 $('reset').onclick=reset
 function mode(){
- const group=location.hash==='#group'
+ const group=location.hash==='#group'||(!location.hash&&query.get('via')==='table')
  $('group').hidden=!group;$('writer').hidden=group
  $('hostLink').href=group?'#writer':'#group'
  $('hostLink').textContent=group?'Write a letter':'Lead a group'

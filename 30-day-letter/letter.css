@@ -82,3 +82,4 @@ input{max-width:100%;width:100%;margin-top:.6rem}
 @media(max-width:365px){.themes button{padding:.42rem .5rem;font-size:.82rem}.brand img{display:none}.sheet{padding:1.25rem 1rem}.clock{gap:.3rem}#clock{margin:0 .44rem 0 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .promptCard{max-width:100%;height:auto}.sheet{scroll-margin-top:1rem}#notice{color:var(--red)}
+.early{font-weight:650;font-size:.94rem;color:var(--accent)}#app{scroll-margin-top:1rem}
