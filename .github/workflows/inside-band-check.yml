@@ -1,0 +1,63 @@
+name: Check Inside the Band layouts and gift counts
+on:
+  push:
+    branches: [main]
+    paths: ['inside-the-band/**', '.github/workflows/inside-band-check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: inside-the-band
+      - name: Test the local gift pages in Chrome
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright-core'
+          import fs from 'node:fs'
+          import assert from 'node:assert/strict'
+          import {pathToFileURL} from 'node:url'
+          const root='inside-the-band/'
+          const pages=fs.readdirSync(root).filter(f=>f.endsWith('.html'))
+          assert.equal(pages.length,39)
+          const browser=await chromium.launch({channel:'chrome',headless:true})
+          try{
+            const page=await browser.newPage({viewport:{width:375,height:812}})
+            const errors=[]
+            page.on('pageerror',e=>errors.push(String(e)))
+            let n=0
+            for(const file of pages){
+              await page.goto(pathToFileURL(root+file).href+'?via=pin')
+              const width=await page.evaluate(()=>document.documentElement.scrollWidth)
+              assert(width<=375,file+' overflows by '+(width-375))
+              assert((await page.locator('[data-app]').first().getAttribute('href')).includes('id6794772046?pt=129123876&ct=fgGiftSocial'))
+              if(file.includes('-bible-engraving')){
+                for(const b of await page.locator('[data-try]').all()){
+                  await b.click()
+                  assert(await page.locator('#copy').isEnabled(),file)
+                  n++
+                }
+                await page.locator('#words').fill('A'.repeat(101))
+                assert(await page.locator('#copy').isDisabled(),file)
+              }
+              if(file==='creators.html'){
+                const kits=await page.locator('option').all()
+                assert.equal(kits.length,18)
+                await page.locator('#code').fill('EXAMPLE')
+                for(let i=0;i<18;i++){
+                  await page.locator('#format').selectOption({index:i})
+                  const draft=await page.locator('#draft').inputValue()
+                  assert(draft.startsWith('Ad · I earn a commission')&&draft.includes('https://influ.to/forged/EXAMPLE'))
+                }
+              }
+            }
+            assert.deepEqual(errors,[])
+            assert.equal(n,54)
+            console.log('PASS 375px width across 39 pages, 54 inscriptions, 18 overflow rejections and 18 disclosed affiliate formats.')
+          }finally{await browser.close()}
+          JS
