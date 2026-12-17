@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-paper-or-phone-after-build-20261216.txt"
       - "coordination/indexnow-paper-or-phone-20261216.txt"
       - "coordination/indexnow-forged-advent90-20261216.txt"
       - "coordination/indexnow-forged-jamesweek-live-20261216.txt"
@@ -343,6 +344,7 @@ jobs:
               "coordination/indexnow-forged-prayerpaths-20261216.txt": set(["prayer-paths/forged-free-vs-premium.html","prayer-paths/birdsong.html","prayer-paths/riverbank.html","prayer-paths/rainwater.html","prayer-paths/park-bench.html","prayer-paths/street-trees.html","prayer-paths/bus-stop.html","prayer-paths/garden-gate.html","prayer-paths/night-sky.html","prayer-paths/doorstep.html","prayer-paths/winter-light.html","prayer-paths/bread.html","prayer-paths/shared-path.html","prayer-paths/seeds.html","prayer-paths/stone-path.html","prayer-paths/flowers.html","prayer-paths/orchard.html","prayer-paths/city-square.html","prayer-paths/new-year.html","prayer-paths/index.html"]),
               "coordination/indexnow-wisdom31-20261216.txt": set(["daily-proverbs/index.html","open-chapter/proverbs.html","index.html"]),
               "coordination/indexnow-forged-tenmin-20261216.txt": set(["through-the-screen/forged-daily-bible-for-men.html"]),
+              "coordination/indexnow-paper-or-phone-after-build-20261216.txt": set(["say-the-verse/paper-bible-vs-app.html"]),
               "coordination/indexnow-paper-or-phone-20261216.txt": set(["say-the-verse/paper-bible-vs-app.html"]),
               "coordination/indexnow-nativity-props-20261216.txt": set(["five-left/nativity-props.html"]),
               "coordination/indexnow-forged-quizskit-hubs-20261216.txt": set(["five-left/index.html","sound-cues/index.html"]),
