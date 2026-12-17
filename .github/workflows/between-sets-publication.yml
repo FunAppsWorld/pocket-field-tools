@@ -1,0 +1,83 @@
+name: Verify the Between Sets collection and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/between-sets-publication.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - name: Check 44 released files, six related pages and the public sitemap
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET, concurrent.futures, json, hashlib, os, time, re
+          from urllib.request import Request, urlopen
+          base='https://funappsworld.github.io/pocket-field-tools/'
+          hashes={"between-sets/1-corinthians-16-14-strength-love.html":"9c50b40a2a716cf4d51d48cf443466fd9c73c972","between-sets/1-corinthians-9-25-self-control.html":"aac211d6a29e8e4b2e394978d58b9e2bc3f30ffc","between-sets/1-thessalonians-5-11-encouragement.html":"59e5692ab46ae2e033f29dfbe7e67a488a5f7486","between-sets/1-timothy-4-8-exercise.html":"f33452077c4017bc61b3e85007fe8fe8731b099d","between-sets/cards.html":"a03aaa06d2ac530794994edd3a298d3a7df894e5","between-sets/colossians-3-23-unseen-work.html":"1810ba28bdc2481439e30a840bfe261251bf314a","between-sets/cover.png":"d6dbca56b1c592c7ef29e59d8737129def094d1f","between-sets/ecclesiastes-4-10-training-partner.html":"e5d5640463375fbba7a3338d375755f1fc66119d","between-sets/feed.xml":"12e2e97000402fed2c726710fe1ecbfd0ec62432","between-sets/galatians-6-2-help-a-friend.html":"fddb3eadbca532d30cf62f71646ace9d84e4d5ec","between-sets/galatians-6-4-stop-comparing.html":"2a2b6320108d130abf833b8015591eab39fcffdf","between-sets/hebrews-12-1-lay-aside.html":"589853b959220f4b1560f6793843a9529aef797d","between-sets/index.html":"2453483076245937aaebd4966a35812ee44d3b8f","between-sets/james-1-19-gym-advice.html":"16ae667a4914b8c1d551a51cfe2de08fd4cf2870","between-sets/joshua-1-9-first-gym-day.html":"0faef61fe5707c75a3a9e68468103a445e656a15","between-sets/mark-6-31-rest-day.html":"239ce088f3606c2ea6da807c732076bc01a1dc1d","between-sets/page.css":"2c7c10feebc7445c14f8a3771939d1efb941b779","between-sets/partners.html":"e12abb61e3bb74e8ecc9b8868b3de01f74c6cf82","between-sets/philippians-4-13-after-a-loss.html":"a18e2a5609ed1c3ff7859ff2c7f6ea415c0d7306","between-sets/prayer-before-workout.html":"5f7ab5f404013de1f084b027aa30f45e1b4b61fa","between-sets/proverbs-27-17-gym-partner.html":"f763240a492bf1195e0615e86394289ac1c4a27b","between-sets/psalm-139-14-body-image.html":"6ee2c15b3d250d793bfbad5b2826fc954e8a0444","between-sets/psalm-46-10-quiet-minute.html":"0f36017d69492b2a8aad51cbeac20edeabda7f18","between-sets/romans-12-15-personal-best.html":"81153e76b192279c9c049cb06b23ecce3a18fa5d","between-sets/set.js":"8de5eee091eaad830e18bc87326f562dac2380a1","between-sets/sitemap.xml":"3cc57b892725d839de7113de60b127afca699aac","between-sets/cards/set-01.png":"57303c8b105fb011df2820310c046059807db16a","between-sets/cards/set-02.png":"8823797b245aaf2a96beab9fd903a76f7869b40f","between-sets/cards/set-03.png":"256a0864d096f14f7d41f78df59822ee6105a8e6","between-sets/cards/set-04.png":"c2714094ff6ae41190401143f9644a9ac34f3082","between-sets/cards/set-05.png":"4b223134d82b49f397f909247f8e5e6289b28ef1","between-sets/cards/set-06.png":"4abae385afc77c9e680f2cd7cbeabb8f446ce471","between-sets/cards/set-07.png":"6842a0f30164a4565d8bdbe16f3e80db96fb62dd","between-sets/cards/set-08.png":"891efbfd41e46fe31517837d70d2ec034cb2152f","between-sets/cards/set-09.png":"50a72f09c898eedbffef22f995450eca9834584e","between-sets/cards/set-10.png":"dcf8c13a812d0e8586a774ac3f4786011d795dd4","between-sets/cards/set-11.png":"6f72da8d3135ebc6c2d750da69d1db2fd41cbde5","between-sets/cards/set-12.png":"19a8458bd46d4e390012ce036d7b6a999b7b1746","between-sets/cards/set-13.png":"94de27556b54346bcdd428f5d56bb6b745f7d680","between-sets/cards/set-14.png":"5f176bfa00615e7a5e9271c1b43988b718aec023","between-sets/cards/set-15.png":"4603e239de4210e113e903666fe63fe85ede886f","between-sets/cards/set-16.png":"8b67acd8cc8a8936e3314659b3c522dfa03410c1","between-sets/cards/set-17.png":"71c8fd00cce1e118b3a3645739185518bd679b8f","between-sets/cards/set-18.png":"57e9cdaa31b9ac8ad8de9394e5e064b0897ee2f9"}
+          extra=["game-day/plate-weight-calculator.html","game-day/silent-prayer-timer.html","game-day/lifting-partner.html","game-day/index.html","game-day/hosts.html","game-day/tools.html"]
+          assert len(hashes)==44
+          def canonical(p):
+              return base + p.removesuffix("index.html")
+          pages=[canonical(p) for p in hashes if p.endswith('.html')]
+          assert len(pages)==21
+          def live(p):
+              try:
+                  u=canonical(p)
+                  rq=Request(u+'?release='+os.environ['GITHUB_SHA'][:12],headers={'User-Agent':'HonestLittleApps-PublicationCheck/1.0'})
+                  with urlopen(rq,timeout=12) as r:
+                      assert r.status==200 and r.geturl().split('?')[0]==u
+                      assert 'noindex' not in r.headers.get('X-Robots-Tag','').lower()
+                      b=r.read()
+                  if p in hashes:
+                      assert hashlib.sha1(b"blob "+str(len(b)).encode()+bytes(1)+b).hexdigest()==hashes[p], 'waiting for published bytes'
+                  if p in extra:
+                      assert b'../between-sets/' in b, 'waiting for crosslink'
+                  if p.endswith('.html'):
+                      h=b.decode()
+                      assert 'noindex' not in h.lower()
+                      assert 'rel="canonical" href="'+u+'"' in h
+                      assert 'id6794772046?pt=129123876' in h
+                      if p.startswith('between-sets/'):
+                          assert 'fgSets' in h
+                  if p.endswith('sitemap.xml'):
+                      loc=[el.text for el in ET.fromstring(b).iter() if el.tag.endswith('}loc')]
+                      assert all(loc.count(page)==1 for page in pages)
+                  if p.endswith('feed.xml'):
+                      assert len(ET.fromstring(b).findall('channel/item'))==18
+                  print('HTTP 200 verified',u,flush=True)
+                  return True
+              except Exception as e:
+                  print('pending',p,str(e)[:100],flush=True)
+                  return False
+          todo=list(hashes)+extra+['sitemap.xml']
+          for i in range(26):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+                  todo=[p for p,ok in zip(todo,pool.map(live,todo)) if not ok]
+              if not todo: break
+              time.sleep(16)
+          assert not todo,todo
+          urls=pages+[canonical(p) for p in extra]
+          open('verified.json','w').write(json.dumps(urls))
+          print('Verified all 44 release files, 6 pathways and 21 sitemap entries.')
+          PY
+      - name: Submit the 27 verified URLs with the existing site key
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from urllib.request import Request,urlopen
+          base='https://funappsworld.github.io/pocket-field-tools/'
+          urls=json.load(open('verified.json'))
+          assert len(set(urls))==27 and all(u.startswith(base) for u in urls)
+          key='22951b62ae5d49c39eaec1f664625328'
+          location=base+key+'.txt'
+          with urlopen(location,timeout=20) as r: assert r.read().decode().strip()==key
+          data=dict(host='funappsworld.github.io',key=key,keyLocation=location,urlList=urls)
+          with urlopen(Request('https://api.indexnow.org/indexnow',data=json.dumps(data).encode(),headers={'Content-Type':'application/json','User-Agent':'HonestLittleApps-Publisher'}),timeout=30) as r:
+              assert r.status in (200,202)
+              note='IndexNow HTTP '+str(r.status)+' for '+str(len(urls))+' verified URLs'
+          print(note)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:out.write(note+'\n\n'+'\n'.join('- '+u for u in urls)+'\n')
+          PY
