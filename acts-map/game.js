@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const $=id=>document.getElementById(id),cities=JSON.parse($('places').textContent),args=new URLSearchParams(location.search),now=Math.floor(Date.now()/86400000),saved=Number(args.get('day')),day=Number.isInteger(saved)&&saved>=20700&&saved<=now?saved:now,root='https://funappsworld.github.io/pocket-field-tools/acts-map/',via=args.get('via'),channels={earth:'Earth',gis:'GIS',lab:'Lab',duo:'Duo',dispatch:'Mail',desk:'Desk',scroll:'Scroll',scale:'Scale',word:'Word',host:'Host',friend:'Peer',geo:'Geo',map:'Map',plan:'Plan',restart:'Restart',index:'Index',play:'Play',link:'Link',atlas:'Atlas',daily:'Daily',quiz:'Quiz',club:'Club',feed:'Feed'},suffix=Object.hasOwn(channels,via)?channels[via]:self!==top?'Embed':'Web',one=Number(document.body.dataset.place);
+const $=id=>document.getElementById(id),cities=JSON.parse($('places').textContent),args=new URLSearchParams(location.search),now=Math.floor(Date.now()/86400000),saved=Number(args.get('day')),day=Number.isInteger(saved)&&saved>=20700&&saved<=now?saved:now,root='https://funappsworld.github.io/pocket-field-tools/acts-map/',originSite=(document.referrer.split('/')[2]||'').replace(/^www\./,''),via=args.get('via')||(originSite==='dles.today'?'dlestoday':originSite==='mydles.com'?'quiz':''),channels={dlestoday:'DlesToday',mapcard:'PinMap',earth:'Earth',gis:'GIS',lab:'Lab',duo:'Duo',dispatch:'Mail',desk:'Desk',scroll:'Scroll',scale:'Scale',word:'Word',host:'Host',friend:'Peer',geo:'Geo',map:'Map',plan:'Plan',restart:'Restart',index:'Index',play:'Play',link:'Link',atlas:'Atlas',daily:'Daily',quiz:'Quiz',club:'Club',feed:'Feed'},suffix=Object.hasOwn(channels,via)?channels[via]:self!==top?'Embed':'Web',one=Number(document.body.dataset.place);
 let seed=day*71+17,rand=()=>((seed=seed*16807%2147483647)/2147483647);
 function mix(list){let a=list.slice();for(let k=a.length-1;k>0;k--){let i=Math.floor(rand()*(k+1));[a[k],a[i]]=[a[i],a[k]]}return a}
 const round=one?[cities[one-1]]:mix(cities).slice(0,3),date=new Date(day*86400000).toISOString().slice(0,10);
@@ -23,11 +23,11 @@ function draw(){
  controls.forEach(([a,b],k)=>{a.disabled=b.disabled=true;b.textContent=letters[k]+' · '+pins[k].city;if(pins[k]===target)a.className=b.className='hit';else if(i===k)a.className=b.className='miss'});
  $('verdict').textContent=good?'Right on the map.':c.city+' is about '+distance(c,target).toLocaleString('en-US')+' km from '+target.city+' in a straight line.';
  $('truth').textContent=letters[pins.indexOf(target)]+' · '+target.city+' · '+target.lat.toFixed(2)+'°N '+target.lon.toFixed(2)+'°E';
- $('prompt').textContent=target.act;$('more').href=one?'#story':target.slug+'?via=daily#story';$('more').textContent='Read the story behind '+target.city+' →';$('answer').hidden=false;
+ $('prompt').textContent=target.act;$('more').href=one?'#story':target.slug+'?via='+(['quiz','dlestoday','mapcard'].includes(via)?via:'daily')+'#story';$('more').textContent='Read the story behind '+target.city+' →';$('answer').hidden=false;
  if(n+1<round.length){$('next').hidden=false}else{
  $('finish').hidden=false;$('score').textContent=marks.filter(m=>m==='●').length+' / '+marks.length+'   '+marks.join(' ');
  $('scorelink').value=(one?target.hook+'. Can you put '+target.city+' on the map? '+root+target.slug+'?via=friend':'Acts Bearings · '+date+' · '+marks.join(' ')+'  Can you find the same three cities? '+root+'index.html?via=friend&day='+day);
- $('finish').after($('app'));track(one?'Place'+one:'Finish')}
+ $('finish').after($('app'));if($('map-scan'))$('map-scan').hidden=false;track(one?'Place'+one:'Finish')}
  $('answer').focus({preventScroll:true});$('answer').scrollIntoView({block:'nearest'})
  }
  })
