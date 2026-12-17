@@ -72,7 +72,8 @@ function offerDayOne(){
  <div class="row"><a class="button" style="background:#ffc465;color:#101f22" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=vkFinish&amp;mt=8">Try Day 1 free on the App Store ↗</a>
  <a href="../through-the-screen/forged-daily-bible-for-men.html#day-one-preview">Preview Day 1</a></div>
  <small>iPhone &amp; iPad · No account needed. Days 2–90 are paid. Verse Key stays free.</small>`
- let campaign=gameSpa?'vkFinishSpa':'vkFinish'
+ // Distinguish a friend-shared puzzle’s completed route from a direct daily visit.
+ let campaign=gameSpa?'vkFinishSpa':via==='share'?'vkFinishShare':'vkFinish'
  try{
   const host=new URL(document.referrer).hostname
   if(['gamespa.games','www.gamespa.games'].includes(host))campaign='vkFinishSpa'
