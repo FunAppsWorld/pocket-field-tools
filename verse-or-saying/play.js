@@ -1,9 +1,28 @@
 'use strict';
 const el = id => document.getElementById(id);
-const source = new URLSearchParams(location.search).get('via');
-const channels = {feed:'Read',men:'Men',pin:'Pin',player:'Play',friends:'Share',host:'Host',editor:'Edit',blog:'Post',partner:'Guide',mail:'Edit',social:'Social',arcade:'Play',group:'Group',puzzle:'Play'};
-const ct = 'fgVS'+(channels[source] || 'Study');
-document.querySelectorAll('[data-store]').forEach(link=>{let u=new URL(link.href);u.searchParams.set('ct',ct);link.href=u.href;});
+const param = new URLSearchParams(location.search).get('via');
+const channels = Object.assign(Object.create(null),{feed:'Read',men:'Men',pin:'Pin',player:'Play',friends:'Share',host:'Host',editor:'Edit',blog:'Post',partner:'Guide',mail:'Edit',social:'Social',arcade:'Play',group:'Group',puzzle:'Play'},{slowden:'Slow',lowtime:'Low',rando:'Rando',best:'Best',dailydles:'Dailies',daily:'Today',wordleverse:'Words',puzzled:'Puzzle',rssamp:'Read',dlelist:'List',orgdle:'Dle'});
+const sites={'slowden.com':'slowden','lowtimegames.com':'lowtime','rando.gg':'rando','pinterest.com':'pin','pinterest.ca':'pin','rssamp.com':'rssamp','bestdaily.games':'best','dailydles.com':'dailydles','todaysdailies.com':'daily','puzzled.online':'puzzled','wordleverse.net':'wordleverse','dlelist.com':'dlelist','dlegames.org':'orgdle'};
+let via='';
+try { via=sites[new URL(document.referrer).hostname.replace(/^(?:www|ca)\./,'')]||''; } catch {}
+const source=channels[param] && !['arcade','player','puzzle'].includes(param) ? param : via || (channels[param]?param:'');
+const ct='fgVS'+(channels[source]||'Study');
+const framed=window.self!==window.top;
+function externalStore(a){if(framed){a.target='_blank';a.rel='noopener';}}
+if(source){
+ document.querySelectorAll('a[href]').forEach(a=>{
+  const u=new URL(a.href);
+  if(u.origin===location.origin && u.pathname.startsWith('/pocket-field-tools/verse-or-saying/') && !u.search && !u.hash && (/\.html$/.test(u.pathname)||u.pathname.endsWith('/')) && !u.pathname.endsWith('/creators.html')){
+    u.searchParams.set('via',source);a.href=u.href;
+  }
+ });
+}
+if(framed && el('round')){
+ const s=document.createElement('style');
+ s.textContent='header,.split>div:not(#round){display:none}main{padding:0;width:100%}.split{display:block}.deck{border-radius:0;padding:clamp(.78rem,3vw,1.4rem)}.deck blockquote{font-size:clamp(1.45rem,5vw,2.35rem)}.wrap,aside.app{margin:1rem auto;width:94%}.deck .mark{font-size:1rem;line-height:1.1}';
+ document.head.appendChild(s);
+}
+document.querySelectorAll('[data-store]').forEach(link=>{let u=new URL(link.href);u.searchParams.set('ct',ct);link.href=u.href;externalStore(link);});
 const root='https://funappsworld.github.io/pocket-field-tools/verse-or-saying/';
 async function copy(text,btn){
  try {await navigator.clipboard.writeText(text);btn.textContent='Copied ✓';}
@@ -31,17 +50,18 @@ if(el('round')){
   const item=items[order[pos]];
   box.innerHTML='<div class="line"><span class="tag">'+(extra?'Bonus round':'Daily round')+' &nbsp; '+(pos+1)+' / 3</span><span class="mark" aria-hidden="true">“</span></div><blockquote></blockquote><div class="choices"><button>Verse</button><button>Saying</button></div><p class="small">Verse means the words appear together in the World English Bible. Punctuation can differ.</p>';
   box.querySelector('blockquote').textContent=item.phrase;
+  if(framed)box.querySelector('.mark').textContent='Verse or Saying?';
   box.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>reveal(item,i===0));
  }
  function reveal(it,guess){
   const right=guess===it.y;
   good+=Number(right);marks+=right?'●':'○';
   let end=pos===2;
-  box.innerHTML='<div class="line"><span class="tag">'+(right?'Correct':'Look again')+' · '+(it.y?'Verse':'Saying')+'</span><span>'+good+' / '+(pos+1)+'</span></div><p class="reply"></p><p><a id="check"></a></p>'+(end?'<h2>'+good+' out of 3. Your turn to ask.</h2><p class="small">FORGED for men • Day 1 and Bible Basics are free on iPhone and iPad. Days 2–90 require Premium.</p><a class="btn next" id="go">Try free Day 1 in FORGED ↗</a><div class="row"><button class="mini" id="share">Copy challenge</button><button id="next" class="mini">Play again</button></div>':'<button class="next" id="next">Next phrase →</button>');
+  box.innerHTML='<div class="line"><span class="tag">'+(right?'Correct':'Look again')+' · '+(it.y?'Verse':'Saying')+'</span><span>'+good+' / '+(pos+1)+'</span></div><p class="reply"></p><p><a id="check"></a></p>'+(end?'<h2>'+good+' out of 3. Try it on a friend.</h2><p class="small">What have you been putting off? Take one step with Joshua 1:9 in FORGED for men. Free Day 1 on iPhone and iPad. Days 2–90 require Premium.</p><a class="btn next" id="go">Try free Day 1 in FORGED ↗</a><div class="row"><button class="mini" id="share">Copy challenge</button><button id="next" class="mini">Play again</button></div>':'<button class="next" id="next">Next phrase →</button>');
   box.querySelector('.reply').textContent=it.why;
   el('check').textContent='Check '+it.ref+' →';el('check').href=it.slug+'.html'+(channels[source]?'?via='+source:'');
   if(end){
-   el('go').href=document.querySelector('[data-store]').href;
+   el('go').href=document.querySelector('[data-store]').href;externalStore(el('go'));
    el('share').onclick=()=>copy('Verse or Saying? '+marks+' '+good+'/3. Can you spot the real lines? '+root+'?via=friends',el('share'));
   }
   el('next').onclick=()=>{if(end){extra++;begin();}else{pos++;draw();}box.focus({preventScroll:true});};
