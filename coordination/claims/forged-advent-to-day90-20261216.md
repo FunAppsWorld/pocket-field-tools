@@ -1,3 +1,5 @@
 # Advent to Day 90 · 2026-12-16 · FORGED 6794772046
 Reserve evening-light/ (Advent listening exercise and first day handoff), christmas-table/90-day-christian-challenge-dates.html and reading-desk/new-testament-in-90-days.html (calendar milestones and New Year event), additive sitemap inclusion of these study collections, and related editorial feed. Check Bilt Faith and Free Play Games for eligibility, avoid duplicate submissions. No claim of listing, install or referral.
 Compare the 14 days after release with the preceding 14 days for the same pages. Monitor unique store referrals per eligible completed exercise if data is available, plus first-time App Store downloads. No baseline data accessible at launch. Five attributable first-time downloads in a channel would merit a second test, without assuming incremental lift. Check delivery Dec 18, visits Dec 23 and downloads Dec 30 and Jan 13. Exclude previews and QA.
+
+Closed · [Public routes, receipt and follow-up](../receipts/forged-advent-to-day90-20261216.md)
