@@ -37,6 +37,14 @@ if(card){
 }
 $$('.copy').forEach(b=>b.onclick=()=>copy(b.dataset.text,b));
 function randomSet(n){let seed=(n+1)*9973>>>0;function rng(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}let a=deck.map(d=>d.i);for(let i=17;i>0;i--){let j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.map(i=>i*2+Math.floor(rng()*2))}
+function choiceOffset(ids,day,cursor){
+ const slot=pos=>(day+Math.floor(ids[pos]/2)+pos)%3;
+ const offset=slot(cursor);
+ if(cursor===2 && offset===slot(0) && offset===slot(1)){
+  return (offset+1+((Math.imul(day,2654435761)>>>24)&1))%3;
+ }
+ return offset;
+}
 if($('#game')){
  const actionByPhrase=[
   "Name a warning sign you’ve been ignoring. Ask one person to check it with you.",
@@ -84,7 +92,7 @@ if($('#game')){
   }
   const id=ids[cursor], r=id%2,d=deck[Math.floor(id/2)],player=mode==='duel'?cursor%2:0;
   card=d;
-  const values=r?[d.x,d.y,d.z]:[d.a,d.b,d.c], offset=(dayIndex+d.i+cursor)%3;
+  const values=r?[d.x,d.y,d.z]:[d.a,d.b,d.c], offset=choiceOffset(ids,dayIndex,cursor);
   const btns=values.map((_,j)=>{let k=(j+offset)%3;return '<button class="answer" data-right="'+(+!k)+'"><span>'+('ABC'[j])+'</span>'+values[k]+'</button>'}).join('');
   const dayLabel=dayIndex===today?'Today':new Date(dayIndex*86400000).toISOString().slice(0,10);
   game.innerHTML='<div class="label">'+(mode==='duel'?'Player '+(player+1):mode==='review'?'Replay':dayLabel)+' · '+(cursor+1)+' of '+ids.length+' </div><figure><blockquote>'+(r?d.title+' · '+d.ref:'“'+d.story+'”')+'</blockquote></figure><h2>'+(r?d.test:d.q)+'</h2><div class="options">'+btns+'</div><p class="feedback"></p><div id="why"></div>';
