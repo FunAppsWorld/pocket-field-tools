@@ -17,18 +17,33 @@ document.querySelectorAll('[data-apple]').forEach(a=>{
 });
 if(lane==='embed')document.querySelectorAll('[data-a]').forEach(a=>a.target='_blank');
 const day=Math.floor(Date.now()/86400000);
+const themes=new Map([
+ ['james',['James + Hebrews',[[13,0],[14,1],[2,1],[13,1],[12,1]],'Four clues from James and a tie-breaker from Hebrews. Which line would change the way you handle a hard week?']],
+ ['team',['The team behind the meal',[[5,0],[11,0],[11,1],[5,1],[8,1]],'A meal goes missing. Whose work is it to notice? Compare Acts 2 and 6, then name one job your group could share.']],
+ ['coach',['The endurance round',[[12,1],[12,0],[4,1],[14,1],[17,0]],'When someone falls behind, what could you say besides “keep going”? Try one sentence you would actually use.']]
+]);
+const themeKey=param.get('round'),theme=topic<0?themes.get(themeKey):null;
+const shared=param.get('seed'),hasSeed=topic<0&&!theme&&/^\d{1,10}$/.test(shared||'')&&Number(shared)<=4294967295;
+let seed=day,active=null;
+function challengeURL(){
+ if(topic>=0)return base+data[topic].slug+'.html?via=peer';
+ return base+'?via=peer&'+(active?'round='+themeKey:'seed='+seed)+'#play'
+}
 let state=day,deck=[],historyCards=[],step=0,locked=false,practice=false;
 function rnd(){state=(1664525*state+1013904223)>>>0;return state/4294967296}
 function shuffled(list){let x=list.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
 function start(pr=false){
- practice=pr;state=pr?Math.floor(Math.random()*4000000000):day;
- deck=topic<0?shuffled(data.map((_,i)=>i)).slice(0,5).map(i=>[i,Math.floor(rnd()*2)]):[[topic,0],[topic,1]];
+ practice=pr;active=pr?null:theme;seed=pr?Math.floor(Math.random()*4000000000):hasSeed?Number(shared):day;state=active?421:seed;
+ const intro=document.querySelector('.launch');
+ if($('clock')&&topic<0)$('clock').textContent=pr?'Practice round':active?active[0]:hasSeed?'Friend challenge':'Daily five';
+ if(topic<0&&intro)intro.textContent=active?active[2]:pr?'Five more passages. Your score link saves this round.':hasSeed?'Someone sent you these exact five passages. Can you match their score?':'Five passages. Can you read the clues without looking anything up?';
+ deck=active?active[1]:topic<0?shuffled(data.map((_,i)=>i)).slice(0,5).map(i=>[i,Math.floor(rnd()*2)]):[[topic,0],[topic,1]];
  historyCards=[];step=0;draw(false);
 }
 function moveFocus(el){el.focus({preventScroll:true});if(el.getBoundingClientRect().bottom>innerHeight||el.getBoundingClientRect().top<0)el.scrollIntoView({block:'nearest'})}
 function progress(){
  $('dots').innerHTML=deck.map((v,i)=>'<i class="'+(historyCards[i]?(historyCards[i].ok?'yes':'no'):i===step?'now':'')+'"></i>').join('');
- $('progress').textContent=(practice?'Practice':topic<0?'Daily five':'Passage')+' · '+Math.min(step+1,deck.length)+' of '+deck.length;
+ $('progress').textContent=(practice?'Practice':active?'Group':hasSeed?'Challenge':topic<0?'Daily five':'Passage')+' · '+Math.min(step+1,deck.length)+' of '+deck.length;
  $('tally').textContent=historyCards.filter(x=>x.ok).length+' correct';
 }
 function draw(focus){
@@ -46,9 +61,9 @@ function finish(){
  const count=historyCards.filter(x=>x.ok).length, marks=historyCards.map(x=>x.ok?'🟩':'🟧').join(''),w=data[deck[0][0]];
  const missed=historyCards.find(x=>!x.ok),focusWord=missed?data[missed.i]:w;
  const review=historyCards.map(x=>{const v=data[x.i];return '<li>'+(x.ok?'✓ ':'Review · ')+'<a target="_blank" rel="noopener" href="'+base+v.slug+'.html?via='+lane+'#compare">'+v.name+' · '+v.refs[x.k]+'</a> — '+v.qs[x.k].a[0]+'</li>'}).join('');
- const title=topic<0?(practice?'Practice round':'Daily round · '+new Date(day*86400000).toISOString().slice(0,10)):w.name+' · Two readings';
- const share='Verse Switch · '+title+'\n'+marks+'  '+count+'/'+deck.length+'\n'+(topic<0?'Can you get five without looking them up?':w.hook)+'\n'+base+(topic<0?'':w.slug+'.html')+'?via=peer';
- $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">Try this today · '+focusWord.name+'</p><p>'+focusWord.challenge+'</p><a target="_blank" rel="noopener" href="'+resultStore+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">FORGED is a daily Bible plan for men on iPhone and iPad. Start with Joshua 1:9, one act of courage and time to pray. Days 2–90 require Premium.</p><p><a target="_blank" rel="noopener" href="https://getforged.rork.app/forge">Preview the first day in your browser</a></p></div>';
+ const title=active?active[0]:hasSeed&&!practice?'Friend challenge':topic<0?(practice?'Practice round':'Daily round · '+new Date(day*86400000).toISOString().slice(0,10)):w.name+' · Two readings';
+ const share='Verse Switch · '+title+'\n'+marks+'  '+count+'/'+deck.length+'\n'+(topic<0?'Can you get five without looking them up?':w.hook)+'\n'+challengeURL();
+ $('board').innerHTML='<div class="score"><p class="tag">'+title+'</p><h2 id="end" tabindex="-1">'+count+' / '+deck.length+' · '+(count===deck.length?'Clean sweep.':'Check the clues.')+'</h2><ul class="resultList">'+review+'</ul><div class="buttons"><button id="copy">Copy score + challenge link</button><button id="again">'+(topic<0?'Practice five more':'Try the pair again')+'</button></div><div id="sharebox" role="status"></div><p class="tag">Try this today · '+focusWord.name+'</p><p>'+focusWord.challenge+'</p><a target="_blank" rel="noopener" href="'+(active?resultStore.replace(campaign+'-result','fg-vs-'+themeKey+'-'+lane):resultStore)+'" class="btn gold">Try Day 1 free in FORGED ↗</a><p class="note">FORGED is a daily Bible plan for men on iPhone and iPad. Start with Joshua 1:9, one act of courage and time to pray. Days 2–90 require Premium.</p><p><a target="_blank" rel="noopener" href="https://getforged.rork.app/forge">Preview the first day in your browser</a></p></div>';
  if(typeof navigator!=='undefined'&&navigator.share){const send=document.createElement('button');send.textContent='Challenge a friend';send.onclick=async()=>{try{await navigator.share({title:'Verse Switch',text:share})}catch(e){if(e.name!=='AbortError')$('sharebox').textContent=share}};$('copy').after(send)}
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(share);$('sharebox').textContent='Score copied without spoilers.'}catch{$('sharebox').textContent=share}};
  $('again').onclick=()=>{start(true);moveFocus($('question'))};moveFocus($('end'));
@@ -57,7 +72,13 @@ if($('board')){
  start();document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.repeat||/input|textarea|select/i.test(e.target.tagName))return;
  if(/^[123]$/.test(e.key)&&!locked&&$('choices'))$('choices').children[Number(e.key)-1].click();
  if(e.key==='Enter'&&$('advance')&&e.target===$('answer')){e.preventDefault();$('advance').click()}});
- if($('clock')){function tick(){let s=86400-Math.floor(Date.now()/1000)%86400;$('clock').textContent=day!==Math.floor(Date.now()/86400000)?'New round available · Refresh to play':'New round in '+[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(n=>String(n).padStart(2,'0')).join(':')}tick();setInterval(tick,1000)}
+ if(!standalone&&topic<0&&$('play')){
+ const menu=document.createElement('div');menu.className='buttons';menu.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:1em 0';menu.setAttribute('aria-label','Choose a group round');menu.setAttribute('role','navigation');
+ for(const [key,[label]] of themes){let a=document.createElement('a');a.href=base+'?round='+key+'&via=group#play';a.className='btn';a.textContent=label;menu.append(a)}
+ if(theme||hasSeed){let daily=document.createElement('a');daily.className='btn';daily.href=base;daily.textContent='Today’s five';menu.append(daily)}
+ $('play').after(menu);
+}
+ if($('clock')){function tick(){if(active||hasSeed||practice){$('clock').textContent=practice?'Practice round':active?active[0]:'Friend challenge';return}let s=86400-Math.floor(Date.now()/1000)%86400;$('clock').textContent=day!==Math.floor(Date.now()/86400000)?'New round available · Refresh to play':'New round in '+[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(n=>String(n).padStart(2,'0')).join(':')}tick();setInterval(tick,1000)}
 }
 if($('find')){
  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
