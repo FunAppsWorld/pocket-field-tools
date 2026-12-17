@@ -48,3 +48,10 @@ assert len(feed)==18 and len(sitemap)==21 and feed<sitemap<=verified
 assert len([u for u in verified if "/room/" in u])==18
 assert (root/"creators.html").read_text().count('data-post=')==18
 print("Verified",len(verified),"published files. 21 canonical pages, 18 offline games, 18 activities and 18 feed items. No visits to Apple.")
+
+# The host's phone preview must contain every active case exactly once.
+creator=(root/"creators.html").read_text()
+cases={BASE+"museum-label/"+s for s in re.findall(r'<option value="([a-z0-9-]+\.html)">',creator)}
+assert cases==feed
+assert 'Share my score' in (root/"site.js").read_text()
+print("The live creator preview has 18 matching choices and the score button is deployed.")
