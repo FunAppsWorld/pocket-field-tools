@@ -46,3 +46,18 @@ if(id('kits')){
  if(kits.some(a=>a[0]===location.hash.slice(1)))picker.value=location.hash.slice(1);
  picker.onchange=()=>{history.replaceState(null,'','#'+picker.value);change()};id('ref').oninput=change;id('copy').onclick=()=>copy(id('copybox').value,'msg');change()
 }
+// Keep the reading printable. A recipient who has already scanned the gift can go straight to Apple.
+if(id('apple')){
+ const offerPanel=id('app'),apple=id('apple');
+ const card=document.createElement('figure'),scan=document.createElement('img'),cap=document.createElement('figcaption');
+ card.className='desktopScan';scan.src=root+'phone.svg';scan.alt='QR code for FORGED on the Apple App Store';scan.width=162;scan.height=162;cap.textContent='Scan with your iPhone to open the App Store';card.append(scan,cap);offerPanel.prepend(card);
+ if(pat&&via==='gift'){
+  const read=id('read'),cta=read.querySelector('a[href="#app"]');
+  cta.href=apple.href;cta.textContent='Get FORGED · Day 1 free ↗';
+  const msg=document.createElement('p');msg.className='small';msg.textContent='For iPhone and iPad. Daily Bible for Men. Days 2–90 require Premium.';cta.parentElement.after(msg);
+ }
+ if(!pat&&!id('kits')&&!id('recipient')){
+  const top=document.querySelector('.hero .small'),gift=document.createElement('a');
+  gift.href=apple.href;gift.textContent='Try FORGED Day 1 free on iPhone or iPad ↗';top.append(document.createElement('br'),gift,document.createTextNode(' · Days 2–90 require Premium.'));
+ }
+}
