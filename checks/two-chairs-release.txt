@@ -1,2 +1,1 @@
-Release 1c78eee38b1f6104b0472529d64f9efd61a42c71
-18 new readings in existing feeds, one per channel. Check the public pages and both saveable charts.
+Verify the 18 public reading items, both custom Apple pages, all guide links and each matching QR asset. December 17, 2026.

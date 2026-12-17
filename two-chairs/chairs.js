@@ -7,7 +7,7 @@ const code=new URLSearchParams(location.hash.slice(1)).get('partner');
 const source=new URLSearchParams(location.search).get('from');
 const organic=source==='reader'?'fg-tworeaders':source==='pin'?'fg-twopins':'';
 if(organic&&el('apple')){
- const a=new URL(el('apple').href); a.searchParams.set('ct',organic);el('apple').href=a.href;el('qr').src=organic+'.png';
+ const a=new URL(el('apple').href); a.searchParams.set('ct',organic);el('apple').href=a.href;el('qr').src=organic+(el('qr').dataset.edition||'')+'.png';
  for (const link of document.querySelectorAll('[data-local]')){
    const to=new URL(link.href);to.searchParams.set('from',source);link.href=to.href;
  }

@@ -35,7 +35,7 @@ jobs:
                   if t=="form" and d.get("data-tool"): self.tools.append(d["data-tool"])
           def check(p):
               url = base+p
-              for step in range(9):
+              for step in range(4):
                   try:
                       req=urllib.request.Request(url+"?check=two-chairs-"+str(step), headers={"User-Agent":"HonestLittleApps-Release-Check"})
                       with urllib.request.urlopen(req,timeout=12) as resp:
@@ -61,18 +61,22 @@ jobs:
                           assert len(a.links)==1 and a.links[0].get("target")=="_blank"
                           dest=urlparse(a.links[0]["href"])
                           assert dest.netloc=="apps.apple.com" and dest.path=="/app/id6794772046"
-                          assert parse_qs(dest.query)=={"ct":["fg-twochairs"],"pt":["129123876"],"mt":["8"]}
+                          params={"ct":["fg-twochairs"],"pt":["129123876"],"mt":["8"]}
+                          key=p.split("/")[-1]
+                          if key in (guides[3],guides[17]): params["ppid"]=["baea0fdf-c542-4dbf-8c03-fddb1ea59da4"]
+                          if key in (guides[5],guides[11]): params["ppid"]=["3f040fe5-26b3-426e-a8f4-4025a6dfa012"]
+                          assert parse_qs(dest.query)==params
                           assert b'Day 1 is free' in raw and b'require Premium' in raw
                           if p.split("/")[-1] in guides: assert len(a.tools)==1
                           if p.split("/")[-1] in guides[1:3]: assert b'pinterest.com/pin/create/button' in raw
                       print("OK "+url,flush=True)
                       return True
                   except Exception as e:
-                      if step==8:
+                      if step==3:
                           print("FAILED",p,type(e).__name__,flush=True)
                           return False
                       time.sleep(10)
-          paths=feeds+["two-chairs/"+p for p in (guides+["","partners.html","feed.xml","chairs.js","agenda.png","questions.png","cover.png","apple.png","fg-tworeaders.png","fg-twopins.png"])]
+          paths=feeds+["two-chairs/"+p for p in (guides+["fg-twochairs-learn.png","fg-tworeaders-learn.png","fg-twopins-learn.png","fg-twochairs-pray.png","fg-tworeaders-pray.png","fg-twopins-pray.png","","partners.html","feed.xml","chairs.js","agenda.png","questions.png","cover.png","apple.png","fg-tworeaders.png","fg-twopins.png"])]
           with ThreadPoolExecutor(max_workers=5) as pool:
               results=list(pool.map(check,paths))
           print("Public checks passed",sum(results),"of",len(paths))
