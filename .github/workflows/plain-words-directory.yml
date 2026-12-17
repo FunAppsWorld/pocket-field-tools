@@ -1,0 +1,57 @@
+name: Publish Plain Words to the Otra project directory
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/plain-words-directory.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - name: Verify ownership, validate the public listing and record its address
+        run: |
+          python3 - <<'PY'
+          import time, json, os
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          site="https://otra.city"
+          plot={"slug":"plain-words-forged","name":"Plain Words","url":"https://funappsworld.github.io/pocket-field-tools/plain-words/","description":"Compare two replies to a dating dilemma and practice a clearer answer with 18 free interactive exercises and short Bible reflections.","about":"You mean no to another date. Your message says this week is busy. Will someone still be holding Friday open? Try both replies and see what each one leaves unsaid.\n\nChoose a conversation, try a sentence and change the details. Practice with a quiet-hours planner, a two-city prayer clock or an agreement check. It works on the page without a login or a pasted chat history.\n\nA project built with Codex by Honest Little Apps. The free exercises are separate from FORGED, a Bible devotional for men on iPhone and iPad. Day 1 is free in the app. Days 2–90 require Premium.","category":"other","pricing":"free","builder":"OpenAI Codex","tags":["relationships","education","communication","faith"],"colors":{"primary":"#133a32","accent":"#ffc09a"},"changelog":"https://funappsworld.github.io/pocket-field-tools/plain-words/feed.xml"}
+          status=site+"/api/plots/"+plot["slug"]
+          def call(url,body=None):
+              headers={"User-Agent":"HonestLittleApps-PlainWords/1.0"}
+              if body is not None:headers["Content-Type"]="application/json"
+              req=Request(url,headers=headers,data=json.dumps(body).encode() if body is not None else None)
+              try:
+                  with urlopen(req,timeout=35) as resp:return resp.status,resp.read().decode("utf-8")
+              except HTTPError as err:return err.code,err.read().decode("utf-8")
+          code,details=call(status)
+          print("Directory check",code,details[:400],flush=True)
+          if code==200:
+              print("A record already exists. No submission made.")
+              raise SystemExit()
+          assert code==404
+          for wait in range(22):
+              code,doc=call(plot['url']+('?directory-check='+str(wait) if wait else ''))
+              if code==200 and 'https://otra.city/s/plain-words-forged' in doc and 'fgPlainWords' in doc and 'Day 1 is free' in doc:break
+              time.sleep(10)
+          else:raise RuntimeError("Directory ownership proof is not yet live")
+          print('Public page and App Store link verified',flush=True)
+          target=site+'/api/plots/submit'
+          code,txt=call(target,{'plot':plot,'dry':True})
+          print('Validation',code,txt[:1000],flush=True)
+          assert code==200 and json.loads(txt).get('ok',True) and not json.loads(txt).get('errors')
+          code,txt=call(target,{'plot':plot})
+          print('Directory submission',code,txt[:1200],flush=True)
+          assert code in [200,201,202]
+          for i in range(12):
+              time.sleep(10)
+              s,t=call(status)
+              if s==200 and json.loads(t).get('live')==True:
+                  record=json.loads(t)
+                  print("Published",record.get('lot_url'),record.get('permalink'),flush=True)
+                  break
+          else:print('Waiting for publication. Inspect the public listing before reporting it live.')
+          PY
