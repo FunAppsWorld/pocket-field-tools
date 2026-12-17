@@ -1,4 +1,4 @@
-name: Verify Five Smooth Stones and notify IndexNow
+name: Verify Five Smooth Stones public release
 on:
   push:
     branches: [main]
@@ -10,10 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Verify video, caption file, five referrals, three readings and sitemap
+      - name: Verify quiz, study link, sharing, video, captions, five referrals, three articles and sitemap
         run: |
           python3 - <<'PY'
-          import hashlib, json, time
+          import hashlib, time
           from urllib.request import Request, urlopen
           from xml.etree import ElementTree as ET
           host='funappsworld.github.io'
@@ -29,11 +29,19 @@ jobs:
                   except Exception:
                       if attempt==2: raise
                       time.sleep(6)
+          for i in range(21):
+              if b'fgSmoothFriend' in get(sl):
+                  break
+              time.sleep(8)
           for path in paths:
               raw=get(path)
               if path==sl:
-                  assert raw.count(b'https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgSmoothStudy&amp;mt=8')==2
+                  assert raw.count(b'https://apps.apple.com/app/id6794772046?ppid=baea0fdf-c542-4dbf-8c03-fddb1ea59da4&amp;pt=129123876&amp;ct=fgSmoothStudy&amp;mt=8')==2
                   assert b'require Premium' in raw
+                  assert b'fgSmoothFriend' in raw and b'?via=friend#quiz' in raw
+                  assert b"el('appleEnd').href=el('store').href" in raw
+                  assert b'https://www.crosswordcreator.org/play/5f83kfjp/' in raw
+                  print('Verified Bible study product page, direct result CTA, crossword and score challenge')
               else:
                   assert b'../five-smooth-stones/?via=' in raw
               print('Verified',path)
@@ -48,13 +56,3 @@ jobs:
           sm=ET.fromstring(get('sitemap.xml'))
           assert sum(node.text==base+sl for node in sm.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))==1
           print('Verified playable file bytes, poster, captions and video sitemap')
-          key='22951b62ae5d49c39eaec1f664625328'
-          assert get(key+'.txt').decode().strip()==key
-          body=json.dumps(dict(host=host,key=key,keyLocation=base+key+'.txt',urlList=[base+p for p in paths])).encode()
-          request=Request('https://api.indexnow.org/indexnow',data=body,headers={'Content-Type':'application/json; charset=utf-8','User-Agent':'FunAppsWorld-publisher'})
-          with urlopen(request,timeout=20) as response:
-              print('IndexNow status',response.status,'URLs',len(paths))
-              assert response.status in (200,202)
-              with open(__import__('os').environ['GITHUB_STEP_SUMMARY'],'a') as output:
-                  print('Public checks passed for the six pages, video, captions, poster, three RSS items and sitemap. IndexNow responded with HTTP',response.status,'for six URLs. This confirms receipt only.',file=output)
-          PY
