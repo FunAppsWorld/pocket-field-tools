@@ -1,0 +1,2 @@
+game-day/pregame-team-prayer.html
+game-day/silent-prayer-timer.html
