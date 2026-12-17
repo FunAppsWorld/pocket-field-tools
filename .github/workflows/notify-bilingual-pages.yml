@@ -223,6 +223,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path in ("five-left/index.html", "sound-cues/index.html"): return base + path[:-10]
               if path == "prayer-paths/index.html": return base + "prayer-paths/"
               if path in ("daily-proverbs/index.html","index.html"): return base + path[:-10]
               if path == "say-the-verse/index.html": return base + "say-the-verse/"
