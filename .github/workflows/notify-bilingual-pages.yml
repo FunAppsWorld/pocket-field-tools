@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-advent90-20261216.txt"
       - "coordination/indexnow-forged-jamesweek-live-20261216.txt"
       - "coordination/indexnow-forged-johntrack-20261216.txt"
       - "coordination/indexnow-nativity-props-20261216.txt"
@@ -230,6 +231,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "evening-light/index.html": return base + "evening-light/"
               if path in ("five-left/index.html", "sound-cues/index.html"): return base + path[:-10]
               if path == "prayer-paths/index.html": return base + "prayer-paths/"
               if path in ("daily-proverbs/index.html","index.html"): return base + path[:-10]
@@ -334,6 +336,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-advent90-20261216.txt": set(["evening-light/index.html","evening-light/wisdom.html","evening-light/lord.html","evening-light/root.html","evening-light/key.html","evening-light/dawn.html","evening-light/king.html","evening-light/emmanuel.html","evening-light/christmas-eve.html","evening-light/shepherds.html","christmas-table/90-day-christian-challenge-dates.html","reading-desk/new-testament-in-90-days.html","stray-sign/index.html"]),
               "coordination/indexnow-forged-johntrack-20261216.txt": set(["through-the-screen/gospel-of-john-21-day-reading-plan.html","through-the-screen/forged-daily-bible-for-men.html"]),
               "coordination/indexnow-forged-prayerpaths-hub-20261216.txt": set(["prayer-paths/index.html"]),
               "coordination/indexnow-forged-prayerpaths-20261216.txt": set(["prayer-paths/forged-free-vs-premium.html","prayer-paths/birdsong.html","prayer-paths/riverbank.html","prayer-paths/rainwater.html","prayer-paths/park-bench.html","prayer-paths/street-trees.html","prayer-paths/bus-stop.html","prayer-paths/garden-gate.html","prayer-paths/night-sky.html","prayer-paths/doorstep.html","prayer-paths/winter-light.html","prayer-paths/bread.html","prayer-paths/shared-path.html","prayer-paths/seeds.html","prayer-paths/stone-path.html","prayer-paths/flowers.html","prayer-paths/orchard.html","prayer-paths/city-square.html","prayer-paths/new-year.html","prayer-paths/index.html"]),
