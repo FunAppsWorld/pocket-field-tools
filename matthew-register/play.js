@@ -1,10 +1,11 @@
 "use strict";
 const $=id=>document.getElementById(id), params=new URLSearchParams(location.search);
-const ref=params.get("via"), labels={feed:"Feed",pin:"Pin",creator:"Creator",reader:"Read",group:"Group",friend:"Share",sky:"Social",puzzle:"Play",study:"Study",note:"Social",directory:"Link",flip:"Social",lesson:"Read"};
+const ref=params.get("via"), labels={show:"Show",return:"Back",calendar:"Cal",buddy:"Buddy",feed:"Feed",pin:"Pin",creator:"Creator",reader:"Read",group:"Group",friend:"Share",sky:"Social",puzzle:"Play",study:"Study",note:"Social",directory:"Link",flip:"Social",lesson:"Read"};
 const code=params.get("partner")||"",valid=x=>/^[A-Za-z0-9_-]{2,40}$/.test(x);
 const root="https://funappsworld.github.io/pocket-field-tools/matthew-register/";
-const dst=valid(code)?"https://influ.to/forged/"+code:"https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgTree"+(Object.hasOwn(labels,ref)?labels[ref]:document.body.dataset.campaign)+"&mt=8";
-for(const a of document.querySelectorAll("[data-apple]")){a.href=dst;if(valid(code)){a.textContent="Use creator link ↗";a.rel="sponsored noopener"}}
+const referred=(()=>{try{return new URL(document.referrer).hostname==="dles.today"}catch{return false}})();
+const dst=valid(code)?"https://influ.to/forged/"+code:"https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgTree"+(Object.hasOwn(labels,ref)?labels[ref]:referred?"Dles":document.body.dataset.campaign)+"&mt=8";
+for(const a of document.querySelectorAll("[data-apple]")){a.href=!valid(code)&&a.dataset.action!==undefined&&!Object.hasOwn(labels,ref)&&!referred?dst.replace("fgTreeRead","fgTreeAct"):dst;if(valid(code)){a.textContent="Use creator link ↗";a.rel="sponsored noopener"}}
 if(valid(code)){
  $("disclosure").hidden=false;$("disclosure").textContent="Affiliate referral • The sharing creator may earn a commission. Their code is "+code+". Use before your first purchase. The creator link opens InfluTo.";
  if($("qr"))$("qr").hidden=true;
@@ -36,6 +37,7 @@ if(game){
       if(round<set.length-1){game.append(btn("Next round →",()=>{round++;render();game.focus()},"primary"),document.createTextNode("  "),a)}
       else {let score=(daily?"9/9":"3/3")+" linked • "+(miss?miss+" missed "+(miss===1?"try":"tries"):"perfect on the first try");hint.textContent=score;
        game.append(el("p",daily?"Come back at 00:00 UTC for another board.":"Ready for the daily nine?","fine"),btn("Share score",e=>share("The Missing Name • "+today+" • "+score+". Your turn.",(daily?root:location.href.split(/[?#]/)[0])+"?via=friend"+(daily?"":"#match"),e.currentTarget)),document.createTextNode("  "),a);
+       if(daily&&data.slug){const follow=el("a",data.act+" Try today’s action →","go");follow.href=root+data.slug+".html?via="+(Object.hasOwn(labels,ref)?ref:referred?"directory":"puzzle")+(valid(code)?"&partner="+code:"")+"#practice";game.append(follow)}
        let apple=el("a",valid(code)?"Use creator link ↗":"Try FORGED Day 1 free ↗","pill");apple.href=dst;apple.target="_blank";apple.rel=valid(code)?"sponsored noopener":"noopener";game.append(el("p","FORGED • Joshua 1:9, one action and prayer. Days 2–90 require Premium."+(valid(code)?" The creator may earn commission.":""),"fine"),apple);
        if(daily)try{localStorage.setItem("tree.v1",JSON.stringify({today,score}))}catch{}
       }
@@ -46,7 +48,32 @@ if(game){
 }
 if($("code")){
  const update=()=>{let value=$("code").value.trim(),v=valid(value);$("notice").textContent=!value?"Previewing unpaid invitations.":v?"Preview with code "+value+". Check this is your assigned code before posting.":"Enter only the code, using 2–40 letters, digits, hyphens or underscores.";
- for(const area of document.querySelectorAll("textarea")){let url=root+area.dataset.path+"?via=creator"+(v?"&partner="+value:"");
- area.value=(v?"Affiliate disclosure • I may earn a commission if you subscribe through my link.\n\n":"")+area.dataset.copy+"\n"+url+"\n\nFrom Honest Little Apps, makers of FORGED. The web activity is free. Try Joshua 1:9 on Day 1 of FORGED for iPhone or iPad. Days 2–90 require Premium."+(v?" My creator code is "+value+". Apply it before your first purchase.":""); area.nextElementSibling.textContent="Copy invitation";area.nextElementSibling.onclick=async e=>{let b=e.currentTarget;try{await navigator.clipboard.writeText(area.value);b.textContent="Copied ✓"}catch{area.select();b.textContent="Selected • copy now"}}}
+ for(const area of document.querySelectorAll("textarea")){let again=area.dataset.again==="1",url=root+area.dataset.path+"?via="+(again?"return":"creator")+(v?"&partner="+value:"")+(again?"#practice":"");
+ area.value=(v?"Affiliate disclosure • I may earn a commission if you subscribe through my link.\n\n":"")+area.dataset.copy+"\n"+url+"\n\nFrom Honest Little Apps, makers of FORGED. The web activity is free. Try Joshua 1:9 on Day 1 of FORGED for iPhone or iPad. Days 2–90 require Premium."+(v?" My creator code is "+value+". Apply it before your first purchase.":""); area.nextElementSibling.textContent=again?"Copy follow-up":"Copy invitation";area.nextElementSibling.onclick=async e=>{let b=e.currentTarget;try{await navigator.clipboard.writeText(area.value);b.textContent="Copied ✓"}catch{area.select();b.textContent="Selected • copy now"}}}
  };$("code").oninput=update;update()
+}
+
+const practice=$("practice");
+function localSlot(now,h){
+ return new Date(now.getFullYear(),now.getMonth(),now.getDate()+1,h,0,0)
+}
+function calLine(line){
+ let chunks=[],s="",n=0;for(const c of line){let k=new TextEncoder().encode(c).length;if(n+k>75){chunks.push(s);s=" ";n=1}s+=c;n+=k}chunks.push(s);return chunks.join("\r\n")
+}
+function ical(now,h,slug,link,title){
+ const start=localSlot(now,h),end=new Date(start.getTime()+300000),utc=x=>x.toISOString().split(".")[0].replace(/[-:]/g,"")+"Z",esc=t=>t.replace(/[\\;,]/g,c=>"\\"+c).replace(/\n/g,"\\n");
+ return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Honest Little Apps//The Missing Name//EN","BEGIN:VEVENT","UID:"+slug+"-"+utc(start)+"@funappsworld.github.io","DTSTAMP:"+utc(now),"DTSTART:"+utc(start),"DTEND:"+utc(end),"SUMMARY:Five minutes with Matthew 1","DESCRIPTION:"+esc(title+"\nOpen the exercise and decide what you can do today.\n"+link),"URL:"+link,"TRANSP:TRANSPARENT","CLASS:PRIVATE","END:VEVENT","END:VCALENDAR",""].map(calLine).join("\r\n")
+}
+if(practice){
+ const slug=practice.dataset.key,url=root+slug+".html",title=$("pt").textContent;
+ $("borrow").hidden=false;$("borrow").onclick=async e=>{let b=e.currentTarget,t=$("words").textContent;try{await navigator.clipboard.writeText(t);b.textContent="Copied ✓"}catch{let f=el("textarea",t);b.after(f);f.select();b.hidden=true}};
+ $("challenge").hidden=false;$("challenge").onclick=e=>share(title+" Try this five-minute Matthew 1 challenge with me.",url+"?via=buddy#practice",e.currentTarget);
+ if(typeof URL.createObjectURL==="function"&&typeof TextEncoder!=="undefined"){
+  let prev;function refresh(){
+   const now=new Date(),hour=Number($("time").value),link=url+"?via=calendar"+(valid(code)?"&partner="+code:"")+"#practice";
+   if(prev)URL.revokeObjectURL(prev);
+   prev=URL.createObjectURL(new Blob([ical(now,hour,slug,link,title)],{type:"text/calendar;charset=utf-8"}));$("remind").href=prev;$("calmsg").textContent=localSlot(now,hour).toLocaleString(undefined,{weekday:"long",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+(valid(code)?" • Your event link contains the referring creator’s public code.":"");
+  }
+  $("time").onchange=refresh;$("remind").onclick=refresh;refresh();$("later").hidden=false;
+ }
 }
