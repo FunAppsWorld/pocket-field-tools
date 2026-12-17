@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+:root{--bg:#faf8f1;--ink:#142f2e;--line:#cbcec2;--a:#093e3b;--hi:#ffda94}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main,footer{margin:auto;width:min(94%,880px)}header,footer,.line,nav,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{font-size:14px;padding:18px 2px;border-bottom:1px solid var(--line)}
+header a:first-child{font:italic 21px/1.15 Georgia,serif;text-decoration:none}footer{border-top:1px solid var(--line);padding-bottom:35px}
+a{color:#0a5048;text-underline-offset:.21em}a:hover{color:#813e1c}
+h1,h2,h3,blockquote{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.09;margin:.28em 0;letter-spacing:-.028em;text-wrap:balance}
+h1{font-size:clamp(2.15rem,6vw,3.85rem)}h2{font-size:clamp(1.6rem,5vw,2.45rem)}
+h3{font-size:1.45rem}blockquote{font-size:clamp(1.87rem,5vw,3rem);line-height:1.13;max-width:26ch;margin:.65em 0}
+main{padding:24px 0}p{margin:.55em 0;max-width:68ch}
+.small,small{font-size:14px}.over{font:700 .76rem/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.12em}
+button,select,.btn{border:1px solid #a4b6ac;border-radius:7px;padding:11px 14px;font:600 .95rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:44px;cursor:pointer;max-width:100%;background:white;color:var(--a);text-decoration:none}
+button:hover,select:hover,.btn:hover{background:#e7f0e9;color:var(--a)}:focus-visible{outline:4px solid #cf7522;outline-offset:3px}
+nav,.tools{justify-content:flex-start;gap:8px}nav{margin:16px 0}nav label{display:grid;gap:4px;font-size:14px;font-weight:600}nav{align-items:end}
+nav label:first-child{flex:1}nav .btn,.strong{background:var(--a);color:white}
+.hero,.focus{padding:clamp(20px,4vw,38px);border-radius:15px;background:var(--a);color:white;margin:16px 0}
+.hero a:not(.btn),.hero .over,.focus .over,.focus a:not(.btn){color:var(--hi)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);max-width:23ch;margin:.48em 0}.hero .tools{margin-top:1.15em;gap:18px}
+.focus{background:var(--tone);scroll-margin-top:14px}.focus a:hover{color:white}
+div[data-style=notice]{--tone:#093e3b}div[data-style=talk]{--tone:#512f24}div[data-style=act]{--tone:#283457}div[data-style=pray]{--tone:#342845}
+.opt{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:18px 0 0}
+.opt a{padding:10px 4px;background:#ffffff17;color:#fff!important;border:1px solid #fff4;text-align:center;text-decoration:none;border-radius:6px;font-size:15px}
+.opt a[aria-current=true]{background:var(--hi);color:var(--ink)!important;border-color:transparent;font-weight:bold}
+.focus output{font-size:14px;display:block;margin-top:6px;overflow-wrap:anywhere}.focus .tools button{background:transparent;color:white;border-color:#fff8;font-size:.9rem}
+.focus .tools button:first-child{background:white;color:var(--ink)}
+.offer{background:#efe9d8;border:1px solid #ded6c1;border-radius:14px;padding:22px;display:flex;align-items:center;gap:18px;margin:18px 0 28px}.offer .btn{display:inline-block;margin:.6em 0 .15em}.offer p{line-height:1.4}
+.offer img{width:136px;height:136px;image-rendering:pixelated}.offer figure{text-align:center;font-size:13px;margin:0}.offer h2{font-size:1.88rem}
+.ch{scroll-margin-top:12px;padding:16px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.ch h3{margin-bottom:14px;font-size:1.7rem}.entry{display:grid;grid-template-columns:138px minmax(0,1fr);gap:8px;padding:8px 0}
+.entry b{font-size:.9rem}.entry a{color:var(--ink);text-decoration-color:#aab9ac}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin:.85em 0 1.5em}
+.grid a{padding:16px;background:white;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;display:block}
+.grid a:hover{border-color:var(--a);background:#eef5ec}.grid span{display:block;font:1.14rem/1.25 Georgia,serif;margin:.55em 0}
+details{margin:12px 0;padding:14px 0;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600}.addon{padding:20px 0}input{min-height:46px;font:inherit;background:white;border:1px solid #82968b;padding:8px;border-radius:5px;max-width:100%;width:100%}
+[hidden]{display:none!important}
+@media(max-width:600px){.entry{display:block}.entry b{display:block}.offer figure{display:none}body{font-size:16px}nav{gap:5px}nav select,nav button{padding:10px 8px}nav label:first-child{min-width:128px}.opt a{font-size:14px}.focus .tools button{padding:8px 10px}header,main,footer{width:92%}.offer{padding:18px}.focus .line{font-size:15px}header{padding:14px 0}main{padding-top:16px}}
+@media print{body{color:black;background:white;font-size:11pt}header,footer,.js,.tools,nav,.offer figure,.offer .btn,details,button,.noprint,.opt,.focus{display:none!important}h1{font-size:24pt}.entry{display:grid}.ch,.offer{padding:10pt;break-inside:avoid}a{color:black;text-decoration:none}body.single .ch:not(.current){display:none}body.single .offer{display:none}body.single .current:after{display:block;content:"Before You Close It   /   Honest Little Apps  ·  FORGED Daily Bible for Men";margin-top:20pt;font:10pt sans-serif}body.single h1{font-size:18pt}.entry a{font:14pt/1.45 Georgia,serif}}
