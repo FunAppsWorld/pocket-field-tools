@@ -25,7 +25,15 @@ try {
 const webAppsDirectory=via==='web-apps-directory'
 const channel=role?'vkHost'+x.n:gameSpa?'vkGameSpa':frame?'vkEmbed':via==='share'?'vkShare':webAppsDirectory?'vkWebApps':via==='desk'?'vkDesk':via==='recall'?'vkRecall':daily?(wordleverse?'vkWordleverse':'vkDaily'):'vkStudy'
 $$('.apple').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',channel);a.href=u.href;if(frame){a.target='_blank';a.rel='noopener'}})
-if(channel==='vkWordleverse') $$('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('from','verse-key-wordleverse');a.href=u.href})
+function routePreview(a, campaign) {
+ if(!a || !daily)return
+ const slug = campaign==='vkWordleverse'?'wordleverse':campaign.slice(2).toLowerCase()
+ const url = new URL(a.href)
+ url.searchParams.set('from','verse-key-'+slug)
+ a.href=url.href
+ if(frame){a.target='_blank';a.rel='noopener'}
+}
+$$('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>routePreview(a,channel))
 const id=daily?'d'+date:'s'+x.n+role, link=base+(daily?'?day='+date+'&via=share':x.slug+'?via=share')
 let seed=daily?date:6301+Number(x.n)*103
 function random(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
@@ -84,6 +92,7 @@ function offerDayOne(){
  url.searchParams.set('ct',campaign)
  panel.querySelector('a').href=url.href
  if(frame)panel.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'})
+ routePreview(panel.querySelector('a[href*="#day-one-preview"]'),campaign)
  phoneOption(panel)
  const old=$('#after-the-solve')
  if(old)old.replaceWith(panel)
