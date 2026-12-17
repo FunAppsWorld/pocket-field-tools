@@ -4,6 +4,14 @@ const site='https://funappsworld.github.io/pocket-field-tools/two-chairs/';
 const program='https://influ.to/forged/', disclosure='I may earn a commission if you subscribe to FORGED through my link.';
 const referral=s=>/^https:\/\/influ\.to\/forged\/([A-Za-z0-9_-]{2,80})\/?$/.exec(s)?.[1]||'';
 const code=new URLSearchParams(location.hash.slice(1)).get('partner');
+const source=new URLSearchParams(location.search).get('from');
+const organic=source==='reader'?'fg-tworeaders':source==='pin'?'fg-twopins':'';
+if(organic&&el('apple')){
+ const a=new URL(el('apple').href); a.searchParams.set('ct',organic);el('apple').href=a.href;el('qr').src=organic+'.png';
+ for (const link of document.querySelectorAll('[data-local]')){
+   const to=new URL(link.href);to.searchParams.set('from',source);link.href=to.href;
+ }
+}
 if(code && /^[a-zA-Z0-9_-]{2,80}$/.test(code)){
   el('disclosure').hidden=false;set('disclosure','Affiliate link • The person who shared this guide may earn a commission if you subscribe through their link. Their code is '+code+'.');
   el('apple').href=program+code;set('apple','Try Day 1 via InfluTo ↗');el('qr').hidden=true;
