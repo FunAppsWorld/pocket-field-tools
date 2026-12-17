@@ -11,7 +11,7 @@ const get=async url=>{
 let map=''
 for(let i=0;i<16;i++){
  map=await get(base+'sitemap.xml?publication=vk'+i)
- if(urls.every(u=>map.includes(u)))break
+ if(urls.every(u=>map.includes(u)) && map.includes('idle-game-upgrade-calculator.html') && map.includes('listen-and-repeat.html'))break
  await new Promise(resolve=>setTimeout(resolve,10000))
 }
 const local=await get(root+'sitemap.xml')
@@ -20,10 +20,23 @@ for(let u of urls){
  assert(map.includes(u)&&local.includes(u),u)
  assert(html.includes('rel="canonical" href="'+u+'"'),u)
  assert(html.includes('id6794772046?pt=129123876&amp;ct=vk')&&!html.includes('noindex'))
- assert.equal(html,fs.readFileSync('verse-key/'+(u.slice(root.length)||'index.html'),'utf8'))
+ assert.equal(html===fs.readFileSync('verse-key/'+(u.slice(root.length)||'index.html'),'utf8'),true,'stale: '+u)
 }
 for(let s of sources)assert((await get(base+s+'?publication=vk')).includes('verse-key/'),s)
 console.log('38 HTTP 200 canonical pages verified in both sitemaps. 18 related links verified.')
+const listenUrl=root+'listen-and-repeat.html', calculator=base+'idle-game-upgrade-calculator.html'
+const added=[listenUrl,calculator,base,base+'tiny-factory-upgrade-challenge.html',base+'through-the-screen/cash-empire-clicker.html',base+'casebook/idle-game-upgrades-and-payback-maths.html',base+'switch-points/which-upgrade-wins-a-three-round-sprint.html',base+'open-cell/game-upgrade-payback-calculator.html',base+'bible-verse-first-letter-practice.html']
+for(const u of added){
+ const html=await get(u)
+ assert(map.includes('<loc>'+u+'</loc>'),u)
+ const tag=html.match(/<link\s+[^>]*rel=["']canonical["'][^>]+>/i)?.[0]
+ assert(tag?.includes('"'+u+'"')&&!/<meta[^>]*noindex/i.test(html),u)
+ if(u===listenUrl){assert(local.includes(u));assert.equal(html,fs.readFileSync('verse-key/listen-and-repeat.html','utf8'))}
+ else if(u===calculator)assert(html.includes('ceNextGoal'))
+ else if(u.endsWith('bible-verse-first-letter-practice.html'))assert(html.includes('listen-and-repeat.html'))
+ else assert(html.includes('idle-game-upgrade-calculator.html'),u)
+}
+console.log('Live search check passed for 47 pages. All pages have canonical links and sitemap entries.')
 let browser=await chromium.launch({channel:'chrome',headless:true})
 try{
 const p=await browser.newPage({viewport:{width:375,height:790},isMobile:true,hasTouch:true})
@@ -72,10 +85,82 @@ for(let i=0;i<18;i++){
  assert(await p.locator('#tomorrow').isVisible()&&!await p.locator('#work').isVisible())
  console.log(n,'Two keys, solved solo, memory and decision OK')
 }
+// Verify read-back, sharing, calculator and both post-game routes without clicking App Store links.
+async function checkRoute(id,ct){
+ const route=new URL(await p.locator('#install').getAttribute('href'))
+ assert.equal(route.origin,'https://apps.apple.com')
+ assert.equal(route.pathname,'/app/id'+id)
+ assert.equal(route.searchParams.get('pt'),'129123876')
+ assert.equal(route.searchParams.get('ct'),ct)
+ assert.equal(route.searchParams.get('mt'),'8')
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),ct)
+}
+await p.goto(root)
+await p.locator('#echo-after').waitFor({state:'visible'})
+const dailyRef=await p.locator('#passage').innerText()
+await p.locator('#echo-after').click()
+await checkRoute('6794772046','fgVerseLoop')
+assert(dailyRef.includes(await p.locator('#choice option:checked').innerText()))
+const checked=await p.evaluate(()=>{
+ const select=document.getElementById('choice')
+ const records=JSON.parse(document.getElementById('library').textContent)
+ for(let k=0;k<records.length;k++){
+  select.value=String(k);select.dispatchEvent(new Event('change'))
+  if(document.getElementById('full').textContent!==records[k].parts.join(' ')||document.getElementById('thought').textContent!==records[k].ask)return 'wrong verse '+k
+ }
+ return records.length
+})
+assert.equal(checked,126)
+await p.locator('#sound').selectOption('read')
+await p.locator('#play').click()
+await p.waitForFunction(()=>document.getElementById('stage').textContent.includes('Your turn'),null,{timeout:9000})
+await p.locator('#play').click()
+await p.locator('#test').click()
+await p.locator('#hint').click()
+assert.equal(await p.locator('#line').innerText(),await p.locator('#full').textContent())
+await p.locator('#own').click()
+await p.locator('#entry').fill('Check this phrase\nRepeat it')
+await p.locator('#apply').click()
+assert.equal(await p.locator('#line').innerText(),'Check this phrase')
+assert(!p.url().includes('Check')&&await p.locator('#sharebox').isHidden())
+await p.locator('#next').click()
+assert.equal(await p.locator('#line').innerText(),'Repeat it')
+console.log('Exact daily verse, 126 selections, timed reading, recall and custom-text privacy passed.')
+await p.goto(calculator)
+await checkRoute('6787609925','ceNextGoal')
+for(const [n,a] of ['Keep saving','Buy A only','Buy A, then B'].entries()){
+ await p.locator('[data-preset="'+n+'"]').click()
+ assert.equal(await p.locator('#lead').innerText(),a)
+}
+await p.locator('#target').fill('300')
+assert.equal(await p.locator('#lead').innerText(),'Tie for fastest')
+await p.locator('#target').fill('50')
+assert.equal(await p.locator('#lead').innerText(),'Goal already reached')
+await p.locator('#rate').fill('0')
+assert(await p.locator('#details').isHidden())
+await p.goto(base+'tiny-factory-upgrade-challenge.html?from=joystumble')
+for(const step of ['pack','','press','pack','','press','','']){
+ if(step)await p.locator('[data-buy="'+step+'"]').click()
+ await p.locator('form button[type=submit]').click()
+}
+assert((await p.locator('.results').innerText()).includes('51 boxes shipped'))
+assert((await p.locator('.results a.store-main').getAttribute('href')).includes('id6787609925?pt=129123876&ct=ceNextGoal'))
+await p.locator('.results a[href*=calculator]').click()
+await checkRoute('6787609925','ceNextGoal')
+for(const width of [320,390,768,1280]){
+ await p.setViewportSize({width,height:810})
+ for(const url of [calculator,listenUrl]){
+  await p.goto(url)
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),url+' overflow '+width)
+ }
+}
+console.log('Targets, ties, completed goal, invalid input, 51-box game, store links and 320/390/768/1280px widths passed.')
 assert.deepEqual(errors,[])
 }finally{await browser.close()}
 const key='22951b62ae5d49c39eaec1f664625328',keyLocation=base+key+'.txt'
 assert.equal((await get(keyLocation)).trim(),key)
-const receipt=await fetch('https://api.indexnow.org/indexnow',{method:'POST',headers:{'Content-Type':'application/json','User-Agent':'FunAppsWorld-publisher'},body:JSON.stringify({host:'funappsworld.github.io',key,keyLocation,urlList:urls})})
-console.log('IndexNow HTTP '+receipt.status+' for '+urls.length+' URLs')
+// Two pages are already sent by the repository's automatic guide notifier.
+const submitted=[...urls,...added.filter(u=>!u.includes('/through-the-screen/')&&!u.includes('/casebook/'))]
+const receipt=await fetch('https://api.indexnow.org/indexnow',{method:'POST',headers:{'Content-Type':'application/json','User-Agent':'FunAppsWorld-publisher'},body:JSON.stringify({host:'funappsworld.github.io',key,keyLocation,urlList:submitted})})
+console.log('IndexNow HTTP '+receipt.status+' for '+submitted.length+' URLs')
 assert([200,202].includes(receipt.status))
