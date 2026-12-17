@@ -26,13 +26,29 @@ try {
   for(let start=0;start<all.length;start+=5){
     await Promise.all(all.slice(start,start+5).map(async f=>{
       const url=root+(f==='index.html'?'':f);
-      const res=await ctx.request.get(url,{timeout:20000});
+      const expected=fs.readFileSync('reading-desk/'+f);
+      let res=await ctx.request.get(url,{timeout:20000});
+      if(f==='letters.html'){
+        for(let n=0;n<10&&!(await res.body()).equals(expected);n++){
+          await new Promise(resolve=>setTimeout(resolve,8000));
+          res=await ctx.request.get(url+'?check='+n,{timeout:20000});
+        }
+      }
       assert.equal(res.status(),200,f);
-      assert.ok((await res.body()).equals(fs.readFileSync('reading-desk/'+f)),f+' must match release');
+      assert.ok((await res.body()).equals(expected),f+' must match release');
       if(f.endsWith('.html')){
         const s=await res.text();
         assert.ok(s.includes('rel="canonical" href="'+url+'"'),f);
-        assert.ok(s.includes('id6794772046?pt=129123876&amp;ct=rd27'),f);
+        const named={
+          'large-print-joshua-1-9.html':'fgLargePrintJoshua',
+          'new-testament-weekdays-2027.html':'fgWeekdayPlan',
+          'paper-bible-reading-bookmark.html':'fw-paper-reading-bookmark',
+          'resume-new-testament-at-any-chapter.html':'rd-nt-resume',
+          'sermon-to-monday.html':'fgMondayNotes',
+          'letters.html':'rd27circle'
+        };
+        const tag=named[f]||'rd27';
+        assert.ok(s.includes('id6794772046?pt=129123876&amp;ct='+tag),f+' must retain its Apple campaign');
       }
       count++;
     }));
@@ -100,16 +116,28 @@ try {
   await card.close();
   await page.goto(root);
   const links = await page.locator('main a.tile').evaluateAll(es=>es.map(e=>e.href));
-  assert.equal(new Set(links).size,25);
-  for(const link of links.slice(15)){
+  assert.equal(new Set(links).size,links.length);
+  const notes=['why-start-january-4','two-chapter-days','rotating-shifts-and-mark','gospel-before-first-meeting','restart-in-acts','five-loaves-four-accounts','luke-ends-acts-begins','philemon-in-one-sitting','a-question-before-advice','three-days-a-week'].map(x=>root+x+'.html');
+  for(const target of [...tools.map(f=>root+f),...notes])assert(links.includes(target),target);
+  assert(links.length>=30);
+  for(const link of notes){
     await page.goto(link);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),link+' width');
     assert.ok(await page.locator('article > .button').isVisible());
   }
-  console.log('PASS 25 unique entries and all ten field note layouts');
+  console.log('PASS',links.length,'unique entries and all ten field note layouts');
+  await page.goto(root+'letters.html');
+  assert.equal(await page.locator('main article').count(),18);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.locator('#two-readers a').click();
+  assert.equal(await page.locator('#choice option:checked').innerText(),'Romans 12:15');
+  console.log('PASS two-reader exercise from the reading collection');
   await page.goto(root+'downloads.html');
-  assert.equal(await page.locator('a[download]').count(),20);
-  console.log('PASS all twenty file links');
+  const downloads=await page.locator('a[download]').evaluateAll(es=>es.map(a=>new URL(a.href).pathname.split('/').pop()));
+  const files=all.filter(f=>/\.(ics|csv|md|ini)$/.test(f));
+  assert(files.length>=20);
+  for(const file of files)assert(downloads.includes(file),file);
+  console.log('PASS',downloads.length,'download links covering all',files.length,'plan files');
   await page.setViewportSize({width:1366,height:920});
   await page.goto(root);
   assert.ok(await page.locator('.qr img').isVisible());
