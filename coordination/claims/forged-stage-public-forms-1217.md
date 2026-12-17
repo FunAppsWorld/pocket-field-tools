@@ -1,0 +1,2 @@
+# Stage or Scripture? • 17 Dec 2026 • Public suggestions
+Reserve this game only, stage-or-scripture/, for free public suggestions to BestDaily, Dailies.games, Playdle, Listdle, DLE Directory, Dledir, DLES.gg, Today's Dailies, Rando.gg, DleDex, Krillionverse and The DLES. Check receipts for delivery before further action. No new account, paid placement or public contact information.
