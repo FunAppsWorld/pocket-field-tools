@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-everyday-idioms-20261217.txt"
       - "coordination/indexnow-forged-baby-names-game-20261217.txt"
       - "coordination/indexnow-forged-credits-20261217.txt"
       - "coordination/indexnow-forged-two-chairs-recheck-20261217.txt"
@@ -276,6 +277,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "everyday-idioms/index.html": return base + "everyday-idioms/"
               if path == "credits-roll/index.html": return base + "credits-roll/"
               if path == "two-chairs/index.html": return base + "two-chairs/"
               if path == "one-brave-text/index.html": return base + "one-brave-text/"
@@ -405,6 +407,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-everyday-idioms-20261217.txt": set(["everyday-idioms/a-drop-in-the-bucket.html","everyday-idioms/a-fly-in-the-ointment.html","everyday-idioms/a-thorn-in-my-side.html","everyday-idioms/apple-of-my-eye.html","everyday-idioms/by-the-skin-of-my-teeth.html","everyday-idioms/eleventh-hour-meaning.html","everyday-idioms/fall-by-the-wayside.html","everyday-idioms/feet-of-clay.html","everyday-idioms/go-the-extra-mile.html","everyday-idioms/good-samaritan-meaning.html","everyday-idioms/hosts.html","everyday-idioms/index.html","everyday-idioms/play.html","everyday-idioms/put-words-in-my-mouth.html","everyday-idioms/reap-what-you-sow.html","everyday-idioms/room.html","everyday-idioms/salt-of-the-earth.html","everyday-idioms/scapegoat-meaning.html","everyday-idioms/the-powers-that-be.html","everyday-idioms/wash-my-hands-of-it.html","everyday-idioms/wolf-in-sheeps-clothing.html","everyday-idioms/writing-on-the-wall.html","verse-or-saying/index.html","word-neighbors/index.html","word-neighbors/six-clues.html","word-shift/index.html"]),
               "coordination/indexnow-forged-baby-names-game-20261217.txt": set(["two-yeses/bible-baby-shower-game.html","two-yeses/index.html"]),
               "coordination/indexnow-forged-credits-20261217.txt": set(["credits-roll/the-best-christmas-pageant-ever.html","credits-roll/the-family-man.html","credits-roll/index.html","credits-roll/miracle-on-34th-street.html","credits-roll/a-christmas-story.html","credits-roll/home-alone.html","credits-roll/white-christmas.html","credits-roll/hosts.html","credits-roll/the-polar-express.html","credits-roll/the-grinch.html","credits-roll/the-santa-clause.html","credits-roll/the-star.html","credits-roll/its-a-wonderful-life.html","credits-roll/the-muppet-christmas-carol.html","credits-roll/a-charlie-brown-christmas.html","credits-roll/klaus.html","credits-roll/the-nativity-story.html","credits-roll/arthur-christmas.html","credits-roll/elf.html","credits-roll/die-hard.html","christmas-table/index.html","christmas-table/bible-game-night.html","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html","christmas-table/why-three-wise-men.html","reading-desk/index.html","gospel-art/joseph-at-bethlehem.html","index.html"]),
               "coordination/indexnow-forged-two-chairs-recheck-20261217.txt": set(["two-chairs/christian-mentoring-questions.html","two-chairs/ask-someone-to-mentor-you.html","two-chairs/correct-a-friend-in-love.html","two-chairs/christian-mentor-confidentiality.html","two-chairs/christian-accountability-questions.html"]),

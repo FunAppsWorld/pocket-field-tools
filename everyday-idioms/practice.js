@@ -91,3 +91,19 @@ if($('#send')){
  c.toBlob(blob=>{if(blob)download(blob,d.slug+'.png')});$('#sharemsg').textContent='The answer stays hidden. Include the exercise link with your card.'
  };
 }
+
+if($('#creator')){
+ const field=$('#creator'),templates=$$('.copy').map(button=>[button,button.dataset.text]);
+ function updatePartner(){
+  const v=field.value.trim();
+  const valid=/^https:\/\/influ\.to\/forged\/[a-z0-9_-]{1,90}\/?$/i.test(v)&&!v.toUpperCase().includes('YOURCODE');
+  $('#checking').textContent=!v?'All 18 scripts currently use unpaid sharing copy.':valid?'18 scripts updated. Check your assigned link in the preview.':'Paste the full FORGED link from InfluTo. Copying is paused until you fix or clear the link.';
+  field.setAttribute('aria-invalid',String(!!v&&!valid));
+  for(const [button,txt] of templates){
+   const end='\nFree exercise by Honest Little Apps';
+   const custom= valid?'I may earn a commission if you subscribe to FORGED through my link.\n\n'+txt.slice(0,txt.indexOf(end))+'\n\nTry Day 1 free in FORGED for iPhone and iPad. Days 2–90 require Premium. '+v:txt;
+   button.disabled=!!v&&!valid;button.dataset.text=custom;button.closest('.host').querySelector('textarea').value=custom;
+  }
+ }
+ field.addEventListener('input',updatePartner);updatePartner();
+}
