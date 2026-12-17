@@ -56,3 +56,4 @@ jobs:
           sm=ET.fromstring(get('sitemap.xml'))
           assert sum(node.text==base+sl for node in sm.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))==1
           print('Verified playable file bytes, poster, captions and video sitemap')
+          PY

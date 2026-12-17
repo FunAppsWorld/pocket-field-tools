@@ -2,7 +2,7 @@
 const q=s=>document.getElementById(s),all=s=>[...document.querySelectorAll(s)];
 function say(el,t){el.textContent=t}
 const search=new URLSearchParams(location.search);
-let channel=search.get("via");if(channel&&/^fgTune(0[1-9]|1[0-8]|Film|Play)$/.test(channel)){
+let channel=search.get("via");if(channel&&/^fgTune(0[1-9]|1[0-8]|Film|Play|Pin)$/.test(channel)){
 for(let a of all("[data-app]"))a.href=a.href.replace("fgTuneWeb",channel)
 for(let a of all("a[data-next]")){let u=new URL(a.href);u.searchParams.set("via",channel);a.href=u.href}}
 let ctx=null,voices=[],clocks=[];
