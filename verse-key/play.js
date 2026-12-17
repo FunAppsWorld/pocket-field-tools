@@ -45,6 +45,32 @@ if(role){
  $('#givens').textContent=sorted.slice(done.got.length && letters.length<8?1:2).filter((_,i)=>i%2===(role==='a'?0:1)).map(c=>enc(c)+' → '+c).join('   ·   ')
  $('#other').onclick=e=>send('I have half the key. Can you talk me through yours? '+base+x.slug+'?key='+(role==='a'?'b':'a'),e.currentTarget,true)
 }
+// Keep the optional devotional inside the result, including embedded rounds.
+function offerDayOne(){
+ const result=$('#complete')
+ if(!result || $('#vk-day-one'))return
+ const panel=document.createElement('aside')
+ panel.id='vk-day-one'
+ panel.style.cssText='margin:16px 0 8px;border-top:1px solid var(--line);padding-top:15px'
+ panel.innerHTML=`<div class="k">FORGED · Daily Bible for Men</div>
+ <p style="margin:.45em 0 .8em"><strong>What’s one conversation you’ve been putting off?</strong> Start with Joshua 1:9. Take ten minutes to read, choose a brave first step and pray.</p>
+ <div class="row"><a class="button" style="background:#ffc465;color:#101f22" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=vkFinish&amp;mt=8">Try Day 1 free on the App Store ↗</a>
+ <a href="../through-the-screen/forged-daily-bible-for-men.html#day-one-preview">Preview Day 1</a></div>
+ <small>iPhone &amp; iPad · No account needed. Days 2–90 are paid. Verse Key stays free.</small>`
+ let campaign='vkFinish'
+ try{
+  const host=new URL(document.referrer).hostname
+  if(['gamespa.games','www.gamespa.games'].includes(host))campaign='vkFinishSpa'
+  else if(wordleverse)campaign='vkFinishWord'
+ }catch{}
+ const url=new URL(panel.querySelector('a').href)
+ url.searchParams.set('ct',campaign)
+ panel.querySelector('a').href=url.href
+ if(frame)panel.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'})
+ const old=$('#after-the-solve')
+ if(old)old.replaceWith(panel)
+ else result.append(panel)
+}
 let tiles=[]
 function draw(){
  $('#board').replaceChildren();tiles=[]
@@ -76,6 +102,7 @@ function paint(msg=''){
  $('#feedback').textContent=win?'':msg||('Which letter goes under '+enc(cur)+'?')
  $('#entry').hidden=win;$('#complete').hidden=!win
  if(win){
+  offerDayOne()
   $('#outcome').textContent=done.shown?'Key revealed':done.hints?'Cracked with hints':role?'Cracked together':'Cracked without hints'
   $('#verse').textContent=x.text;$('#passage').textContent=x.ref+' · World English Bible Updated'
   $('#context').href=x.source;$('#invite').textContent='Send this puzzle'
