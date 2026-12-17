@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-joshua-handoff-20261216.txt"
       - "coordination/indexnow-forged-vsfilm-20261216.txt"
       - "coordination/indexnow-forged-johncalendar-20261216.txt"
       - "coordination/indexnow-forged-watchnight-20261216.txt"
@@ -241,6 +242,7 @@ jobs:
               if re.fullmatch(r"second-look/(app-[0-9]+|work|learn|play|focus|routine)\.html", path): return True
               return path in ("field-arithmetic/", "repeat-visit/", "through-the-screen/", "task-bookmarks/index.html", "release-desk/index.html", "task-bookmarks/", "release-desk/", "notes/", "practice-calendar/", "app-fit/", "half-the-clues/", "before-offline/", "rehearsals/", "listening-room/", "app-fieldnotes/") or re.fullmatch(r"(field-arithmetic|through-the-screen|fr|es|notes|take-along|practice-calendar|app-fit|before-offline|rehearsals|repeat-visit|half-the-clues|listening-room|app-fieldnotes)/[a-z0-9-]+\.html", path) is not None
           def public_url(path):
+              if path == "verse-key/index.html": return base + "verse-key/"
               if path == "greek-word-study/index.html": return base + "greek-word-study/"
               if path in ("word-neighbors/index.html", "doorstep/index.html"): return base + path[:-10]
               if path == "last-two-minutes/index.html": return base + "last-two-minutes/"
@@ -349,6 +351,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-joshua-handoff-20261216.txt": set(["men-of-the-bible/joshua-leadership-handoff.html","men-of-the-bible/leaders.html","through-the-screen/forged-daily-bible-for-men.html","verse-key/index.html"]),
               "coordination/indexnow-forged-vsfilm-20261216.txt": set(["greek-word-study/five-passages.html","greek-word-study/index.html","greek-word-study/leaders.html"]),
               "coordination/indexnow-forged-johncalendar-20261216.txt": set(["through-the-screen/between-the-verses.html","through-the-screen/gospel-of-john-21-day-reading-plan.html"]),
               "coordination/indexnow-forged-watchnight-20261216.txt": set(["doorstep/luke-2-christmas-bible-puzzle.html","acts-map/index.html","acts-map/philippi-in-acts.html"]),
