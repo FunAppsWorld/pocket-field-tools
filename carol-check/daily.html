@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carol Quartet • Daily Christmas song riddle game</title>
+<meta name="description" content="Can you name four Christmas carols from four riddles? Try the same daily puzzle as your friends, share a spoiler-free score, then play another set for practice.">
+<link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/carol-check/daily.html">
+<link rel="stylesheet" href="stage.css"><meta name="theme-color" content="#082929">
+<meta property="og:title" content="Carol Quartet • Four Christmas riddles a day">
+<meta property="og:description" content="Which carol would a librarian play after dark? Solve four clues before midnight UTC and send your score to the group.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/carol-check/daily.html">
+<meta name="apple-itunes-app" content="app-id=6794772046">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Carol Quartet","applicationCategory":"GameApplication","url":"https://funappsworld.github.io/pocket-field-tools/carol-check/daily.html","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Honest Little Apps"}}</script>
+<style>
+nav,main,footer{max-width:780px}main{padding-top:24px}h1{font-size:clamp(2rem,6vw,3rem)}h1 span{color:#ffca72}h2{font-size:clamp(1.5rem,3.5vw,2.1rem);line-height:1.17;margin:0}#status{min-height:1.4em}.row{gap:10px}.row .tag{margin:0}.box{padding:clamp(17px,3vw,24px)}#prompt{margin:13px 0;background:#fff3da;color:#102f2c;position:relative}#prompt .tag{color:#85412e}#prompt:focus{outline:3px solid #ffc969}#options .pick{font-size:1.04rem;padding:11px 15px;line-height:1.25;min-height:55px}#options .pick:disabled{opacity:1}#options .miss{border-color:#ffc497;color:#ffddce;background:#45362d}#options .pick:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:3px}.strip{display:flex;gap:8px;font-size:1rem;align-items:center}.strip b{display:grid;place-items:center;height:27px;width:27px;border-radius:50%;font-size:15px;border:1px solid #8aa89e;color:#aec8bc}.strip b.hit{color:#112f2a;background:#ffca72}.strip b.missed{color:white;background:#7a3928}.strip b.now{border:2px solid #ffca72;color:white}.staff{width:100px;height:28px;background:repeating-linear-gradient(to bottom,#6f8f7b 0,#6f8f7b 1px,transparent 1px,transparent 6px)}.staff i{display:inline-block;width:12px;height:9px;margin-left:11px;border-radius:50%;background:#ffcb71;transform:translateY(2px) rotate(-20deg)}.staff i:nth-child(2){transform:translateY(-4px) rotate(-20deg)}.staff i:nth-child(3){transform:translateY(-10px) rotate(-20deg)}.staff i:nth-child(4){transform:translateY(-7px) rotate(-20deg)}.staff i:after{content:"";border-right:2px solid #ffcb71;display:block;height:15px;transform:translate(1px,-8px) rotate(20deg)}.shop{margin-top:18px}.shop p{margin:14px 0}.shop small{margin-top:12px}.btn{margin:4px 0}footer{margin-top:18px}details{margin:16px 0 8px}summary{cursor:pointer;color:#ffda96}li{margin-bottom:7px}#notes{padding-left:22px}#notes span{display:block;color:#c4d9d0}#result h2{font-size:2.6rem;margin:10px 0}#reply{margin:8px 0 18px}.smallbtn{font-size:.94rem}#correct{margin:0}#more{display:block;margin:12px 0}#status{overflow-wrap:anywhere}@media(max-width:440px){.staff{width:84px}.staff i{margin-left:8px}main{padding-top:14px}.row{gap:8px}#options .pick{font-size:1rem;padding:10px 12px}h1{font-size:1.85rem}.buttons{gap:8px}.strip b{width:23px;height:23px}nav{gap:8px}}
+</style></head><body>
+<nav><a class="word" href="./"><b>✦</b> Carol Check</a><a href="./#rounds">Bible quiz</a><a href="hosts.html">Hosts</a></nav>
+<main>
+<div class="row"><h1>Carol <span>Quartet</span></h1><div class="staff" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+<p id="intro">Name the carol from the clue. Can you get all four on your first try?</p>
+<div class="row"><p class="tag" id="date">Daily puzzle</p><div class="strip" id="marks" aria-label="Score"></div></div>
+<noscript><p>To play this game, turn on JavaScript or <a href="how-many-wise-men.html">try a carol question with a written answer</a>.</p></noscript>
+<section id="stage" hidden><div class="box" id="prompt" tabindex="-1"><p class="tag" id="number"></p><h2 id="clue"></h2></div>
+<div class="buttons" id="options"></div>
+<section id="reply" hidden><div class="row"><p role="status" id="correct"></p><button class="btn hot" id="next">Next clue →</button></div></section></section>
+<section id="result" hidden><h2 id="score" tabindex="-1"></h2><p id="note"></p>
+<div class="row"><button class="hot" id="share">Share score</button><button id="practice">Play for practice</button></div>
+<small aria-live="polite" id="status"></small>
+<div class="box shop"><p class="tag">FORGED · Daily Bible for Men</p><h2>Who needs a word of courage today?</h2><p>Think of one person. Before tonight, tell him a time you saw him do something hard. For your own next step, try the first reading and challenge on Joshua 1:9.</p>
+<a class="btn hot" id="store" target="_blank" rel="noopener" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgQuartetGame&amp;mt=8">Start Day 1 free on iPhone ↗</a>
+<small>Also on iPad. Day 1, Bible Basics and the glossary are free. Days 2–90 require Premium. This game is separate.</small></div>
+<details><summary>See the four answers</summary><ol id="notes"></ol></details>
+<a id="more" href="how-many-wise-men.html">Three gifts, but how many wise men? Try the Bible round →</a>
+</section>
+<small id="clock"></small>
+<details><summary>How the game works</summary><p>Pick one of four titles for each riddle. Your first choice scores a point if it is correct. Everyone gets the same set each day, with a new one at midnight UTC. Practice sets leave your daily result alone.</p><p>For example, a clue about a cold, pale December 25 could point to the colour of snow and the holiday. That gives you <em>White Christmas</em>.</p></details>
+</main><footer>By <a href="../">Honest Little Apps</a>, makers of FORGED. Your daily picks stay in this browser when storage is available. Sharing is optional. A friend opening your link gets the current day’s game. Riddles written with AI assistance.</footer>
+<script>
+'use strict';
+const deck=[["We Three Kings", "A royal flush is five cards. My title deals only a trio of the same rank.", "Add a crown to each corner of a triangle. Who do the points become?"], ["Away in a Manger", "A feeding trough does duty as a cradle far from home.", "Swap a cot for a farm animal’s dinner dish. Start with a word that means “elsewhere.”"], ["Silent Night", "Hit mute on the hours between sunset and sunrise.", "A librarian’s favourite setting for the hours after dark."], ["Joy to the World", "Gift-wrap one big feeling for the entire globe.", "If happiness could travel by post, this envelope would be addressed to the planet."], ["The Little Drummer Boy", "The youngest member of the rhythm section brought two sticks.", "A small percussionist is the only performer named in this title."], ["Hark! The Herald Angels Sing", "An old command to listen comes before heavenly messengers who sing.", "The opening word rhymes with “park.” The singers double as announcers."], ["The First Noel", "The Christmas bulletin has an edition number. It isn’t the second.", "Take the French word for Christmas and put it at the very front of the queue."], ["O Little Town of Bethlehem", "A very small municipality gets a very long name on a sign outside Jerusalem.", "Zoom out on a map until Bethlehem is barely a dot. Now sing to the dot."], ["O Come, O Come, Emmanuel", "Two identical invitations, followed by a name meaning “God with us.”", "You keep asking the same guest to arrive. The guest’s name ends in “manuel.”"], ["What Child Is This?", "Point at the infant. Ask the room to identify the little stranger.", "A question about identity, addressed to everyone except the baby."], ["God Rest Ye Merry, Gentlemen", "Imagine a well-dressed audience of men, a blessing and a word that sounds like a nap.", "The last word could go on the door of a men’s club. The first names the one offering comfort."], ["Good King Wenceslas", "A virtuous monarch with a name that starts with W.", "The title gives its one king a glowing character reference before it even names him."], ["In the Bleak Midwinter", "Stand halfway between winter’s two ends. The forecast is grim.", "A cheerless adjective followed by the cold season at its midpoint."], ["It Came Upon the Midnight Clear", "The clock strikes twelve at night. Visibility is excellent.", "Whatever arrived picked the instant one date became another, under a clear sky."], ["Angels We Have Heard on High", "Our ears picked up a choir at altitude. The title tells you where we heard them.", "A group reports hearing winged voices somewhere far above eye level."], ["I Saw Three Ships", "An eyewitness counts a small fleet on one hand and has two fingers left.", "A lookout’s first-person report of a trio of vessels."], ["Go Tell It on the Mountain", "Take the news uphill and make the summit your microphone.", "The instruction has two jobs. Climb to high ground and spread the word."], ["Mary, Did You Know?", "Ask the mother how much advance notice she had.", "A question addressed by name to the mother, looking back on what she knew."], ["O Holy Night", "A sacred adjective replaces “silent” after a single-letter opening.", "An after-dark title with a one-letter introduction and a word that means “sacred.”"], ["Deck the Halls", "The building’s corridors have been assigned a festive makeover.", "An instruction to decorate passageways begins with a word for the floor of a ship."], ["Jingle Bells", "Shake the little metal instruments. Their sound is the first word.", "A short advertising tune meets the instruments in a church tower."], ["The Twelve Days of Christmas", "My calendar is exactly two days short of a fortnight.", "A dozen squares on a December and January calendar make up the title."], ["Ding Dong! Merrily on High", "Start with a two-note doorbell and finish somewhere above us.", "A cheerful sound from up high begins with a pair of rhyming cousins to “ring” and “song.”"], ["The Holly and the Ivy", "A spiky shrub and a climber share top billing.", "The cast list has exactly two plants. One has red berries and the other climbs walls."], ["O Christmas Tree", "Address an entire song to the evergreen in the room.", "One decorated conifer gets a single-letter greeting."], ["We Wish You a Merry Christmas", "A group sends you its best wishes for December 25.", "The singers speak for a whole group. Their festive greeting goes directly to you."], ["Once in Royal David’s City", "Begin like a fairy tale and end inside the city of a king called David.", "A word meaning “on one occasion” leads you to a royal namesake’s city."], ["O Come, All Ye Faithful", "The invitation list includes every believer. Nobody else is named.", "A single invitation is addressed to the entire faithful crowd in old-fashioned English."], ["Carol of the Bells", "Church tower instruments get a song of their own. The first word is also a woman’s name.", "A woman named Carol could read this as her title if she looked after the bell tower."], ["Angels from the Realms of Glory", "The travellers have wings. Their home address ends in “Glory.”", "A heavenly departure board lists realms as the point of origin for these messengers."], ["As with Gladness Men of Old", "A happy travelling party from long ago closes the title with “old.”", "Men from the distant past have a feeling that rhymes with sadness and means the opposite."], ["While Shepherds Watched Their Flocks", "An entire night shift is summed up by a job title, a verb and some sheep.", "The people on duty keep an eye on their woolly charges. Start with “While.”"]];
+const el=id=>document.getElementById(id),base=document.querySelector('link[rel=canonical]').href,day=Math.floor(Date.now()/86400000),stamp=new Date(day*86400000).toLocaleDateString('en-GB',{month:'short',day:'numeric',timeZone:'UTC'}),key='quartet-v1';
+function rng(n){return ()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296}}
+function shuffle(xs,r){let a=xs.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function makeSet(d,p=0){
+ const pool=deck.map((v,i)=>i),block=Math.floor(d/8),start=d%8*4;
+ const r=rng((d+1)*31849+p*47017),order=shuffle(pool,rng(block*67319+314159+p*12953));
+ const ids=order.slice(start,start+4);
+ const places=shuffle([0,1,2,3,0,1,2,3],r);
+ return ids.map((i,j)=>{let options=shuffle(pool.filter(k=>!ids.includes(k)),r).slice(0,3);options.splice(places[j],0,i);return {id:i,hint:deck[i][1+((block+i+p)%2)],answers:options}});
+}
+let practice=0,rounds=makeSet(day),answers=[],at=0;
+const good=(v,i)=>rounds[i].id===v;
+try{const a=JSON.parse(localStorage.getItem(key));if(a&&a.day===day&&Array.isArray(a.s)&&a.s.length<=4&&a.s.every((k,i)=>rounds[i].answers.includes(k)))answers=a.s}catch{}
+function save(){if(!practice)try{localStorage.setItem(key,JSON.stringify({day,s:answers}))}catch{}}
+function marks(){
+ el('date').textContent=(practice?'Practice '+practice:stamp+' · Daily');
+ const m=el('marks');m.replaceChildren();m.setAttribute('aria-label',answers.filter(good).length+' right in '+answers.length+' played');
+ rounds.forEach((q,i)=>{const b=document.createElement('b');b.textContent=i<answers.length?(good(answers[i],i)?'✓':'×'):i+1;b.className=i<answers.length?(good(answers[i],i)?'hit':'missed'):(i===at?'now':'');m.append(b)})
+}
+function draw(focus){
+ at=answers.length;marks();el('status').textContent='';el('result').hidden=at<4;el('stage').hidden=at===4;el('intro').hidden=at===4;
+ if(at===4){finish(focus);return}
+ const q=rounds[at];el('number').textContent='Riddle '+(at+1)+' of 4';el('clue').textContent=q.hint;el('options').replaceChildren();el('reply').hidden=true;
+ q.answers.forEach((id,i)=>{let b=document.createElement('button'),tag=document.createElement('b');tag.textContent='ABCD'[i];b.className='pick';b.append(tag,document.createTextNode(deck[id][0]));b.onclick=()=>{
+ if(answers.length!==at)return;answers.push(id);save();marks();
+ [...el('options').children].forEach((btn,j)=>{btn.disabled=true;if(q.answers[j]===q.id){btn.classList.add('win');btn.firstChild.textContent='✓'}else if(q.answers[j]===id){btn.classList.add('miss');btn.firstChild.textContent='×'}});
+ el('reply').hidden=false;el('correct').textContent=(id===q.id?'Correct! ':'The answer was ')+deck[q.id][0]+'.';el('next').textContent=at===3?'See score →':'Next clue →';el('next').focus()
+ };el('options').append(b)});if(focus)el('prompt').focus()
+}
+function finish(focus){
+ const points=answers.filter(good).length;
+ el('score').textContent=points+' / 4'+(points===4?' · Perfect!':'');el('note').textContent=practice?'Your daily score is safe.':'Who in your group can get all four? The score hides the answers.';
+ el('share').textContent=practice?'Back to daily result':'Share score';el('notes').replaceChildren();el('notes').parentElement.open=false;
+ rounds.forEach((q,i)=>{const li=document.createElement('li'),hint=document.createElement('span');li.textContent=(q.id===answers[i]?'✓ ':'× ')+deck[q.id][0];hint.textContent=q.hint;li.append(hint);el('notes').append(li)});
+ el('share').onclick=async()=>{if(practice){practice=0;rounds=makeSet(day);answers=dailyResult.slice();draw(true);return}
+ let text='Carol Quartet · '+stamp+' · '+points+'/4 '+answers.map((v,i)=>good(v,i)?'🟨':'⬜').join('')+' — Four carols, four riddles. Can you beat that before midnight UTC?',url=base+'?via=score';
+ if(navigator.share)try{await navigator.share({text,url});return}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(text+' '+url);el('status').textContent='Score and game link copied.'}catch{el('status').textContent=text+' '+url}
+ };
+ if(focus)el('score').focus()
+}
+let dailyResult=[];
+el('practice').onclick=()=>{if(!practice)dailyResult=answers.slice();rounds=makeSet(day,++practice);answers=[];draw(true)};
+el('next').onclick=()=>draw(true);
+if(new URLSearchParams(location.search).get('via')==='score')el('store').href=el('store').href.replace('fgQuartetGame','fgQuartetShare');
+function clock(){const t=(day+1)*86400000-Date.now();el('clock').textContent=t>0?'Next daily set in '+Math.floor(t/3600000)+'h '+Math.floor(t/60000%60)+'m · Midnight UTC':'A new set is ready. Reload for today’s four.'}
+draw(false);clock();setInterval(clock,30000);
+</script></body></html>
