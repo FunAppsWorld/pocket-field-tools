@@ -1,0 +1,3 @@
+# FORGED • Two Chairs • December 17, 2026 (Toronto)
+Adult Christian mentoring, one-to-one discipleship, men’s accountability between meetings. Reserve two-chairs/ and the inbound Midlife Disciple Pack List affiliate question. No repeat submission. Scope includes new invited editorial pitches in this niche after recipient checks. Do not publish private contacts.
+Primary result is first-time downloads, Apple campaign fg-twochairs. Prior 14 days no such campaign, no measured denominator. Target ≥5 Apple-attributed first downloads by Dec 31. Track issued InfluTo referrals separately. Check delivery Dec 19, traffic Dec 24 and conversion Dec 31. Do not impute missing data or count tests. No change to compensation, calendar or app pricing.
