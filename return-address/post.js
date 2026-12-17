@@ -1,6 +1,6 @@
 'use strict';
 const byId=id=>document.getElementById(id), one=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
-const via=new URLSearchParams(location.search).get('via'), campaign=({pin:'fgLetterPin',feed:'fgLetterFeed',card:'fgLetterCard',editor:'fgLetterPress',friend:'fgLetterFriend',book:'fgLetterBook'})[via];
+const via=new URLSearchParams(location.search).get('via'), campaign=({game:'fgFourStudy',pin:'fgLetterPin',feed:'fgLetterFeed',card:'fgLetterCard',editor:'fgLetterPress',friend:'fgLetterFriend',book:'fgLetterBook'})[via];
 if(typeof campaign==='string'){
  all('a[data-app]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaign);a.href=u.href});
  all('a[data-inside]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('via',via);a.href=u.href});
