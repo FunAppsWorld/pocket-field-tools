@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-onein100-20261216.txt"
       - "coordination/indexnow-shelffive-lukeacts-20261216.txt"
       - "coordination/indexnow-shelffiveretry-20261216.txt"
       - "coordination/indexnow-shelffive-20261216.txt"
@@ -304,6 +305,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-onein100-20261216.txt": set(["one-in-100/start.html","one-in-100/new-dad.html","one-in-100/empty-chair.html","one-in-100/night-worker.html","one-in-100/bereavement.html","one-in-100/moving.html","one-in-100/job-loss.html","one-in-100/injured-teammate.html","one-in-100/retiring.html","one-in-100/caregiver.html","one-in-100/newcomer.html","one-in-100/old-friend.html","one-in-100/apology.html","one-in-100/widower.html","one-in-100/college.html","one-in-100/volunteer.html","one-in-100/long-distance-dad.html","one-in-100/after-a-loss.html","one-in-100/mentor.html"]),
               "coordination/indexnow-shelffive-lukeacts-20261216.txt": set(["shelf-five/luke.html","shelf-five/acts.html"]),
               "coordination/indexnow-shelffiveretry-20261216.txt": set(["shelf-five/john.html","shelf-five/mark.html","shelf-five/daily.html"]),
               "coordination/indexnow-shelffive-20261216.txt": set(["shelf-five/daily.html","shelf-five/mark.html","shelf-five/luke.html","shelf-five/john.html","shelf-five/acts.html","shelf-five/romans.html","shelf-five/1-corinthians.html","shelf-five/2-corinthians.html","shelf-five/galatians.html","shelf-five/ephesians.html","shelf-five/philippians.html","shelf-five/colossians.html","shelf-five/1-thessalonians.html","shelf-five/1-timothy.html","shelf-five/titus.html","shelf-five/philemon.html","shelf-five/hebrews.html","shelf-five/james.html","shelf-five/jude.html"]),
