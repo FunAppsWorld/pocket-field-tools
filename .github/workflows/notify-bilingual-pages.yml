@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-shelffiveretry-20261216.txt"
       - "coordination/indexnow-shelffive-20261216.txt"
       - "coordination/indexnow-forged-hidden-signs-20261216.txt"
       - "coordination/indexnow-forged-sourcecheck-20261216.txt"
@@ -302,6 +303,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-shelffiveretry-20261216.txt": set(["shelf-five/john.html","shelf-five/mark.html","shelf-five/daily.html"]),
               "coordination/indexnow-shelffive-20261216.txt": set(["shelf-five/daily.html","shelf-five/mark.html","shelf-five/luke.html","shelf-five/john.html","shelf-five/acts.html","shelf-five/romans.html","shelf-five/1-corinthians.html","shelf-five/2-corinthians.html","shelf-five/galatians.html","shelf-five/ephesians.html","shelf-five/philippians.html","shelf-five/colossians.html","shelf-five/1-thessalonians.html","shelf-five/1-timothy.html","shelf-five/titus.html","shelf-five/philemon.html","shelf-five/hebrews.html","shelf-five/james.html","shelf-five/jude.html"]),
               "coordination/indexnow-forged-hidden-signs-20261216.txt": set(["hidden-signs/star-bible-nonogram.html","hidden-signs/lamp-bible-nonogram.html","hidden-signs/boat-bible-nonogram.html","hidden-signs/fish-bible-nonogram.html","hidden-signs/bread-bible-nonogram.html","hidden-signs/cup-bible-nonogram.html","hidden-signs/house-bible-nonogram.html","hidden-signs/tree-bible-nonogram.html","hidden-signs/crown-bible-nonogram.html","hidden-signs/heart-bible-nonogram.html","hidden-signs/gate-bible-nonogram.html","hidden-signs/key-bible-nonogram.html","hidden-signs/mountain-bible-nonogram.html","hidden-signs/scroll-bible-nonogram.html","hidden-signs/anchor-bible-nonogram.html","hidden-signs/ladder-bible-nonogram.html","hidden-signs/basket-bible-nonogram.html","hidden-signs/cross-bible-nonogram.html","hidden-signs/index.html","hidden-signs/creators.html"]),
               "coordination/indexnow-forged-sourcecheck-20261216.txt": set(["source-check/play.html","source-check/money.html","source-check/pride.html","source-check/fruit.html","source-check/magi.html","source-check/whale.html","source-check/ark.html","source-check/strength.html","source-check/plans.html","source-check/judge.html","source-check/temptation.html","source-check/still.html","source-check/two.html","source-check/time.html","source-check/heart.html","source-check/iron.html","source-check/work.html","source-check/peace.html","source-check/talents.html"]),
