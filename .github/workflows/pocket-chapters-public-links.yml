@@ -7,6 +7,7 @@ permissions:
   contents: read
 jobs:
   inspect:
+    if: "!contains(github.event.head_commit.message, 'Verify mobile entry points')"
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -80,4 +81,62 @@ jobs:
             except Exception as e: print('SKIP',read,str(e)[:90])
             time.sleep(0.35)
           print('UNIQUE',len(seen),'TOTALS',dict(totals))
+          PY
+  mobile-check:
+    if: contains(github.event.head_commit.message, 'Verify mobile entry points')
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Check Smart App Banner metadata and opt-in invitations on the public site
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
+          from hashlib import sha256
+          import time
+          from urllib.parse import urlsplit
+          base='https://funappsworld.github.io/pocket-field-tools/'
+          sports=["game-day/baseball-after-error.html","game-day/baseball-outs-and-runners.html","game-day/basketball-free-throws.html","game-day/cycling-regroup.html","game-day/football-coach-halftime.html","game-day/football-halftime-planner.html","game-day/free-throw-percentage-tracker.html","game-day/golf-honest-score.html","game-day/golf-score-to-par.html","game-day/hockey-ice-time-calculator.html","game-day/hockey-line-change.html","game-day/index.html","game-day/injured-teammate.html","game-day/lifting-partner.html","game-day/no-drop-ride-regroup-calculator.html","game-day/pickleball-four-player-rotation.html","game-day/pickleball-welcome.html","game-day/plate-weight-calculator.html","game-day/pregame-team-prayer.html","game-day/referee-postgame.html","game-day/referee-reflection.html","game-day/running-pace-split-calculator.html","game-day/running-race-day.html","game-day/sideline-conversation.html","game-day/silent-prayer-timer.html","game-day/soccer-bench.html","game-day/soccer-equal-playing-time-calculator.html","game-day/sports-dad-drive-home.html","game-day/swim-splits.html","game-day/swimming-comparison.html","game-day/team-captain.html","game-day/team-duty-roster.html","game-day/teammate-check-in.html","game-day/tennis-tiebreak-scorekeeper.html","game-day/tennis-tiebreak.html","game-day/tools.html","game-day/volleyball-serve-receive.html","game-day/volleyball-serving-zones.html"]
+          phone=["before-the-scroll/pickups.html","before-the-scroll/morning-focus.html","before-the-scroll/move-one-app.html","before-the-scroll/badges.html","before-the-scroll/app-limit.html","before-the-scroll/night-charger.html","before-the-scroll/dinner.html","before-the-scroll/work-handoff.html","before-the-scroll/digital-sabbath.html","before-the-scroll/sermon-mode.html","before-the-scroll/couple-check-in.html","before-the-scroll/group-chat.html","before-the-scroll/prayer-reminder.html","before-the-scroll/news-break.html","before-the-scroll/dad-phone-promise.html","before-the-scroll/short-fast.html","before-the-scroll/check-in.html","before-the-scroll/start-again.html"]
+          scripts={'before-the-scroll/site.js':'6f9d6dcf5889306c481a00308f862b5486a7aec7cf5b1dfdbade10d81c3ec876','game-day/field.js':'ba28b935d6b057bd63868c77588bb8b92456150b57964b72037c2009c4c94ded'}
+          class Heads(HTMLParser):
+           def __init__(self):
+            super().__init__()
+            self.head=False
+            self.apple=[]
+            self.ids=[]
+           def handle_starttag(self, name, attrs):
+            d=dict(attrs)
+            if name=='head': self.head=True
+            if self.head and name=='meta' and d.get('name')=='apple-itunes-app': self.apple.append(d.get('content'))
+            if 'id' in d:self.ids.append(d['id'])
+           def handle_endtag(self,name):
+            if name=='head':self.head=False
+          def check(p):
+           for i in range(5):
+            try:
+             u=base+p+('?verify='+str(i)+'-d8d7e73' if i else '')
+             with urlopen(Request(u,headers={'User-Agent':'HonestLittleApps/1.0 public release check'}),timeout=16) as res:
+              assert res.status==200
+              code=res.read().decode('utf-8')
+             if p in scripts:
+              assert sha256((code.rstrip('\n')+'\n').encode()).hexdigest()==scripts[p], 'script hash'
+             else:
+              h=Heads()
+              h.feed(code)
+              assert 'id6794772046' in code
+              if p in sports:
+               assert h.apple==['app-id=6794772046'] and 'field.js' in code
+              else:
+               assert 'site.js' in code and all(v in h.ids for v in ('reply','result','store','disclose','form'))
+             return 'OK '+p
+            except Exception as e:
+             if i==4:return 'Check '+p+' '+str(e)[:72]
+             time.sleep(6*(i+1))
+          with ThreadPoolExecutor(max_workers=4) as pool:
+           rows=list(pool.map(check,[*scripts,*sports,*phone]))
+          print('\n'.join(rows))
+          assert all(r.startswith('OK ') for r in rows)
+          print('Apple banner metadata',len(sports),'result invitations',len(phone),'verified deployed scripts',len(scripts))
           PY
