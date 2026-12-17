@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-joshua-directories-20261216.txt"
       - "coordination/indexnow-forged-joshua-handoff-20261216.txt"
       - "coordination/indexnow-forged-secondtake-20261216.txt"
       - "coordination/indexnow-forged-vsfilm-20261216.txt"
@@ -352,6 +353,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-joshua-directories-20261216.txt": set(["men-of-the-bible/joshua-leadership-handoff.html","men-of-the-bible/leaders.html","through-the-screen/forged-daily-bible-for-men.html","verse-key/index.html"]),
               "coordination/indexnow-forged-joshua-handoff-20261216.txt": set(["men-of-the-bible/joshua-leadership-handoff.html","men-of-the-bible/leaders.html","through-the-screen/forged-daily-bible-for-men.html","verse-key/index.html"]),
               "coordination/indexnow-forged-secondtake-20261216.txt": set(["greek-word-study/second-take.html","greek-word-study/index.html","parable-plays/hosts.html","sideline/leaders.html","mens-bible-challenges/acts-of-service-for-men.html","sideline/missed-free-throw.html","parable-plays/good-samaritan-skit.html","sideline/coach-arguing-with-referee.html"]),
               "coordination/indexnow-forged-vsfilm-20261216.txt": set(["greek-word-study/five-passages.html","greek-word-study/index.html","greek-word-study/leaders.html"]),
