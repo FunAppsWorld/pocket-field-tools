@@ -17,6 +17,8 @@ let idx=daily?((date*47+5)%d.length):0, x=d[idx], phrase=x.text.toUpperCase(), l
 const role=['a','b'].includes(params.get('key'))&&!daily?params.get('key'):'',frame=self!==top,via=params.get('via')
 if(frame)document.body.classList.add('frame')
 let wordleverse=false, gameSpa=via==='gamespa'
+// Puzzlday suppresses referrers and includes this exact marker on its Play link.
+let puzzlday=params.getAll('utm_source').length===1 && params.get('utm_source')==='puzzlday.com'
 try {
  const ref=new URL(document.referrer)
  gameSpa=gameSpa || (ref.protocol==='https:' && ['gamespa.games','www.gamespa.games'].includes(ref.hostname))
@@ -26,7 +28,8 @@ const webAppsDirectory=via==='web-apps-directory'
 // Keep confirmed game directory referrals together, even after solving the puzzle.
 let directory=''
 if(daily&&!frame&&!gameSpa&&!wordleverse){
- if(via==='gamescope')directory='vkGameScope'
+ if(!via && puzzlday)directory='vkPuzzlday'
+ else if(via==='gamescope')directory='vkGameScope'
  else if(!via)try{
   const ref=new URL(document.referrer)
   if(ref.origin==='https://gamescopeai.vercel.app')directory='vkGameScope'
