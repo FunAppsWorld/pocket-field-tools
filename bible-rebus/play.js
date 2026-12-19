@@ -2,8 +2,28 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],par
 const via=params.get('via'),tags={pin:'Pin',slide:'Slide',video:'Reel',social:'Social',pal:'Friend',blog:'Blog',feed:'Feed',quiz:'Quiz',editor:'Press',host:'Host',game:'Game',board:'Board'};
 const embedded=window.self!==window.top;
 if(embedded) document.body.classList.add('embed');
-for(const el of $$('a.store')){
- const u=new URL(el.href);if(tags[via])u.searchParams.set('ct','fgRebus'+tags[via]);el.href=u.href
+function wordleverseReferral(ref, isEmbedded, explicit){
+ if(isEmbedded || Object.prototype.hasOwnProperty.call(tags, explicit)) return false;
+ try {
+  const url=new URL(ref);
+  return url.protocol==='https:' && (url.hostname==='wordleverse.net'||url.hostname==='www.wordleverse.net');
+ } catch { return false; }
+}
+const fromWordleverse=wordleverseReferral(document.referrer,embedded,via);
+for(const el of $('a.store')){
+ const u=new URL(el.href);
+ if(u.origin==='https://apps.apple.com'&&u.pathname.endsWith('/id6794772046')){
+  if(fromWordleverse){
+   const surface=u.searchParams.get('ct');
+   if(surface==='fgRebusFinish'||surface==='fgRebusHome')u.searchParams.set('ct',surface==='fgRebusFinish'?'fgRebusWVFinish':'fgRebusWVHome');
+  }else if(Object.prototype.hasOwnProperty.call(tags,via))u.searchParams.set('ct','fgRebus'+tags[via]);
+ }
+ el.href=u.href;
+}
+if(fromWordleverse)for(const el of $('[data-forged-rebus-preview]')){
+ const u=new URL(el.href);
+ u.searchParams.set('entry','word-in-sight-wordleverse');
+ el.href=u.href;
 }
 async function copy(s,b){
  try{await navigator.clipboard.writeText(s);b.textContent='Copied ✓'}catch{prompt('Copy this text',s)}
