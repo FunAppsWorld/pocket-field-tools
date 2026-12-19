@@ -9,6 +9,7 @@ function rebusReferral(ref, isEmbedded, explicit){
   if(url.protocol!=='https:') return '';
   if(url.hostname==='wordleverse.net'||url.hostname==='www.wordleverse.net')return 'WV';
   if(url.hostname==='mooncurio.com'||url.hostname==='www.mooncurio.com')return 'Moon';
+  if(url.hostname==='boredombash.com'||url.hostname==='www.boredombash.com')return 'BBash';
  }catch{}
  return '';
 }
@@ -25,7 +26,7 @@ for(const el of $$('a.store')){
 }
 if(rebusSource)for(const el of $$('[data-forged-rebus-preview]')){
  const u=new URL(el.href);
- u.searchParams.set('entry',rebusSource==='Moon'?'word-in-sight-moon':'word-in-sight-wordleverse');
+ u.searchParams.set('entry',rebusSource==='Moon'?'word-in-sight-moon':rebusSource==='BBash'?'word-in-sight-boredombash':'word-in-sight-wordleverse');
  el.href=u.href;
 }
 async function copy(s,b){
