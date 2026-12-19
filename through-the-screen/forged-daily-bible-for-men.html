@@ -349,7 +349,7 @@
     const tag = sampledCampaign || (source === 'devotional-friend' ? 'sg-forged-friend' : previewTags.get(source));
     const puzzleTags = new Map([['verse-key-wordleverse',['verse-key','vkWordleverse']],['men-of-the-bible-wordleverse',['men-of-the-bible','mbWordleverse']]]);
     // Daily puzzle visitors can sample the devotional without losing their original campaign.
-    for (const [label, campaign] of [["verse-key-daily","vkDaily"],["verse-key-gamescope","vkGameScope"],["verse-key-bash","vkBash"],["verse-key-gamespa","vkGameSpa"],["verse-key-webapps","vkWebApps"],["verse-key-embed","vkEmbed"],["verse-key-share","vkShare"],["verse-key-desk","vkDesk"],["verse-key-recall","vkRecall"],["verse-key-finish","vkFinish"],["verse-key-finishspa","vkFinishSpa"],["verse-key-finishword","vkFinishWord"],["verse-key-finishshare","vkFinishShare"],["verse-key-finishwebapps","vkFinishWebApps"]]) {
+    for (const [label, campaign] of [["verse-key-puzzlday","vkPuzzlday"],["verse-key-daily","vkDaily"],["verse-key-gamescope","vkGameScope"],["verse-key-bash","vkBash"],["verse-key-gamespa","vkGameSpa"],["verse-key-webapps","vkWebApps"],["verse-key-embed","vkEmbed"],["verse-key-share","vkShare"],["verse-key-desk","vkDesk"],["verse-key-recall","vkRecall"],["verse-key-finish","vkFinish"],["verse-key-finishspa","vkFinishSpa"],["verse-key-finishword","vkFinishWord"],["verse-key-finishshare","vkFinishShare"],["verse-key-finishwebapps","vkFinishWebApps"]]) {
       puzzleTags.set(label, ['verse-key', campaign]);
     }
     const puzzle = puzzleTags.get(source);
