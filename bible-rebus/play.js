@@ -2,27 +2,30 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],par
 const via=params.get('via'),tags={pin:'Pin',slide:'Slide',video:'Reel',social:'Social',pal:'Friend',blog:'Blog',feed:'Feed',quiz:'Quiz',editor:'Press',host:'Host',game:'Game',board:'Board'};
 const embedded=window.self!==window.top;
 if(embedded) document.body.classList.add('embed');
-function wordleverseReferral(ref, isEmbedded, explicit){
- if(isEmbedded || Object.prototype.hasOwnProperty.call(tags, explicit)) return false;
+function rebusReferral(ref, isEmbedded, explicit){
+ if(isEmbedded || Object.prototype.hasOwnProperty.call(tags, explicit)) return '';
  try {
   const url=new URL(ref);
-  return url.protocol==='https:' && (url.hostname==='wordleverse.net'||url.hostname==='www.wordleverse.net');
- } catch { return false; }
+  if(url.protocol!=='https:') return '';
+  if(url.hostname==='wordleverse.net'||url.hostname==='www.wordleverse.net')return 'WV';
+  if(url.hostname==='mooncurio.com'||url.hostname==='www.mooncurio.com')return 'Moon';
+ }catch{}
+ return '';
 }
-const fromWordleverse=wordleverseReferral(document.referrer,embedded,via);
+const rebusSource=rebusReferral(document.referrer,embedded,via);
 for(const el of $$('a.store')){
  const u=new URL(el.href);
  if(u.origin==='https://apps.apple.com'&&u.pathname.endsWith('/id6794772046')){
-  if(fromWordleverse){
+  if(rebusSource){
    const surface=u.searchParams.get('ct');
-   if(surface==='fgRebusFinish'||surface==='fgRebusHome')u.searchParams.set('ct',surface==='fgRebusFinish'?'fgRebusWVFinish':'fgRebusWVHome');
+   if(surface==='fgRebusFinish'||surface==='fgRebusHome')u.searchParams.set('ct','fgRebus'+rebusSource+(surface==='fgRebusFinish'?'Finish':'Home'));
   }else if(Object.prototype.hasOwnProperty.call(tags,via))u.searchParams.set('ct','fgRebus'+tags[via]);
  }
  el.href=u.href;
 }
-if(fromWordleverse)for(const el of $$('[data-forged-rebus-preview]')){
+if(rebusSource)for(const el of $$('[data-forged-rebus-preview]')){
  const u=new URL(el.href);
- u.searchParams.set('entry','word-in-sight-wordleverse');
+ u.searchParams.set('entry',rebusSource==='Moon'?'word-in-sight-moon':'word-in-sight-wordleverse');
  el.href=u.href;
 }
 async function copy(s,b){
