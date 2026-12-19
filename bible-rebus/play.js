@@ -10,7 +10,7 @@ function wordleverseReferral(ref, isEmbedded, explicit){
  } catch { return false; }
 }
 const fromWordleverse=wordleverseReferral(document.referrer,embedded,via);
-for(const el of $('a.store')){
+for(const el of $$('a.store')){
  const u=new URL(el.href);
  if(u.origin==='https://apps.apple.com'&&u.pathname.endsWith('/id6794772046')){
   if(fromWordleverse){
@@ -20,7 +20,7 @@ for(const el of $('a.store')){
  }
  el.href=u.href;
 }
-if(fromWordleverse)for(const el of $('[data-forged-rebus-preview]')){
+if(fromWordleverse)for(const el of $$('[data-forged-rebus-preview]')){
  const u=new URL(el.href);
  u.searchParams.set('entry','word-in-sight-wordleverse');
  el.href=u.href;
