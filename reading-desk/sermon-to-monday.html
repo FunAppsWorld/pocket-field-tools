@@ -36,4 +36,4 @@ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{ty
 const originURL='https://funappsworld.github.io/pocket-field-tools/reading-desk/sermon-to-monday.html';
 el('invite').onclick=async()=>{const url=originURL+'?via=friend';try{if(navigator.share){await navigator.share({title:'Sunday to Monday',text:'What will be different by Monday lunch? Try this free sermon worksheet with me.',url})}else{await navigator.clipboard.writeText(url);el('sharemsg').textContent='Blank worksheet link copied.'}}catch(e){if(e.name!=='AbortError')el('sharemsg').textContent=url}};
 const from=new URLSearchParams(location.search).get('via');if(['friend','rss','desk'].includes(from)){const a=document.querySelector('.cta');a.href=a.href.replace('fgMondayNotes','fgMondayNotes'+from)}
-</script></body></html>
+</script><p><a href="../through-the-screen/what-to-do-after-a-sermon.html">Find a Scripture-specific follow-through worksheet for what you heard.</a></p></body></html>
