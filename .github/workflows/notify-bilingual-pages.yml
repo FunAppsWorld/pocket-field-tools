@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-real-life-hub-20261220.txt"
       - "coordination/indexnow-forged-real-life-20261220.txt"
       - "coordination/indexnow-forged-creditsquiz-20261217.txt"
       - "coordination/indexnow-forged-idiom-guides-20261217.txt"
@@ -368,7 +369,7 @@ jobs:
               if path == "three-slips/index.html": return base + "three-slips/"
               if path == "pick-a-case/index.html": return base + "pick-a-case/"
               if path == "pocket-sessions/index.html": return base + "pocket-sessions/"
-              if path in ("second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
+              if path in ("real-life/index.html", "second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
               return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "rehearsals/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []
@@ -417,6 +418,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-real-life-hub-20261220.txt": {"real-life/index.html"},
               "coordination/indexnow-forged-real-life-20261220.txt": set(["real-life/fatherhood.html","real-life/marriage.html","real-life/work.html","real-life/friends.html","real-life/faith.html","real-life/christmas.html","real-life/habits.html","real-life/index.html"]),
               "coordination/indexnow-forged-creditsquiz-20261217.txt": set(["credits-roll/christmas-bible-quiz-answers.html","credits-roll/index.html","credits-roll/hosts.html","credits-roll/the-star.html","credits-roll/the-nativity-story.html"]),
               "coordination/indexnow-forged-idiom-guides-20261217.txt": set(["before-you-answer/teaching-kids-about-giving-allowance.html","bible-highlighting/luke-10-36.html","bible-in-numbers/vineyard-workers.html","bible-rebus/the-writing-on-the-wall-bible-meaning.html","everyday-idioms/eleventh-hour-meaning.html","everyday-idioms/index.html","everyday-idioms/play.html","gospel-art/child-in-the-middle.html","half-the-clues/travel-time-pair-activities.html","james-in-practice/needs.html","men-of-the-bible/daniel-ten-day-test.html","one-in-100/volunteer.html","open-chapter/job.html","parable-plays/sower-skit.html","quiet-room/galatians-6.html","read-both/judge-not.html","shelf-five/romans.html","stage-or-scripture/thorn-in-the-flesh-meaning.html","turning-points/jethro-delegation.html","word-in-action/service.html","work-replies/mistake.html"]),
