@@ -1,0 +1,1 @@
+Game Day • 20 December 2026 • Reserve pregame-team-prayer.html for contextual team prayers, sharing, and links from relevant game-day readings. Keep existing campaign links intact. Review 27 December and 10 January. Primary signal is attributable first-time downloads from fgHuddle27. Look for five before repeating. No publisher reserved by this entry.
