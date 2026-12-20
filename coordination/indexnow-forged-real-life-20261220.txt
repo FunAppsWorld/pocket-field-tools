@@ -1,0 +1,8 @@
+real-life/fatherhood.html
+real-life/marriage.html
+real-life/work.html
+real-life/friends.html
+real-life/faith.html
+real-life/christmas.html
+real-life/habits.html
+real-life/index.html
