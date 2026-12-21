@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-choose-20261220.txt"
       - "coordination/indexnow-forged-word-seek-20261220.txt"
       - "coordination/indexnow-forged-hidden-name-20261220.txt"
       - "coordination/indexnow-forged-real-life-hub-20261220.txt"
@@ -419,6 +420,12 @@ jobs:
           if not urls and not focus_changes and os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
+          # One release manifest. Read the pinned commit once for all expected blob IDs.
+          if previous and set(previous) != {"0"} and any(f.get("filename") == "coordination/indexnow-forged-choose-20261220.txt" and f.get("status") == "added" for f in compare.get("files", [])):
+              release = json.loads(fetch("https://api.github.com/repos/FunAppsWorld/pocket-field-tools/commits/6def62268f7055aacb180c196f2fcbab78bc7627"))
+              planned = {f["filename"]: f["sha"] for f in release["files"] if re.fullmatch(r"through-the-screen/field-cards/[a-z0-9-]+\.html", f["filename"]) and f["filename"] != "through-the-screen/field-cards/index.html" and f["status"] in ("added","modified")}
+              if len(planned) != 236: raise ValueError("Incomplete prayer finder release")
+              focus_changes.update(planned)
           exact_batches = {
               "coordination/indexnow-forged-word-seek-20261220.txt": set(["bible-word-search/index.html","bible-word-search/origins.html","bible-word-search/old.html","bible-word-search/mattmark.html","bible-word-search/lukejohn.html","bible-word-search/acts.html"]),
               "coordination/indexnow-forged-hidden-name-20261220.txt": set(["hidden-name/index.html","hidden-name/genesis-exodus.html","hidden-name/kings.html","hidden-name/prophets.html","hidden-name/gospels.html","hidden-name/acts.html"]),
