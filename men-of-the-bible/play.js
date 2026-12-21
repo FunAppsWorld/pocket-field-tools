@@ -21,14 +21,16 @@ function isWordleverse(source,referrer,code,embedded,topLevel){
  if(wordleverseHosts.includes(source))return true;
  try{const ref=new URL(referrer);return ref.protocol==='https:'&&wordleverseHosts.includes(ref.hostname)}catch{return false}
 }
+function searchVisit(){try{const h=new URL(document.referrer).hostname;if(/^(www\.)?google\.(com|ca|co\.uk|com\.au|co\.nz|ie|co\.in)$/.test(h))return 'Google';if(/^(www\.)?bing\.com$/.test(h))return 'Bing'}catch{}return ''}
+const searchOrigin=!embed&&self===top&&(!via||via==='d08')?searchVisit():'';
 const wordleverse=isWordleverse(params.get('utm_source'),document.referrer,via,embed,self===top);
-function previewHref(){
+function previewHref(){if(searchOrigin)return '../through-the-screen/forged-first-ten-minutes.html?entry=men-'+searchOrigin+'#try-one-minute';
  const u=new URL('../through-the-screen/forged-daily-bible-for-men.html#day-one-preview',location.href);
  if(wordleverse)u.searchParams.set('from','men-of-the-bible-wordleverse');
  return u.href
 }
 if(wordleverse)all('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{a.href=previewHref()});
-function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',wordleverse?'mbWordleverse':'mb'+(tagged?via:embed?'embed':code));a.href=u})}
+function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',searchOrigin?'mbQuiz'+searchOrigin:wordleverse?'mbWordleverse':'mb'+(tagged?via:embed?'embed':code));a.href=u})}
 // Keep existing referral campaigns intact. Give untagged study buttons a topic.
 const dailyActions = [
   "Which task could you trust someone else to lead this week?",
@@ -150,7 +152,7 @@ if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#list
 function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
-$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try Day 1 free in FORGED ↗</a><small>Joshua 1:9 · One act of courage · Quiet prayer<br>iPhone and iPad · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
+$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Start FORGED Day 1 free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
 persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'':'&mode='+mode),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }

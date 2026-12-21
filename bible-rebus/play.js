@@ -13,7 +13,8 @@ function rebusReferral(ref, isEmbedded, explicit){
  }catch{}
  return '';
 }
-const rebusSource=rebusReferral(document.referrer,embedded,via);
+function searchVisit(){try{const h=new URL(document.referrer).hostname;if(/^(www\.)?google\.(com|ca|co\.uk|com\.au|co\.nz|ie|co\.in)$/.test(h))return 'Google';if(/^(www\.)?bing\.com$/.test(h))return 'Bing'}catch{}return ''}
+const rebusSource=rebusReferral(document.referrer,embedded,via)||(!embedded&&!via&&(searchVisit()||(params.get('utm_source')==='wordleverse.net'?'WVTag':'')))||'';
 for(const el of $$('a.store')){
  const u=new URL(el.href);
  if(u.origin==='https://apps.apple.com'&&u.pathname.endsWith('/id6794772046')){
@@ -26,7 +27,7 @@ for(const el of $$('a.store')){
 }
 if(rebusSource)for(const el of $$('[data-forged-rebus-preview]')){
  const u=new URL(el.href);
- u.searchParams.set('entry',rebusSource==='Moon'?'word-in-sight-moon':rebusSource==='BBash'?'word-in-sight-boredombash':'word-in-sight-wordleverse');
+ u.searchParams.set('entry',['Google','Bing','WVTag'].includes(rebusSource)?'rebus-'+rebusSource:rebusSource==='Moon'?'word-in-sight-moon':rebusSource==='BBash'?'word-in-sight-boredombash':'word-in-sight-wordleverse');
  el.href=u.href;
 }
 async function copy(s,b){
