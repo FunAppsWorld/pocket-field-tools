@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-hidden-name-20261220.txt"
       - "coordination/indexnow-forged-real-life-hub-20261220.txt"
       - "coordination/indexnow-forged-real-life-20261220.txt"
       - "coordination/indexnow-forged-creditsquiz-20261217.txt"
@@ -369,7 +370,7 @@ jobs:
               if path == "three-slips/index.html": return base + "three-slips/"
               if path == "pick-a-case/index.html": return base + "pick-a-case/"
               if path == "pocket-sessions/index.html": return base + "pocket-sessions/"
-              if path in ("real-life/index.html", "second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
+              if path in ("hidden-name/index.html", "real-life/index.html", "second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
               return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "rehearsals/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []
@@ -418,6 +419,7 @@ jobs:
               xml = ElementTree.fromstring(fetch(base+"sitemap.xml"))
               urls = [e.text for e in xml.findall(".//{*}loc") if e.text and e.text.startswith(base) and page(e.text[len(base):]) and e.text[len(base):] not in focused]
           exact_batches = {
+              "coordination/indexnow-forged-hidden-name-20261220.txt": set(["hidden-name/index.html","hidden-name/genesis-exodus.html","hidden-name/kings.html","hidden-name/prophets.html","hidden-name/gospels.html","hidden-name/acts.html"]),
               "coordination/indexnow-forged-real-life-hub-20261220.txt": {"real-life/index.html"},
               "coordination/indexnow-forged-real-life-20261220.txt": set(["real-life/fatherhood.html","real-life/marriage.html","real-life/work.html","real-life/friends.html","real-life/faith.html","real-life/christmas.html","real-life/habits.html","real-life/index.html"]),
               "coordination/indexnow-forged-creditsquiz-20261217.txt": set(["credits-roll/christmas-bible-quiz-answers.html","credits-roll/index.html","credits-roll/hosts.html","credits-roll/the-star.html","credits-roll/the-nativity-story.html"]),
