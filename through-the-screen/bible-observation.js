@@ -1,0 +1,11 @@
+(()=>{"use strict";
+const list=[...document.querySelectorAll("[data-look-card]")],q=document.querySelector("#look-query"),count=document.querySelector("#look-count"),pick=document.querySelector("#look-pick");
+let visible=list; let printing=null;
+const fold=s=>s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function apply(){const words=fold(q.value.trim()).split(/\s+/).filter(Boolean);visible=list.filter(c=>{const hit=words.every(w=>fold(c.textContent).includes(w));c.hidden=!hit;return hit});count.textContent=visible.length+" of "+list.length+" exercises";pick.disabled=!visible.length;}
+if(q&&count&&pick){q.disabled=false;pick.hidden=false;q.addEventListener("input",apply);pick.addEventListener("click",()=>{if(!visible.length)return;const cur=location.hash.slice(1);const choices=visible.filter(c=>c.id!==cur);const pool=choices.length?choices:visible;const c=pool[Math.floor(Math.random()*pool.length)];location.hash=c.id;c.focus({preventScroll:true});c.scrollIntoView({block:"start"});});}
+document.querySelectorAll("[data-look-share]").forEach(btn=>{btn.hidden=false;btn.addEventListener("click",async()=>{const c=btn.closest("[data-look-card]");const href=c.querySelector("[data-look-permalink]").href;const status=c.querySelector("[role=status]");const input=c.querySelector("[data-look-fallback]");try{if(navigator.share){await navigator.share({title:c.querySelector("h2").textContent,text:"Can you spot both details?",url:href});status.textContent="";return;}if(navigator.clipboard){await navigator.clipboard.writeText(href);status.textContent="Exercise link copied.";return;}}catch(e){if(e.name==="AbortError")return;}input.value=href;input.hidden=false;input.focus();input.select();status.textContent="Copy this exercise link.";});});
+function resetPrint(){if(printing)printing.classList.remove("look-print-target");printing=null;document.body.classList.remove("look-print-one");}
+window.addEventListener("afterprint",resetPrint);
+document.querySelectorAll("[data-look-print]").forEach(btn=>{btn.hidden=false;btn.addEventListener("click",()=>{resetPrint();printing=btn.closest("[data-look-card]");printing.classList.add("look-print-target");document.body.classList.add("look-print-one");window.print();});});
+})();
