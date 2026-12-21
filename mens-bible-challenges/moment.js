@@ -79,7 +79,7 @@ function show(){
  if(interval!==null)clearInterval(interval);interval=null;
  const panels=$$('.panel'),current=panels.find(v=>'#'+v.id===location.hash)||panels[0];
  panels.forEach(v=>v.hidden=v!==current);active=current;$('#pick').value=current.id;$$('.list a').forEach(v=>{if(v.hash==='#'+current.id)v.setAttribute('aria-current','true');else v.removeAttribute('aria-current')});play(current);
- if(location.hash){requestAnimationFrame(()=>{current.focus({preventScroll:true});current.scrollIntoView({block:'start'})})}
+ if(location.hash&&('#'+current.id===location.hash||!document.getElementById(location.hash.slice(1)))){requestAnimationFrame(()=>{current.focus({preventScroll:true});current.scrollIntoView({block:'start'})})}
 }
 if($('#pick')){
  $$('.panel').forEach(article=>{
