@@ -73,10 +73,10 @@ if (hero && lesson && !embed) {
   if (idx === 4 && hero.querySelector('h1')) hero.querySelector('h1').textContent = 'What did Boaz tell his crew after lunch?';
   if (idx === 13 && hero.querySelector('.meta')) hero.querySelector('.meta').textContent = '14 / 18 · Acts 9 · Friendship';
   if (idx === -1) {
-    hero.querySelector('h1').textContent = 'Can you get all three right?';
-    if (opener) opener.textContent = 'Pick an answer to see the verse. Three new questions daily. No sign-up.';
+    hero.querySelector('h1').textContent = 'Men of the Bible quiz: can you get all three right?';
+    if (opener) opener.textContent = 'Play three questions each day or test all 18 stories. Pick an answer to see the Bible passage. No sign-up.';
     const lead = $('aside h2 + p');
-    if (lead) lead.textContent = 'What have you been putting off because it takes courage? Spend ten minutes with Joshua 1:9, one practical challenge and quiet prayer.';
+    if (lead) lead.textContent = 'FORGED turns Bible reading into a daily routine for men: a short passage, one practical challenge and quiet prayer. Begin with Joshua 1:9 and try Day 1 free.';
     const install = $('aside a.store');
     if (install) install.textContent = 'Try Day 1 free on iPhone or iPad ↗';
   }
