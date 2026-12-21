@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-forged-verse-pairs-20261220.txt"
       - "coordination/indexnow-forged-choose-20261220.txt"
       - "coordination/indexnow-forged-word-seek-20261220.txt"
       - "coordination/indexnow-forged-hidden-name-20261220.txt"
@@ -372,7 +373,7 @@ jobs:
               if path == "three-slips/index.html": return base + "three-slips/"
               if path == "pick-a-case/index.html": return base + "pick-a-case/"
               if path == "pocket-sessions/index.html": return base + "pocket-sessions/"
-              if path in ("bible-word-search/index.html", "hidden-name/index.html", "real-life/index.html", "second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
+              if path in ("verse-pairs/index.html", "bible-word-search/index.html", "hidden-name/index.html", "real-life/index.html", "second-look/index.html", "second-look/partners/index.html"): return base + path[:-10]
               return base + (path[:-10] if path in ("repeat-visit/index.html", "through-the-screen/index.html", "task-bookmarks/index.html", "release-desk/index.html", "notes/index.html", "practice-calendar/index.html", "app-fit/index.html", "half-the-clues/index.html", "before-offline/index.html", "rehearsals/index.html", "listening-room/index.html", "app-fieldnotes/index.html") else path)
           previous = event.get("before")
           urls = []
@@ -427,6 +428,7 @@ jobs:
               if len(planned) != 236: raise ValueError("Incomplete prayer finder release")
               focus_changes.update(planned)
           exact_batches = {
+              "coordination/indexnow-forged-verse-pairs-20261220.txt": set(["verse-pairs/genesis.html","verse-pairs/exodus.html","verse-pairs/leviticus-numbers-deuteronomy.html","verse-pairs/joshua-judges-ruth.html","verse-pairs/1-samuel-2-samuel.html","verse-pairs/1-kings-2-kings.html","verse-pairs/1-chronicles-ezra-nehemiah-esther.html","verse-pairs/job-ecclesiastes.html","verse-pairs/psalm.html","verse-pairs/proverbs.html","verse-pairs/isaiah-jeremiah-lamentations-ezekiel-daniel.html","verse-pairs/jonah-amos-micah-habakkuk-haggai-zechariah.html","verse-pairs/matthew.html","verse-pairs/mark.html","verse-pairs/luke.html","verse-pairs/john.html","verse-pairs/acts.html","verse-pairs/romans.html","verse-pairs/1-corinthians-2-corinthians.html","verse-pairs/galatians-ephesians-colossians.html","verse-pairs/philippians-1-thessalonians.html","verse-pairs/1-timothy-2-timothy-titus-philemon.html","verse-pairs/hebrews-james.html","verse-pairs/1-peter-1-john.html","verse-pairs/index.html"]),
               "coordination/indexnow-forged-word-seek-20261220.txt": set(["bible-word-search/index.html","bible-word-search/origins.html","bible-word-search/old.html","bible-word-search/mattmark.html","bible-word-search/lukejohn.html","bible-word-search/acts.html"]),
               "coordination/indexnow-forged-hidden-name-20261220.txt": set(["hidden-name/index.html","hidden-name/genesis-exodus.html","hidden-name/kings.html","hidden-name/prophets.html","hidden-name/gospels.html","hidden-name/acts.html"]),
               "coordination/indexnow-forged-real-life-hub-20261220.txt": {"real-life/index.html"},
