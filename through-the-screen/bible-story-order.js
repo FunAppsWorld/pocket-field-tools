@@ -8,13 +8,19 @@ function region(scope){if(/-CA$/i.test(navigator.language||''))for(const c of sc
 region(document);
 let dayFeature=document.querySelector("[data-day-list]");
 if(dayFeature){
+const via=new URLSearchParams(location.search).getAll("via"),goArcade=window.top===window.self&&via.length===1&&via[0]==="goarcade";
+function tagStore(scope,selector,campaign){for(const el of scope.querySelectorAll(selector)){const u=new URL(el.href);if(u.origin==="https://apps.apple.com"&&u.pathname.endsWith("/id6794772046")){u.searchParams.set("ct",campaign);el.href=u.href}}}
+if(goArcade){
+ tagStore(document,".preview .stores a, #christmas-round a[href*='id6794772046']","fgGoArcadeOrder");
+ for(const a of document.querySelectorAll(".preview a[href*='#day-one-preview'], #christmas-round a[href*='#day-one-preview']"))a.href="forged-first-ten-minutes.html?entry=goarcade-bible-order#try-one-minute";
+}
 const pool=JSON.parse(dayFeature.dataset.dayList),stamp=Math.floor(Date.now()/86400000),r=pool[(stamp*73)%pool.length];
 const start=document.querySelector("#daily-start");start.href=r.url;document.querySelector("#daily-title").textContent=r.title;document.querySelector("#daily-reference").textContent=r.ref;
 const board=document.querySelector("#daily-board");if(board){
 const target=new URL(r.url);
 if(target.origin===location.origin)fetch(target.pathname).then(resp=>{if(!resp.ok)throw Error("Daily puzzle unavailable");return resp.text()}).then(markup=>{
  const source=new DOMParser().parseFromString(markup,"text/html").getElementById(r.id);if(!source)throw Error("No puzzle today");
- for(const el of source.querySelectorAll(".stores a")){const u=new URL(el.href);u.searchParams.set("ct","fgOrderDaily");el.href=u.href}
+ tagStore(source,".stores a",goArcade?"fgGoArcadeOrder":"fgOrderDaily");
  const node=document.importNode(source,true);board.append(node);region(board);start.textContent="Jump to today’s events";start.href="#"+r.id;
  }).catch(()=>{});
 }
