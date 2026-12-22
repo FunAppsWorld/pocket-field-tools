@@ -102,7 +102,13 @@ const publicRoot='https://funappsworld.github.io/pocket-field-tools/sermon-note-
 function offerSermonNotes(){get('save-for-sunday').hidden=!(get('action').value.trim() && get('takeaway').value.trim());}
 ['action','takeaway'].forEach(id=>get(id).addEventListener('input',offerSermonNotes));
 ['copy','calendar'].forEach(id=>get(id).addEventListener('click',offerSermonNotes));
-const campaign = jamesStep?'fgJamesWeek':step?'fgGroupTry':new Map([['pin','fgAdventPin'],['ignlab','fgIgnNotes'],['relay-wed','fgRelayWed'],['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(new URLSearchParams(location.search).get('via'));
+const sourceQuery=new URLSearchParams(location.search);
+function sermonSource(query,referrer){
+ if(query.has('via'))return query.getAll('via').length===1?query.get('via'):null;
+ try{if(new URL(referrer).origin==='https://launch.ignlab.net')return 'ignlab';}catch{}
+ return null;
+}
+const campaign = jamesStep?'fgJamesWeek':step?'fgGroupTry':new Map([['pin','fgAdventPin'],['ignlab','fgIgnNotes'],['relay-wed','fgRelayWed'],['public-tools','fgSermonPublic'],['midweek','fgSermonReview'],['sermon-group','fw-sermon-group'],['sermon-bulletin','fw-sermon-bulletin']]).get(sermonSource(sourceQuery,document.referrer));
 if(campaign){
  document.querySelectorAll('[data-sermon-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaign);a.href=u.href;});
  if(campaign.startsWith('fw-sermon-')){const preview=get('sermon-day-preview');const url=new URL(preview.href);url.searchParams.set('from',campaign==='fw-sermon-group'?'sermon-group':'sermon-bulletin');preview.href=url.href;}
