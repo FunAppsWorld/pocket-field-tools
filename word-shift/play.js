@@ -46,7 +46,7 @@ count++;if(option===w)hits++;
 const note=document.createElement('p'),study=document.createElement('a'),app=document.createElement('a');
 note.textContent=(option===w?'Right. ':'Look again. ')+w+' · '+item[4]+' in '+item[1]+'. '+item[7]+' Score '+hits+' / '+count+'.';
 study.href=w+'.html?via=scene#study';study.textContent='Compare '+item[1]+' and '+item[2]+' →';
-app.href='#app';app.textContent='Try Day 1 free in FORGED ↓';
+app.href='#app';app.textContent='Try FORGED daily free ↓';
 $('#answer').append(note,study,document.createElement('br'),app);campaign('Back');
 $('#another').hidden=false;$('#another').textContent=count===18?'Play again':'Next scene →';
 };
