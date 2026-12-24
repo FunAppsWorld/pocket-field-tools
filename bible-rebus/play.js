@@ -74,7 +74,7 @@ if($('#kits')){
  const approved=$('#ad').checked;$('#fields').hidden=!approved;
  const path=new URL('./',location.href).href+'?p='+v.n+'&via=host';
  const hook='Can you name this Bible phrase in seven seconds? '+v.hint+' '+path+'\n\nAfter the reveal — '+v.hook;
- form.value=approved?(valid?'Ad • I earn a commission on qualifying FORGED subscriptions and renewals through my link or code.\n\n'+hook+'\n\nTry Day 1 of FORGED: Daily Bible for Men free. Days 2–90 require Premium. '+(/^https:\/\/influ\.to\/forged\/[A-Za-z0-9_-]+\/?$/.test(l)?l:'Enter my code '+c+' in FORGED before your first purchase. https://apps.apple.com/app/id6794772046'):''):hook;
+ form.value=approved?(valid?'Ad • I earn a commission on qualifying FORGED subscriptions and renewals through my link or code.\n\n'+hook+'\n\nTry FORGED: Daily Bible for Men free every day. Days 2–90 of the optional full journey require Premium. '+(/^https:\/\/influ\.to\/forged\/[A-Za-z0-9_-]+\/?$/.test(l)?l:'Enter my code '+c+' in FORGED before your first purchase. https://apps.apple.com/app/id6794772046'):''):hook;
  $('#invalid').hidden=!approved||valid;$('#copy').disabled=!form.value;$('#copy').textContent='Copy invitation';$('#copy').onclick=e=>copy(form.value,e.target)
  }
  for(let o of [a,code,link,$('#ad')])o.oninput=render;render();
