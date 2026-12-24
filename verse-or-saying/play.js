@@ -57,7 +57,7 @@ if(el('round')){
   const right=guess===it.y;
   good+=Number(right);marks+=right?'●':'○';
   let end=pos===2;
-  box.innerHTML='<div class="line"><span class="tag">'+(right?'Correct':'Look again')+' · '+(it.y?'Verse':'Saying')+'</span><span>'+good+' / '+(pos+1)+'</span></div><p class="reply"></p><p><a id="check"></a></p>'+(end?'<h2>'+good+' out of 3. Try it on a friend.</h2><p class="small">What have you been putting off? Take one step with Joshua 1:9 in FORGED for men. Free Day 1 on iPhone and iPad. Days 2–90 require Premium.</p><a class="btn next" id="go">Try free Day 1 in FORGED ↗</a><div class="row"><button class="mini" id="share">Copy challenge</button><button id="next" class="mini">Play again</button></div>':'<button class="next" id="next">Next phrase →</button>');
+  box.innerHTML='<div class="line"><span class="tag">'+(right?'Correct':'Look again')+' · '+(it.y?'Verse':'Saying')+'</span><span>'+good+' / '+(pos+1)+'</span></div><p class="reply"></p><p><a id="check"></a></p>'+(end?'<h2>'+good+' out of 3. Try it on a friend.</h2><p class="small">What have you been putting off? Take one step with Joshua 1:9 in FORGED for men. Free daily session and one verse game on iPhone and iPad. Days 2–90 of the full journey require Premium.</p><a class="btn next" id="go">Try FORGED daily free ↗</a><div class="row"><button class="mini" id="share">Copy challenge</button><button id="next" class="mini">Play again</button></div>':'<button class="next" id="next">Next phrase →</button>');
   box.querySelector('.reply').textContent=it.why;
   el('check').textContent='Check '+it.ref+' →';el('check').href=it.slug+'.html'+(channels[source]?'?via='+source:'');
   if(end){
@@ -91,7 +91,7 @@ if(el('personal')){
   let l=u.value.trim(),ok=/^https:\/\/influ\.to\/forged\/[a-zA-Z0-9_-]{2,100}\/?$/.test(l)&&!/YOURCODE/i.test(l);
   hint.textContent=ok?'Your link and disclosure are included below. Confirm the link in InfluTo before posting.':l?'Use your own influ.to/forged/ link. The examples below still use free study links.':'Showing free, noncommissioned study invitations.';
   document.querySelectorAll('[data-base]').forEach(b=>{
-   b.value=(ok?'I may earn a commission if you subscribe to FORGED through my link.\n\n':'')+b.dataset.base+(ok?'\n\nContinue with Joshua 1:9 in FORGED for men. Day 1 is free on iPhone and iPad. Days 2–90 require Premium. '+l:'');
+   b.value=(ok?'I may earn a commission if you subscribe to FORGED through my link.\n\n':'')+b.dataset.base+(ok?'\n\nContinue with Joshua 1:9 in FORGED for men. The daily devotional is free on iPhone and iPad. Days 2–90 of the full journey require Premium. '+l:'');
    b.closest('article').querySelector('button').textContent=ok?'Copy affiliate invitation':'Copy free invitation';
   });
  }
