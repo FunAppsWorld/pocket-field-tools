@@ -76,9 +76,9 @@ if (hero && lesson && !embed) {
     hero.querySelector('h1').textContent = 'Men of the Bible quiz: can you get all three right?';
     if (opener) opener.textContent = 'Play three questions each day or test all 18 stories. Pick an answer to see the Bible passage. No sign-up.';
     const lead = $('aside h2 + p');
-    if (lead) lead.textContent = 'FORGED turns Bible reading into a daily routine for men: a short passage, one practical challenge and quiet prayer. Begin with Joshua 1:9 and try Day 1 free.';
+    if (lead) lead.textContent = 'FORGED gives men a free three-minute Bible session and one verse game every day: verse, meaning, action and prayer.';
     const install = $('aside a.store');
-    if (install) install.textContent = 'Try Day 1 free on iPhone or iPad ↗';
+    if (install) install.textContent = 'Try FORGED daily free on iPhone or iPad ↗';
   }
 }
 if (idx >= 0 && dailyActions[idx]) {
@@ -88,10 +88,10 @@ if (idx >= 0 && dailyActions[idx]) {
     if (intro && intro.tagName === 'P') {
       intro.textContent = dailyActions[idx] + ' Start with Joshua 1:9 in FORGED, then choose one act of courage and take a minute to pray.';
     }
-    button.textContent = 'Try Day 1 free on iPhone or iPad ↗';
+    button.textContent = 'Try FORGED daily free on iPhone or iPad ↗';
     const info = button.nextElementSibling;
     if (info && info.tagName === 'SMALL') {
-      info.textContent = 'No account needed. Day 1 is free. Days 2–90 require Premium. The web quiz stays free.';
+      info.textContent = 'No account needed. Daily devotional and one verse game free. Days 2–90 of the full journey require Premium. The web quiz stays free.';
       const prices = info.nextElementSibling;
       if (prices && prices.tagName === 'SMALL' && prices.textContent.includes('lifetime')) {
         const details = document.createElement('details');
@@ -152,7 +152,7 @@ if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#list
 function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
-$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Start FORGED Day 1 free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
+$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
 persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'':'&mode='+mode),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }
@@ -162,7 +162,7 @@ function get(){try{return JSON.parse(localStorage.getItem(key))||[]}catch{return
 function refresh(){if($('#follow'))$('#follow').hidden=!get().includes(idx);if($('#save'))$('#save').textContent=get().includes(idx)?'Marked done ✓  ·  Undo':'Mark this action done';if($('#counter'))$('#counter').textContent=get().length+' of 18 actions done on this device';all('[data-i]').forEach(el=>{el.querySelector('small').textContent=get().includes(+el.dataset.i)?'✓ Done here':'Open story →'})}
 if($('#save')){
  const follow=document.createElement('div');follow.id='follow';follow.className='panel';follow.hidden=true;
- follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Start the first free day in FORGED with a passage and a practical challenge. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Try Day 1 free ↗</a><a href="./">Play the daily three</a></div><small>No account needed · Days 2–90 require Premium</small>';
+ follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Try a free daily verse, meaning, action and prayer session in FORGED. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Try FORGED daily free ↗</a><a href="./">Play the daily three</a></div><small>No account needed · Daily session free · Days 2–90 of the full journey require Premium</small>';
  $('#save').closest('section').appendChild(follow)
 }
 if($('#save'))$('#save').onclick=()=>{const ar=get();try{localStorage.setItem(key,JSON.stringify(ar.includes(idx)?ar.filter(x=>x!==idx):[...ar,idx]));refresh()}catch{$('#save').textContent='Local saving unavailable'}};
