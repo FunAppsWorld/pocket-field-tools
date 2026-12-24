@@ -1,5 +1,17 @@
 [
   {
+    "id": "6808798253",
+    "name": "Cognilo: Brain Training Games",
+    "group": "focus",
+    "task": "Rebuild a four-shape pattern",
+    "path": "half-the-clues/the-four-shape-window.html",
+    "key": "v-6808798253-2.0.1",
+    "kind": "Version update",
+    "date": "2026-12-24T11:14:48.000Z",
+    "version": "2.0.1",
+    "notes": "A new app icon, made from four Mosaic tiles.\n\nCognilo 2.0 is a complete redesign.\n\n- Today's Mosaic: each puzzle fills a tile, and every finished day gets its own picture\n- Points, combos and bigger moments for right answers\n- One-tap five-minute mix, and Pro workouts up to 30 minutes\n- Daily quests, levels and 58 achievements\n- A calendar of your Mosaics, with catch-ups for missed days\n- A warm-up and a clear demo for every game\n- Sharper boards, new sounds and a new look in light and dark\n\nYour history, records and settings come with you."
+  },
+  {
     "id": "6833767284",
     "name": "Beat Farm: Sound It Out",
     "group": "learning",
