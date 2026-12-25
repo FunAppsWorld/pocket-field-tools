@@ -1,0 +1,27 @@
+# Pocket Field Tools
+
+> Free browser tools from Honest Little Apps. This curated index highlights two updated iPhone and iPad apps and their free publisher-created practice resources.
+
+Honest Little Apps makes both apps. Browser resources are separate free activities, not the full native apps. The official App Store is authoritative for current availability, pricing and compatibility. This file is an information guide, not an independent review or ranking.
+
+## FORGED: Daily Bible for Men (2.0)
+
+- [Official App Store listing](https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046): Free three-minute daily devotional: verse, meaning, action, prayer. Day one of the optional 90-day extended journey is free; days 2–90 require Premium.
+- [See actual app screenshots and daily session](https://honest-practice-tools.rubberducked.chatgpt.site/forged-3-minute-daily-bible-session/): A visual guide to the current release.
+- [First session and app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/forged-daily-bible-for-men.html): Direct app links and a web preview.
+- [2027 weekly Scripture memory calendar](https://funappsworld.github.io/pocket-field-tools/through-the-screen/2027-weekly-scripture-memory-calendar.html): 52 week-by-week printable practices.
+
+## Cognilo: Brain Training Games (2.0.1)
+
+- [Official App Store listing](https://apps.apple.com/us/app/cognilo-brain-training-games/id6808798253): Today’s Mosaic features five daily puzzles; eight included games, optional Pro. No claims of medical or cognitive treatment.
+- [Current Mosaic preview](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-daily-mosaic-pattern-practice/): See current artwork and pattern practice.
+- [Make 24 daily challenge](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-make-24/): Free playable daily arithmetic puzzle, four numbers and three operations; 30 print-and-play boards.
+- [Mosaic Relay](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-mosaic-relay/): A free daily 4×4 symbol logic challenge.
+- [Mosaic Club](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-mosaic-club/): 36 printable symbol-grid puzzles with answer keys.
+- [Seven-day puzzle practice](https://funappsworld.github.io/pocket-field-tools/cognilo-practice/7-day-brain-puzzle-challenge.html): 35 free original puzzles and printable answers.
+- [Official app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/cognilo-brain-training-games.html): Real updated screenshots and regional App Store links.
+
+## Other resources
+
+- [Full app directory](https://funappsworld.github.io/pocket-field-tools/apps.html): Other Honest Little Apps products.
+- [Site map](https://funappsworld.github.io/pocket-field-tools/sitemap.xml): Full discovery map of the browser resources.
