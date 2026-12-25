@@ -1,7 +1,9 @@
 (function(){
 "use strict";
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),params=new URLSearchParams(location.search),root=new URL('./',location.href).href,d=JSON.parse($('#data').textContent),idx=Number(document.body.dataset.scene),via=params.get('via')||'',embed=params.get("embed")==='1'&&idx<0;
-const pad=n=>String(n+1).padStart(2,'0'),date=new Date(),day=Math.floor(+date/86400000),today=date.toISOString().slice(0,10),batch=Math.floor(day/6);
+function quizDate(now,raw){const base=now.toISOString().slice(0,10);if(!/^\d{4}-\d{2}-\d{2}$/.test(raw||''))return base;const t=Date.parse(raw+'T00:00:00Z'),b=Date.parse(base+'T00:00:00Z');return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===raw&&t<=b&&b-t<=365*86400000?raw:base}
+const pad=n=>String(n+1).padStart(2,'0'),current=new Date(),currentDay=current.toISOString().slice(0,10),today=quizDate(current,idx<0?params.get('day'):null),day=Math.floor(Date.parse(today+'T00:00:00Z')/86400000),batch=Math.floor(day/6);
+if($('#today-quiz'))$('#today-quiz').hidden=today===currentDay;
 if(embed){document.body.classList.add('embed');all("a").forEach(el=>{el.target='_blank';el.rel="noopener"})}
 let seed=batch%2147483646+1;
 function shuffle(a,random=false){for(let i=a.length-1;i>0;i--){let j=Math.floor((random?Math.random():(seed=seed*16807%2147483647)/2147483647)*(i+1));[a[j],a[i]]=[a[i],a[j]]}return a}
@@ -118,7 +120,7 @@ show()
 function show(){
 if('speechSynthesis' in window)speechSynthesis.cancel();
 const i=order[round],s=d[i],panel=$('#game');
-let label=idx>=0?'Question '+pad(idx):mode==='daily'?today+' UTC':mode==='teams'?'Team '+(round%2?'B':'A'):'All 18';
+let label=idx>=0?'Question '+pad(idx):mode==='daily'?(today===currentDay?'':'Shared set · ')+today+' UTC':mode==='teams'?'Team '+(round%2?'B':'A'):'All 18';
 panel.innerHTML=`<div class="meta">${label} &nbsp; / &nbsp; ${idx>=0?s[2]:(round+1)+' of '+order.length}</div><h2 tabindex="-1">${s[6]}</h2><div class="choices"></div><div class="row"><button id="listen">Listen to question</button>${idx<0?'<span class="tiny">'+s[2]+'</span>':''}</div><div id="result" aria-live="polite"></div>`;
 const choices=[[1,2,0],[0,2,1],[1,0,2],[2,1,0],[0,1,2],[2,0,1]][(i*5+2+(idx<0?day:0))%6];
 choices.forEach((n,k)=>{const btn=document.createElement('button');btn.className='choice';btn.innerHTML='<b>'+'ABC'[k]+'</b>'+s[7+n];btn.onclick=()=>{
@@ -152,8 +154,8 @@ if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#list
 function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
-$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Three questions change at midnight UTC. All 18 stories stay open.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
-persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'':'&mode='+mode),$('#score'));
+$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Share this exact three-question set, even if a friend plays tomorrow. The regular daily quiz resets at midnight UTC.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
+persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'&day='+today:'&mode='+mode),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }
 all('[data-mode]').forEach(el=>el.onclick=()=>start(el.dataset.mode));
