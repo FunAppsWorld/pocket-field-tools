@@ -1,5 +1,29 @@
 [
   {
+    "id": "6796299594",
+    "name": "Sleepward: Bedtime Routine",
+    "group": "home",
+    "task": "Work backwards from lights-out",
+    "path": "half-the-clues/lights-out-backwards.html",
+    "key": "v-6796299594-1.2.1",
+    "kind": "Version update",
+    "date": "2026-12-24T17:10:52.000Z",
+    "version": "1.2.1",
+    "notes": "The biggest Sleepward yet.\n\n• Guided stretches. Moon Fox shows you, a voice talks you through it. 5 to 30 minutes, shuffled or built by you. 5 and 10 minutes are free.\n• A whole new look. Every place, find and fox is cut from paper now.\n• Wake up to something. Moon Fox brings back finds for your shelf while you sleep.\n• New outfits for your fox and twelve stretching ranks to climb.\n• A quicker evening: fewer words, bigger buttons, better sounds and taps.\n• Now also in German, French, Spanish, Italian, Portuguese, Russian and Dutch.\n• Connect Apple Health and last night now comes along too. A night recorded by two devices counts once.\n\nYour nights, notes and purchases are all still here."
+  },
+  {
+    "id": "6794772046",
+    "name": "FORGED: Daily Bible for Men",
+    "group": "reflect",
+    "task": "Choose a listening prompt for a men's group",
+    "path": "half-the-clues/the-men-s-group-opener.html",
+    "key": "v-6794772046-2.0",
+    "kind": "Version update",
+    "date": "2026-12-24T13:34:33.000Z",
+    "version": "2.0",
+    "notes": "FORGED 2.0 is here.\n\n• A free 3-minute session every day: verse, meaning, one action and a prayer\n• A personal 7-day plan, built from a 60-second quiz\n• Three verse games, with one free game a day\n• A weekly quest with relics to earn\n• Send a friend the same 7-day challenge\n• New painted art, updated widgets, and Siri and Shortcuts support\n• Better layouts on iPad\n• Corrected wording in several verses to match the World English Bible\n\nYour progress, streak and purchases carry over."
+  },
+  {
     "id": "6808798253",
     "name": "Cognilo: Brain Training Games",
     "group": "focus",
@@ -10,6 +34,18 @@
     "date": "2026-12-24T11:14:48.000Z",
     "version": "2.0.1",
     "notes": "A new app icon, made from four Mosaic tiles.\n\nCognilo 2.0 is a complete redesign.\n\n- Today's Mosaic: each puzzle fills a tile, and every finished day gets its own picture\n- Points, combos and bigger moments for right answers\n- One-tap five-minute mix, and Pro workouts up to 30 minutes\n- Daily quests, levels and 58 achievements\n- A calendar of your Mosaics, with catch-ups for missed days\n- A warm-up and a clear demo for every game\n- Sharper boards, new sounds and a new look in light and dark\n\nYour history, records and settings come with you."
+  },
+  {
+    "id": "6827989278",
+    "name": "Zimblip: Time Loop Platformer",
+    "group": "games",
+    "task": "",
+    "path": "",
+    "key": "first-6827989278",
+    "kind": "First release",
+    "date": "2026-12-24T08:00:00.000Z",
+    "version": "",
+    "notes": ""
   },
   {
     "id": "6833767284",
