@@ -33,7 +33,7 @@ document.addEventListener('click',e=>{
 });
 if(el('round')){
  const items=JSON.parse(el('game').textContent), box=el('round'), daily=Math.floor(Date.now()/86400000);
- let order=[],pos=0,good=0,marks='',extra=0;
+ let order=[],pos=0,good=0,marks='',extra=0,ignorePointerUntil=0;
  function begin(){
   const day=daily+extra, slot=day%6, offset=(slot>>1)*3;
   let s=Math.floor(day/6)*1009+134;
@@ -51,7 +51,7 @@ if(el('round')){
   box.innerHTML='<div class="line"><span class="tag">'+(extra?'Bonus round':'Daily round')+' &nbsp; '+(pos+1)+' / 3</span><span class="mark" aria-hidden="true">“</span></div><blockquote></blockquote><div class="choices"><button>Verse</button><button>Saying</button></div><p class="small">Verse means the words appear together in the World English Bible. Punctuation can differ.</p>';
   box.querySelector('blockquote').textContent=item.phrase;
   if(framed)box.querySelector('.mark').textContent='Verse or Saying?';
-  box.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>reveal(item,i===0));
+  box.querySelectorAll('button').forEach((b,i)=>b.onclick=e=>{if(e.detail>0&&(e.detail>1||performance.now()<ignorePointerUntil))return;reveal(item,i===0);});
  }
  function reveal(it,guess){
   const right=guess===it.y;
@@ -64,7 +64,7 @@ if(el('round')){
    el('go').href=document.querySelector('[data-store]').href;externalStore(el('go'));
    el('share').onclick=()=>copy('Verse or Saying? '+marks+' '+good+'/3. Can you spot the real lines? '+root+'?via=friends',el('share'));
   }
-  el('next').onclick=()=>{if(end){extra++;begin();}else{pos++;draw();}box.focus({preventScroll:true});};
+  el('next').onclick=e=>{if(e.detail>1)return;ignorePointerUntil=performance.now()+400;if(end){extra++;begin();}else{pos++;draw();}box.focus({preventScroll:true});};
   box.focus({preventScroll:true});
  }
  begin();
