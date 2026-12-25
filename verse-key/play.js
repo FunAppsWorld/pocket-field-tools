@@ -74,7 +74,7 @@ function phoneOption(parent){
  const codes={"spa":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAACNElEQVR42u1awWoEUQzS0v//ZXuIyXu09LBsBlqwe+gy48kNxphQeOHvA0EHHXTQQf8N9CcAsL4LBEQAqofngZ+FwRW+oWFdFEUKhHCxX2/D4A7fVcwopnWYPlwrDD6BFgiCJCgSZGtNGHwEzSIcYimJwskjeqKRlRKWkhRQ1HkbBt9HQ5oi1i+fAwyDK/V9q4aoqnPKAqMwuO2/y4xItIToNoE8P0kYfBdNXX6PYtlC/wJqH24dD4Nb+i3XsFSeRBAkP4l+r/sTCNQ4Etc8VRO96zwMbumJsxJxiG1b2C2UyU920SLtTI6U0FozM34YXNLvkvBvyt3/4K/R7zV/IuvKHU45j3XNM3qymg86eKWDkyKb88YOPQwu9UuxvQlRJvxktFfNh8ElPeGRDqtHt88a8KMnq2hnsOSJTsTxgyAzzy/v0wjVrrKlhKqJpwee6MlqfZfb7iZZnnvMiZtoGNybLzUtswodPBHWjPthcAdtjie0gqu8Oql8GBEGN/23uWWTjl4VOwOPfq/Ol90bZ9zkbC9HdcLgGpol1BpPaCEnAZLdRsPgHvqcQhw5UV20iYgfxH4+WCGhteNeFCv7nVU/+EPMp4HOlJ/63r+PVW0bHM+aclCdpoTB3ftYzrpShETLd/zJQ/exszOua00HKedYNgwuozXjfbfLviNMPvgE2h1Soy69K2bm+VW0pGufRqeCdSFBtP0Og0v6zVHxyUwoiL3eiX4/4r/DSdBBBx30v0F/Aadxc46vGYEaAAAAAElFTkSuQmCC","word":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAACM0lEQVR42u2ayarcUAxEq0L+/5dPFhpssgvI8ALVmJ5cq9Nq3dJg9A+PX4o66qijjvpnqH9Lkus9MhaSZKR++9wNwSPezViShSUkU5jN624IXqltzzcgG5nXrzB3Q/BYDZKlYm3LhMkH+WQf7nRSgY3lEPyC9yCmICNLYo5PQvCW90Qxkz9MH5g0+xC8Uf+VoJ+w9qAmBK/VlixbNmIiuw5M5MT3tZq51KEtGRmofF4/SAhe5ZNm/LhCM99vrZn68jR/u8t5vMUlbQnZyj4Ej/K3xdoQ2+xnhraTT07VNuO0Kchjy5HXJ4bgjbqOSHdWkQV+GZU5LkPwKH/vs6emNFtkPlVQCB7lb+zB3dFeLhAwEnb84KV6TEld9QnPKenkkw/8INX0buPd457tGcZ/n9bzM8axcZXxTXxb4ITgqXp6U5YBjxPf2icEL/N3p41GawsQ21RpxxiCupoX+9U0kegJZh2bKH7wVM0OiF0jzE4v3jOzX0LwSF1226/Vh5dLfDrgIXjkB61XKGu3fuYUdfzgrR+EriE9zZKa9my9k37Vaf7ulqxmveqZYVZPNn7wdr6jB+5Ul+MNH4Megkd+kOepDMoO56cGIv2TD/ZjaQe4c0vj/guk3vlgP3a6g8y5uYHv9E90vx+L3CEt2BGELZH4/mBf088uhPewpLsrIXiuZqwgQjWk10x8Et/3+7Fvj0ivJldzMP77i/1Y671O1Zm8FiUc//3FfmyYRB111FH/J+o/fSUlAa+RJE0AAAAASUVORK5CYII=","other":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAACSElEQVR42u2bwQobQQxDpdL//2X1IGtmeiz1QgsKhGSzPr01sq1xKPzB6wca3ehGN7rR/0b0TwCgvwsARYGiCIEioOduCa7whkKdoigZOAb2uVuCS7xBQACTzPot5+duCe7xnpfTmfkuQlQJfsabSi4bs0rwG946H5PiAlww9WIvwR3evAmeUknl6t4twR3eevTE1yerqVdUSnCn/57mT6B0hVz+mfeRlODfRlND1CPO9CfKQxCIEZYS3ONtlZZF258DHULny/1oERJvnYyA+EdB1ZPd+VIzYY584+1LMtyX4FK0jmCctx+AJDfj06WU4Eo0bVIBVhTO2CMQBAjGWCnBnWgP7wf01EkbKBJO0SzBLT057qDbk8g5nOLR9RLc6gdvy32Mk6eCxpAtwZ1oSnRTYvFgWkLSsNXzhk09mbmSk84a0nFOyM7zu+eXmrMF3rMdZ/wZ9qsnm/3JTJGRdGmeQJ6F2p8s1sv4gc9BmsaiinXowBLcmXdODwin9ow7drLaf3/hn+A4gvbBmdWTM/+U4OL5pc9xCNnynqtoeg7pS3DN/46AzPZJiiWEe+xQgljzvwUxTbehnzkn030J/n20PVdBShcYU/bdPZkIleBSP/hstd1FiKxt4qxZleDqfuzxYJPjoAh64Kl+L9bL7Po4x89BGnBmzPLe349FbKtpWh7/pAS/iJ6K6YO0tOG4a0AluBtNK8rUR9kHlx3xEtzsv5UCyZPf948O7P7JJ/uxs7uWjcG7mlz9/qT/LpNGN7rRjf5von8BmoJirrYDsI0AAAAASUVORK5CYII="}
  const box=document.createElement('details')
  box.style.cssText='margin:12px 0;text-align:left'
- box.innerHTML='<summary style="cursor:pointer;font-weight:bold">Playing on a computer? Scan with your iPhone</summary><p>Open Camera and point it at this code to see FORGED in the App Store. Day 1 is free. Days 2–90 require Premium.</p>'
+ box.innerHTML='<summary style="cursor:pointer;font-weight:bold">Playing on a computer? Scan with your iPhone</summary><p>Open Camera and point it at this code to see FORGED in the App Store. The three-minute daily devotional is free. Optional extended journey: Day 1 free, Days 2–90 Premium.</p>'
  const img=new Image(180,180)
  img.alt='QR code for FORGED on the App Store'
  img.src=gameSpa?codes.spa:wordleverse?codes.word:codes.other
@@ -90,8 +90,8 @@ function offerDayOne(){
  panel.id='vk-day-one'
  panel.style.cssText='margin:16px 0 8px;border-top:1px solid var(--line);padding-top:15px'
  panel.innerHTML=`<div class="k">FORGED · Daily Bible for Men</div>
- <p style="margin:.45em 0 .8em"><strong>What’s one conversation you’ve been putting off?</strong> Start with Joshua 1:9. Take ten minutes to read, choose a brave first step and pray.</p>
- <div class="row"><a class="button" style="background:#ffc465;color:#101f22" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=vkFinish&amp;mt=8">Try Day 1 free on the App Store ↗</a>
+ <p style="margin:.45em 0 .8em"><strong>What’s one conversation you’ve been putting off?</strong> Take one brave step today with a free three-minute daily verse, meaning, action and prayer.</p>
+ <div class="row"><a class="button" style="background:#ffc465;color:#101f22" href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=vkFinish&amp;mt=8">Try the free daily devotional ↗</a>
  <a href="../through-the-screen/forged-daily-bible-for-men.html#day-one-preview">Preview Day 1</a></div>
  <small>iPhone &amp; iPad · No account needed. Days 2–90 are paid. Verse Key stays free.</small>`
  // Distinguish a friend-shared puzzle’s completed route from a direct daily visit.
@@ -120,9 +120,9 @@ function offerDayOne(){
    const question=document.createElement('p')
    question.textContent=prompt
    reflection.append(label,question)
-   panel.querySelector('p').textContent='Try ten minutes with Joshua 1:9. Choose an act of service or a physical challenge, read the passage and take a quiet moment to pray.'
+   panel.querySelector('p').textContent='Try FORGED’s free three-minute daily devotional: verse, meaning, action and prayer.'
    panel.querySelector('small').textContent='iPhone & iPad · No account needed. Days 2–90 require Premium. The daily verse stays free.'
-   panel.querySelector('a').textContent='Get FORGED · Day 1 free ↗'
+   panel.querySelector('a').textContent='Get FORGED · Free daily devotional ↗'
    panel.querySelector('a[href*="#day-one-preview"]').textContent='See a sample first'
    $('#passage').after(reflection,panel)
    old?.remove()
