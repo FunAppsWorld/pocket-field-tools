@@ -40,7 +40,7 @@ if(id('kits')){
  id('motif').src='charts/'+slug+'.svg';id('method').textContent=format;id('how').textContent=workshop;
  const u=root+slug+'-bible-bookmark.html?via=host'+(c?'#partner='+c:'');id('open').href=u;
  id('gift').href='gifts/'+slug+'.html';
- id('copybox').value=(c?'I may earn a commission if you buy FORGED through my link or code.\n\n':'')+question+'\n\n'+ref+' · '+action+'\n\nMake the '+title.toLowerCase()+' bookmark with a free counted chart or print the paper version from the makers of FORGED.\n'+u+(c?'\n\nFORGED for iPhone and iPad · Day 1 is free. Days 2–90 require Premium.\nhttps://influ.to/forged/'+c+' · Code '+c:'');
+ id('copybox').value=(c?'I may earn a commission if you buy FORGED through my link or code.\n\n':'')+question+'\n\n'+ref+' · '+action+'\n\nMake the '+title.toLowerCase()+' bookmark with a free counted chart or print the paper version from the makers of FORGED.\n'+u+(c?'\n\nFORGED for iPhone and iPad · The three-minute daily devotional is free. Day 1 of the optional journey is free; Days 2–90 require Premium.\nhttps://influ.to/forged/'+c+' · Code '+c:'');
  id('msg').textContent='';
  }
  if(kits.some(a=>a[0]===location.hash.slice(1)))picker.value=location.hash.slice(1);
@@ -53,11 +53,11 @@ if(id('apple')){
  card.className='desktopScan';scan.src=root+'phone.svg';scan.alt='QR code for FORGED on the Apple App Store';scan.width=162;scan.height=162;cap.textContent='Scan with your iPhone to open the App Store';card.append(scan,cap);offerPanel.prepend(card);
  if(pat&&via==='gift'){
   const read=id('read'),cta=read.querySelector('a[href="#app"]');
-  cta.href=apple.href;cta.textContent='Get FORGED · Day 1 free ↗';
+  cta.href=apple.href;cta.textContent='Try FORGED daily free ↗';
   const msg=document.createElement('p');msg.className='small';msg.textContent='For iPhone and iPad. Daily Bible for Men. Days 2–90 require Premium.';cta.parentElement.after(msg);
  }
  if(!pat&&!id('kits')&&!id('recipient')){
   const top=document.querySelector('.hero .small'),gift=document.createElement('a');
-  gift.href=apple.href;gift.textContent='Try FORGED Day 1 free on iPhone or iPad ↗';top.append(document.createElement('br'),gift,document.createTextNode(' · Days 2–90 require Premium.'));
+  gift.href=apple.href;gift.textContent='Try FORGED daily free on iPhone or iPad ↗';top.append(document.createElement('br'),gift,document.createTextNode(' · Days 2–90 require Premium.'));
  }
 }

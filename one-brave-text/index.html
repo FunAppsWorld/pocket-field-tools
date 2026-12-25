@@ -19,7 +19,7 @@
 </head>
 <body>
 <header class="hero"><div class="wrap"><nav><strong>FORGED</strong><a href="#read">Four questions</a><a href="#creators">Creator cards ↓</a></nav>
-<div class="grid"><div class="stack"><p class="tag">One Brave Text &nbsp; / &nbsp; James 5:16</p><h1>Which apology would you <em>rather hear?</em></h1><p>Read both aloud. In which version does the person who got hurt have to prove it?</p><a href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgBraveWeb&amp;mt=8" class="btn hot store">Try Day 1 free in FORGED ↗</a><p class="small">A Bible plan for men on iPhone and iPad. Start with Joshua 1:9, a challenge and quiet prayer. No account needed. Days 2–90 require Premium.</p></div>
+<div class="grid"><div class="stack"><p class="tag">One Brave Text &nbsp; / &nbsp; James 5:16</p><h1>Which apology would you <em>rather hear?</em></h1><p>Read both aloud. In which version does the person who got hurt have to prove it?</p><a href="https://apps.apple.com/app/id6794772046?pt=129123876&amp;ct=fgBraveWeb&amp;mt=8" class="btn hot store">Try FORGED daily free ↗</a><img class="forged-current-screen" src="https://honest-practice-tools.rubberducked.chatgpt.site/release-assets/forged-2026-12-24-3.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Actual FORGED 2.0 daily devotional screen" style="display:block;float:none;width:112px;max-width:100%;height:auto;border-radius:12px;margin:12px 0"><p class="small">A free three-minute Bible devotional for men on iPhone and iPad: verse, meaning, action and prayer. No account needed. Day 1 of the optional extended journey is free; Days 2–90 require Premium.</p></div>
 <div class="samples"><p class="tag">A &nbsp; / &nbsp; The first draft</p><blockquote>“I’m sorry <del>if</del> I embarrassed you.”</blockquote><hr><p class="tag">B &nbsp; / &nbsp; A second draft</p><blockquote>“I interrupted you in front of everyone. I’m sorry. I’ll let you finish next time.”</blockquote></div>
 </div></div></header>
 <main><section id="read" class="wrap section"><div class="top"><h2>One message worth sending</h2><span class="tag">Four Bible study starters for men</span></div>
@@ -52,7 +52,7 @@
 <noscript>JavaScript powers the card maker. The four referral-free cards above work without it.</noscript></div></section>
 </main>
 <footer class="wrap"><strong>Honest Little Apps · FORGED</strong><a href="../read-both/creators.html">Video and study kits</a><a href="../press/forged.html">App screenshots</a><a href="#read">Back to the questions ↑</a></footer>
-<script src="qr.js"></script><script src="cards.js"></script>
+<script src="qr.js"></script><script src="cards.js?v=20261225daily"></script>
 <script>
 const el=id=>document.getElementById(id)
 const src=new URLSearchParams(location.search).get('via')
@@ -75,7 +75,7 @@ function draw(){
  const dest=Brave.paint(el('art'),i,ref,el('size').value)
  el('caption').value=Brave.caption(i,ref,el('mode').value)
  el('check').textContent=(ref?'Affiliate QR · ':'Direct App Store QR · ')+dest
- el('art').setAttribute('aria-label',(ref?'Ad. The creator may earn commission on subscriptions. ':'')+r.first+' '+r.next+' '+r.ref+'. '+r.task+' Read Joshua 1:9 in FORGED. Day 1 free. Days 2–90 need Premium.')
+ el('art').setAttribute('aria-label',(ref?'Ad. The creator may earn commission on subscriptions. ':'')+r.first+' '+r.next+' '+r.ref+'. '+r.task+' Read Joshua 1:9 in FORGED. Daily devotion free. Optional journey Days 2–90 Premium.')
 }
 for(const id of ['topic','size','mode','partner'])el(id).addEventListener('input',draw)
 el('clear').onclick=()=>{el('partner').value='';draw();el('partner').focus()}

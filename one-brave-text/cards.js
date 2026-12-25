@@ -25,7 +25,7 @@ const Brave = (() => {
   function caption(i,ref,mode) {
     const r=rows[i], dest=ref||app('fgBraveHost')
     const intro={post:r.ask+'\n\n'+r.first+'\n\nTry this instead\n'+r.next,group:'Read '+r.ref+' together. Ask one person to read each message aloud.\n\nA  '+r.first+'\nB  '+r.next+'\n\n'+r.ask,voice:'Read aloud\n'+(ref?disclose+'\n':'')+'Imagine hearing this on a hard day. '+r.first+' Now listen to the second version. '+r.next+' '+r.ask+' Take a moment with '+r.ref+'. For a guided reading on courage, try Day One of FORGED on iPhone or iPad. It’s free with no account. Days two through ninety need Premium. The link is in the show notes.\n\nShow notes\n'+r.ref+' • '+r.task}
-    return (ref&&mode!=='voice'?disclose+'\n\n':'')+intro[mode]+(mode==='voice'?'\n'+(ref?disclose+'\n':''):'\n\n'+r.task+' Read '+r.ref+'.\n\n')+'For a guided devotional on courage, try Joshua 1:9 in FORGED, a Bible plan for men on iPhone and iPad. Day 1 is free without an account. Days 2–90 require Premium.\n'+dest
+    return (ref&&mode!=='voice'?disclose+'\n\n':'')+intro[mode]+(mode==='voice'?'\n'+(ref?disclose+'\n':''):'\n\n'+r.task+' Read '+r.ref+'.\n\n')+'For a guided devotional on courage, try Joshua 1:9 in FORGED, a Bible plan for men on iPhone and iPad. The daily devotional is free without an account. Days 2–90 require Premium.\n'+dest
   }
   function paint(cv,i,ref='',kind='card') {
     if (ref && !valid(ref)) throw Error('Expected a personal FORGED link')
@@ -77,7 +77,7 @@ const Brave = (() => {
       line(r.ref.toUpperCase(),68,1254,634,31,pop)
       block(r.task,66,1284,620,119,48,paper,'serif',700)
       line('Read Joshua 1:9 in FORGED',68,1468,625,39,pop)
-      line('Day 1 free  /  Days 2–90 need Premium',68,1518,630,31,paper,'sans',400)
+      line('Daily devotion free  /  Optional journey Premium',68,1518,630,31,paper,'sans',400)
       line(ref?disclose:'iPHONE  +  iPAD      /      SCAN TO OPEN THE APP STORE',68,1581,944,ref?29:25,paper)
     }
     c.restore(); return dest
