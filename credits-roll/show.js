@@ -88,7 +88,7 @@ if(one('#issued')){
   const base=box.querySelector('a').href, area=box.querySelector('textarea'),copy=box.querySelector('button'),msg=box.querySelector('[role=status]');
   const invite=box.querySelector('blockquote').textContent+'\n\n'+box.dataset.name+' • Free Bible discussion\n'+base+'?src=show';
   copy.disabled=Boolean(raw&&!valid);copy.textContent=valid?'Copy disclosed invitation':'Copy free invitation';
-  area.value=valid?'Ad • I may earn a commission if you subscribe through my FORGED link or code.\n\n'+invite+'#via='+m[1]+'\n\nFORGED is a Bible plan for men on iPhone and iPad. Day 1 is free. Days 2–90 require Premium. Use my link or enter '+m[1]+' before your first purchase.\nhttps://influ.to/forged/'+m[1]:raw?'':invite;
+  area.value=valid?'Ad • I may earn a commission if you subscribe through my FORGED link or code.\n\n'+invite+'#via='+m[1]+'\n\nFORGED is a free three-minute daily devotional for men on iPhone and iPad. Optional extended journey: Day 1 free; Days 2–90 Premium. Use my link or enter '+m[1]+' before your first purchase.\nhttps://influ.to/forged/'+m[1]:raw?'':invite;
   msg.textContent='';copy.onclick=()=>copyContent(area.value,msg);
  })
  }
