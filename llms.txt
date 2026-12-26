@@ -20,12 +20,14 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 - [Mosaic Club](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-mosaic-club/): 36 printable symbol-grid puzzles with answer keys.
 - [Seven-day puzzle practice](https://funappsworld.github.io/pocket-field-tools/cognilo-practice/7-day-brain-puzzle-challenge.html): 35 free original puzzles and printable answers.
 - [Official app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/cognilo-brain-training-games.html): Real updated screenshots and regional App Store links.
+- [Official Cognilo media kit](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-puzzle-media-kit/): Current native screenshots and verified product facts.
+- [Daily clock worksheet and game](https://funappsworld.github.io/pocket-field-tools/cognilo-practice/daily-clock-challenge.html#clock-sheet): Eight dated elapsed-time problems, analog illustrations, optional worked answers, printable or playable online.
 
 - [Cognilo pricing and free daily play](https://funappsworld.github.io/pocket-field-tools/price-notebook/cognilo-brain-training-games.html): Free games and Daily Mosaic, optional Pro, regional price calculators.
 
 ## Wayfold: Understand the Bible (2.0)
 
-- [Official App Store listing](https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462): Guided, verse-supported Bible study; free Ruth and Jonah guides and the daily five-minute shuffle ride. Offline reader and maps; optional Premium content.
+- [Official App Store listing](https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462): Guided, verse-supported Bible study; free Ruth and Jonah guides and the daily five-minute shuffle ride. Offline World English Bible reader, 63-place map, 4 free journeys, 7 free background lessons and one Premium study chapter free each week; optional Premium content.
 - [Official app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/wayfold-understand-the-bible.html): Current app visuals and direct regional store links.
 - [Ruth and Jonah: eight-day reading plan](https://funappsworld.github.io/pocket-field-tools/through-the-screen/ruth-and-jonah-8-day-bible-reading-plan.html): A free browser companion for reading both books.
 - [Road to Emmaus study](https://funappsworld.github.io/pocket-field-tools/press/emmaus-road-bible-study.html): Verse-supported questions on Luke 24:13–35.
@@ -47,7 +49,7 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 - [Official App Store listing](https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594): Five- and ten-minute guided stretches, free noise colors, journal and paper-world gifts; optional Pro. No sleep scoring or health outcomes promised.
 - [Official bedtime app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html): Current screenshots, free options and regional store links.
 - [White, pink and brown noise sampler](https://funappsworld.github.io/pocket-field-tools/workbench/sleep-sounds-white-pink-brown-noise.html): Three locally generated audio previews, selectable duration and automatic shutoff.
-- [Quiet wind-down timer](https://funappsworld.github.io/pocket-field-tools/workbench/quiet-evening-routine-timer.html): Five-, ten- or fifteen-minute silent routine planner.
+- [Quiet wind-down timer](https://funappsworld.github.io/pocket-field-tools/workbench/quiet-evening-routine-timer.html): Five-, ten- or fifteen-minute silent routine planner with exact share links and a printable seven-evening record.
 
 - [Close the day widget](https://funappsworld.github.io/pocket-field-tools/press/activity-widgets.html?pick=sleepward): Free three-step private wind-down card, no saved or transmitted selections; newsletter text and embeddable view.
 
