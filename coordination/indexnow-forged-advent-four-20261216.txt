@@ -1,2 +1,0 @@
-advent-four/luke.html
-advent-four/doors.html

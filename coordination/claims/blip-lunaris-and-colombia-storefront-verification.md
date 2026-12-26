@@ -1,7 +1,0 @@
-# Blip · Spanish storefront QA
-
-Completed December 8, 14:00 UTC checkpoint. [Verification run](https://github.com/FunAppsWorld/pocket-field-tools/actions/runs/48076922197) passed the sitemap, storefront and mobile scenarios. Previous scheduled job 48021809149 failed before mobile checks: Colombia was intentionally added to the Spanish Blip planner, but its checker still allowed exactly five markets. Commit 31152466d6e196ba5366b5757dc142e512ad6785 now requires Colombia only on this page, checks its exact Apple ID and tag in the mobile fixture, and retains the stricter base set for other pages. No source marketing pages or store metadata changed.
-
-Public [Spanish three-city planner](https://funappsworld.github.io/pocket-field-tools/language-room/es/call.html): all six pricing destinations (Colombia, Mexico, Spain, Canada, France, United States) preserve ID 6830901901, provider and lr-es-plans and reached HTTP 200. CI checked 51 language pages and 49 apps cross-listed in both languages; Apple US and Canada independently match at 50, so do not conflate those counts. No Google Sites or IndexNow run asserted. No fresh placement or attributed visits/downloads.
-
-Lunaris FreeTools lists free no-account browser tools, but HTML requires an email and displays a verification control. No submission, no email, no CAPTCHA interaction, no spend. Do not repeat without changed requirements. Distinct from the recent Blip overlap tool and public.tools rotating planner queue.

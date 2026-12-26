@@ -1,3 +1,0 @@
-open-the-scroll/deduction/index.html
-open-the-scroll/hosts.html
-open-the-scroll/deduction/creator-kit.html

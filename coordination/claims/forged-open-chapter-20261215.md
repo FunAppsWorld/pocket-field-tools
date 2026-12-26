@@ -1,1 +1,0 @@
-Reserve open-chapter/ • measured chapter duration, reading assignments and contextual word recall using the World English Bible public domain text. New newsletter research separated from publisher acceptance. FORGED 6794772046.

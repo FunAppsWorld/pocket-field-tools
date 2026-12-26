@@ -1,3 +1,0 @@
-daily-proverbs/index.html
-open-chapter/proverbs.html
-index.html

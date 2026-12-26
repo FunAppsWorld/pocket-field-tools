@@ -1,3 +1,0 @@
-quiet-room/thursday-check-in/index.html
-quiet-room/index.html
-index.html

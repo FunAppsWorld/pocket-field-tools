@@ -1,1 +1,0 @@
-margin-of-error/compare.html

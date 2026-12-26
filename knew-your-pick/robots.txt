@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://funappsworld.github.io/pocket-field-tools/knew-your-pick/sitemap.xml

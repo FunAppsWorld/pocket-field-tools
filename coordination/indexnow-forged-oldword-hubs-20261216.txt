@@ -1,2 +1,0 @@
-old-words/index.html
-first-reply/index.html
