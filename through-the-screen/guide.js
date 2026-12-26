@@ -76,7 +76,7 @@
   const campaign = peer ? 'sg-screen-peer' : embed ? 'sg-embed' : tracked[params.get('from')] || 'sg-guide';
   document.querySelectorAll('[data-store]').forEach(a => {
     const u = new URL(a.href);
-    if (campaign === 'sg-guide' && u.pathname.endsWith('/id6794772046') && u.searchParams.get('ct') === 'fg-ten-min-hero') return;
+    if (campaign === 'sg-guide' && u.hostname === 'apps.apple.com' && /\/id(?:6794772046|6808798253|6820304462|6796299594|6851529505|6827989278)$/.test(u.pathname) && u.searchParams.get('ct') && u.searchParams.get('ct') !== 'sg-guide') return;
     u.searchParams.set('ct',campaign); a.href = u.href;
   });
   document.querySelectorAll('[data-copy]').forEach(b => {
