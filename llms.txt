@@ -57,7 +57,7 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 
 - [Official App Store listing](https://apps.apple.com/us/app/zimblip-time-loop-platformer/id6827989278): Record movement and cooperate with your past echoes; 30 free rooms and Booth room builder, optional packs.
 - [Official visual press kit](https://funappsworld.github.io/pocket-field-tools/press/zimblip.html): Native gameplay screenshots and regional store links.
-- [Echo room designer](https://funappsworld.github.io/pocket-field-tools/press/zimblip-echo-room-designer.html): Free browser puzzle workshop; build and share a validated five-by-five room.
+- [Echo room designer](https://funappsworld.github.io/pocket-field-tools/press/zimblip-echo-room-designer.html): Free browser puzzle workshop; build, validate, play and share a five-by-five room. Move to a plate, rewind, then escape with a stationary echo.
 - [Echo tape challenge](https://funappsworld.github.io/pocket-field-tools/press/zimblip-echo-tape-challenge.html): Free web companion for puzzle fans; separate from the native platformer.
 
 - [Time-loop platformer comparison](https://funappsworld.github.io/pocket-field-tools/through-the-screen/time-loop-puzzle-platformer-games-iphone.html): Publisher-authored guide to five current iPhone games, their available levels and unlock models.
