@@ -28,6 +28,8 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 - [Ruth and Jonah: eight-day reading plan](https://funappsworld.github.io/pocket-field-tools/through-the-screen/ruth-and-jonah-8-day-bible-reading-plan.html): A free browser companion for reading both books.
 - [Road to Emmaus study](https://funappsworld.github.io/pocket-field-tools/press/emmaus-road-bible-study.html): Verse-supported questions on Luke 24:13–35.
 
+- [Daily Bible geography game](https://funappsworld.github.io/pocket-field-tools/press/daily-bible-geography-game.html): Three daily map questions, based on sourced modern coordinates, with score sharing and optional Wayfold app links.
+
 ## Noodleback: Daily Stretching (1.0)
 
 - [Official App Store listing](https://apps.apple.com/us/app/noodleback-daily-stretching/id6851529505): Seated and lying-down stretch options, including the free daily one-minute Daily Dip; optional Pro.
