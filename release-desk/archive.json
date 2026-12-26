@@ -1,5 +1,29 @@
 [
   {
+    "id": "6820304462",
+    "name": "Wayfold: Understand the Bible",
+    "group": "reflect",
+    "task": "Find the boundaries of a reading",
+    "path": "half-the-clues/where-does-the-scene-end.html",
+    "key": "v-6820304462-2.0",
+    "kind": "Version update",
+    "date": "2026-12-25T19:45:24.000Z",
+    "version": "2.0",
+    "notes": "Wayfold 2.0 is a new way through the Bible.\n\n• The Route: every book is a line, every chapter is a stop\n• Short lessons with something to do every few verses\n• Rides of 5, 10, 15, 25 or 30 minutes, anywhere in the Bible\n• A daily stop, a weekly goal, and one Premium study chapter free each week\n• A new Bible map that works offline\n• A fresh look, bigger text and less to read\n• New yearly and monthly plans. If you own Lifetime, everything in Premium is already yours."
+  },
+  {
+    "id": "6851529505",
+    "name": "Noodleback: Daily Stretching",
+    "group": "other",
+    "task": "",
+    "path": "",
+    "key": "first-6851529505",
+    "kind": "First release",
+    "date": "2026-12-25T08:00:00.000Z",
+    "version": "",
+    "notes": ""
+  },
+  {
     "id": "6796299594",
     "name": "Sleepward: Bedtime Routine",
     "group": "home",
