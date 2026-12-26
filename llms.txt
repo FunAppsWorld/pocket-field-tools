@@ -39,6 +39,7 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 - [One-minute movement break calendar](https://funappsworld.github.io/pocket-field-tools/workbench/one-minute-movement-break-calendar.html): Choose break times, download calendar events locally and print reminders.
 - [Desk break planner](https://funappsworld.github.io/pocket-field-tools/press/desk-break-planner.html): Find a one-minute gap between commitments without uploading your calendar.
 
+- [Free desk work and stretch break timer](https://funappsworld.github.io/pocket-field-tools/workbench/desk-work-and-stretch-break-timer.html): Silent, configurable focus and movement intervals, optional manual breaks, shareable setup, no login.
 - [Stretching app comparison](https://funappsworld.github.io/pocket-field-tools/through-the-screen/stretching-apps-for-desk-and-home-iphone.html): Publisher-authored feature comparison of five iPhone apps; ongoing free routines and subscription models.
 
 ## Sleepward: Bedtime Routine (1.2.1)
