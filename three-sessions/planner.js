@@ -1,7 +1,7 @@
 'use strict';
 (() => {
   const search = new URLSearchParams(location.search);
-  const sources = new Map(Object.entries({pin:'plan-pin',collection:'plan-collection',blog:'plan-blog',share:'plan-share',sheet:'plan-sheet',smartmarriages:'unfight-smartmarriages'}));
+  const sources = new Map(Object.entries({pin:'plan-pin',collection:'plan-collection',blog:'plan-blog',share:'plan-share',sheet:'plan-sheet'}));
   const campaign = sources.get(search.get('via')) || 'plan-web';
   for (const link of document.querySelectorAll('[data-store]')) {
     const dest = new URL(link.href);
@@ -59,16 +59,7 @@
     return u.href;
   }
   function info(s,source) {
-    const activity = [s.task,'Open the activity: '+s.activity];
-    if (plan.id === '6794772046') {
-      // Keep the first two calendar reminders about the activity, not the app.
-      if (s !== plan.sessions[plan.sessions.length - 1]) return activity.join('\n\n');
-      const tag = source === 'plan-gcal' ? 'fw-group-google' : 'fw-group-calendar';
-      return [...activity,'Done with all three sessions? Try one short devotional on your own. FORGED Day 1 is free; Days 2–90 are paid.',
-        'Try free Day 1 (U.S.): '+storeUrl(plan.us,tag),
-        'Try free Day 1 (Canada): '+storeUrl(plan.ca,tag)].join('\n\n');
-    }
-    return [...activity,'U.S. App Store: '+storeUrl(plan.us,source),'Canadian App Store: '+storeUrl(plan.ca,source)].join('\n\n');
+    return [s.task,'Open the activity: '+s.activity,'U.S. App Store: '+storeUrl(plan.us,source),'Canadian App Store: '+storeUrl(plan.ca,source)].join('\n\n');
   }
   function selectedEvents() {
     return plan.sessions.map((s,i)=>{
