@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Compare two translations of one verse,,,,,,,,,,,,
+task,Open the same reference in two translations.,,4,1,,,,,,,,,
+task,Read each aloud without switching midway.,,4,1,,,,,,,,,
+task,Underline one wording difference you notice.,,4,1,,,,,,,,,
+task,Return to the whole paragraph before drawing a conclusion.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#compare-two-translations-of-one-verse,4,1,,,,,,,,,

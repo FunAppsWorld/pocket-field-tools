@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Record one cue without judging it,,,,,,,,,,,,
+task,Note the time and place when the cue occurred.,,4,1,,,,,,,,,
+task,Describe what happened just before it.,,4,1,,,,,,,,,
+task,Write the response you actually took.,,4,1,,,,,,,,,
+task,Choose one detail worth watching for next time.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#record-one-cue-without-judging-it,4,1,,,,,,,,,

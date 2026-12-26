@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Set a call across a half-hour time zone,,,,,,,,,,,,
+task,Choose a specific date for the call.,,4,1,,,,,,,,,
+task,Add both cities to a world clock for that date.,,4,1,,,,,,,,,
+task,Read the minute as well as the hour in each city.,,4,1,,,,,,,,,
+task,Send both local dates and times in one invitation.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/people.html?via=todoist#set-a-call-across-a-half-hour-time-zone,4,1,,,,,,,,,

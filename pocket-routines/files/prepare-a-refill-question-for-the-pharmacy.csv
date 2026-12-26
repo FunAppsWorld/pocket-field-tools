@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Prepare a refill question for the pharmacy,,,,,,,,,,,,
+task,Use the medication container to identify the prescription.,,4,1,,,,,,,,,
+task,Check the refill information shown on its label.,,4,1,,,,,,,,,
+task,Write down the question and a callback number.,,4,1,,,,,,,,,
+task,Record the pharmacy’s instructions after the call.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#prepare-a-refill-question-for-the-pharmacy,4,1,,,,,,,,,

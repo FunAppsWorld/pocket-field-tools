@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+French · Genesis	<bdi lang="fr">Genèse</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Exodus	<bdi lang="fr">Exode</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Leviticus	<bdi lang="fr">Lévitique</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Numbers	<bdi lang="fr">Nombres</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Deuteronomy	<bdi lang="fr">Deutéronome</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Joshua	<bdi lang="fr">Josué</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Judges	<bdi lang="fr">Juges</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Ruth	<bdi lang="fr">Ruth</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Samuel	<bdi lang="fr">1 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Samuel	<bdi lang="fr">2 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Kings	<bdi lang="fr">1 Rois</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Kings	<bdi lang="fr">2 Rois</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Chronicles	<bdi lang="fr">1 Chroniques</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Chronicles	<bdi lang="fr">2 Chroniques</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Ezra	<bdi lang="fr">Esdras</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Nehemiah	<bdi lang="fr">Néhémie</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Esther	<bdi lang="fr">Esther</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Job	<bdi lang="fr">Job</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Psalms	<bdi lang="fr">Psaumes</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Proverbs	<bdi lang="fr">Proverbes</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Ecclesiastes	<bdi lang="fr">Ecclésiaste</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Song of Songs	<bdi lang="fr">Cantique des Cantiques</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Isaiah	<bdi lang="fr">Ésaïe</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Jeremiah	<bdi lang="fr">Jérémie</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Lamentations	<bdi lang="fr">Lamentations</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Ezekiel	<bdi lang="fr">Ézéchiel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Daniel	<bdi lang="fr">Daniel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Hosea	<bdi lang="fr">Osée</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Joel	<bdi lang="fr">Joël</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Amos	<bdi lang="fr">Amos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Obadiah	<bdi lang="fr">Abdias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Jonah	<bdi lang="fr">Jonas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Micah	<bdi lang="fr">Michée</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Nahum	<bdi lang="fr">Nahum</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Habakkuk	<bdi lang="fr">Habacuc</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Zephaniah	<bdi lang="fr">Sophonie</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Haggai	<bdi lang="fr">Aggée</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Zechariah	<bdi lang="fr">Zacharie</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Malachi	<bdi lang="fr">Malachie</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Matthew	<bdi lang="fr">Matthieu</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Mark	<bdi lang="fr">Marc</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Luke	<bdi lang="fr">Luc</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+French · John	<bdi lang="fr">Jean</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Acts	<bdi lang="fr">Actes des Apôtres</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Romans	<bdi lang="fr">Romains</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Corinthians	<bdi lang="fr">1 Corinthiens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Corinthians	<bdi lang="fr">2 Corinthiens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Galatians	<bdi lang="fr">Galates</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Ephesians	<bdi lang="fr">Éphésiens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Philippians	<bdi lang="fr">Philippiens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Colossians	<bdi lang="fr">Colossiens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Thessalonians	<bdi lang="fr">1 Thessaloniciens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Thessalonians	<bdi lang="fr">2 Thessaloniciens</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Timothy	<bdi lang="fr">1 Timothée</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Timothy	<bdi lang="fr">2 Timothée</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Titus	<bdi lang="fr">Tite</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Philemon	<bdi lang="fr">Philémon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Hebrews	<bdi lang="fr">Hébreux</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+French · James	<bdi lang="fr">Jacques</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 Peter	<bdi lang="fr">1 Pierre</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 Peter	<bdi lang="fr">2 Pierre</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 1 John	<bdi lang="fr">1 Jean</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 2 John	<bdi lang="fr">2 Jean</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+French · 3 John	<bdi lang="fr">3 Jean</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Jude	<bdi lang="fr">Jude</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+French · Revelation	<bdi lang="fr">Apocalypse</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/french.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

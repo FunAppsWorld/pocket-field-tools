@@ -1,0 +1,53 @@
+name: Check five regional storefronts for the language guides
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-guide-regional-storefronts.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify the publisher and each product in five stores
+        shell: python
+        run: |
+          import csv, datetime, io, json, os, time
+          from urllib.error import URLError
+          from urllib.parse import urlencode, urlparse
+          from urllib.request import Request, urlopen
+          def read(url):
+              for attempt in range(3):
+                  try:
+                      with urlopen(Request(url, headers={'User-Agent':'HonestLittleApps-region-audit','Accept':'*/*'}), timeout=22) as response:
+                          return response.read()
+                  except URLError:
+                      if attempt == 2: raise
+                      time.sleep(3*(attempt+1))
+          def lookup(id_arg, region):
+              url='https://itunes.apple.com/lookup?'+urlencode(dict(id=id_arg,country=region,entity='software',limit=200))
+              rows=json.loads(read(url))['results']
+              return {str(r['trackId']):r for r in rows if r.get('wrapperType')=='software' and str(r.get('artistId'))=='6787461080'}
+          source='https://raw.githubusercontent.com/FunAppsWorld/pocket-field-tools/'+os.environ['GITHUB_SHA']+'/editions/apps-fr-es.csv'
+          ids={r['Apple ID'] for r in csv.DictReader(io.StringIO(read(source).decode('utf-8-sig')))}
+          assert ids
+          print('INVENTORY_AT='+datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'))
+          issues=[]
+          for region in ['fr','ca','mx','es','us']:
+              by_artist=lookup('6787461080',region)
+              by_id=lookup(','.join(sorted(ids)),region)
+              assert by_artist, 'Apple returned no publisher results in '+region
+              all_rows=by_artist|by_id
+              missing=sorted(ids-set(by_id))
+              new=sorted(set(by_artist)-ids)
+              print('INVENTORY_'+region+'='+json.dumps({'expected':len(ids),'artist':len(by_artist),'confirmed':len(by_id),'new':new,'missing':missing},separators=(',',':')))
+              for id, app in sorted(all_rows.items()):
+                  url=app['trackViewUrl']
+                  assert urlparse(url).netloc=='apps.apple.com' and ('/id'+id) in url and ('/'+region+'/') in url
+                  record=[region,id,url,app['price'],app['currency'],app['languageCodesISO2A'],app['trackName']]
+                  print('PRODUCT='+json.dumps(record,ensure_ascii=True,separators=(',',':')))
+              if missing: issues.append((region,missing))
+          if issues: raise RuntimeError(str(issues))

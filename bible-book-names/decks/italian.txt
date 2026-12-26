@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Italian · Genesis	<bdi lang="it">Genesi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Exodus	<bdi lang="it">Esodo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Leviticus	<bdi lang="it">Levitico</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Numbers	<bdi lang="it">Numeri</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Deuteronomy	<bdi lang="it">Deuteronomio</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Joshua	<bdi lang="it">Giosuè</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Judges	<bdi lang="it">Giudici</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Ruth	<bdi lang="it">Rut</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Samuel	<bdi lang="it">1 Samuele</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Samuel	<bdi lang="it">2 Samuele</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Kings	<bdi lang="it">1 Re</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Kings	<bdi lang="it">2 Re</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Chronicles	<bdi lang="it">1 Cronache</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Chronicles	<bdi lang="it">2 Cronache</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Ezra	<bdi lang="it">Esdra</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Nehemiah	<bdi lang="it">Neemia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Esther	<bdi lang="it">Ester</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Job	<bdi lang="it">Giobbe</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Psalms	<bdi lang="it">Salmi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Proverbs	<bdi lang="it">Proverbi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Ecclesiastes	<bdi lang="it">Ecclesiaste</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Song of Songs	<bdi lang="it">Cantico dei Cantici</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Isaiah	<bdi lang="it">Isaia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Jeremiah	<bdi lang="it">Geremia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Lamentations	<bdi lang="it">Lamentazioni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Ezekiel	<bdi lang="it">Ezechiele</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Daniel	<bdi lang="it">Daniele</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Hosea	<bdi lang="it">Osea</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Joel	<bdi lang="it">Gioele</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Amos	<bdi lang="it">Amos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Obadiah	<bdi lang="it">Abdia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Jonah	<bdi lang="it">Giona</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Micah	<bdi lang="it">Michea</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Nahum	<bdi lang="it">Nahum</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Habakkuk	<bdi lang="it">Abacuc</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Zephaniah	<bdi lang="it">Sofonia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Haggai	<bdi lang="it">Aggeo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Zechariah	<bdi lang="it">Zaccaria</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Malachi	<bdi lang="it">Malachia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Matthew	<bdi lang="it">Matteo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Mark	<bdi lang="it">Marco</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Luke	<bdi lang="it">Luca</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · John	<bdi lang="it">Giovanni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Acts	<bdi lang="it">Atti</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Romans	<bdi lang="it">Romani</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Corinthians	<bdi lang="it">1 Corinzi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Corinthians	<bdi lang="it">2 Corinzi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Galatians	<bdi lang="it">Galati</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Ephesians	<bdi lang="it">Efesini</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Philippians	<bdi lang="it">Filippesi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Colossians	<bdi lang="it">Colossesi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Thessalonians	<bdi lang="it">1 Tessalonicesi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Thessalonians	<bdi lang="it">2 Tessalonicesi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Timothy	<bdi lang="it">1 Timoteo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Timothy	<bdi lang="it">2 Timoteo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Titus	<bdi lang="it">Tito</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Philemon	<bdi lang="it">Filemone</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Hebrews	<bdi lang="it">Ebrei</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · James	<bdi lang="it">Giacomo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 Peter	<bdi lang="it">1 Pietro</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 Peter	<bdi lang="it">2 Pietro</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 1 John	<bdi lang="it">1 Giovanni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 2 John	<bdi lang="it">2 Giovanni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · 3 John	<bdi lang="it">3 Giovanni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Jude	<bdi lang="it">Giuda</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Italian · Revelation	<bdi lang="it">Apocalisse</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/italian.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

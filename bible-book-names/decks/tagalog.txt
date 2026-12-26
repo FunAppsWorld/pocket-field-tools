@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Tagalog · Genesis	<bdi lang="tl">Genesis</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Exodus	<bdi lang="tl">Exodo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Leviticus	<bdi lang="tl">Levitico</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Numbers	<bdi lang="tl">Mga Bilang</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Deuteronomy	<bdi lang="tl">Deuteronomio</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Joshua	<bdi lang="tl">Josue</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Judges	<bdi lang="tl">Mga Hukom</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Ruth	<bdi lang="tl">Ruth</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Samuel	<bdi lang="tl">1 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Samuel	<bdi lang="tl">2 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Kings	<bdi lang="tl">1 Mga Hari</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Kings	<bdi lang="tl">2 Mga Hari</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Chronicles	<bdi lang="tl">1 Mga Cronica</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Chronicles	<bdi lang="tl">2 Mga Cronica</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Ezra	<bdi lang="tl">Ezra</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Nehemiah	<bdi lang="tl">Nehemias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Esther	<bdi lang="tl">Ester</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Job	<bdi lang="tl">Job</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Psalms	<bdi lang="tl">Mga Awit</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Proverbs	<bdi lang="tl">Mga Kawikaan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Ecclesiastes	<bdi lang="tl">Mangangaral</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Song of Songs	<bdi lang="tl">Awit ni Solomon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Isaiah	<bdi lang="tl">Isaias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Jeremiah	<bdi lang="tl">Jeremias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Lamentations	<bdi lang="tl">Mga Panaghoy</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Ezekiel	<bdi lang="tl">Ezekiel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Daniel	<bdi lang="tl">Daniel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Hosea	<bdi lang="tl">Oseas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Joel	<bdi lang="tl">Joel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Amos	<bdi lang="tl">Amos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Obadiah	<bdi lang="tl">Obadias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Jonah	<bdi lang="tl">Jonas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Micah	<bdi lang="tl">Mikas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Nahum	<bdi lang="tl">Nahum</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Habakkuk	<bdi lang="tl">Habacuc</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Zephaniah	<bdi lang="tl">Zefanias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Haggai	<bdi lang="tl">Hagai</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Zechariah	<bdi lang="tl">Zacarias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Malachi	<bdi lang="tl">Malachias</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Matthew	<bdi lang="tl">Mateo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Mark	<bdi lang="tl">Marcos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Luke	<bdi lang="tl">Lucas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · John	<bdi lang="tl">Juan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Acts	<bdi lang="tl">Mga Gawa</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Romans	<bdi lang="tl">Mga Romano</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Corinthians	<bdi lang="tl">1 Mga Corinto</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Corinthians	<bdi lang="tl">2 Mga Corinto</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Galatians	<bdi lang="tl">Mga Taga-Galacia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Ephesians	<bdi lang="tl">Mga Efeso</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Philippians	<bdi lang="tl">Mga Taga-Filipos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Colossians	<bdi lang="tl">Mga Taga-Colosas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Thessalonians	<bdi lang="tl">1 Mga Taga-Tesalonica</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Thessalonians	<bdi lang="tl">2 Mga Taga-Tesalonica</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Timothy	<bdi lang="tl">1 Timoteo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Timothy	<bdi lang="tl">2 Timoteo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Titus	<bdi lang="tl">Tito</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Philemon	<bdi lang="tl">Filemon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Hebrews	<bdi lang="tl">Mga Hebreo</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · James	<bdi lang="tl">Santiago</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 Peter	<bdi lang="tl">1 Pedro</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 Peter	<bdi lang="tl">2 Pedro</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 1 John	<bdi lang="tl">1 Juan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 2 John	<bdi lang="tl">2 Juan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · 3 John	<bdi lang="tl">3 Juan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Jude	<bdi lang="tl">Judas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Tagalog · Revelation	<bdi lang="tl">Pahayag</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/tagalog.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

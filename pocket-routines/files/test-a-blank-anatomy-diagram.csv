@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Test a blank anatomy diagram,,,,,,,,,,,,
+task,Choose a diagram with a separate answer key.,,4,1,,,,,,,,,
+task,Cover three labels without obscuring their leader lines.,,4,1,,,,,,,,,
+task,Write the names from memory.,,4,1,,,,,,,,,
+task,Uncover the key and redraw the line you mixed up.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#test-a-blank-anatomy-diagram,4,1,,,,,,,,,

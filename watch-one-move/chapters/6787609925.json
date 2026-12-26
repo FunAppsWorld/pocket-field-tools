@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Calculate when a game upgrade pays for itself",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Calculate when a game upgrade pays for itself",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "The upgrade pays back in 20 seconds",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-a-game-upgrade-pays-for-itself.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/6a/06/8e6a065c-d96b-112c-3215-80c4f8cef575/01_tap_to_print.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Cash Empire Clicker on iPhone",
+      "url": "https://apps.apple.com/app/id6787609925?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/f0/e5/a8f0e527-4ee1-6eeb-c50e-db83bb0e3969/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

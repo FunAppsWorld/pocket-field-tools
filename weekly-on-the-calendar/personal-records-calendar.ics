@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Personal records
+BEGIN:VEVENT
+UID:personal-records-calendar-6787461078@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:Write what happened just before the urge
+DESCRIPTION:Make one context note with a time\, a place\, and what was happ
+ ening.\nOpen the free activity and related iPhone app:\nhttps://funappswor
+ ld.github.io/pocket-field-tools/weekly-on-the-calendar/personal-records-ca
+ lendar.html?via=ics#app-6787461078
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/personal-records-calendar.html?via=ics#app-6787461078
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=5
+END:VEVENT
+BEGIN:VEVENT
+UID:personal-records-calendar-6796910918@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Make a clear update to a medication list
+DESCRIPTION:Practise recording what changed and when using a fictional exam
+ ple.\nOpen the free activity and related iPhone app:\nhttps://funappsworld
+ .github.io/pocket-field-tools/weekly-on-the-calendar/personal-records-cale
+ ndar.html?via=ics#app-6796910918
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/personal-records-calendar.html?via=ics#app-6796910918
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=5
+END:VEVENT
+BEGIN:VEVENT
+UID:personal-records-calendar-6806471522@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:Check the amount left in a bottle
+DESCRIPTION:Start with capacity\, record the amount remaining\, and compare
+  the two without changing units.\nOpen the free activity and related iPhon
+ e app:\nhttps://funappsworld.github.io/pocket-field-tools/weekly-on-the-ca
+ lendar/personal-records-calendar.html?via=ics#app-6806471522
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/personal-records-calendar.html?via=ics#app-6806471522
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=5
+END:VEVENT
+BEGIN:VEVENT
+UID:personal-records-calendar-6814637835@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:Bring one clear observation to an appointment
+DESCRIPTION:Separate what you noticed from the question you want to ask.\nO
+ pen the free activity and related iPhone app:\nhttps://funappsworld.github
+ .io/pocket-field-tools/weekly-on-the-calendar/personal-records-calendar.ht
+ ml?via=ics#app-6814637835
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/personal-records-calendar.html?via=ics#app-6814637835
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=5
+END:VEVENT
+BEGIN:VEVENT
+UID:personal-records-calendar-6800233450@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:Lay out the gear for a simple strength session
+DESCRIPTION:Put what you need in the order you’ll use it so setup doesn
+ ’t swallow the session.\nOpen the free activity and related iPhone app:\
+ nhttps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/
+ personal-records-calendar.html?via=ics#app-6800233450
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/personal-records-calendar.html?via=ics#app-6800233450
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=5
+END:VEVENT
+END:VCALENDAR

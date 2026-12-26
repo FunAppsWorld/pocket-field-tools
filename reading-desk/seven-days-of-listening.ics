@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Reading Desk//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270101-Mark104652@funappsworld.github.io
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Read Mark 10:46-52
+DESCRIPTION:Ask what help would be welcome before offering any.\nThe Read
+ ing Desk by Honest Little Apps\nhttps://funappsworld.github.io/pocket-fie
+ ld-tools/reading-desk/seven-days-of-listening.html\nOptional separate dev
+ otional: FORGED for iPhone and iPad. Day 1 free\, Days 2-90 paid. https:/
+ /apps.apple.com/app/id6794772046?pt=129123876&ct=rd27library&mt=8
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270102-James11925@funappsworld.github.io
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Read James 1:19-25
+DESCRIPTION:Let the other person finish. Wait one breath before answering
+ .\nThe Reading Desk by Honest Little Apps\nhttps://funappsworld.github.io
+ /pocket-field-tools/reading-desk/seven-days-of-listening.html
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270103-Proverbs181317@funappsworld.github.i
+ o
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Read Proverbs 18:13-17
+DESCRIPTION:Ask what part of the story you might be missing.\nThe Reading
+  Desk by Honest Little Apps\nhttps://funappsworld.github.io/pocket-field-
+ tools/reading-desk/seven-days-of-listening.html
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270104-Luke241324@funappsworld.github.io
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Read Luke 24:13-24
+DESCRIPTION:Take a walk with someone. Let them tell you what happened in 
+ their own order.\nThe Reading Desk by Honest Little Apps\nhttps://funapps
+ world.github.io/pocket-field-tools/reading-desk/seven-days-of-listening.h
+ tml
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270105-John13542@funappsworld.github.io
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Read John 1:35-42
+DESCRIPTION:Ask a friend what they are looking for this week.\nThe Readin
+ g Desk by Honest Little Apps\nhttps://funappsworld.github.io/pocket-field
+ -tools/reading-desk/seven-days-of-listening.html
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270106-Acts82635@funappsworld.github.io
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Read Acts 8:26-35
+DESCRIPTION:Before explaining a passage\, ask which line is confusing.\nT
+ he Reading Desk by Honest Little Apps\nhttps://funappsworld.github.io/poc
+ ket-field-tools/reading-desk/seven-days-of-listening.html
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seven-days-of-listening-20270107-Philippians214@funappsworld.github.i
+ o
+DTSTAMP:20261212T054000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Read Philippians 2:1-4
+DESCRIPTION:Bring up something important to the other person before your 
+ own news.\nThe Reading Desk by Honest Little Apps\nhttps://funappsworld.g
+ ithub.io/pocket-field-tools/reading-desk/seven-days-of-listening.html
+URL:https://funappsworld.github.io/pocket-field-tools/reading-desk/seven-
+ days-of-listening.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

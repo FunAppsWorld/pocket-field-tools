@@ -1,0 +1,52 @@
+name: Publish The Pattern Book
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/pattern-book/**', '.github/workflows/pattern-book.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: publish-pattern-book
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build and verify all standalone activities
+        run: |
+          set -euo pipefail
+          node scripts/pattern-book/build.cjs pattern-book pattern-book/live
+          node scripts/pattern-book/integrate.cjs
+          node --check pattern-book/activity.js
+          node --check pattern-book/live/room.js
+          (cd pattern-book/live && zip -q "$RUNNER_TEMP/pattern-book-live-offline.zip" *.html *.js *.css *.woff2 *.txt)
+          unzip -tq "$RUNNER_TEMP/pattern-book-live-offline.zip"
+      - name: Publish static pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- pattern-book through-the-screen index.html sitemap.xml sitemap.txt README.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish Pattern Book activities and connect the existing app guides'
+            for n in 1 2 3 4 5; do
+              if git push origin HEAD:main; then break; fi
+              if [ "$n" = 5 ]; then exit 1; fi
+              git pull --rebase origin main
+            done
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          tag=pattern-book-2026-11-29
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" "$RUNNER_TEMP/pattern-book-live-offline.zip" pattern-book/app-store-links.csv --target "$(git rev-parse HEAD)" --latest=false --title "The Pattern Book · 200 activities and an offline group game" --notes-file scripts/pattern-book/release.md
+          fi
+      - name: Notify IndexNow once the standalone pages are public
+        run: python scripts/pattern-book/notify.py

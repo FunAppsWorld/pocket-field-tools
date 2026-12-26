@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Travel planning
+BEGIN:VEVENT
+UID:travel-planning-calendar-6830919010@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:Would a $7 parking discount cost you money?
+DESCRIPTION:Run a garage-price comparison before planning a shopping stop.\
+ nOpen the free activity and related iPhone app:\nhttps://funappsworld.gith
+ ub.io/pocket-field-tools/weekly-on-the-calendar/travel-planning-calendar.h
+ tml?via=ics#app-6830919010
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/travel-planning-calendar.html?via=ics#app-6830919010
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+BEGIN:VEVENT
+UID:travel-planning-calendar-6830901901@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:Find 20 minutes that work in both cities
+DESCRIPTION:Compare wake hours and name both local dates before sending the
+  invite.\nOpen the free activity and related iPhone app:\nhttps://funappsw
+ orld.github.io/pocket-field-tools/weekly-on-the-calendar/travel-planning-c
+ alendar.html?via=ics#app-6830901901
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/travel-planning-calendar.html?via=ics#app-6830901901
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+BEGIN:VEVENT
+UID:travel-planning-calendar-6819138224@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Count the hike seats after the packs go in
+DESCRIPTION:Make a carpool total and see whether anybody needs another ride
+  before leaving.\nOpen the free activity and related iPhone app:\nhttps://
+ funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar/travel-pl
+ anning-calendar.html?via=ics#app-6819138224
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/travel-planning-calendar.html?via=ics#app-6819138224
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+BEGIN:VEVENT
+UID:travel-planning-calendar-6806044403@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Decide when to arrive before a sunset photo
+DESCRIPTION:Put the short walk\, equipment setup\, and sunset in order befo
+ re choosing an arrival time.\nOpen the free activity and related iPhone ap
+ p:\nhttps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calend
+ ar/travel-planning-calendar.html?via=ics#app-6806044403
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/travel-planning-calendar.html?via=ics#app-6806044403
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+END:VCALENDAR

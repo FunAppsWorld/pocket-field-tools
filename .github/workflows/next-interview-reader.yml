@@ -1,0 +1,51 @@
+name: Check Next Interview publishers without resubmitting
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/next-interview-reader.yml']
+permissions:
+  contents: read
+jobs:
+  check_links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check the public directory records, three publisher feeds and reader
+        run: |
+          python3 - <<'PY'
+          import time, json, urllib.request
+          from xml.etree import ElementTree as ET
+          host='https://funappsworld.github.io/pocket-field-tools/'
+          dest=host+'next-interview/'
+          def read(url):
+           req=urllib.request.Request(url,headers={'User-Agent':'HonestLittleApps-NextInterview/1.0'})
+           with urllib.request.urlopen(req,timeout=25) as res:
+            return res.read().decode()
+          otra=read('https://otra.city/lot/sw-west-8')
+          assert dest in otra and 'Next Interview' in otra
+          print('Otra confirmed the published project URL and title')
+          response=json.loads(read('https://promoteindex.com/api/v1/projects/next-interview'))
+          listing=response.get('project',response)
+          print('PromoteIndex directory record',listing.get('name'),listing.get('status'),listing.get('url'))
+          assert listing.get('url')==dest and listing.get('status')=='live'
+          expected=[["prayer-paths","ni-listen-20261217","job-interview-prayer.html"],["men-of-the-bible","ni-remember-20261217","ask-for-referral.html"],["reading-desk","ni-thanks-20261217","thank-you-email.html"]]
+          for i in range(19):
+           ok=[]
+           for group,guid,filename in expected:
+            try:
+             url=host+group+'/feed.xml'
+             rss=ET.fromstring(read(url))
+             items=rss.findall('./channel/item')
+             if any(it.findtext('guid')==guid and it.findtext('link')==dest+filename+'?via=reader' for it in items):
+              ok.append(url)
+            except Exception as error: print(str(error)[:90])
+           if len(ok)==3:break
+           time.sleep(15)
+          print('Confirmed story links on',ok)
+          assert len(ok)==3
+          try:
+           u='https://rssamp.com/men-of-the-bible-forged/read?p=ni-remember-20261217'
+           page=read(u)
+           print('Referral article on RSSAmp', 'Who is still waiting' in page and 'next-interview/ask-for-referral' in page)
+          except Exception as err:print('RSSAmp not confirmed',str(err)[:60])
+          PY

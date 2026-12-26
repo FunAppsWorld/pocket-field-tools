@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Check a repair before closing the job,,,,,,,,,,,,
+task,Reopen the original issue photo.,,4,1,,,,,,,,,
+task,Compare the repaired area from the same angle.,,4,1,,,,,,,,,
+task,Check the agreed item with the person who did the work.,,4,1,,,,,,,,,
+task,Record the date and any remaining issue.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/home.html?via=todoist#check-a-repair-before-closing-the-job,4,1,,,,,,,,,

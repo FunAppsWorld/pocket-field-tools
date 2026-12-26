@@ -1,0 +1,6 @@
+Explain a blocked crossing to a second player:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=taskpaper#explain-a-blocked-crossing-to-a-second-player
+	- Point to the piece that cannot move.
+	- Trace its route until the first occupied tile.
+	- Ask the other player to move just that blocker.
+	- Replay the original move and check the far end.

@@ -1,0 +1,3 @@
+# FORGED · Sermon Notes Follow-Up at FreeNoSignup
+
+December 11, 2026: [FreeNoSignup’s free directory intake](https://freenosignup.com/submit/) confirmed “Your response has been recorded.” Submitted the [live no-account sermon follow-up](https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html), Productivity · Notes and reminders. Maker disclosed as Honest Little Apps; no email, account, fee or permission agreement. The native .ics download was tested and contained a generic all-day reminder with no note or action contents. Correct Apple app: 6794772046, campaign fw-sermon-followup is tool-level, not publisher-level. Public directory listing not verified. Check once December 18, no resubmit. No attributable traffic or downloads.

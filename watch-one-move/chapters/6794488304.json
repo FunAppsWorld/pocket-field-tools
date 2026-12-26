@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Shrink an avoided task to a two-minute first step",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Shrink an avoided task to a two-minute first step",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Choose a first step you can see",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/ce/9e/bbce9e65-1d3b-3b45-8596-58b26df2883c/01_now_screen.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Now on iPhone",
+      "url": "https://apps.apple.com/app/id6794488304?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/b0/c4/02b0c42f-1848-a167-e09d-0bba4cde03c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Honest Little Apps | Three Bible practice feeds</title></head>
+  <body>
+    <outline type="rss" text="Before the Scroll" title="Before the Scroll" xmlUrl="https://funappsworld.github.io/pocket-field-tools/before-the-scroll/feed.xml" htmlUrl="https://funappsworld.github.io/pocket-field-tools/before-the-scroll/"/>
+    <outline type="rss" text="Between Sets" title="Between Sets" xmlUrl="https://funappsworld.github.io/pocket-field-tools/between-sets/feed.xml" htmlUrl="https://funappsworld.github.io/pocket-field-tools/between-sets/"/>
+    <outline type="rss" text="Game Day" title="Game Day" xmlUrl="https://funappsworld.github.io/pocket-field-tools/game-day/feed.xml" htmlUrl="https://funappsworld.github.io/pocket-field-tools/game-day/"/>
+  </body>
+</opml>

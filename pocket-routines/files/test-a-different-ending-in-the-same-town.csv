@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Test a different ending in the same town,,,,,,,,,,,,
+task,Keep the starting scene unchanged.,,4,1,,,,,,,,,
+task,Change exactly one character’s choice.,,4,1,,,,,,,,,
+task,Predict which later event should disappear.,,4,1,,,,,,,,,
+task,Replay and identify the first place the stories diverge.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#test-a-different-ending-in-the-same-town,4,1,,,,,,,,,

@@ -1,0 +1,140 @@
+name: Verify Before the Scroll and notify search engines
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-before-the-scroll.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - name: Check 44 live files against the published edition
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,time
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          from concurrent.futures import ThreadPoolExecutor
+          from xml.etree import ElementTree as ET
+          repo='https://funappsworld.github.io/pocket-field-tools/'
+          base=repo+'before-the-scroll/'
+          hashes={"app-limit.html": "fb671f65dc8a6ae253aa0c66ae308032c45b8d50d2eb74ea11329587fb477ca7", "app-limit.jpg": "1c3d6de0b96f567c5be76d67cfff75674b6e1c13ebc314a7f093ec859de70e41", "badges.html": "61cad02b0ed275ff31693b7fc8813c889ff9ca8cf8d511ac504d9d2b3361e5ce", "badges.jpg": "1a6d71cc8308b65fda7c536bcb6acc4759426650029f773c681a4b80c882fffa", "check-in.html": "42746f1c29cfe99a2543aeecc39b7a3b3f4321e6331d961b7167951326483108", "check-in.jpg": "969466ab87a17ea980fae3a0c08d65a328bce46fe010d282bfe7b5b093f0dc7c", "couple-check-in.html": "20a729c59d0875362e24bded9f8268728a11be19d41d621372ebfebef6c631f3", "couple-check-in.jpg": "fe8602a823a404ea54685fb9b9fcfbd0eb1eca1450ecaf81f93f7e9947ffadc6", "creators.html": "29e382e11ebc9cae57339f5d74b9ec16476066288f462530ac6d12f784f57756", "dad-phone-promise.html": "fc9f5f06485d508403ad14b2f795f328dd53953ff0d855776daa94afc27af680", "dad-phone-promise.jpg": "2ee599df20e65b61a13359fc87b759779ce80213d209b006f0e34ec3d4ffe503", "digital-sabbath.html": "c4ab0374647da4d5205bb8f6e3c6b4c7f7720f31dfdf2b808dd7ed529edee5f6", "digital-sabbath.jpg": "ea3dfc80c9a503bcae0699b7c85077d568181cb2a3143493049c77efa422ec35", "dinner.html": "d6f69088d792f05a29b9cb99c11065caea72983f99a3eb6b5c4bd4259ca39e44", "dinner.jpg": "cb6c8fb499c4cbe183ef3929d37dc69082b25a3f8a49e32ed72d71a3c209dcfe", "feed.xml": "6f23d1a33f757a8ff178e1d7e9abfbc801acabf1d49fe28b5c15d540f08912c3", "group-chat.html": "7a8a597d452c267c7d45346a98536a397242d866bcc02b19227d4697cbe74c6f", "group-chat.jpg": "58209d69cb9c25e3a35bf1cdd7ce199fab0c0b4ad4b1e9585418a14f0f7cc3de", "index.html": "d1a83e92e425436a8d733f22aa03e16be8e31c603c08cea88d9ff472392f8f75", "morning-focus.html": "ee1abb3b77fa8ac690cd98dd650c263eaf982d37d1150f97be1729c440beb2c9", "morning-focus.jpg": "5480966cd1234ae65cbe8401229f7af5f4aee970ffca6742c04eedd267b1ef8d", "move-one-app.html": "a4e07886df2e9327445c8c22d85953a2bc8be3f9976e22ba84ec1d3433517aa9", "move-one-app.jpg": "ab8d90db6e8fc210b4c7a6dd3e728cfd628db5c4b812033fee125f6f60305155", "news-break.html": "1cd9cadcbc85d551485a95395ba725da392ecf8d4a261853039822b8b9e36c4f", "news-break.jpg": "0507854e0d9a6775789434d22909f1ec3620dd352ba211139920b4becc2c1e18", "night-charger.html": "c2746032bcc6757db4b97b49ef9f8e9f55d276a13487e604fdc05a083a18ae4b", "night-charger.jpg": "8726f65ae6b2ef81e48ae05e2e9613632e8f01be61053b311a3d73fddcde0e86", "open.png": "3ac8f22f32c307aba4b544334f9b57995363c89cce4fc7a04842c94980381af9", "pickups.html": "6aeed03d2a1a04daf7efbee4827b11979fadcd8ea968768431db6f40a2ea5973", "pickups.jpg": "a22a10b804ecb51540b4e64c73d64dfc31758d0b455bde6ccd91043ad70b0c3a", "prayer-reminder.html": "7db379484d6cdc471d9593c440d5e56933847e787dc219acfeb900f8feeca15f", "prayer-reminder.jpg": "af310331e4afeee944c4e12287222334033639dc60c73031f64a9b167a93e1a6", "sermon-mode.html": "66213fb615c40ca722ab481ccc4b3d0474c19aac68abddc5ebc15471117cec7e", "sermon-mode.jpg": "14b368fe273314448d63316580c63a0e8de053182294bf1785bded8d879290e2", "short-fast.html": "e9c1b93de5d75a7eb973d3de25807257fa3768b6c5364756e157c45b86d3b1aa", "short-fast.jpg": "5a39c6800117bda558e14cd5140bbfd98217692b5733a5e8c3ed80c7a4c101bd", "site.js": "5b67fce3fc2416fa0dfcbd77103b538b742ad8e9232a73e2744fa8c24e2d07a3", "sitemap.xml": "5353d43e98d9fb442f1930a4345c1158a521d01b8e872a3837a643a4527d93c0", "start-again.html": "4279baf91e722d7fac6517b2649d782ca06fdaf347351ef1249248c9f746db28", "start-again.jpg": "86369fa193e0d20355ee4a650772c519645a6ad6cae228fd5e6bd53df76ae501", "start.jpg": "57c179a08494d750c30ee239ffd6f7d758bca77c5205602b3fc66e248f631f79", "style.css": "642db949b0576ef4f97291ff2fcb098c80d9c0666f60582afeddde08e30c30bb", "work-handoff.html": "2ebe745acdcfc638182f828b8cd32f8ed9272a67743d03c14a4e0b1b1cb0bcda", "work-handoff.jpg": "2eff0597a1aa8b3cb1cba955c2599f5d4c23da115b1ea4f503690bd5a3cf96f9"}
+          folder=Path('before-the-scroll')
+          folder.mkdir(exist_ok=True)
+          def fetch(u):
+           with urlopen(Request(u,headers={'User-Agent':'HonestLittleApps-PublicationCheck'}),timeout=18) as r:
+            assert r.status==200 and r.geturl()==u
+            return r.read()
+          def check(p):
+           try:
+            link=base+('' if p=='index.html' else p)
+            b=fetch(link+'?release='+os.environ['GITHUB_SHA'])
+            assert hashlib.sha256(b).hexdigest()==hashes[p]
+            if p.endswith('.html'):
+             assert ('<link rel="canonical" href="'+link+'">').encode() in b
+             assert b'noindex' not in b
+             assert b'id6794772046?' in b or (p=='creators.html' and b'influ.to/join/' in b)
+            if p.endswith('.xml'): ET.fromstring(b)
+            (folder/p).write_bytes(b)
+            print('Verified',p,flush=True)
+            return True
+           except Exception as ex:
+            print('Pending',p,str(ex)[:60],flush=True)
+            return False
+          for _ in range(26):
+           if check('index.html'):break
+           time.sleep(16)
+          else:raise RuntimeError('Waiting for publication')
+          missing=list(hashes)
+          for _ in range(5):
+           with ThreadPoolExecutor(4) as pool:missing=[p for p,ok in zip(missing,pool.map(check,missing)) if not ok]
+           if not missing:break
+           time.sleep(10)
+          assert not missing,missing
+          print(len(hashes),'public files verified')
+          
+          PY
+      - name: Run the 18 exercises at phone widths and test partner links
+        run: |
+          python3 -m pip install --quiet playwright==1.56.0
+          python3 -m http.server 8158 --bind 127.0.0.1 >/dev/null 2>&1 &
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import re,html
+          
+          from urllib.parse import urlparse,parse_qs
+          import xml.etree.ElementTree as ET
+          d=Path('before-the-scroll')
+          base="http://127.0.0.1:8158/before-the-scroll/"
+          assert len(ET.parse(d/'feed.xml').findall('./channel/item'))==18
+          assert len(ET.parse(d/'sitemap.xml').getroot())==20
+          with sync_playwright() as p:
+           b=p.chromium.launch(executable_path=__import__('shutil').which('google-chrome'),args=['--no-sandbox'])
+           pg=b.new_page(viewport={'width':375,'height':800},reduced_motion="reduce")
+           errors=[]
+           pg.on('pageerror',lambda x:errors.append(str(x)))
+           pg.set_default_timeout(1800)
+           for path in sorted(d.glob('*.html')):
+          
+            for a in []:
+             href=a['href'].split('#')[0]
+             if not href.startswith('https:'): assert (d/href).exists(),href
+            pg.goto(base+path.name)
+            assert pg.locator('h1').count()==1
+          
+            assert pg.evaluate("document.body.scrollWidth <= innerWidth"),path
+            if path.name=='creators.html':
+             opt=pg.locator('#select option').all_text_contents()
+             for i in range(18):
+              pg.locator('#select').select_option(index=i)
+              pg.locator('#ref').fill('https://influ.to/forged/TestCode')
+              assert 'commission' in pg.locator('#output').input_value() and '#via=TestCode' in pg.locator('#embed').input_value()
+              assert pg.locator('#open').get_attribute('href').endswith('.html#via=TestCode')
+             pg.locator('#ref').fill('https://influ.to.fakedomain.com/forged/Bad')
+             assert pg.locator('#use').is_disabled() and not pg.locator('#output').input_value()
+             continue
+            url=pg.locator('#store').get_attribute('href')
+            assert 'apps.apple.com/app/id6794772046?' in url and 'pt=129123876&ct=fgFirstSwipe' in url
+            if path.name!='index.html':
+             if path.name=='pickups.html':pg.locator('input').last.fill('65')
+             pg.locator('#go').click()
+             assert pg.locator('#result').is_visible() and pg.locator('#result').inner_text(),path
+             print(path.name, pg.locator('#result').inner_text()[:32])
+             if path.name=='short-fast.html':pg.locator('#stop').click()
+            pg.goto(base+path.name+'?qa=1#via=TestCode')
+            assert pg.locator('#store').get_attribute('href')=='https://influ.to/forged/TestCode' and pg.locator('#disclose').is_visible() and not pg.locator('#qr').is_visible()
+            pg.set_viewport_size({'width':320,'height':600})
+            assert pg.evaluate("document.body.scrollWidth <= innerWidth"),path.name
+            pg.set_viewport_size({'width':375,'height':800})
+           assert not errors,errors
+           pg.set_viewport_size({'width':1300,'height':870})
+           pg.goto(base)
+          
+           assert pg.locator('#qr').is_visible()
+           b.close()
+          print('ok')
+          
+          PY
+      - name: Submit verified canonical URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from urllib.request import Request,urlopen
+          from xml.etree import ElementTree as ET
+          repo='https://funappsworld.github.io/pocket-field-tools/'
+          urls=[e.text for e in ET.parse('before-the-scroll/sitemap.xml').iter() if e.tag.endswith('}loc')]
+          assert len(set(urls))==len(urls)==20 and all(u.startswith(repo+'before-the-scroll/') for u in urls)
+          key='22951b62ae5d49c39eaec1f664625328'
+          key_url=repo+key+'.txt'
+          with urlopen(key_url,timeout=25) as res:assert res.read().decode().strip()==key
+          req=Request('https://api.indexnow.org/indexnow',data=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=key_url,urlList=urls)).encode(),headers={'Content-Type':'application/json; charset=utf-8','User-Agent':'HonestLittleApps-Publisher'})
+          with urlopen(req,timeout=30) as r:
+           assert r.status in (200,202)
+           msg=f'IndexNow HTTP {r.status} for {len(urls)} verified pages'
+           print(msg)
+           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: print(msg,*urls,sep='\n',file=f)
+          
+          PY

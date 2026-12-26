@@ -1,0 +1,6 @@
+Backtrack without repeating a maze branch:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=taskpaper#backtrack-without-repeating-a-maze-branch
+	- Return to the last junction you remember.
+	- Name the branch you already tested.
+	- Choose a different exit from that junction.
+	- Keep the junction as your restart point until the route opens.

@@ -1,0 +1,2 @@
+# Stage or Scripture? • Not Rocket Science Trivia • 17 December 2026
+One original round idea via the public game submissions form, using creator credit and sources. No email pitches. See main release receipt for delivery status before trying any follow-up.

@@ -1,0 +1,180 @@
+$CATEGORY: Second Look/Language, music and study
+
+::Which note changes C major into C minor?::[html]<p>Play C–E–G. Keep C and G where they are. Which single edit changes the triad to C minor?</p>{
+~Raise G to G-sharp
+=Lower E to E-flat
+~Lower C to B
+####<p>Lowering E to E-flat gives C–E-flat–G. The third above C is now minor, while G stays in place as the fifth.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6832183767.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::How many notes do G major and E minor share?::[html]<p>The first chord contains G, B and D. The second contains E, G and B. How many distinct notes can singers hold through both chords?</p>{#2:0
+####<p>G and B occur in both lists. A singer on D needs to move if every voice is to belong to the new triad.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6832183767.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Which harmony fits two melody notes at once?::[html]<p>On a puzzle beat, both A and C must sound. The available triads are D–F–A, A–C–E and C–E–G. Which covers both required notes?</p>{
+~D–F–A
+~C–E–G
+=A–C–E
+####<p>D–F–A is missing C. C–E–G is missing A. The A–C–E chord contains both required notes.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6832183767.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::Which music-box strip finishes with the first note?::[html]<p>Read each strip from left to right. You need three notes, with the final note matching the first and the middle note different. Which strip fits?</p>{
+=High, low, high
+~Low, high, high
+~Low, low, high
+####<p>The high note returns after one different note. The other two strips each finish on a note different from their first.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826991814.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Three wind-up players, one possible launch order::[html]<p>Amber must launch after Pip. Moss must launch before Pip. Put the three launches in order.</p><p>Match each step to its position in the sequence.</p>{
+=Pip -> Step 2
+=Moss -> Step 1
+=Amber -> Step 3
+####<p>Moss goes before Pip and Pip goes before Amber. Moving any one of them breaks at least one clue.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826991814.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::How many quarter-turns bring a bridge home?::[html]<p>A bridge starts pointing north. It turns 90 degrees clockwise after each crossing. After the first crossing it points east. How many additional crossings bring it back to north for the first time?</p>{#3:0
+####<p>East turns to south, then west, then north. That is three more crossings after the first.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826991814.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Does “unless” change where the parcel goes?::[html]<p>Have a partner read this message aloud\: “Leave it on shelf B unless the blue crate is empty. If it is empty, put it inside.” The crate is empty. Where does the parcel go?</p>{
+~On shelf B
+=Inside the blue crate
+~On top of the crate
+####<p>“Unless” makes shelf B the default with one exception. An empty crate triggers the exception.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6824098747.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Twenty to seven, then ten minutes earlier::[html]<p>Ask a partner to say, “Meet at twenty to seven. Actually, make that ten minutes earlier.” What are the minutes after six in the corrected time?</p>{#30:0
+####<p>Twenty to seven is 6\:40. Ten minutes earlier is 6\:30, so the minute hand points to 30.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6824098747.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Follow a three-step instruction containing “before” and “after”::[html]<p>Have a partner read the message\: “Before you seal the envelope, insert the card. After sealing it, write the desk number.” Put the actions in order.</p><p>Match each step to its position in the sequence.</p>{
+=Insert the card -> Step 1
+=Write the desk number -> Step 3
+=Seal the envelope -> Step 2
+####<p>“Before” puts the card first. “After sealing” puts the desk number last. The middle action connects both clues.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6824098747.html?via\=moodle\#case-4">Open the browser case</a></p>
+}
+
+::How many tiles are hidden by two covered columns?::[html]<p>A rectangle has 4 rows of 6 tiles. A scarf covers 2 complete columns. How many tiles are under the scarf?</p>{#8:0
+####<p>A covered column has four tiles. Two covered columns have 2 × 4 \= 8 tiles, while the other four columns show 16.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6788619891.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Which detail shows Nia had already finished painting?::[html]<p>“Nia found wet paint on the sleeve of the sweater she had just put on. Her picture was already on the drying rack.” Which detail best shows she had finished painting before checking her sleeve?</p>{
+~The sweater has sleeves.
+=The picture was already on the drying rack.
+~Paint can be wet.
+####<p>The drying rack places a finished picture earlier in the sequence. The other statements alone tell us nothing about when Nia stopped painting.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6788619891.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Trade ten ones for one ten without changing 38::[html]<p>Start with 2 tens and 18 ones. Make exactly one trade of ten ones for a ten. Put the explanation in order.</p><p>Match each step to its position in the sequence.</p>{
+=Exchange those ten ones for one ten. -> Step 2
+=Read the new groups as 3 tens and 8 ones. -> Step 3
+=Count ten of the loose ones. -> Step 1
+####<p>Both pictures show 38. One group of ten changed its representation, while eight loose ones stayed on the table.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6788619891.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Does a ticket prove someone boarded the ship?::[html]<p>A fictional archive contains a ship ticket in Mira Lane’s name and a passenger list missing its final page. What does the ticket alone establish?</p>{
+~Mira arrived at the destination.
+~Mira sailed on the voyage.
+=A ticket was issued in Mira’s name.
+####<p>A ticket records an entitlement to travel. A boarding record or independent arrival record would help test whether she actually went. The missing page leaves the question open.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6818795908.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Sort three archive objects by when they were made::[html]<p>Three fictional items have reliable dates for when each was made. Sort by creation date. The date in parentheses is when the archive received it.</p><p>Match each step to its position in the sequence.</p>{
+=Memoir written in 1912 (received 1913) -> Step 3
+=Street sketch made in 1886 (received 1960) -> Step 1
+=Photo taken in 1893 (received 1931) -> Step 2
+####<p>1886, 1893 and 1912 describe creation. The acquisition dates answer a different question about the history of the archive.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6818795908.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::What’s the widest possible gap between two undated photographs?::[html]<p>In a fictional album, one photograph was taken in a calendar year from 1902 through 1905. Another was taken from 1910 through 1913. What is the greatest possible difference between their year numbers?</p>{#11:0
+####<p>Choose the earliest allowed first year, 1902, and the latest allowed second year, 1913. Their year numbers differ by 11.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6818795908.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which town comes after the port of Neapolis in Acts 16?::[html]<p>Acts 16\:11–12 names Troas, Samothrace and Neapolis, then says the travelers went on from there to another city. Which city is next?</p>{
+=Philippi
+~Corinth
+~Jerusalem
+####<p>Acts 16\:12 names Philippi. Neapolis is the preceding stop in this part of the account. Read the two verses together to keep the port and the next city distinct.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826941663.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Rebuild Jonah’s trip before the storm::[html]<p>In Jonah 1\:2–3, distinguish the place Jonah is told to go from the route he tries to take. Put the reported actions in order.</p><p>Match each step to its position in the sequence.</p>{
+=Go down to Joppa -> Step 2
+=Receive a call to go to Nineveh -> Step 1
+=Board a ship bound for Tarshish -> Step 3
+####<p>Nineveh is the assigned destination. Joppa is the port where Jonah finds the ship. Tarshish is its stated destination, not proof that Jonah gets there.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826941663.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::How many different places are named in these two Acts travel notes?::[html]<p>Acts 17\:1 names Amphipolis, Apollonia and Thessalonica. Acts 17\:10 then names Berea. Count the different place names in just those two lists.</p>{#4:0
+####<p>There are three names in the first list and one additional name in the second. The count concerns these two verses, not every stop on the journey.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6826941663.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Who lowered a basket through the wall in Acts 9?::[html]<p>In Acts 9\:23–25, Saul’s opponents watch the gates of Damascus. Who lowers Saul in a basket through an opening in the wall?</p>{
+~The city guards
+=His disciples
+~The merchants at the gate
+####<p>Acts 9\:25 attributes the escape to his disciples. The guards and the gate are easy distractions because the story mentions a watch at the gates.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6821770165.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Put the roof opening and the mat in story order::[html]<p>Following Mark 2\:3–12, put the actions in order.</p><p>Match each step to its position in the sequence.</p>{
+=Lower the man on his mat -> Step 2
+=See him get up and carry his mat -> Step 3
+=Open the roof above Jesus -> Step 1
+####<p>Mark moves from the obstacle at the house to the lowered mat, then to the man leaving with it. The same object helps mark the beginning and the end of this sequence.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6821770165.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::One sheep was missing. How many were already accounted for?::[html]<p>In the story in Luke 15\:4, a shepherd has 100 sheep and one goes missing. How many sheep are accounted for before the missing sheep is found?</p>{#99:0
+####<p>One hundred minus one is ninety-nine. The exercise checks the number in the opening scene, before the search ends.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6821770165.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::What can you actually observe before interpreting a Bible passage?::[html]<p>In Mark 2\:4 the group opens the roof and lowers the man. Which statement reports a visible action described in the verse?</p>{
+~Every person inside approved of their decision.
+~The house belonged to the man on the mat.
+=The group made an opening in the roof.
+####<p>The opening is described. The reactions of every bystander and the homeowner’s identity would need other evidence.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820304462.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Read Jonah’s question in the right order::[html]<p>In a study of Jonah 1, a facilitator wants the group to read the text, mark a repeated action, and only then discuss it. Put the tasks in that order.</p><p>Match each step to its position in the sequence.</p>{
+=Mark where the narrative describes Jonah going down or lying down -> Step 2
+=Read Jonah 1\:3–5 aloud -> Step 1
+=Discuss what that repeated movement makes the group notice -> Step 3
+####<p>Everyone first hears the same verses, then checks the wording in their translation. Discussion starts from those observations, where readers can compare them.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820304462.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::How many distinct books do these cross-references send you to?::[html]<p>Your reading notes list Ruth 1\:16, Ruth 2\:2, Jonah 1\:3, and Jonah 4\:2. How many different books would you open to check all four references?</p>{#2:0
+####<p>There are four passages across two books. Chapter numbers change within Ruth and within Jonah, while the book name stays the same.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820304462.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which reply checks the facts before forwarding a rumor?::[html]<p>A message claims Friday’s community meal is cancelled. The organizer has said nothing. Which reply asks the person who can verify it before passing it on?</p>{
+~I have heard the same thing, so I will repost it.
+=I will ask the meal coordinator directly and share their answer.
+~I will ask everybody to forward it in case it is true.
+####<p>The coordinator is in a position to confirm the schedule. A second copy of the same rumor adds no independent confirmation. James 1\:19 gives the group a related listening prompt.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820775927.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::A borrowed book was damaged. Which step comes before offering a replacement?::[html]<p>You found a torn page in a borrowed book and know it happened while the book was with you. You want the owner to choose the repair. Put that conversation in a workable order.</p><p>Match each step to its position in the sequence.</p>{
+=Follow through on the option the owner chooses -> Step 3
+=Describe the damage you found -> Step 1
+=Ask whether the owner prefers repair or replacement -> Step 2
+####<p>The owner needs to know what happened before choosing a remedy. Waiting for that choice avoids buying a different edition they do not want.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820775927.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which apology makes room for the interrupted person?::[html]<p>During a planning meeting you spoke over someone halfway through their idea. Which sentence acknowledges what happened and immediately gives the floor back?</p>{
+~Sorry we ran out of time. Let us move on.
+~You should have kept talking.
+=I cut you off. Would you finish the idea you were explaining?
+####<p>“I cut you off” names a specific action. Asking the speaker to finish returns the floor to them, and they can decide whether to take it.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820778195.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::How can a partner hear an evening request before jumping in to fix it?::[html]<p>One adult is in the middle of explaining a problem. The other wants to avoid proposing a fix too early. Which sequence first hears the request, then checks it, then offers help?</p><p>Match each step to its position in the sequence.</p>{
+=Repeat the request in your own words -> Step 2
+=Offer one specific way to help -> Step 3
+=Let the speaker finish the request -> Step 1
+####<p>Repeating the request makes a misunderstanding visible while there is still time to correct it. The speaker can decline the offer.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820778195.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Which response makes celebration specific?::[html]<p>A teammate usually sits on the bench. Today their pass created the winning chance. Which reply celebrates the observable contribution without comparing players?</p>{
+=That pass put Sam through on goal. I am glad you spotted the run.
+~You are finally better than the starter.
+~Everyone else should learn to play like you.
+####<p>The reply about the pass and the run names exactly what the teammate contributed. It gives them credit without ranking anyone on the team.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6820778195.html?via\=moodle\#case-4">Open the browser case</a></p>
+}

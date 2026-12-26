@@ -1,0 +1,51 @@
+// Elapsed time word problems with real schedules
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html?via=class#q-6830919010
+::When to leave the café::The meter expires at 3\:12. Walking back takes 9 minutes. You want 4 minutes spare when you reach the car. When do you leave the café? {
+=2\:59
+~3\:03
+~2\:55
+####Subtract both the walk and the spare time. Leaving at 2\:59 gets you to the car at 3\:08 with four minutes left.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html?via=class#q-6830901901
+::Which day is the family call?::For this call, the other household is 16 hours ahead. Your Saturday call starts at 9\:30 a.m. What goes on their calendar? {
+=Sunday at 1\:30 a.m.
+~Saturday at 1\:30 a.m.
+~Sunday at 9\:30 p.m.
+####Add 12 hours to reach Saturday at 9\:30 p.m., then four more. Crossing midnight changes the date.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html?via=class#q-6819138224
+::Which trail note will still make sense?::A hiking group changes from Birch Loop to the shorter Cedar Loop before leaving. Their expected return changes from 5\:00 to 4\:15. Which note gives the person at home both current details? {
+~Birch Loop, expecting to return at 4\:15
+=Cedar Loop, expecting to return at 4\:15
+~Taking the shorter route, home around five
+####The route name and revised return time identify the plan. A time alone still leaves the old route on record.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html?via=class#q-6806044403
+::When must the tripod be ready?::Sunset is listed at 7\:38. You want the tripod ready 20 minutes earlier. Setup takes 8 minutes after an 18-minute walk. When do you start walking? {
+~7\:00
+~7\:12
+=6\:52
+####The photograph comes at 7\:18. Start setting up at 7\:10 and walking at 6\:52.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html?via=class#q-6826415429
+::Dinner with one free burner::Dinner goes on the table at 6\:40. Your only burner needs 12 minutes for pasta, then 6 for a sauce. The salad can be made while the pasta cooks. When must the pasta start at the latest? {
+~6\:28
+~6\:16
+=6\:22
+####The burner must do 18 minutes of work in order. The salad overlaps, so adding its prep time would count some minutes twice.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/elapsed-time-word-problems.html?via=class#q-6792019825
+::Can the backup contact use the card?::One adult changes phone numbers. The household edits the shared document, but a grandparent carries yesterday’s saved copy. Which check tests the copy that person will actually use? {
+~Check the edit date on the shared document
+~Send the name of the shared document again
+=Open the saved copy on the grandparent’s device and compare the number
+####A saved copy can differ from its source. Opening that specific copy reveals whether the changed number made it across.
+}

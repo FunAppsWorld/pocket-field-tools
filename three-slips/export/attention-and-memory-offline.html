@@ -1,0 +1,286 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attention and memory | Put It in Order</title><style>
+:root{color-scheme:light;--ink:#192821;--paper:#f7f5e9;--green:#10492f;--accent:#d2ff6d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);
+font:1.05rem/1.55 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:2px solid var(--ink);margin-bottom:1.8rem;padding-bottom:1.1rem}
+header p{margin:.5rem 0}.mark,.tag{font-size:.88rem;letter-spacing:.08em;font-weight:750}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13;overflow-wrap:anywhere}
+h1{font-size:clamp(2.25rem,7vw,3.9rem);margin:.35rem 0}h2{font-size:clamp(1.65rem,4vw,2.65rem);margin:.6rem 0}
+a{color:var(--green);text-underline-offset:.2em}button,select{font:inherit;color:inherit}
+.picker{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}.picker label{font-weight:650}
+select{max-width:100%;padding:.5rem;border:1px solid var(--ink);background:white}
+article{background:white;border:1px solid #a6b3a5;border-top:.45rem solid var(--green);margin:1rem 0;padding:clamp(1rem,4vw,2rem)}
+.tag{color:#526453}.prompt{margin:1rem 0 1.35rem}.choices,.picked,.controls{display:flex;gap:.5rem;flex-wrap:wrap}
+.choices{flex-direction:column}.choices button,.controls button{border:1px solid var(--ink);background:#edf2e7;
+padding:.62rem .85rem;text-align:left;border-radius:.35rem;cursor:pointer;min-height:2.8rem}
+button:disabled{opacity:.58;cursor:default}.controls{margin-top:1rem}.controls .primary{background:var(--green);color:white}
+.picked{list-style:decimal inside;display:block;padding:0}.picked li{padding:.3rem .6rem;border-left:3px solid var(--green);margin:.3rem 0}
+.feedback{font-weight:650;color:var(--green)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a5410d;outline-offset:3px}
+details{margin:1rem 0;padding:.65rem .8rem;background:#f3f5ec}summary{cursor:pointer}footer{margin-top:1.4rem;border-top:1px solid #c9cfc1;padding-top:.8rem}
+button[data-next]{background:var(--accent)}[hidden]{display:none!important}.small{font-size:.92rem}
+</style></head><body><main>
+<header><p class="mark">HONEST LITTLE APPS</p><h1>Attention and memory</h1>
+<p>Read the clues, then choose the three tiles from first to last. Open the solution to compare your reasoning.</p></header>
+<div id="picker" class="picker" hidden><label for="puzzle">Choose a puzzle</label><select id="puzzle"><option>1. Trace a domino chain behind a crooked sign</option><option>2. Solve the museum label swap</option><option>3. Fix the three-step confetti machine</option><option>4. Put the theater cue mix-up in report order</option><option>5. Find who passed the misprinted invitation first</option><option>6. Track a comic-strip prop across three panels</option><option>7. Which task can you finish before a kettle clicks off?</option><option>8. Find the first doable step in a blank-page task</option><option>9. Sort a one-minute start, a five-minute start and a ten-minute start</option><option>10. Break a stuck email into steps that unlock each other</option><option>11. When do overlapping focus windows let each app reopen?</option><option>12. Which app allowance runs out first?</option><option>13. Choose the longest uninterrupted reading window</option><option>14. Schedule a screen-free block backward from a train</option><option>15. Spot the transposed digits in a reference code</option><option>16. Find the letter pair hiding in a train board</option><option>17. Count rule switches in three symbol strings</option><option>18. Which departure time is visually closest to 18:38?</option><option>19. Rebuild a three-token memory sequence from two clues</option><option>20. Rank rehearsal rounds by correct responses per minute</option><option>21. Follow three checkpoints on a coordinate grid</option><option>22. Read a relay timer that includes a false start</option><option>23. Which repeated screen check costs the most time in a week?</option><option>24. Combine overlapping screen-time intervals without double-counting</option><option>25. Which screen-time change returns the most minutes?</option><option>26. Choose the first day a saved-time goal is reached</option><option>27. Rebuild a three-stage poster from its edits</option><option>28. Put three mirror turns in order</option><option>29. Remember what fell out of a three-letter window</option><option>30. Trace a token through two swaps</option></select></div>
+<p id="progress" class="small" aria-live="polite" hidden>0 of 30 solved</p>
+<article data-puzzle><div class="tag">Puzzle 1 of 30</div>
+<h2 tabindex="-1">Trace a domino chain behind a crooked sign</h2><p class="prompt">In a tiny theater, a sign leaned only after its string slipped. The string slipped when the curtain caught it, and the curtain moved when a stagehand tested the pulley. Rebuild the three causes before the sign leaned.</p>
+<ul class="fallback"><li>Curtain catches the string</li><li>String slips</li><li>Pulley test</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Curtain catches the string</button><button type="button" data-pos="2">String slips</button><button type="button" data-pos="0">Pulley test</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Pulley test</li><li>Curtain catches the string</li><li>String slips</li></ol><p>The sign is the visible result. Working backward through the string and curtain identifies the pulley test as the initial action.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/trace-a-domino-chain-behind-a-crooked-sign.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 2 of 30</div>
+<h2 tabindex="-1">Solve the museum label swap</h2><p class="prompt">An editor&#x27;s note reads, “We can&#x27;t photograph the corrected wall until the labels are in place.” Both labels were printed from the revised file. Which order makes that photo possible?</p>
+<ul class="fallback"><li>Print and hang the labels</li><li>Revise the label file</li><li>Photograph the corrected wall</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Print and hang the labels</button><button type="button" data-pos="0">Revise the label file</button><button type="button" data-pos="2">Photograph the corrected wall</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Revise the label file</li><li>Print and hang the labels</li><li>Photograph the corrected wall</li></ol><p>The wall photograph depends on the new labels, and those labels depend on the revision. Reprinting an older file would preserve the mistake.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/solve-the-museum-label-swap.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 3 of 30</div>
+<h2 tabindex="-1">Fix the three-step confetti machine</h2><p class="prompt">A pretend confetti machine has three interlocks. The lid can latch only with the cartridge inside. The handle can turn only after the lid latches. Sort the operator&#x27;s three cards.</p>
+<ul class="fallback"><li>Latch the lid</li><li>Insert the cartridge</li><li>Turn the handle</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Latch the lid</button><button type="button" data-pos="0">Insert the cartridge</button><button type="button" data-pos="2">Turn the handle</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Insert the cartridge</li><li>Latch the lid</li><li>Turn the handle</li></ol><p>Each lock makes the previous action a requirement. Reversing the final two steps leaves the handle locked.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/fix-the-three-step-confetti-machine.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 4 of 30</div>
+<h2 tabindex="-1">Put the theater cue mix-up in report order</h2><p class="prompt">A stage report says the blue light flashed five seconds after the bell. The painted moon fell two seconds before the light. Place the cues from earliest to latest.</p>
+<ul class="fallback"><li>Blue light</li><li>Painted moon</li><li>Bell</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Blue light</button><button type="button" data-pos="1">Painted moon</button><button type="button" data-pos="0">Bell</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Bell</li><li>Painted moon</li><li>Blue light</li></ol><p>If the bell is second zero, the light flashes at second five. Two seconds before the light puts the moon at second three.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-the-theater-cue-mix-up-in-report-order.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 5 of 30</div>
+<h2 tabindex="-1">Find who passed the misprinted invitation first</h2><p class="prompt">Three helpers deliver the same invitation. Bea hands the card to the person who visits the postbox. Cal is the one who posts it. Ada hands it to Bea. Reconstruct the card&#x27;s route.</p>
+<ul class="fallback"><li>Bea</li><li>Cal</li><li>Ada</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Bea</button><button type="button" data-pos="2">Cal</button><button type="button" data-pos="0">Ada</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Ada</li><li>Bea</li><li>Cal</li></ol><p>Ada&#x27;s handoff puts Bea second. Cal must receive the card from Bea because he is the one who reaches the postbox.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-who-passed-the-misprinted-invitation-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 6 of 30</div>
+<h2 tabindex="-1">Track a comic-strip prop across three panels</h2><p class="prompt">A red hat can move only to the next hook on a rack labeled A, B, C, D. It starts on A and moves once in each panel. Put the three after-move snapshots in panel order.</p>
+<ul class="fallback"><li>Hat on D</li><li>Hat on B</li><li>Hat on C</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Hat on D</button><button type="button" data-pos="0">Hat on B</button><button type="button" data-pos="1">Hat on C</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Hat on B</li><li>Hat on C</li><li>Hat on D</li></ol><p>One move advances the hat by exactly one hook. The original position on A is outside the three after-move snapshots.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/track-a-comic-strip-prop-across-three-panels.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 7 of 30</div>
+<h2 tabindex="-1">Which task can you finish before a kettle clicks off?</h2><p class="prompt">You have four minutes. Estimate each task using the concrete times given and rank from shortest to longest. Count setup as part of the task.</p>
+<ul class="fallback"><li>Sort six photos · 35 seconds each plus 40 seconds to open the album</li><li>Rename two files · 20 seconds each plus 10 seconds to open the folder</li><li>Clear four tabs · 25 seconds each plus 15 seconds to open the browser</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Sort six photos · 35 seconds each plus 40 seconds to open the album</button><button type="button" data-pos="0">Rename two files · 20 seconds each plus 10 seconds to open the folder</button><button type="button" data-pos="1">Clear four tabs · 25 seconds each plus 15 seconds to open the browser</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Rename two files · 20 seconds each plus 10 seconds to open the folder</li><li>Clear four tabs · 25 seconds each plus 15 seconds to open the browser</li><li>Sort six photos · 35 seconds each plus 40 seconds to open the album</li></ol><p>The tasks take 50 seconds, 115 seconds and 250 seconds. Only the photo sort exceeds the four-minute window.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-task-can-you-finish-before-a-kettle-clicks-off.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 8 of 30</div>
+<h2 tabindex="-1">Find the first doable step in a blank-page task</h2><p class="prompt">You have a blank slide and a paper list of three costs. The chart tool accepts a table, and the caption must name the chart&#x27;s tallest bar. Arrange the work so each step has its required input.</p>
+<ul class="fallback"><li>Write the caption naming the tallest bar</li><li>Enter the three costs in a table</li><li>Build a bar chart from the table</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Write the caption naming the tallest bar</button><button type="button" data-pos="0">Enter the three costs in a table</button><button type="button" data-pos="1">Build a bar chart from the table</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Enter the three costs in a table</li><li>Build a bar chart from the table</li><li>Write the caption naming the tallest bar</li></ol><p>Typing the first number is enough to start. The chart needs the table, and its tallest bar supplies the evidence for the caption.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-first-doable-step-in-a-blank-page-task.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 9 of 30</div>
+<h2 tabindex="-1">Sort a one-minute start, a five-minute start and a ten-minute start</h2><p class="prompt">A desk reset begins with just one shelf. Put the three stopping points in elapsed-time order. The clock starts at 9:52 a.m. and keeps running.</p>
+<ul class="fallback"><li>At 10:02, put the labeled box back</li><li>At 9:57, clear the left side of the shelf</li><li>At 9:53, set one loose receipt in the tray</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">At 10:02, put the labeled box back</button><button type="button" data-pos="1">At 9:57, clear the left side of the shelf</button><button type="button" data-pos="0">At 9:53, set one loose receipt in the tray</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>At 9:53, set one loose receipt in the tray</li><li>At 9:57, clear the left side of the shelf</li><li>At 10:02, put the labeled box back</li></ol><p>Crossing the hour can make the last time look deceptively close. These checkpoints are 1, 5 and 10 minutes after the start.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-a-one-minute-start-a-five-minute-start-and-a-ten-minute-start.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 10 of 30</div>
+<h2 tabindex="-1">Break a stuck email into steps that unlock each other</h2><p class="prompt">A draft must quote one number from a receipt and save a copy of the exact text that was sent. The receipt is currently unopened. Put the three actions in dependency order.</p>
+<ul class="fallback"><li>File a copy of the sent reply with the receipt</li><li>Read the total on the receipt</li><li>Send a one-sentence reply containing that total</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">File a copy of the sent reply with the receipt</button><button type="button" data-pos="0">Read the total on the receipt</button><button type="button" data-pos="1">Send a one-sentence reply containing that total</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Read the total on the receipt</li><li>Send a one-sentence reply containing that total</li><li>File a copy of the sent reply with the receipt</li></ol><p>Opening the receipt gives the reply its missing detail. Filing the sent version comes last because an unsent draft can still change.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/break-a-stuck-email-into-steps-that-unlock-each-other.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 11 of 30</div>
+<h2 tabindex="-1">When do overlapping focus windows let each app reopen?</h2><p class="prompt">A blocked app reopens only when every window covering it has ended. Order these apps by the first time each is free, earliest first.</p>
+<ul class="fallback"><li>News · blocked 8:00–8:25 and 8:15–8:32</li><li>Games · blocked 8:00–8:30 and 8:28–8:47</li><li>Video · blocked 8:05–8:40</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">News · blocked 8:00–8:25 and 8:15–8:32</button><button type="button" data-pos="2">Games · blocked 8:00–8:30 and 8:28–8:47</button><button type="button" data-pos="1">Video · blocked 8:05–8:40</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>News · blocked 8:00–8:25 and 8:15–8:32</li><li>Video · blocked 8:05–8:40</li><li>Games · blocked 8:00–8:30 and 8:28–8:47</li></ol><p>The overlapping windows keep News blocked until 8:32 and Games until 8:47. Video becomes available between them at 8:40.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/when-do-overlapping-focus-windows-let-each-app-reopen.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 12 of 30</div>
+<h2 tabindex="-1">Which app allowance runs out first?</h2><p class="prompt">Compare three independent examples. In each, continuous use starts at noon. Rank the examples by how soon the remaining allowance is used up.</p>
+<ul class="fallback"><li>Clips · 15-minute allowance, 9 minutes already used</li><li>Games · 30-minute allowance, 19 minutes already used</li><li>Feed · 20-minute allowance, 16 minutes already used</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Clips · 15-minute allowance, 9 minutes already used</button><button type="button" data-pos="2">Games · 30-minute allowance, 19 minutes already used</button><button type="button" data-pos="0">Feed · 20-minute allowance, 16 minutes already used</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Feed · 20-minute allowance, 16 minutes already used</li><li>Clips · 15-minute allowance, 9 minutes already used</li><li>Games · 30-minute allowance, 19 minutes already used</li></ol><p>The balances are 4, 6 and 11 minutes. Starting at noon makes their cutoff times 12:04, 12:06 and 12:11.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-app-allowance-runs-out-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 13 of 30</div>
+<h2 tabindex="-1">Choose the longest uninterrupted reading window</h2><p class="prompt">Each study room is booked for half an hour and has one interruption. Rank the rooms by the longest single stretch of reading available, shortest stretch first.</p>
+<ul class="fallback"><li>Ash · 2:00–2:30, interrupted 2:06–2:08</li><li>Elm · 2:00–2:30, interrupted 2:13–2:15</li><li>Oak · 2:00–2:30, interrupted 2:10–2:20</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Ash · 2:00–2:30, interrupted 2:06–2:08</button><button type="button" data-pos="1">Elm · 2:00–2:30, interrupted 2:13–2:15</button><button type="button" data-pos="0">Oak · 2:00–2:30, interrupted 2:10–2:20</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Oak · 2:00–2:30, interrupted 2:10–2:20</li><li>Elm · 2:00–2:30, interrupted 2:13–2:15</li><li>Ash · 2:00–2:30, interrupted 2:06–2:08</li></ol><p>Oak offers two 10-minute stretches. Elm&#x27;s longer stretch is 15 minutes after the interruption. Ash gives a 22-minute stretch from 2:08 to 2:30.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/choose-the-longest-uninterrupted-reading-window.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 14 of 30</div>
+<h2 tabindex="-1">Schedule a screen-free block backward from a train</h2><p class="prompt">Three commuters each want a single uninterrupted session ending exactly at their departure time. Rank their required start times from earliest to latest.</p>
+<ul class="fallback"><li>Train at 8:02 · wants 32 minutes</li><li>Train at 7:40 · wants 17 minutes</li><li>Train at 7:45 · wants 28 minutes</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Train at 8:02 · wants 32 minutes</button><button type="button" data-pos="1">Train at 7:40 · wants 17 minutes</button><button type="button" data-pos="0">Train at 7:45 · wants 28 minutes</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Train at 7:45 · wants 28 minutes</li><li>Train at 7:40 · wants 17 minutes</li><li>Train at 8:02 · wants 32 minutes</li></ol><p>Subtracting the session lengths gives 7:17, 7:23 and 7:30. The earliest train does not require the earliest start in this example.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/schedule-a-screen-free-block-backward-from-a-train.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 15 of 30</div>
+<h2 tabindex="-1">Spot the transposed digits in a reference code</h2><p class="prompt">The reference code is 58142. Compare each candidate one position at a time. Sort by the number of positions that differ, fewest first.</p>
+<ul class="fallback"><li>85241</li><li>51842</li><li>58149</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">85241</button><button type="button" data-pos="1">51842</button><button type="button" data-pos="0">58149</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>58149</li><li>51842</li><li>85241</li></ol><p>58149 differs only at position 5. In 51842, positions 2 and 3 differ. In 85241, positions 1, 2, 3 and 5 differ.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/spot-the-transposed-digits-in-a-reference-code.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 16 of 30</div>
+<h2 tabindex="-1">Find the letter pair hiding in a train board</h2><p class="prompt">Treat each label as a string of letters. Find the first occurrence of the consecutive pair TR. Rank by its starting position, nearest the left edge first.</p>
+<ul class="fallback"><li>CENTRE</li><li>ATRIUM</li><li>OUTRIDER</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">CENTRE</button><button type="button" data-pos="0">ATRIUM</button><button type="button" data-pos="1">OUTRIDER</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>ATRIUM</li><li>OUTRIDER</li><li>CENTRE</li></ol><p>TR starts at position 2 in ATRIUM, 3 in OUTRIDER and 4 in CENTRE. Count positions starting with the first letter as 1.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-letter-pair-hiding-in-a-train-board.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 17 of 30</div>
+<h2 tabindex="-1">Count rule switches in three symbol strings</h2><p class="prompt">Moving left to right, count one switch whenever the next symbol differs from the previous symbol. Rank the strings from fewest switches to most.</p>
+<ul class="fallback"><li>AABBAA</li><li>ABBAAB</li><li>AAABBB</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">AABBAA</button><button type="button" data-pos="2">ABBAAB</button><button type="button" data-pos="0">AAABBB</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>AAABBB</li><li>AABBAA</li><li>ABBAAB</li></ol><p>AAABBB switches once, AABBAA twice, and ABBAAB three times. Repeated copies of the same symbol do not add a switch.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/count-rule-switches-in-three-symbol-strings.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 18 of 30</div>
+<h2 tabindex="-1">Which departure time is visually closest to 18:38?</h2><p class="prompt">The target is 18:38. Count different digit positions, ignoring the colon. Rank by fewest mismatched positions instead of elapsed clock time.</p>
+<ul class="fallback"><li>13:33</li><li>18:39</li><li>03:33</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">13:33</button><button type="button" data-pos="0">18:39</button><button type="button" data-pos="2">03:33</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>18:39</li><li>13:33</li><li>03:33</li></ol><p>18:39 changes one digit. 13:33 changes the second and fourth digits. 03:33 changes the first, second and fourth digits.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-departure-time-is-visually-closest-to-18-38.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 19 of 30</div>
+<h2 tabindex="-1">Rebuild a three-token memory sequence from two clues</h2><p class="prompt">Three tokens appear once each. The bell was immediately after the leaf. The star was earlier than the leaf. Rebuild the sequence from first appearance to last.</p>
+<ul class="fallback"><li>Bell</li><li>Leaf</li><li>Star</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Bell</button><button type="button" data-pos="1">Leaf</button><button type="button" data-pos="0">Star</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Star</li><li>Leaf</li><li>Bell</li></ol><p>Leaf and bell form an inseparable pair. Putting the star earlier leaves only star, leaf, bell.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-three-token-memory-sequence-from-two-clues.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 20 of 30</div>
+<h2 tabindex="-1">Rank rehearsal rounds by correct responses per minute</h2><p class="prompt">These practice rounds have different lengths. Divide correct responses by time in minutes, then rank the rounds from lowest to highest rate.</p>
+<ul class="fallback"><li>Round Violet · 6 correct in 45 seconds</li><li>Round Amber · 9 correct in 90 seconds</li><li>Round Teal · 5 correct in 30 seconds</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Round Violet · 6 correct in 45 seconds</button><button type="button" data-pos="0">Round Amber · 9 correct in 90 seconds</button><button type="button" data-pos="2">Round Teal · 5 correct in 30 seconds</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Round Amber · 9 correct in 90 seconds</li><li>Round Violet · 6 correct in 45 seconds</li><li>Round Teal · 5 correct in 30 seconds</li></ol><p>Amber averages 6 correct per minute. Violet averages 8, and Teal averages 10. The longest round has the largest raw count and the lowest rate.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rank-rehearsal-rounds-by-correct-responses-per-minute.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 21 of 30</div>
+<h2 tabindex="-1">Follow three checkpoints on a coordinate grid</h2><p class="prompt">Start at (0,0). Move right three squares, up two, then left two. Coordinates increase rightward and upward. Order the marked checkpoints by when you first cross them.</p>
+<ul class="fallback"><li>Bronze marker at (3,1)</li><li>Silver marker at (2,0)</li><li>Copper marker at (2,2)</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Bronze marker at (3,1)</button><button type="button" data-pos="0">Silver marker at (2,0)</button><button type="button" data-pos="2">Copper marker at (2,2)</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Silver marker at (2,0)</li><li>Bronze marker at (3,1)</li><li>Copper marker at (2,2)</li></ol><p>The rightward leg crosses (2,0), the upward leg crosses (3,1), and the leftward leg crosses (2,2).</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/follow-three-checkpoints-on-a-coordinate-grid.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 22 of 30</div>
+<h2 tabindex="-1">Read a relay timer that includes a false start</h2><p class="prompt">Each relay result adds the stated penalty to the raw time. Put the final standings in order, fastest corrected time first.</p>
+<ul class="fallback"><li>Copper · 18.2 seconds plus 2.0</li><li>Indigo · 19.6 seconds with no penalty</li><li>Lime · 18.8 seconds plus 0.5</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Copper · 18.2 seconds plus 2.0</button><button type="button" data-pos="1">Indigo · 19.6 seconds with no penalty</button><button type="button" data-pos="0">Lime · 18.8 seconds plus 0.5</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Lime · 18.8 seconds plus 0.5</li><li>Indigo · 19.6 seconds with no penalty</li><li>Copper · 18.2 seconds plus 2.0</li></ol><p>The corrected times are 19.3, 19.6 and 20.2 seconds. Copper had the fastest raw time but finishes third after its penalty.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-a-relay-timer-that-includes-a-false-start.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 23 of 30</div>
+<h2 tabindex="-1">Which repeated screen check costs the most time in a week?</h2><p class="prompt">In each example, the same amount of time is spent on every check. Multiply the duration by checks per day and the number of days, then rank from fewest minutes to most.</p>
+<ul class="fallback"><li>Short clips · 2 minutes, 3 times a day, 5 days</li><li>Scoreboard · 3 minutes, twice a day, 4 days</li><li>Group chat · 4 minutes, twice a day, 6 days</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Short clips · 2 minutes, 3 times a day, 5 days</button><button type="button" data-pos="0">Scoreboard · 3 minutes, twice a day, 4 days</button><button type="button" data-pos="2">Group chat · 4 minutes, twice a day, 6 days</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Scoreboard · 3 minutes, twice a day, 4 days</li><li>Short clips · 2 minutes, 3 times a day, 5 days</li><li>Group chat · 4 minutes, twice a day, 6 days</li></ol><p>The scoreboard takes 24 minutes, the clips 30 and the group chat 48. Frequency changes the ranking even when a single check feels short.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-repeated-screen-check-costs-the-most-time-in-a-week.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 24 of 30</div>
+<h2 tabindex="-1">Combine overlapping screen-time intervals without double-counting</h2><p class="prompt">Two timers ran each day. Count each minute only once when the intervals overlap. Rank the days by total covered minutes, lowest first.</p>
+<ul class="fallback"><li>Friday · 8:00–8:18 and 8:12–8:24</li><li>Monday · 8:00–8:12 and 8:08–8:17</li><li>Wednesday · 8:00–8:10 and 8:15–8:25</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Friday · 8:00–8:18 and 8:12–8:24</button><button type="button" data-pos="0">Monday · 8:00–8:12 and 8:08–8:17</button><button type="button" data-pos="1">Wednesday · 8:00–8:10 and 8:15–8:25</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Monday · 8:00–8:12 and 8:08–8:17</li><li>Wednesday · 8:00–8:10 and 8:15–8:25</li><li>Friday · 8:00–8:18 and 8:12–8:24</li></ol><p>Monday covers one 17-minute stretch. Wednesday has two separate 10-minute stretches, totaling 20. Friday covers a continuous 24 minutes.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/combine-overlapping-screen-time-intervals-without-double-counting.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 25 of 30</div>
+<h2 tabindex="-1">Which screen-time change returns the most minutes?</h2><p class="prompt">Compare each week&#x27;s total before and after a change. Rank the three changes by minutes recovered per week, smallest first.</p>
+<ul class="fallback"><li>Weekend clips · 38 to 23 minutes on each of 2 days</li><li>Bedtime browsing · 21 to 13 minutes on each of 3 days</li><li>Lunch feed · 12 to 8 minutes on each of 5 days</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Weekend clips · 38 to 23 minutes on each of 2 days</button><button type="button" data-pos="1">Bedtime browsing · 21 to 13 minutes on each of 3 days</button><button type="button" data-pos="0">Lunch feed · 12 to 8 minutes on each of 5 days</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Lunch feed · 12 to 8 minutes on each of 5 days</li><li>Bedtime browsing · 21 to 13 minutes on each of 3 days</li><li>Weekend clips · 38 to 23 minutes on each of 2 days</li></ol><p>Lunch returns 4 × 5 = 20 minutes. Bedtime returns 8 × 3 = 24. Weekend clips return 15 × 2 = 30.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-screen-time-change-returns-the-most-minutes.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 26 of 30</div>
+<h2 tabindex="-1">Choose the first day a saved-time goal is reached</h2><p class="prompt">Starting Monday, each person saves the same number of minutes every day and begins with zero saved. Rank them by the first day their own goal is reached.</p>
+<ul class="fallback"><li>Mina · save 6 minutes a day toward 28</li><li>Rowan · save 8 minutes a day toward 20</li><li>Lee · save 7 minutes a day toward 25</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Mina · save 6 minutes a day toward 28</button><button type="button" data-pos="0">Rowan · save 8 minutes a day toward 20</button><button type="button" data-pos="1">Lee · save 7 minutes a day toward 25</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Rowan · save 8 minutes a day toward 20</li><li>Lee · save 7 minutes a day toward 25</li><li>Mina · save 6 minutes a day toward 28</li></ol><p>Rowan passes 20 on day 3, Wednesday. Lee passes 25 on day 4, Thursday. Mina passes 28 on day 5, Friday.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/choose-the-first-day-a-saved-time-goal-is-reached.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 27 of 30</div>
+<h2 tabindex="-1">Rebuild a three-stage poster from its edits</h2><p class="prompt">The printer only added ink. Each proof kept every mark from the previous proof. Arrange the proofs from earliest to latest.</p>
+<ul class="fallback"><li>A circle, a dot, a ring and a slash</li><li>A dot, a ring and a circle</li><li>A circle and a dot</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">A circle, a dot, a ring and a slash</button><button type="button" data-pos="1">A dot, a ring and a circle</button><button type="button" data-pos="0">A circle and a dot</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>A circle and a dot</li><li>A dot, a ring and a circle</li><li>A circle, a dot, a ring and a slash</li></ol><p>The ring first appears in the second proof. The slash appears after the ring. Listing the shapes in a different order changes nothing on paper.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-three-stage-poster-from-its-edits.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 28 of 30</div>
+<h2 tabindex="-1">Put three mirror turns in order</h2><p class="prompt">An arrow starts pointing up. It makes one quarter-turn clockwise at each bell. Arrange the three photographs in the order the bells produced them.</p>
+<ul class="fallback"><li>Arrow pointing left</li><li>Arrow pointing down</li><li>Arrow pointing right</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Arrow pointing left</button><button type="button" data-pos="1">Arrow pointing down</button><button type="button" data-pos="0">Arrow pointing right</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Arrow pointing right</li><li>Arrow pointing down</li><li>Arrow pointing left</li></ol><p>One clockwise turn from up faces right. The next turn faces down, and the third faces left. Up would only return on the fourth bell.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-three-mirror-turns-in-order.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 29 of 30</div>
+<h2 tabindex="-1">Remember what fell out of a three-letter window</h2><p class="prompt">A display starts at MAP. Every tap drops the leftmost letter and adds the next letter from L, E, T on the right. Arrange the three readings after the taps.</p>
+<ul class="fallback"><li>APL</li><li>LET</li><li>PLE</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">APL</button><button type="button" data-pos="2">LET</button><button type="button" data-pos="1">PLE</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>APL</li><li>PLE</li><li>LET</li></ol><p>MAP loses M and gains L to make APL. Drop A and add E to make PLE. Drop P and add T to finish at LET.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/remember-what-fell-out-of-a-three-letter-window.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 30 of 30</div>
+<h2 tabindex="-1">Trace a token through two swaps</h2><p class="prompt">Three cups sit left, middle and right. A token starts under the right cup. First swap the right and middle cups, then swap the middle and left cups. Order the token&#x27;s positions, starting before either swap.</p>
+<ul class="fallback"><li>Under the left cup</li><li>Under the right cup</li><li>Under the middle cup</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Under the left cup</button><button type="button" data-pos="0">Under the right cup</button><button type="button" data-pos="1">Under the middle cup</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Under the right cup</li><li>Under the middle cup</li><li>Under the left cup</li></ol><p>The first swap carries the token one place left. The second swap involves the cup that now holds it, so the token travels left once more.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/trace-a-token-through-two-swaps.html?via=offline">Open this puzzle online</a></footer></article></main><script>
+(() => {
+  const cards = [...document.querySelectorAll('article[data-puzzle]')];
+  if (!cards.length) return;
+  const picker = document.querySelector('#picker'), select = picker.querySelector('select');
+  const solved = new Set(), total = document.querySelector('#progress');
+  function show(index, focus) {
+    cards.forEach((card, i) => {card.hidden = i !== index;});
+    select.selectedIndex = index;
+    if (focus) cards[index].querySelector('h2').focus();
+  }
+  cards.forEach((card, index) => {
+    const controls = card.querySelector('.controls'), picked = card.querySelector('.picked');
+    const choices = [...card.querySelectorAll('.choices button')], order = [];
+    const feedback = card.querySelector('.feedback'), answer = card.querySelector('details');
+    const undo = controls.querySelector('[data-undo]'), check = controls.querySelector('[data-check]');
+    function draw() {
+      picked.replaceChildren(...order.map(button => {
+        const item = document.createElement('li');item.textContent = button.textContent;return item;
+      }));
+      choices.forEach(b => {b.disabled = order.includes(b);});
+      undo.disabled = order.length === 0;
+      check.disabled = order.length !== choices.length;
+    }
+    choices.forEach(button => button.addEventListener('click', () => {
+      order.push(button);feedback.textContent = '';draw();
+      (choices.find(b => !b.disabled) || check).focus();
+    }));
+    undo.addEventListener('click', () => {
+      const previous = order.pop();feedback.textContent = '';draw();
+      if(previous) previous.focus();
+    });
+    check.addEventListener('click', () => {
+      if (order.every((b,i) => Number(b.dataset.pos) === i)) {
+        solved.add(index);total.textContent = solved.size + ' of ' + cards.length + ' solved';
+        feedback.textContent = 'In order. Read the reasoning below.';answer.open = true;
+      } else {
+        feedback.textContent = 'That order does not fit all the clues. Use Undo to change it, or open the solution.';
+      }
+    });
+    const next = controls.querySelector('[data-next]');
+    if (next) next.addEventListener('click', () => show(index + 1, true));
+    card.querySelector('.interactive').hidden = false;
+    card.querySelector('.fallback').hidden = true;
+    draw();
+  });
+  select.addEventListener('change', () => show(select.selectedIndex, true));
+  picker.hidden = false;total.hidden = false;show(0,false);
+})();
+</script></body></html>

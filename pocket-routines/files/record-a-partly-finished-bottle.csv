@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Record a partly finished bottle,,,,,,,,,,,,
+task,Read the starting amount on the bottle.,,4,1,,,,,,,,,
+task,Read the remaining amount before refilling it.,,4,1,,,,,,,,,
+task,Subtract the remaining volume from the starting volume.,,4,1,,,,,,,,,
+task,Record that difference separately from full refills.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#record-a-partly-finished-bottle,4,1,,,,,,,,,

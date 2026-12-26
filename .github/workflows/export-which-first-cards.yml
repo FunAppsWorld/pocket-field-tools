@@ -1,0 +1,26 @@
+name: Export comparison share cards
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/which-first/build_cards.py'
+      - '.github/workflows/export-which-first-cards.yml'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip -q install pillow
+      - run: python scripts/which-first/build_cards.py --output-dir comparison-images
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-comparison-images
+          path: comparison-images/*.jpg
+          if-no-files-found: error
+          retention-days: 7

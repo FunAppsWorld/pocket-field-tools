@@ -1,0 +1,6 @@
+Move an appointment without double-booking:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=taskpaper#move-an-appointment-without-double-booking
+	- Keep the old booking visible while checking alternatives.
+	- Choose a slot that also leaves the required buffer.
+	- Confirm the replacement time with the client.
+	- Move the booking and release the old slot.

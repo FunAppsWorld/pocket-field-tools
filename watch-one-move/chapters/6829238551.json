@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Balance two target sums with one number move",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Balance two target sums with one number move",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Move three across the bridge",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/balance-two-target-sums-with-one-number-move.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/3c/90/3e3c901f-3ced-f1f8-3526-947a2363eac1/01_flip_bridges.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Sumbriska on iPhone",
+      "url": "https://apps.apple.com/app/id6829238551?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/a5/b1/dda5b1cb-04bd-3fd2-84e5-e0fd5e5f137c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

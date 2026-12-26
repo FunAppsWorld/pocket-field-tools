@@ -1,0 +1,3 @@
+# FORGED · 17 December 2026 · Honest Little Apps
+
+Reserved new prayers-for-husbands/ resource. Specific prompts and voluntary try-it-together exercises for Christian husbands, standalone handouts, original leader material, related links from marriage and wedding resources and measured Apple 6794772046 routes. Review free distribution options and avoid duplicates with other outreach. Paid arrangements excluded. Compare first-time downloads and paid starts Dec 17–23 and Dec 24–30, plus Dec 18 app-wide versus previous Fridays. Insufficient data stays unknown. Keep correspondence and individual metrics private.

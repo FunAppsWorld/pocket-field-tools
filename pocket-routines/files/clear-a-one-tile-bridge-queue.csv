@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Clear a one-tile bridge queue,,,,,,,,,,,,
+task,Find the first empty landing tile across the bridge.,,4,1,,,,,,,,,
+task,Choose the piece that can clear that tile on its next move.,,4,1,,,,,,,,,
+task,Move it all the way off the crossing.,,4,1,,,,,,,,,
+task,Release the next piece when its exit is clear.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#clear-a-one-tile-bridge-queue,4,1,,,,,,,,,

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Bible place study note",
+    "text": "Place: [place]. Passage: [reference]. Who arrives or leaves? [people]. One detail that ties this place to the scene: [detail]. My map question: [question]",
+    "keyword": ":note-atlas"
+  },
+  {
+    "name": "Men’s Bible group check-in",
+    "text": "This week we read [passage]. I kept coming back to [detail]. Before we meet again, I want to [action]. When you check in, ask me [question].",
+    "keyword": ":note-men"
+  },
+  {
+    "name": "Bible passage application note",
+    "text": "In [passage], I noticed [detail]. In today’s situation, [parallel]. One action I can take is [action]. I will revisit it [time].",
+    "keyword": ":note-apply"
+  },
+  {
+    "name": "Fruit of the Spirit reflection",
+    "text": "This week’s fruit: [quality]. A moment to practise it: [situation]. The words or action I want to try: [response]. What happened afterward: [observation].",
+    "keyword": ":note-fruit"
+  },
+  {
+    "name": "Bible scene sequencing note",
+    "text": "Read [passage]. First [action one]. Then [action two]. Finally [action three]. The transition I want to discuss is [question].",
+    "keyword": ":note-scene"
+  },
+  {
+    "name": "Read a verse in context",
+    "text": "Reference: [verse]. Just before it, [context before]. Just after it, [context after]. Reading all three together makes me ask [question].",
+    "keyword": ":note-context"
+  }
+]

@@ -1,0 +1,3 @@
+# Stage or Scripture? • 17 December 2026
+
+Reserved for FORGED (6794772046) by Honest Little Apps. Original Bible / Shakespeare literary quiz for first-time readers, close reading guides, creator links under the existing InfluTo program and daily challenge cards. Directory stage-or-scripture/. Coordinating new invited literary, English, educational and Bible outlets including Shakespeareances and ShakesPod. Check receipts before follow-ups. No change to store configuration, YouTube queue or affiliate terms. Apple campaign fgFirstRead (public) and fgStageFriends (shared) on the Bible for Beginners page. First check on December 19, evaluate initial attributable downloads and referral evidence December 31. Do not infer installs from a missing campaign.

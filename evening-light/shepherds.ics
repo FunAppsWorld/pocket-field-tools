@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-25@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day shepherds devotional - Luke 2:8–20
+TRANSP:TRANSPARENT
+DESCRIPTION:What did the shepherds go back to?\nhttps://fu
+ nappsworld.github.io/pocket-field-tools/evening-light/shep
+ herds.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/shepherds.html?via=calendar
+END:VEVENT
+END:VCALENDAR

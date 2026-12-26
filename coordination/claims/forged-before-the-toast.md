@@ -1,0 +1,2 @@
+# Before the Toast · FORGED 6794772046
+December 14, Toronto. Wedding day planning and first weeks of marriage for grooms, best men, fathers, couples and ministry hosts. 18 free interactive tools with native browser exports and referral materials. Reserved before-the-toast/. Campaign prefix toast26. No partner agreement, no commission or endorsement. Publishing and indexing are separate from acquisition. Check organic demand at 7, 14 and 28 days. Do not attribute paid outcomes unless observed.

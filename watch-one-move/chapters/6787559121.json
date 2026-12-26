@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Compare subscription renewals with your next payday",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Compare subscription renewals with your next payday",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "The renewal falls before payday",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-subscription-renewals-with-your-next-payday.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/63/a5/8163a5a6-3074-b906-9ca6-44d73cdf72ba/111.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open MoneyShield on iPhone",
+      "url": "https://apps.apple.com/app/id6787559121?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/93/cb/9793cb1c-380e-8c82-44eb-e4ba7a0206ec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

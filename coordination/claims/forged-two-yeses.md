@@ -1,0 +1,3 @@
+# Two Yeses | FORGED 6794772046 | 2026-12-17
+Reserve two-yeses/ and contextual links from pray-and-return/prayer-for-new-dad.html and one-in-100/new-dad.html. Private biblical baby name matcher, 18 pair guides, 18 storytelling prompts, 18 distinct creator formats. New audience test for naming, expectant dad and family resources. No paid terms. Check before any contact. 
+Primary outcome is attributable first-time Apple downloads from the new channel compared with the preceding 14 days (no prior campaign, denominator unknown). Use fg-two-yeses and fg-two-host for partner referrals. Threshold of interest is 5 attributed first-time downloads over 14 days. Exclude previews. Check pickup Dec 19, visits Dec 24, downloads Dec 31. Missing analytics remain unknown. 

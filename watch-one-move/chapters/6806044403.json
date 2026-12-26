@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Read a sunset compass bearing before choosing a viewpoint",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Read a sunset compass bearing before choosing a viewpoint",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Turn 15 degrees north of west",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/4b/95/a04b9565-be37-a3d6-4750-5611f3de0c8f/01_see_the_sun_s_path.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Asterfold on iPhone",
+      "url": "https://apps.apple.com/app/id6806044403?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/9c/85/cf9c85bc-66a2-9115-6eac-d933e35ce211/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

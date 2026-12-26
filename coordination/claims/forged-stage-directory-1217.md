@@ -1,0 +1,2 @@
+# Stage or Scripture? • Game distribution, Dec 17
+Reserve the stage-or-scripture quiz URL only for the free Dles.Today, Mydles, AI Browser Games and Sharely directories and the confirmed game suggestions in the main receipt. No other games, domains or categories reserved. Check final receipts before retrying.

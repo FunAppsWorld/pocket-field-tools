@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/On the clock</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fit one booking into the gap</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;One booking ends at 1:40. Reset takes 10 minutes. The next client is due at 2:45, and you&amp;#x27;ll need another 10-minute reset before then. What&amp;#x27;s the longest appointment that fits?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The usable slot runs from 1:50 to 2:35. That gives the client 45 minutes and leaves both resets intact.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=fit-one-booking-into-the-gap&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>55 minutes</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>45 minutes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>65 minutes</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Spot the recurring booking conflict</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;One room has piano every other Tuesday starting May 5. Which Tuesday booking at the same hour would double-book the room?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The piano dates are May 5, May 19 and June 2. The other two dates fall between piano weeks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=spot-the-recurring-booking-conflict&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>May 12</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>June 9</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>June 2</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Family call across midnight</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Tonight, Theo is nine hours ahead of Mina. Mina calls Saturday at 8:40 p.m. What day and time go on Theo’s invitation?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Four hours takes 8:40 p.m. past midnight to 12:40 a.m. Add five more to reach Sunday at 5:40.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=family-call-across-midnight&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Saturday, 5:40 a.m.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sunday, 4:40 a.m.</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Sunday, 5:40 a.m.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the shared call window</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;At Jo’s end, the free slot is 4–5 p.m. Lee is three hours ahead and free from 7:40–8:30 p.m. Which whole call fits both calendars?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Lee’s slot becomes 4:40–5:30 at Jo’s. Their overlap ends at 5:00, when Jo is busy again.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=find-the-shared-call-window&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>4:40–5:00 at Jo’s</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>4:20–4:40 at Jo’s</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>5:00–5:20 at Jo’s</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>When should you leave the café?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Your parking slip ends at 3:06. Allow nine minutes to reach the car and four to pay at the café. When should you ask for the bill?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Work backward twice. Leave the café at 2:57, so ask for the bill at 2:53.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=when-should-you-leave-the-cafe&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>2:53</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>2:57</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>3:02</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find your car from one photo</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Both garage wings have blue pillars and a space 18 on every level. Which photo caption identifies exactly one space?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Wing, level and space narrow the location to one bay. The other captions still fit several places.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=find-your-car-from-one-photo&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Blue pillar, space 18</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>West wing, level 3, space 18</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Level 3, near the lift</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Spot the stale trailhead note</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An old trip note names Birch West. Today’s group meets at Birch East and returns to the same entrance. Which note matches the new plan?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Both fields changed with the entrance. Editing only the meeting point would still send the pickup to West.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=spot-the-stale-trailhead-note&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Meet West, finish East</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Meet East, finish East</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Meet East, finish West</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which hiking photo came first?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A trip note lists mill, bridge, then pond. Two photo captions survived: “beyond the bridge” and “between mill and bridge.” Which came first on that route?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The walkers pass the mill-to-bridge stretch before crossing the bridge. The route itself gives the order.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=which-hiking-photo-came-first&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Beyond the bridge</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>They mark the same stop</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Between mill and bridge</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Will sunset fit between the towers?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;From your tripod, a gap spans compass bearings 251° to 255°. Which evening places the centre of the setting Sun inside that gap?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;253° lies between the two edges. Those bearings apply from this tripod position.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=will-sunset-fit-between-the-towers&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Monday at 248°</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tuesday at 256°</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Wednesday at 253°</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>How early should the tripod arrive?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The light you want begins at 6:42 p.m. It takes 8 minutes to walk from the lot and 7 to set up. When should you leave the lot at the latest?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Work back 15 minutes from 6:42. Leaving at 6:27 gives you the full walk and setup.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=how-early-should-the-tripod-arrive&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>6:27 p.m.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>6:34 p.m.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>6:35 p.m.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Count a shift across midnight</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A shift starts at 10:40 p.m. and ends at 2:10 a.m. the next day. The timecard excludes one 20-minute break. How much time is left?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;It&amp;#x27;s 80 minutes to midnight and 130 minutes after it. Subtract 20 from 210 minutes to get 190 minutes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=count-a-shift-across-midnight&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>3 hours 30 minutes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>2 hours 50 minutes</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>3 hours 10 minutes</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which split shift is missing?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A timecard lists a morning shift of 3 hours 40 minutes and a full-day total of 6 hours 15 minutes. How long was the afternoon shift?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;From 3 hours 40 minutes to 4 hours is 20 minutes. Add another 2 hours 15 minutes to reach the total.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/on-the-clock.html?round=which-split-shift-is-missing&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>2 hours 25 minutes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>3 hours 35 minutes</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>2 hours 35 minutes</text>
+    </answer>
+  </question>
+</quiz>

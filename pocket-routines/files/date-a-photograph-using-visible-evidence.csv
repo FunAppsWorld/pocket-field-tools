@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Date a photograph using visible evidence,,,,,,,,,,,,
+task,Describe the scene without assigning it a year.,,4,1,,,,,,,,,
+task,Choose one object whose date can be checked.,,4,1,,,,,,,,,
+task,Find a dated comparison in a reliable archive.,,4,1,,,,,,,,,
+task,Record a date range and the evidence behind it.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#date-a-photograph-using-visible-evidence,4,1,,,,,,,,,

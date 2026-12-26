@@ -1,0 +1,23 @@
+name: Publish The Ferry With No Name
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ferry-gamebook.yml']
+permissions:
+  contents: write
+concurrency: ferry-first-edition
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the first ebook edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag=ferry-gamebook-v1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          unzip -tq ferry-with-no-name/the-ferry-with-no-name.epub
+          gh release create "$tag" ferry-with-no-name/the-ferry-with-no-name.epub --target "$GITHUB_SHA" --latest=false --title "The Ferry With No Name · First edition" --notes "A ferry comes home with its name stripped off. Solve one clue in each of seven rooms to put the letters back on the stern. The free EPUB is complete offline. [Play in a browser](https://funappsworld.github.io/pocket-field-tools/ferry-with-no-name/)."

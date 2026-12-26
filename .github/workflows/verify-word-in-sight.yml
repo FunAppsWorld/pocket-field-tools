@@ -1,0 +1,68 @@
+name: Verify Word in Sight release
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/verify-word-in-sight.yml"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check deployed puzzle, lessons and media before IndexNow
+        run: |
+          python3 - <<'PY'
+          import os, json, hashlib, time
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request, urlopen
+          from xml.etree import ElementTree as ET
+          host = "funappsworld.github.io"
+          site = "https://" + host + "/pocket-field-tools/"
+          base = site + "bible-rebus/"
+          key = "22951b62ae5d49c39eaec1f664625328"
+          key_url = site + key + ".txt"
+          def download(url):
+              with urlopen(Request(url,headers={"User-Agent":"HonestLittleApps-ReleaseCheck"}),timeout=15) as resp:
+                  assert resp.status == 200 and resp.geturl()==url
+                  return resp.read()
+          paths = ["12.svg","01.svg","the-last-shall-be-first-bible-meaning.html","the-writing-on-the-wall-bible-meaning.html","two-by-two-bible-meaning.html","eye-of-a-needle-bible-meaning.html","sitemap.xml","turn-the-other-cheek-bible-meaning.html","play.js","style.css","index.html","05.svg","water-into-wine-bible-meaning.html","house-on-the-rock-bible-meaning.html","creators.html","02.svg","treasure-in-heaven-bible-meaning.html","03.svg","bread-of-life-bible-meaning.html","a-drop-in-the-bucket-bible-meaning.html","a-voice-in-the-wilderness-bible-meaning.html","the-lost-sheep-bible-meaning.html","go-the-extra-mile-bible-meaning.html","04.svg","10.svg","faith-can-move-mountains-bible-meaning.html","09.svg","feed.xml","08.svg","under-his-wings-bible-meaning.html","07.svg","14.svg","17.svg","16.svg","15.svg","heart-of-stone-bible-meaning.html","walk-on-water-bible-meaning.html","11.svg","18.svg","13.svg","06.svg","light-of-the-world-bible-meaning.html","01.png","01-scan.png","01.mp4","02.png","02-scan.png","02.mp4","03.png","03-scan.png","03.mp4","04.png","04-scan.png","04.mp4","05.png","05-scan.png","05.mp4","06.png","06-scan.png","06.mp4","07.png","07-scan.png","07.mp4","08.png","08-scan.png","08.mp4","09.png","09-scan.png","09.mp4","10.png","10-scan.png","10.mp4","11.png","11-scan.png","11.mp4","12.png","12-scan.png","12.mp4","13.png","13-scan.png","13.mp4","14.png","14-scan.png","14.mp4","15.png","15-scan.png","15.mp4","16.png","16-scan.png","16.mp4","17.png","17-scan.png","17.mp4","18.png","18-scan.png","18.mp4","ios.png"]
+          assert len(paths)==97
+          def check(p):
+              url = base + ("" if p == "index.html" else p)
+              try:
+                  body=download(url + "?deployment=" + os.environ["GITHUB_SHA"])
+                  if p.endswith(".html"):
+                      doc=body.decode()
+                      assert ('rel="canonical" href="'+url+'"') in doc and 'noindex' not in doc.lower()
+                      assert ('influ.to/join/' if p=="creators.html" else 'id6794772046?ppid=') in doc
+                  if p.endswith(".svg") or p.endswith(".xml"): ET.fromstring(body)
+                  if p.endswith(".mp4"): assert b'ftyp' in body[:24] and len(body)>50000
+                  if p.endswith(".png"): assert body[1:4]==b'PNG'
+                  if p.endswith((".js",".css")): assert len(body)>3500
+                  print("OK",p,len(body),hashlib.sha256(body).hexdigest()[:16],flush=True)
+                  return True
+              except Exception as exc:
+                  print("Pending",p,str(exc)[:70],flush=True)
+                  return False
+          for attempt in range(25):
+              if check("index.html"): break
+              time.sleep(20)
+          else: raise RuntimeError("Deployment unavailable")
+          missing=paths
+          for attempt in range(4):
+              with ThreadPoolExecutor(max_workers=4) as pool:
+                  missing=[p for p,ok in zip(missing,pool.map(check,missing)) if not ok]
+              if not missing:break
+              time.sleep(15)
+          assert not missing, missing
+          urls=[base+("" if p=="index.html" else p) for p in paths if p.endswith(".html")]
+          assert len(urls)==20 and download(key_url).decode().strip()==key
+          data=json.dumps(dict(host=host,key=key,keyLocation=key_url,urlList=urls)).encode()
+          req=Request("https://api.indexnow.org/indexnow",data=data,headers={"Content-Type":"application/json; charset=utf-8","User-Agent":"FunAppsWorld-publisher"})
+          with urlopen(req,timeout=30) as resp:
+              print("IndexNow HTTP",resp.status,"for",len(urls),"URLs after 97 file checks")
+              assert resp.status in (200,202)
+              with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+                  print("Verified all 97 public files including 18 videos. IndexNow HTTP",resp.status,"for 20 URLs.\n\n"+"\n".join("- "+u for u in urls),file=f)
+          PY

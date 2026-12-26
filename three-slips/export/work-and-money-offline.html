@@ -1,0 +1,300 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work and money | Put It in Order</title><style>
+:root{color-scheme:light;--ink:#192821;--paper:#f7f5e9;--green:#10492f;--accent:#d2ff6d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);
+font:1.05rem/1.55 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:2px solid var(--ink);margin-bottom:1.8rem;padding-bottom:1.1rem}
+header p{margin:.5rem 0}.mark,.tag{font-size:.88rem;letter-spacing:.08em;font-weight:750}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13;overflow-wrap:anywhere}
+h1{font-size:clamp(2.25rem,7vw,3.9rem);margin:.35rem 0}h2{font-size:clamp(1.65rem,4vw,2.65rem);margin:.6rem 0}
+a{color:var(--green);text-underline-offset:.2em}button,select{font:inherit;color:inherit}
+.picker{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}.picker label{font-weight:650}
+select{max-width:100%;padding:.5rem;border:1px solid var(--ink);background:white}
+article{background:white;border:1px solid #a6b3a5;border-top:.45rem solid var(--green);margin:1rem 0;padding:clamp(1rem,4vw,2rem)}
+.tag{color:#526453}.prompt{margin:1rem 0 1.35rem}.choices,.picked,.controls{display:flex;gap:.5rem;flex-wrap:wrap}
+.choices{flex-direction:column}.choices button,.controls button{border:1px solid var(--ink);background:#edf2e7;
+padding:.62rem .85rem;text-align:left;border-radius:.35rem;cursor:pointer;min-height:2.8rem}
+button:disabled{opacity:.58;cursor:default}.controls{margin-top:1rem}.controls .primary{background:var(--green);color:white}
+.picked{list-style:decimal inside;display:block;padding:0}.picked li{padding:.3rem .6rem;border-left:3px solid var(--green);margin:.3rem 0}
+.feedback{font-weight:650;color:var(--green)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a5410d;outline-offset:3px}
+details{margin:1rem 0;padding:.65rem .8rem;background:#f3f5ec}summary{cursor:pointer}footer{margin-top:1.4rem;border-top:1px solid #c9cfc1;padding-top:.8rem}
+button[data-next]{background:var(--accent)}[hidden]{display:none!important}.small{font-size:.92rem}
+</style></head><body><main>
+<header><p class="mark">HONEST LITTLE APPS</p><h1>Work and money</h1>
+<p>Read the clues, then choose the three tiles from first to last. Open the solution to compare your reasoning.</p></header>
+<div id="picker" class="picker" hidden><label for="puzzle">Choose a puzzle</label><select id="puzzle"><option>1. Which parking receipt expires first?</option><option>2. Read a parking garage exit trail backward</option><option>3. Which parking space costs least for 70 minutes?</option><option>4. Which passenger needs to leave the market first?</option><option>5. Match a garage level to the order of stops</option><option>6. Parking meter extension puzzle</option><option>7. Put three family voicemails on one clock</option><option>8. Which New Year greeting arrives first?</option><option>9. Find the actual order of lunch calls</option><option>10. Put Sunday-night texts in sequence across midnight</option><option>11. Compare quarter-hour time zones</option><option>12. Which family call window closes first?</option><option>13. Which short shift earns the most after the unpaid break?</option><option>14. Put three overnight clock punches on one timeline</option><option>15. Find the largest missing shift premium</option><option>16. Rank three corrections to a sample timesheet</option><option>17. Which fixed-price job leaves the most per hour?</option><option>18. Sort supplier offers by delivered price</option><option>19. Set the order of three quote follow-ups</option><option>20. Which invoice has the largest balance left?</option><option>21. Find the earliest appointment start after setup</option><option>22. Rank three rescheduling requests by their actual deadlines</option><option>23. Which appointment leaves the smallest gap before lunch?</option><option>24. Untangle three booking messages that all say Friday</option><option>25. Which subscription takes the most cash out in April?</option><option>26. Which free trial decision comes first?</option><option>27. Compare subscription price increases over twelve months</option><option>28. Read a subscription receipt when the refund lands later</option><option>29. Put the family pickup changes in the order they arrived</option><option>30. Which household contact card needs review first?</option><option>31. Rebuild a family handoff from three receipts</option><option>32. Fit three household errands around closing times</option></select></div>
+<p id="progress" class="small" aria-live="polite" hidden>0 of 32 solved</p>
+<article data-puzzle><div class="tag">Puzzle 1 of 32</div>
+<h2 tabindex="-1">Which parking receipt expires first?</h2><p class="prompt">At noon, three parked cars have separate receipts. Cedar started at 10:50 for 90 minutes, Birch at 11:25 for 45 minutes, and Elm at 11:10 for 75 minutes. Put the cars in expiry order.</p>
+<ul class="fallback"><li>Cedar</li><li>Elm</li><li>Birch</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Cedar</button><button type="button" data-pos="2">Elm</button><button type="button" data-pos="0">Birch</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Birch</li><li>Cedar</li><li>Elm</li></ol><p>Birch ends at 12:10, Cedar at 12:20 and Elm at 12:25. The last car to arrive has the first deadline.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-parking-receipt-expires-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 2 of 32</div>
+<h2 tabindex="-1">Read a parking garage exit trail backward</h2><p class="prompt">A driver walked from the car under a blue pipe, passed a striped pillar, crossed a glass bridge and entered the mall. On the same route back from the mall, which landmarks will the driver meet in order?</p>
+<ul class="fallback"><li>Blue pipe</li><li>Glass bridge</li><li>Striped pillar</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Blue pipe</button><button type="button" data-pos="0">Glass bridge</button><button type="button" data-pos="1">Striped pillar</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Glass bridge</li><li>Striped pillar</li><li>Blue pipe</li></ol><p>The walk back reverses the outward landmarks. Looking for the pipe first skips both the bridge and the pillar.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-a-parking-garage-exit-trail-backward.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 3 of 32</div>
+<h2 tabindex="-1">Which parking space costs least for 70 minutes?</h2><p class="prompt">A 70-minute visit has three options. Clay charges $2 per started half-hour, Reed charges $1 per started 15 minutes, and Moss charges a flat $7. Rank the total charges from low to high.</p>
+<ul class="fallback"><li>Clay</li><li>Reed</li><li>Moss</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Clay</button><button type="button" data-pos="0">Reed</button><button type="button" data-pos="2">Moss</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Reed</li><li>Clay</li><li>Moss</li></ol><p>Reed charges for five quarters, or $5. Clay charges for three half-hours, or $6. Moss stays at $7.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-parking-space-costs-least-for-70-minutes.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 4 of 32</div>
+<h2 tabindex="-1">Which passenger needs to leave the market first?</h2><p class="prompt">Each person wants to reach their car exactly at expiry. Pia&#x27;s pass ends at 2:15 and her walk is 8 minutes. Max has until 2:19 with a 14-minute walk. Jo has until 2:11 with a 3-minute walk. Order their departures.</p>
+<ul class="fallback"><li>Max</li><li>Jo</li><li>Pia</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Max</button><button type="button" data-pos="2">Jo</button><button type="button" data-pos="1">Pia</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Max</li><li>Pia</li><li>Jo</li></ol><p>Subtract each walk from its own expiry. The departure times are 2:05 for Max, 2:07 for Pia and 2:08 for Jo.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-passenger-needs-to-leave-the-market-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 5 of 32</div>
+<h2 tabindex="-1">Match a garage level to the order of stops</h2><p class="prompt">An elevator starts at P4, four floors underground, and goes straight up to the lobby. The red bicycle is on P1, the ticket kiosk is on P3, and your friend&#x27;s car is on P2. Order the stops you pass.</p>
+<ul class="fallback"><li>Red bicycle</li><li>Ticket kiosk</li><li>Friend&#x27;s car</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Red bicycle</button><button type="button" data-pos="0">Ticket kiosk</button><button type="button" data-pos="1">Friend&#x27;s car</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Ticket kiosk</li><li>Friend&#x27;s car</li><li>Red bicycle</li></ol><p>Going upward from P4 crosses P3, P2 and P1 in that order. Smaller parking-level numbers are closer to the lobby here.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/match-a-garage-level-to-the-order-of-stops.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 6 of 32</div>
+<h2 tabindex="-1">Parking meter extension puzzle</h2><p class="prompt">One ticket starts at 4:37 p.m. The first purchase covers 25 minutes. Before it expires, two purchases add 18 and then 12 minutes to its end time. Order the three expiry stamps.</p>
+<ul class="fallback"><li>5:02 p.m.</li><li>5:32 p.m.</li><li>5:20 p.m.</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">5:02 p.m.</button><button type="button" data-pos="2">5:32 p.m.</button><button type="button" data-pos="1">5:20 p.m.</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>5:02 p.m.</li><li>5:20 p.m.</li><li>5:32 p.m.</li></ol><p>4:37 plus 25 minutes is 5:02. The later purchases extend that end time by 18 minutes and then another 12.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/parking-meter-extension-puzzle.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 7 of 32</div>
+<h2 tabindex="-1">Put three family voicemails on one clock</h2><p class="prompt">For this puzzle, London is five hours ahead of Toronto and nine hours behind Tokyo. The family leaves messages on the same named Friday at 7:35 p.m. Tokyo, 11:10 a.m. London and 5:50 a.m. Toronto. Put them in real-time order.</p>
+<ul class="fallback"><li>Tokyo message</li><li>London message</li><li>Toronto message</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Tokyo message</button><button type="button" data-pos="2">London message</button><button type="button" data-pos="1">Toronto message</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Tokyo message</li><li>Toronto message</li><li>London message</li></ol><p>On London&#x27;s clock the messages arrive at 10:35, 10:50 and 11:10 a.m. The earliest clock face in the original list isn&#x27;t the earliest instant.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-three-family-voicemails-on-one-clock.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 8 of 32</div>
+<h2 tabindex="-1">Which New Year greeting arrives first?</h2><p class="prompt">Three cousins each send a greeting at their own midnight starting January 1. Their UTC offsets for the event are Delhi +5:30, Honolulu −10 and Paris +1. Which greetings arrive in order?</p>
+<ul class="fallback"><li>Honolulu</li><li>Paris</li><li>Delhi</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Honolulu</button><button type="button" data-pos="1">Paris</button><button type="button" data-pos="0">Delhi</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Delhi</li><li>Paris</li><li>Honolulu</li></ol><p>In UTC the greetings arrive at 18:30 on December 31, 23:00 on December 31 and 10:00 on January 1.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-new-year-greeting-arrives-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 9 of 32</div>
+<h2 tabindex="-1">Find the actual order of lunch calls</h2><p class="prompt">All calls happen on the same date. Vancouver is three hours behind Toronto. Order a Vancouver call at 9:20 a.m., a Toronto call at 12:10 p.m. and a Toronto call at 12:30 p.m.</p>
+<ul class="fallback"><li>Toronto at 12:30</li><li>Vancouver at 9:20</li><li>Toronto at 12:10</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Toronto at 12:30</button><button type="button" data-pos="1">Vancouver at 9:20</button><button type="button" data-pos="0">Toronto at 12:10</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Toronto at 12:10</li><li>Vancouver at 9:20</li><li>Toronto at 12:30</li></ol><p>The Vancouver call becomes 12:20 p.m. in Toronto, right between the other two calls.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-actual-order-of-lunch-calls.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 10 of 32</div>
+<h2 tabindex="-1">Put Sunday-night texts in sequence across midnight</h2><p class="prompt">Use these fixed offsets for this exchange. Milan is six hours ahead of New York. A text leaves Milan at 12:05 Monday morning. Two New York texts leave at 5:50 and 6:20 Sunday evening. Sort by send time.</p>
+<ul class="fallback"><li>New York at 6:20</li><li>New York at 5:50</li><li>Milan at 12:05</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">New York at 6:20</button><button type="button" data-pos="0">New York at 5:50</button><button type="button" data-pos="1">Milan at 12:05</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>New York at 5:50</li><li>Milan at 12:05</li><li>New York at 6:20</li></ol><p>Milan&#x27;s 12:05 a.m. Monday is 6:05 p.m. Sunday in New York. A different date on the phone can still sit between two local messages.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-sunday-night-texts-in-sequence-across-midnight.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 11 of 32</div>
+<h2 tabindex="-1">Compare quarter-hour time zones</h2><p class="prompt">Use the stated offsets. Kathmandu is UTC+5:45, Delhi is UTC+5:30 and Karachi is UTC+5. All three calls start at 4 p.m. locally on the same day. Put the calls in order.</p>
+<ul class="fallback"><li>Kathmandu</li><li>Karachi</li><li>Delhi</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Kathmandu</button><button type="button" data-pos="2">Karachi</button><button type="button" data-pos="1">Delhi</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Kathmandu</li><li>Delhi</li><li>Karachi</li></ol><p>The three UTC starts are 10:15, 10:30 and 11:00. Keeping the 45-minute offset is what separates the first two calls.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/compare-quarter-hour-time-zones.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 12 of 32</div>
+<h2 tabindex="-1">Which family call window closes first?</h2><p class="prompt">Work in the organizer&#x27;s time zone. Omar can talk for 35 minutes from 7:40, Mei for 15 minutes from 8:05 and Liv for 45 minutes from 7:25. Which window closes first, second and last?</p>
+<ul class="fallback"><li>Mei</li><li>Omar</li><li>Liv</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Mei</button><button type="button" data-pos="1">Omar</button><button type="button" data-pos="0">Liv</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Liv</li><li>Omar</li><li>Mei</li></ol><p>Liv&#x27;s window closes at 8:10, Omar&#x27;s at 8:15 and Mei&#x27;s at 8:20. The shortest conversation slot actually closes last.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-family-call-window-closes-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 13 of 32</div>
+<h2 tabindex="-1">Which short shift earns the most after the unpaid break?</h2><p class="prompt">All three shifts pay $18 an hour for time worked. Rank their gross pay from lowest to highest. Each break shown is unpaid.</p>
+<ul class="fallback"><li>Saturday: 5 hours, 45-minute break</li><li>Tuesday: 5 hours 15 minutes, 30-minute break</li><li>Thursday: 5 hours, 30-minute break</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Saturday: 5 hours, 45-minute break</button><button type="button" data-pos="2">Tuesday: 5 hours 15 minutes, 30-minute break</button><button type="button" data-pos="1">Thursday: 5 hours, 30-minute break</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Saturday: 5 hours, 45-minute break</li><li>Thursday: 5 hours, 30-minute break</li><li>Tuesday: 5 hours 15 minutes, 30-minute break</li></ol><p>Saturday has 4 hours 15 minutes of paid time for $76.50. Thursday pays $81 for 4 hours 30 minutes. Tuesday pays $85.50 for 4 hours 45 minutes.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-short-shift-earns-the-most-after-the-unpaid-break.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 14 of 32</div>
+<h2 tabindex="-1">Put three overnight clock punches on one timeline</h2><p class="prompt">A shift starts on Friday evening and ends Saturday morning. The export drops the dates and lists only the clock times. Restore the order in which these punches happened.</p>
+<ul class="fallback"><li>10:48 p.m. · shift started</li><li>12:17 a.m. · break ended</li><li>11:57 p.m. · break started</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">10:48 p.m. · shift started</button><button type="button" data-pos="2">12:17 a.m. · break ended</button><button type="button" data-pos="1">11:57 p.m. · break started</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>10:48 p.m. · shift started</li><li>11:57 p.m. · break started</li><li>12:17 a.m. · break ended</li></ol><p>The two p.m. entries are Friday night. The 12:17 a.m. entry is Saturday, 20 minutes after the break started.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-three-overnight-clock-punches-on-one-timeline.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 15 of 32</div>
+<h2 tabindex="-1">Find the largest missing shift premium</h2><p class="prompt">A sample pay agreement adds $2 per eligible hour. Each worker&#x27;s payslip includes only the premium hours listed. Sort from the smallest missing premium to the largest.</p>
+<ul class="fallback"><li>Noor worked 8 eligible hours and was credited for 4½</li><li>Lin worked 7½ eligible hours and was credited for 5</li><li>Ari worked 5 eligible hours and was credited for 4</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Noor worked 8 eligible hours and was credited for 4½</button><button type="button" data-pos="1">Lin worked 7½ eligible hours and was credited for 5</button><button type="button" data-pos="0">Ari worked 5 eligible hours and was credited for 4</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Ari worked 5 eligible hours and was credited for 4</li><li>Lin worked 7½ eligible hours and was credited for 5</li><li>Noor worked 8 eligible hours and was credited for 4½</li></ol><p>Ari is missing 1 hour of premium ($2). Lin is missing 2½ hours ($5). Noor is missing 3½ hours ($7). The regular hourly wage is irrelevant to this comparison.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-largest-missing-shift-premium.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 16 of 32</div>
+<h2 tabindex="-1">Rank three corrections to a sample timesheet</h2><p class="prompt">A timesheet was first entered using the times on the left. Corrections are on the right. Rank the changes from the biggest loss of paid minutes to the biggest gain. Everything else on the shift stays the same.</p>
+<ul class="fallback"><li>Start time: 8:05 → 8:22</li><li>End time: 4:40 → 5:05</li><li>Unpaid break: 30 minutes → 20 minutes</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Start time: 8:05 → 8:22</button><button type="button" data-pos="2">End time: 4:40 → 5:05</button><button type="button" data-pos="1">Unpaid break: 30 minutes → 20 minutes</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Start time: 8:05 → 8:22</li><li>Unpaid break: 30 minutes → 20 minutes</li><li>End time: 4:40 → 5:05</li></ol><p>Starting 17 minutes later removes 17 paid minutes. Shortening the unpaid break restores 10. Extending the shift from 4:40 to 5:05 adds 25.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rank-three-corrections-to-a-sample-timesheet.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 17 of 32</div>
+<h2 tabindex="-1">Which fixed-price job leaves the most per hour?</h2><p class="prompt">Each quote covers one job. Subtract materials from the quoted amount, then divide by the stated labor hours. Rank the jobs from lowest to highest dollars left per labor hour.</p>
+<ul class="fallback"><li>Gate repair: $360 quote, $120 materials, 6 hours</li><li>Shelf fitting: $270 quote, $90 materials, 3 hours</li><li>Cabinet adjustment: $265 quote, $40 materials, 5 hours</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Gate repair: $360 quote, $120 materials, 6 hours</button><button type="button" data-pos="2">Shelf fitting: $270 quote, $90 materials, 3 hours</button><button type="button" data-pos="1">Cabinet adjustment: $265 quote, $40 materials, 5 hours</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Gate repair: $360 quote, $120 materials, 6 hours</li><li>Cabinet adjustment: $265 quote, $40 materials, 5 hours</li><li>Shelf fitting: $270 quote, $90 materials, 3 hours</li></ol><p>The gate leaves $240 ÷ 6 = $40 per hour. The cabinet leaves $225 ÷ 5 = $45. The shelves leave $180 ÷ 3 = $60. These figures are before overhead and tax.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-fixed-price-job-leaves-the-most-per-hour.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 18 of 32</div>
+<h2 tabindex="-1">Sort supplier offers by delivered price</h2><p class="prompt">A job needs exactly six identical brackets. These offers all supply six. Rank the total delivered cost from cheapest to most expensive, excluding tax.</p>
+<ul class="fallback"><li>West: six at $9 each, $12 delivery</li><li>North: six at $10 each, free pickup next door</li><li>Central: two packs of three at $22 each, $18 delivery</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">West: six at $9 each, $12 delivery</button><button type="button" data-pos="0">North: six at $10 each, free pickup next door</button><button type="button" data-pos="1">Central: two packs of three at $22 each, $18 delivery</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>North: six at $10 each, free pickup next door</li><li>Central: two packs of three at $22 each, $18 delivery</li><li>West: six at $9 each, $12 delivery</li></ol><p>North totals $60. Central is $44 plus $18, or $62. West has the lowest single-bracket price but totals $66 after delivery.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/sort-supplier-offers-by-delivered-price.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 19 of 32</div>
+<h2 tabindex="-1">Set the order of three quote follow-ups</h2><p class="prompt">The office sends its first reminder exactly three calendar days before each quote expires, even on weekends. Convert the expiry dates to reminder dates and put the reminders in sending order.</p>
+<ul class="fallback"><li>Office trim · expires May 7</li><li>Fence stain · expires May 4</li><li>Hallway paint · expires May 2</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Office trim · expires May 7</button><button type="button" data-pos="1">Fence stain · expires May 4</button><button type="button" data-pos="0">Hallway paint · expires May 2</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Hallway paint · expires May 2</li><li>Fence stain · expires May 4</li><li>Office trim · expires May 7</li></ol><p>The reminders fall on April 29, May 1 and May 4 respectively. Counting back from May 2 crosses the month boundary.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/set-the-order-of-three-quote-follow-ups.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 20 of 32</div>
+<h2 tabindex="-1">Which invoice has the largest balance left?</h2><p class="prompt">The customer has already paid each deposit. A signed change order is added to the original quote. Rank the remaining balances from smallest to largest, ignoring tax.</p>
+<ul class="fallback"><li>Porch: $950 quote, $400 deposit, $90 addition</li><li>Pantry: $680 quote, $200 deposit, $25 addition</li><li>Mudroom: $720 quote, $300 deposit, $40 addition</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Porch: $950 quote, $400 deposit, $90 addition</button><button type="button" data-pos="1">Pantry: $680 quote, $200 deposit, $25 addition</button><button type="button" data-pos="0">Mudroom: $720 quote, $300 deposit, $40 addition</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Mudroom: $720 quote, $300 deposit, $40 addition</li><li>Pantry: $680 quote, $200 deposit, $25 addition</li><li>Porch: $950 quote, $400 deposit, $90 addition</li></ol><p>Mudroom is $720 − $300 + $40 = $460. Pantry is $505. Porch is $640. The original quote alone would put the pantry first.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-invoice-has-the-largest-balance-left.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 21 of 32</div>
+<h2 tabindex="-1">Find the earliest appointment start after setup</h2><p class="prompt">A stylist needs both the client and the prepared chair. Add setup time to the chair&#x27;s release time, then wait for the client if needed. Order these options by earliest possible start.</p>
+<ul class="fallback"><li>Blue chair: free at 10:00, 8 minutes of setup, client at 10:12</li><li>Green chair: free at 10:09, 5 minutes of setup, client at 10:18</li><li>Gold chair: free at 10:04, 11 minutes of setup, client at 10:10</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Blue chair: free at 10:00, 8 minutes of setup, client at 10:12</button><button type="button" data-pos="2">Green chair: free at 10:09, 5 minutes of setup, client at 10:18</button><button type="button" data-pos="1">Gold chair: free at 10:04, 11 minutes of setup, client at 10:10</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Blue chair: free at 10:00, 8 minutes of setup, client at 10:12</li><li>Gold chair: free at 10:04, 11 minutes of setup, client at 10:10</li><li>Green chair: free at 10:09, 5 minutes of setup, client at 10:18</li></ol><p>Blue is ready at 10:08 but waits until 10:12. Gold is ready at 10:15, after its client arrives. Green is ready at 10:14 and waits until 10:18.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/find-the-earliest-appointment-start-after-setup.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 22 of 32</div>
+<h2 tabindex="-1">Rank three rescheduling requests by their actual deadlines</h2><p class="prompt">It is Tuesday at noon. These are the clients&#x27; latest acceptable reply times, all in the same time zone. Sort by when a reply is actually due.</p>
+<ul class="fallback"><li>“By half past two today, please.”</li><li>“Before my 8:00 a.m. class tomorrow.”</li><li>“Any time in the next four hours works.”</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">“By half past two today, please.”</button><button type="button" data-pos="2">“Before my 8:00 a.m. class tomorrow.”</button><button type="button" data-pos="1">“Any time in the next four hours works.”</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>“By half past two today, please.”</li><li>“Any time in the next four hours works.”</li><li>“Before my 8:00 a.m. class tomorrow.”</li></ol><p>Half past two is Tuesday at 2:30 p.m. Four hours from noon is Tuesday at 4 p.m. The last deadline is Wednesday morning.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rank-three-rescheduling-requests-by-their-actual-deadlines.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 23 of 32</div>
+<h2 tabindex="-1">Which appointment leaves the smallest gap before lunch?</h2><p class="prompt">Everyone must be out by noon. For each booking, add the service time and cleanup to the start time. Sort by minutes left before noon, tightest first.</p>
+<ul class="fallback"><li>10:58 start · 37-minute service · 6-minute cleanup</li><li>11:05 start · 38-minute service · 12-minute cleanup</li><li>10:50 start · 50-minute service · 8-minute cleanup</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">10:58 start · 37-minute service · 6-minute cleanup</button><button type="button" data-pos="0">11:05 start · 38-minute service · 12-minute cleanup</button><button type="button" data-pos="1">10:50 start · 50-minute service · 8-minute cleanup</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>11:05 start · 38-minute service · 12-minute cleanup</li><li>10:50 start · 50-minute service · 8-minute cleanup</li><li>10:58 start · 37-minute service · 6-minute cleanup</li></ol><p>The rooms clear at 11:55, 11:48 and 11:41. That leaves 5, 12 and 19 minutes respectively before lunch.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-appointment-leaves-the-smallest-gap-before-lunch.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 24 of 32</div>
+<h2 tabindex="-1">Untangle three booking messages that all say Friday</h2><p class="prompt">The studio is reviewing messages on Friday, April 9. A message&#x27;s weekday words refer to the day it was sent. Sort by the appointment date the client explicitly requested, earliest first.</p>
+<ul class="fallback"><li>Sent Friday, April 9: “Two weeks from today at 3.”</li><li>Sent Thursday, April 8: “Tomorrow at 3.”</li><li>Sent Friday, April 9: “One week from today at 3.”</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Sent Friday, April 9: “Two weeks from today at 3.”</button><button type="button" data-pos="0">Sent Thursday, April 8: “Tomorrow at 3.”</button><button type="button" data-pos="1">Sent Friday, April 9: “One week from today at 3.”</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Sent Thursday, April 8: “Tomorrow at 3.”</li><li>Sent Friday, April 9: “One week from today at 3.”</li><li>Sent Friday, April 9: “Two weeks from today at 3.”</li></ol><p>The three bookings are April 9, April 16 and April 23. Keeping the original sending date beside the wording makes each request unambiguous.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/untangle-three-booking-messages-that-all-say-friday.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 25 of 32</div>
+<h2 tabindex="-1">Which subscription takes the most cash out in April?</h2><p class="prompt">Count successful charges dated April 1–30 inclusive. Rank the three sample subscriptions from the least cash charged in April to the most.</p>
+<ul class="fallback"><li>Maps: $29 monthly on April 30</li><li>Audio: $6 every seven days beginning April 2</li><li>Archive: $48 yearly, next charge May 1</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Maps: $29 monthly on April 30</button><button type="button" data-pos="2">Audio: $6 every seven days beginning April 2</button><button type="button" data-pos="0">Archive: $48 yearly, next charge May 1</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Archive: $48 yearly, next charge May 1</li><li>Maps: $29 monthly on April 30</li><li>Audio: $6 every seven days beginning April 2</li></ol><p>Archive charges $0 in April and Maps charges $29. Audio charges on April 2, 9, 16, 23 and 30 for $30 in total. The fifth weekly charge puts Audio one dollar ahead of Maps.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-subscription-takes-the-most-cash-out-in-april.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 26 of 32</div>
+<h2 tabindex="-1">Which free trial decision comes first?</h2><p class="prompt">These example services spell out exactly when a trial decision must be made. All dates use local time. Sort by the decision deadline, not by the first paid charge.</p>
+<ul class="fallback"><li>Language app bills June 5 at 8 p.m.; decide 24 hours earlier</li><li>Music archive bills June 5 at noon; decide 3 hours earlier</li><li>Photo editor bills June 6 at noon; decide 48 hours earlier</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Language app bills June 5 at 8 p.m.; decide 24 hours earlier</button><button type="button" data-pos="2">Music archive bills June 5 at noon; decide 3 hours earlier</button><button type="button" data-pos="0">Photo editor bills June 6 at noon; decide 48 hours earlier</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Photo editor bills June 6 at noon; decide 48 hours earlier</li><li>Language app bills June 5 at 8 p.m.; decide 24 hours earlier</li><li>Music archive bills June 5 at noon; decide 3 hours earlier</li></ol><p>The three cutoffs are June 4 at noon, June 4 at 8 p.m. and June 5 at 9 a.m. The latest billing date creates the earliest decision deadline here.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-free-trial-decision-comes-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 27 of 32</div>
+<h2 tabindex="-1">Compare subscription price increases over twelve months</h2><p class="prompt">All three increases take effect before the next charge and remain in place for a full year. Rank the extra dollars paid over that year from smallest to largest.</p>
+<ul class="fallback"><li>Design library: quarterly price rises from $18 to $21</li><li>Cloud space: monthly price rises from $3.25 to $4.00</li><li>Recipe app: annual price rises from $38 to $46</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Design library: quarterly price rises from $18 to $21</button><button type="button" data-pos="1">Cloud space: monthly price rises from $3.25 to $4.00</button><button type="button" data-pos="0">Recipe app: annual price rises from $38 to $46</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Recipe app: annual price rises from $38 to $46</li><li>Cloud space: monthly price rises from $3.25 to $4.00</li><li>Design library: quarterly price rises from $18 to $21</li></ol><p>The annual increase adds $8 once. The extra $0.75 a month adds $9 in twelve charges. The extra $3 a quarter adds $12 in four charges.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/compare-subscription-price-increases-over-twelve-months.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 28 of 32</div>
+<h2 tabindex="-1">Read a subscription receipt when the refund lands later</h2><p class="prompt">For each service, count only the charge and refund transactions posted by August 31. Sort by net August cost from smallest to largest.</p>
+<ul class="fallback"><li>Maps: $18 charge August 2, $7 refund August 30</li><li>Notes: $14 charge August 5, $14 refund August 27</li><li>Audio: $15 charge August 29, $15 refund September 2</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Maps: $18 charge August 2, $7 refund August 30</button><button type="button" data-pos="0">Notes: $14 charge August 5, $14 refund August 27</button><button type="button" data-pos="2">Audio: $15 charge August 29, $15 refund September 2</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Notes: $14 charge August 5, $14 refund August 27</li><li>Maps: $18 charge August 2, $7 refund August 30</li><li>Audio: $15 charge August 29, $15 refund September 2</li></ol><p>Notes nets to $0 and Maps to $11. Audio still shows $15 in August because the refund posts in September.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/read-a-subscription-receipt-when-the-refund-lands-later.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 29 of 32</div>
+<h2 tabindex="-1">Put the family pickup changes in the order they arrived</h2><p class="prompt">A shared household note says the last message wins. The wall clock is on 24-hour time, but one message uses a 12-hour clock. Sort the messages by arrival, oldest first.</p>
+<ul class="fallback"><li>15:04 · Pat has collected the art bag</li><li>2:41 p.m. · Leave the art bag at reception</li><li>14:08 · Lee can collect the art bag</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">15:04 · Pat has collected the art bag</button><button type="button" data-pos="1">2:41 p.m. · Leave the art bag at reception</button><button type="button" data-pos="0">14:08 · Lee can collect the art bag</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>14:08 · Lee can collect the art bag</li><li>2:41 p.m. · Leave the art bag at reception</li><li>15:04 · Pat has collected the art bag</li></ol><p>2:41 p.m. is 14:41, between 14:08 and 15:04. The final note says Pat already has the bag.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/put-the-family-pickup-changes-in-the-order-they-arrived.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 30 of 32</div>
+<h2 tabindex="-1">Which household contact card needs review first?</h2><p class="prompt">Each household contact card has its own review rule. Sort by the next review date. Days are calendar days after the date given.</p>
+<ul class="fallback"><li>Building contact · checked September 18 · review in 21 days</li><li>School office · checked September 26 · review in 10 days</li><li>Activity desk · checked September 12 · review in 30 days</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="1">Building contact · checked September 18 · review in 21 days</button><button type="button" data-pos="0">School office · checked September 26 · review in 10 days</button><button type="button" data-pos="2">Activity desk · checked September 12 · review in 30 days</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>School office · checked September 26 · review in 10 days</li><li>Building contact · checked September 18 · review in 21 days</li><li>Activity desk · checked September 12 · review in 30 days</li></ol><p>September has 30 days. The reviews are due October 6, October 9 and October 12 respectively.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/which-household-contact-card-needs-review-first.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 31 of 32</div>
+<h2 tabindex="-1">Rebuild a family handoff from three receipts</h2><p class="prompt">A household passes one spare key along. It starts with Noor and must finish with Ellis. Put these signed handoffs in the only possible order.</p>
+<ul class="fallback"><li>Noor handed the key to Pat</li><li>Jo handed the key to Ellis</li><li>Pat handed the key to Jo</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="0">Noor handed the key to Pat</button><button type="button" data-pos="2">Jo handed the key to Ellis</button><button type="button" data-pos="1">Pat handed the key to Jo</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button><button type="button" data-next>Next puzzle</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Noor handed the key to Pat</li><li>Pat handed the key to Jo</li><li>Jo handed the key to Ellis</li></ol><p>Only Noor can make the first handoff. Pat can pass the key only after receiving it, and Jo then delivers it to Ellis.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/rebuild-a-family-handoff-from-three-receipts.html?via=offline">Open this puzzle online</a></footer></article><article data-puzzle><div class="tag">Puzzle 32 of 32</div>
+<h2 tabindex="-1">Fit three household errands around closing times</h2><p class="prompt">Leave at 4:00 p.m. Each errand takes exactly 15 minutes including travel, with no waiting. To complete every errand by its stated closing time, which order works?</p>
+<ul class="fallback"><li>Collect the art folder · reception closes 4:50</li><li>Return the library kit · desk closes 4:35</li><li>Collect the parcel · counter closes 4:20</li></ul>
+<div class="interactive" hidden><div class="choices" role="group" aria-label="Choose the tiles in order"><button type="button" data-pos="2">Collect the art folder · reception closes 4:50</button><button type="button" data-pos="1">Return the library kit · desk closes 4:35</button><button type="button" data-pos="0">Collect the parcel · counter closes 4:20</button></div>
+<ol class="picked" aria-label="Your sequence" aria-live="polite"></ol><div class="controls">
+<button type="button" data-undo>Undo last tile</button><button type="button" class="primary" data-check>Check order</button></div>
+<p class="feedback" role="status"></p></div><details><summary>Solution and reasoning</summary>
+<ol><li>Collect the parcel · counter closes 4:20</li><li>Return the library kit · desk closes 4:35</li><li>Collect the art folder · reception closes 4:50</li></ol><p>Finish at 4:15, 4:30 and 4:45. The parcel misses its cutoff in the second slot, and the library misses its cutoff in the third.</p></details><footer><a href="https://funappsworld.github.io/pocket-field-tools/three-slips/fit-three-household-errands-around-closing-times.html?via=offline">Open this puzzle online</a></footer></article></main><script>
+(() => {
+  const cards = [...document.querySelectorAll('article[data-puzzle]')];
+  if (!cards.length) return;
+  const picker = document.querySelector('#picker'), select = picker.querySelector('select');
+  const solved = new Set(), total = document.querySelector('#progress');
+  function show(index, focus) {
+    cards.forEach((card, i) => {card.hidden = i !== index;});
+    select.selectedIndex = index;
+    if (focus) cards[index].querySelector('h2').focus();
+  }
+  cards.forEach((card, index) => {
+    const controls = card.querySelector('.controls'), picked = card.querySelector('.picked');
+    const choices = [...card.querySelectorAll('.choices button')], order = [];
+    const feedback = card.querySelector('.feedback'), answer = card.querySelector('details');
+    const undo = controls.querySelector('[data-undo]'), check = controls.querySelector('[data-check]');
+    function draw() {
+      picked.replaceChildren(...order.map(button => {
+        const item = document.createElement('li');item.textContent = button.textContent;return item;
+      }));
+      choices.forEach(b => {b.disabled = order.includes(b);});
+      undo.disabled = order.length === 0;
+      check.disabled = order.length !== choices.length;
+    }
+    choices.forEach(button => button.addEventListener('click', () => {
+      order.push(button);feedback.textContent = '';draw();
+      (choices.find(b => !b.disabled) || check).focus();
+    }));
+    undo.addEventListener('click', () => {
+      const previous = order.pop();feedback.textContent = '';draw();
+      if(previous) previous.focus();
+    });
+    check.addEventListener('click', () => {
+      if (order.every((b,i) => Number(b.dataset.pos) === i)) {
+        solved.add(index);total.textContent = solved.size + ' of ' + cards.length + ' solved';
+        feedback.textContent = 'In order. Read the reasoning below.';answer.open = true;
+      } else {
+        feedback.textContent = 'That order does not fit all the clues. Use Undo to change it, or open the solution.';
+      }
+    });
+    const next = controls.querySelector('[data-next]');
+    if (next) next.addEventListener('click', () => show(index + 1, true));
+    card.querySelector('.interactive').hidden = false;
+    card.querySelector('.fallback').hidden = true;
+    draw();
+  });
+  select.addEventListener('change', () => show(select.selectedIndex, true));
+  picker.hidden = false;total.hidden = false;show(0,false);
+})();
+</script></body></html>

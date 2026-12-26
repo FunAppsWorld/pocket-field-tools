@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Parking return text",
+    "text": "We parked at [level and row], beside [landmark]. Come back through [entrance]. Parking is paid until [time].",
+    "keyword": ":note-parking"
+  },
+  {
+    "name": "Two-time-zone call invitation",
+    "text": "Can we call on [first day and time] in [first city]? That is [second day and time] in [second city]. If it slips, our backup is [alternative].",
+    "keyword": ":note-call"
+  },
+  {
+    "name": "Trail outing handoff note",
+    "text": "Outing on [date]. Starting at [trailhead]. Planned route: [route and direction]. Backup: [alternative]. Expect a check-in by [time and zone]. If it is missed, we agreed that [next step].",
+    "keyword": ":note-trail"
+  },
+  {
+    "name": "Sunset photo scouting note",
+    "text": "Stand at [spot] facing [direction or landmark]. Frame [foreground] below [background]. For this visit, arrive by [time]. Next time, check [detail].",
+    "keyword": ":note-light"
+  }
+]

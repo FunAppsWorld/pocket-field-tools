@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Restart a task after an interruption,,,,,,,,,,,,
+task,Reopen the exact document or object you left.,,4,1,,,,,,,,,
+task,"Find the last finished line, cell or physical step.",,4,1,,,,,,,,,
+task,Choose one action small enough to do immediately.,,4,1,,,,,,,,,
+task,Do that action before reopening the rest of your list.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#restart-a-task-after-an-interruption,4,1,,,,,,,,,

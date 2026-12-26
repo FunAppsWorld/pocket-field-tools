@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Read a rotating gate before the first move,,,,,,,,,,,,
+task,Find the first gate that blocks the exit route.,,4,1,,,,,,,,,
+task,Mark the side that is open now.,,4,1,,,,,,,,,
+task,Predict which side opens after one turn.,,4,1,,,,,,,,,
+task,Turn once and compare the gate with your prediction.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#read-a-rotating-gate-before-the-first-move,4,1,,,,,,,,,

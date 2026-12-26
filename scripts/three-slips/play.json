@@ -1,0 +1,442 @@
+[
+  {
+    "app": "Cognilo",
+    "title": "Rebuild a three-stage poster from its edits",
+    "prompt": "The printer only added ink. Each proof kept every mark from the previous proof. Arrange the proofs from earliest to latest.",
+    "items": [
+      "A circle and a dot",
+      "A dot, a ring and a circle",
+      "A circle, a dot, a ring and a slash"
+    ],
+    "why": "The ring first appears in the second proof. The slash appears after the ring. Listing the shapes in a different order changes nothing on paper."
+  },
+  {
+    "app": "Cognilo",
+    "title": "Put three mirror turns in order",
+    "prompt": "An arrow starts pointing up. It makes one quarter-turn clockwise at each bell. Arrange the three photographs in the order the bells produced them.",
+    "items": [
+      "Arrow pointing right",
+      "Arrow pointing down",
+      "Arrow pointing left"
+    ],
+    "why": "One clockwise turn from up faces right. The next turn faces down, and the third faces left. Up would only return on the fourth bell."
+  },
+  {
+    "app": "Cognilo",
+    "title": "Remember what fell out of a three-letter window",
+    "prompt": "A display starts at MAP. Every tap drops the leftmost letter and adds the next letter from L, E, T on the right. Arrange the three readings after the taps.",
+    "items": [
+      "APL",
+      "PLE",
+      "LET"
+    ],
+    "why": "MAP loses M and gains L to make APL. Drop A and add E to make PLE. Drop P and add T to finish at LET."
+  },
+  {
+    "app": "Cognilo",
+    "title": "Trace a token through two swaps",
+    "prompt": "Three cups sit left, middle and right. A token starts under the right cup. First swap the right and middle cups, then swap the middle and left cups. Order the token's positions, starting before either swap.",
+    "items": [
+      "Under the right cup",
+      "Under the middle cup",
+      "Under the left cup"
+    ],
+    "why": "The first swap carries the token one place left. The second swap involves the cup that now holds it, so the token travels left once more."
+  },
+  {
+    "app": "Brainy Bucks",
+    "title": "Which pocket has the most change?",
+    "prompt": "Count each pocket and put the amounts in order from least to greatest. A nickel is 5 cents, a dime is 10, and a quarter is 25.",
+    "items": [
+      "Three dimes and a nickel",
+      "A quarter and three nickels",
+      "Two quarters"
+    ],
+    "why": "The pockets hold 35, 40 and 50 cents. The middle pocket has more coins than the last one, but less money."
+  },
+  {
+    "app": "Brainy Bucks",
+    "title": "Sort the ribbons without a ruler",
+    "prompt": "At the craft table, Green is 5 cm longer than Red. Blue is 3 cm shorter than Green. Sort the ribbons from shortest to longest.",
+    "items": [
+      "Red ribbon",
+      "Blue ribbon",
+      "Green ribbon"
+    ],
+    "why": "Imagine Red is 10 cm. Green would be 15 cm and Blue 12 cm. The order stays the same whatever length Red actually has."
+  },
+  {
+    "app": "Brainy Bucks",
+    "title": "Read the library slip before arranging the scene",
+    "prompt": "A story reads, ‘By the time June returned the atlas, she had already copied the map. Only after the return did she board the tram.’ Put June's actions in time order.",
+    "items": [
+      "Copy the map",
+      "Return the atlas",
+      "Board the tram"
+    ],
+    "why": "‘Already’ puts the copying before the return. ‘Only after’ places the tram ride last. The first action mentioned in a sentence need not happen first."
+  },
+  {
+    "app": "Brainy Bucks",
+    "title": "Which snack box costs least per apple?",
+    "prompt": "Three stalls sell apples in boxes. Rank the deals from the lowest to the highest price per apple. Use the full box price on each tile.",
+    "items": [
+      "Five apples for $2.00",
+      "Four apples for $1.80",
+      "Three apples for $1.50"
+    ],
+    "why": "Dividing the box price by the number of apples gives 40, 45 and 50 cents each. The cheapest whole box has the highest price per apple."
+  },
+  {
+    "app": "Number Beasts",
+    "title": "Order the number bonds by their missing half",
+    "prompt": "Each pair must add to 18. Sort the tiles by the size of the missing number, smallest first.",
+    "items": [
+      "14 + □",
+      "9 + □",
+      "5 + □"
+    ],
+    "why": "Subtract each visible number from 18. The three partners are 4, 9 and 13. The largest visible number leaves the smallest gap."
+  },
+  {
+    "app": "Number Beasts",
+    "title": "Which split of 16 is most even?",
+    "prompt": "All three pairs total 16. Order them by the distance between the two numbers, from the smallest gap to the largest.",
+    "items": [
+      "7 and 9",
+      "5 and 11",
+      "2 and 14"
+    ],
+    "why": "The differences are 2, 6 and 12. Equal totals can hide very different-sized gaps between the parts."
+  },
+  {
+    "app": "Number Beasts",
+    "title": "Make 30 by moving one counter at a time",
+    "prompt": "Two bowls start with 12 and 18 counters. At each bell move exactly one counter from the larger bowl to the smaller bowl. Arrange the snapshots after bells one, two and three.",
+    "items": [
+      "13 and 17",
+      "14 and 16",
+      "15 and 15"
+    ],
+    "why": "Each move raises the smaller number by one and lowers the larger by one. The total stays 30 and the gap shrinks by two each time."
+  },
+  {
+    "app": "Number Beasts",
+    "title": "Build the next ten from leftover counters",
+    "prompt": "Each tile gives the number of counters in a tray. Order the trays by how many MORE counters they need to reach the next multiple of ten, fewest first.",
+    "items": [
+      "Tray with 28",
+      "Tray with 45",
+      "Tray with 62"
+    ],
+    "why": "28 needs 2 to reach 30, 45 needs 5 to reach 50, and 62 needs 8 to reach 70. Only the ones digit matters here."
+  },
+  {
+    "app": "PastRush",
+    "title": "Date three undated notices from a fictional ferry archive",
+    "prompt": "An island archive holds three undated notices. A fare experiment was approved before its first tickets could be sold. A later audit counts only tickets issued during that experiment. Order the records.",
+    "items": [
+      "Council approves the trial fare",
+      "Boat clerk issues trial ticket 001",
+      "Auditor totals the trial tickets"
+    ],
+    "why": "Approval makes the trial possible. Issuing the first ticket creates an item the auditor can later count. The number 001 belongs to the trial series, not the archive."
+  },
+  {
+    "app": "PastRush",
+    "title": "Reconstruct a fictional newspaper correction",
+    "prompt": "A printer kept three scraps from one issue. The corrected plate existed only after a reader pointed out the wrong tide time. The reader wrote after buying the issue. Arrange the scraps by when each was made.",
+    "items": [
+      "Issue printed with ‘low tide 7:10’",
+      "Reader's note reporting the misprint",
+      "New plate engraved with ‘low tide 7:40’"
+    ],
+    "why": "A bought copy had to exist before the reader could flag the printed time. The corrected plate comes after that note. These scraps date the correction without establishing the real tide."
+  },
+  {
+    "app": "PastRush",
+    "title": "Which station photograph came first?",
+    "prompt": "In a fictional town, a clock was fitted to the original depot. The depot then kept its clock while its plank platform was replaced with brick. Order three photographs from earliest to latest.",
+    "items": [
+      "Plank platform, bare clock bracket",
+      "Plank platform, clock on the bracket",
+      "Brick platform, clock on the bracket"
+    ],
+    "why": "The first two photographs share the plank platform, so the presence of the clock separates them. Brick appears only after the photograph showing both planks and clock."
+  },
+  {
+    "app": "PastRush",
+    "title": "Reconstruct an archive stamp from its overlapping ink",
+    "prompt": "Under a magnifier, green ink crosses over dry violet ink. Black ink crosses over dry green ink. In this fictional archive all three marks were applied once. Arrange them from earliest to latest.",
+    "items": [
+      "Violet receiving stamp",
+      "Green catalog mark",
+      "Black shelf number"
+    ],
+    "why": "A dry lower layer had to be present when the next mark crossed it. Green sits above violet, and black sits above green. The printed dates on the stamps are unnecessary."
+  },
+  {
+    "app": "Sumbriska",
+    "title": "Rank the hidden digits in three sum clues",
+    "prompt": "Each box stands for one digit. Work out the digit in each tile, then sort the tiles by digit from smallest to largest.",
+    "items": [
+      "□ + 8 = 11",
+      "2 × □ = 10",
+      "17 − □ = 9"
+    ],
+    "why": "The clues give 3, 5 and 8. In the last clue, subtracting 9 from 17 finds the hidden number that was taken away."
+  },
+  {
+    "app": "Sumbriska",
+    "title": "Sort two-digit numbers using their digit sums",
+    "prompt": "Use only the numbers 31, 42 and 53. Match each to its clue and put the clues in increasing order of the matched number.",
+    "items": [
+      "Its digits total 4",
+      "Its digits total 6",
+      "Its digits total 8"
+    ],
+    "why": "3 + 1 is 4, 4 + 2 is 6 and 5 + 3 is 8. Those clues identify 31, 42 and 53 in that order."
+  },
+  {
+    "app": "Sumbriska",
+    "title": "Find the missing tile in a shuffled magic square",
+    "prompt": "Three rows must each add to 15. Rank the rows by their missing entry, smallest first.",
+    "items": [
+      "8, □, 6",
+      "3, □, 7",
+      "4, □, 2"
+    ],
+    "why": "The visible entries total 14, 10 and 6. Their complements to 15 are 1, 5 and 9."
+  },
+  {
+    "app": "Sumbriska",
+    "title": "Which clue leaves the fewest possible numbers?",
+    "prompt": "The possible numbers are the integers 1 through 12. Apply each clue separately. Sort the clues from the fewest surviving numbers to the most.",
+    "items": [
+      "A multiple of five",
+      "A multiple of three",
+      "An even number"
+    ],
+    "why": "Multiples of five leave 5 and 10. Multiples of three leave 3, 6, 9 and 12. Six even numbers remain after the last clue."
+  },
+  {
+    "app": "Sumthread",
+    "title": "Recover a number path from adjacent pair sums",
+    "prompt": "A path visits 3, 4 and 9 exactly once. The first two cells sum to 13. The last two sum to 7. Arrange the cells from first to last.",
+    "items": [
+      "Cell 9",
+      "Cell 4",
+      "Cell 3"
+    ],
+    "why": "Only 9 and 4 make 13. Only 4 and 3 make 7. The shared number, 4, must sit in the middle, which fixes both ends."
+  },
+  {
+    "app": "Sumthread",
+    "title": "Trace a grid route from three coordinates",
+    "prompt": "Columns run A to C from left to right. Rows run 1 to 3 from top to bottom. From A1 move down twice, then right once. Arrange the three landing cells.",
+    "items": [
+      "A2",
+      "A3",
+      "B3"
+    ],
+    "why": "A downward step changes the row number. After two such steps you are at A3. The rightward step changes only the column, ending at B3."
+  },
+  {
+    "app": "Sumthread",
+    "title": "Rebuild a route from its running totals",
+    "prompt": "A path starts at zero and visits each of the three tiles once. Its totals after each stop were 4, 11 and 13. Arrange the tiles by the order visited.",
+    "items": [
+      "Add 4",
+      "Add 7",
+      "Add 2"
+    ],
+    "why": "The first step adds 4. The jump from 4 to 11 adds 7, and the last jump from 11 to 13 adds 2."
+  },
+  {
+    "app": "Sumthread",
+    "title": "Recover a broken path from matching endpoints",
+    "prompt": "Start at node 2 and finish at node 8. Each arrow is one-way. Join the three path pieces so the end of each piece matches the start of the next.",
+    "items": [
+      "2 → 5",
+      "5 → 1",
+      "1 → 8"
+    ],
+    "why": "Only the 2 → 5 piece begins at the start. It hands off at 5, which fixes the middle piece. That leaves the connection from 1 to 8."
+  },
+  {
+    "app": "Cash Empire Clicker",
+    "title": "Which factory upgrade earns back its price first?",
+    "prompt": "These fictional machines run every minute, with no downtime. Compare only the extra coins each machine earns. Order them by shortest to longest payback time.",
+    "items": [
+      "Belt — 60 coins, adds 15 per minute",
+      "Press — 90 coins, adds 15 per minute",
+      "Crane — 72 coins, adds 8 per minute"
+    ],
+    "why": "Cost divided by extra income gives 4 minutes for the belt, 6 for the press and 9 for the crane. A lower sticker price alone does not guarantee faster payback."
+  },
+  {
+    "app": "Cash Empire Clicker",
+    "title": "Find the bottleneck in a three-station workshop",
+    "prompt": "One packer finishes 6 crates a minute. Two stampers each finish 4 a minute. Three loaders each finish 5 a minute. Order whole stations by total capacity, slowest first.",
+    "items": [
+      "Packing",
+      "Stamping",
+      "Loading"
+    ],
+    "why": "The station capacities are 6, 8 and 15 crates per minute. Without extra stock between stations, packing limits the whole line to 6."
+  },
+  {
+    "app": "Cash Empire Clicker",
+    "title": "Compare three fictional shops after the same eight sales",
+    "prompt": "Each shop sells eight items. Subtract the stated fixed opening fee from eight times the margin per item. Rank the shops from least net profit to most.",
+    "items": [
+      "Coil shop — 4 coins per item, 18 to open",
+      "Lamp shop — 3 coins per item, 4 to open",
+      "Gear shop — 5 coins per item, 12 to open"
+    ],
+    "why": "Coils earn 32 − 18 = 14 coins. Lamps earn 24 − 4 = 20. Gears earn 40 − 12 = 28. All three get the same eight sales."
+  },
+  {
+    "app": "Cash Empire Clicker",
+    "title": "When can the workshop fill its first order?",
+    "prompt": "Each workshop needs 24 finished parts. Count whole minutes until it can fill its order, including the starting stock. Rank the workshops from earliest to latest.",
+    "items": [
+      "Silver — starts with 12, makes 4 per minute",
+      "Amber — starts with 4, makes 5 per minute",
+      "Blue — starts with 6, makes 3 per minute"
+    ],
+    "why": "Silver needs 12 more parts, which takes 3 minutes. Amber needs 20 more, or 4 minutes. Blue needs 18 more, which takes 6."
+  },
+  {
+    "app": "Fluxo",
+    "title": "Find a gravity runner's gates from the flip tape",
+    "prompt": "A runner starts on the floor. Each flip swaps floor and ceiling. Between Start and the first gate it flips twice, between the first and second gates once, and between the second and third twice. The two ceiling gates are numbered in travel order. Arrange the gates.",
+    "items": [
+      "The lone floor gate",
+      "Ceiling gate I",
+      "Ceiling gate II"
+    ],
+    "why": "After two flips the runner returns to the floor. One more flip puts it on the ceiling. Two more leave it on the ceiling again, so the numbered ceiling gates follow the floor gate."
+  },
+  {
+    "app": "Fluxo",
+    "title": "Order the landings from a runner's speed changes",
+    "prompt": "A runner starts at zero metres. On three successive beats it moves 2 metres, then twice the previous distance, then half the previous distance. Arrange its landing markers.",
+    "items": [
+      "2-metre marker",
+      "6-metre marker",
+      "8-metre marker"
+    ],
+    "why": "The steps cover 2, 4 and 2 metres. Add the steps to get positions of 2, 6 and 8 metres along the track."
+  },
+  {
+    "app": "Fluxo",
+    "title": "Which one-way tunnel exit opens first?",
+    "prompt": "All three runners enter together and keep a constant speed. Sort the exit signals from earliest to latest.",
+    "items": [
+      "Glass — 18 m at 6 m per second",
+      "Brick — 20 m at 5 m per second",
+      "Slate — 15 m at 3 m per second"
+    ],
+    "why": "Each arrival time is distance divided by speed. Glass takes 3 seconds, brick takes 4 and slate takes 5. The shortest tunnel still produces the last signal."
+  },
+  {
+    "app": "Fluxo",
+    "title": "Rebuild an alternating floor-ceiling route",
+    "prompt": "A courier must visit all three named pads once. Consecutive pads must be on different surfaces. Copper must be visited before Pearl. Arrange the pads.",
+    "items": [
+      "Copper floor pad",
+      "Blue ceiling pad",
+      "Pearl floor pad"
+    ],
+    "why": "With two floor pads and one ceiling pad, the ceiling pad has to separate them. The Copper-before-Pearl clue then fixes both end positions."
+  },
+  {
+    "app": "Puffgrove",
+    "title": "Identify which grove visitor arrived first",
+    "prompt": "Three imaginary visitors left overlapping tracks. A round print sits over a split print, and a star print sits over the round print. The ground remained undisturbed. Sort the visitors from earliest to latest.",
+    "items": [
+      "Split-foot visitor",
+      "Round-foot visitor",
+      "Star-foot visitor"
+    ],
+    "why": "A print can cover only a mark that is already there. The round track covers the split one, and the star track covers the round one."
+  },
+  {
+    "app": "Puffgrove",
+    "title": "Which lantern pod will open before the others?",
+    "prompt": "Three imaginary pods start at different times. Add each growth period to its start time and arrange the pods in the order their lanterns open.",
+    "items": [
+      "Mint planted at 12:20, opens after 40 minutes",
+      "Amber planted at noon, opens after 75 minutes",
+      "Violet planted at 12:50, opens after 35 minutes"
+    ],
+    "why": "Mint opens at 1:00, amber at 1:15 and violet at 1:25. Violet grows fastest but starts too late to beat the others."
+  },
+  {
+    "app": "Puffgrove",
+    "title": "Find the order of three creatures on a branch",
+    "prompt": "Three fictional creatures perch in a row. Moss has no neighbour on its left. Reed sits beside Moss. Fern refuses the centre. Arrange the creatures from left to right.",
+    "items": [
+      "Moss",
+      "Reed",
+      "Fern"
+    ],
+    "why": "Moss occupies the left end. Its only neighbour is the centre perch, so Reed takes that seat. Fern gets the right end."
+  },
+  {
+    "app": "Puffgrove",
+    "title": "Follow a grove visitor by the berries it leaves",
+    "prompt": "A fictional visitor begins with an empty satchel. At each clearing it gathers every berry shown, taking away none. Its running totals were 2, 7 and 10. Order the clearings.",
+    "items": [
+      "Fern hollow — 2 berries",
+      "Moss arch — 5 berries",
+      "Quiet stump — 3 berries"
+    ],
+    "why": "The first clearing supplies 2. The rise from 2 to 7 needs 5 more, and the rise from 7 to 10 needs 3."
+  },
+  {
+    "app": "RushOrb",
+    "title": "Which marble reaches its flag first after a head start?",
+    "prompt": "The flag is at 30 metres. Each marble starts immediately from the position shown and rolls at a constant speed. Order the finishers.",
+    "items": [
+      "Lime — at 18 m, moving 6 m per second",
+      "Coral — at 9 m, moving 7 m per second",
+      "Indigo — at 10 m, moving 4 m per second"
+    ],
+    "why": "Lime covers the remaining 12 metres in 2 seconds, coral covers 21 in 3, and indigo covers 20 in 5."
+  },
+  {
+    "app": "RushOrb",
+    "title": "Put the delayed marble signals in arrival order",
+    "prompt": "Three lane sensors send a light signal only after their own delay. Add each delay to its crossing time and sort the lights from earliest to latest.",
+    "items": [
+      "Arc — crosses at 3 s, delay 1 s",
+      "Loop — crosses at 2 s, delay 4 s",
+      "Ridge — crosses at 5 s, delay 3 s"
+    ],
+    "why": "The lights appear at 4, 6 and 8 seconds. Loop's marble crosses before Arc's, but its longer sensor delay reverses those two signals."
+  },
+  {
+    "app": "RushOrb",
+    "title": "Sort a switchback race by distance actually rolled",
+    "prompt": "Each marble rolls out and then partway back. Sort the paths by total distance travelled, shortest first. Count both legs of every path.",
+    "items": [
+      "Birch — 7 m out, 3 m back",
+      "Quartz — 8 m out, 4 m back",
+      "Copper — 9 m out, 5 m back"
+    ],
+    "why": "The totals are 10, 12 and 14 metres. Each marble ends 4 metres from its start, so comparing finishing positions would miss the difference."
+  },
+  {
+    "app": "RushOrb",
+    "title": "Rebuild a finish order from a torn race ticket",
+    "prompt": "Only three marbles finished. Teal was immediately behind Gold. Gold did not win. Arrange the names from first place to third.",
+    "items": [
+      "Plum",
+      "Gold",
+      "Teal"
+    ],
+    "why": "Gold and Teal must occupy adjacent places in that order. Gold cannot be first, so the pair takes second and third. That leaves Plum first."
+  }
+]

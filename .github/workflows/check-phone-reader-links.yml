@@ -1,0 +1,65 @@
+name: Verify Before the Scroll reader links
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-phone-reader-links.yml']
+permissions:
+  contents: read
+jobs:
+  verify-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - name: Check the published articles, feed items and matching exercise links
+        run: |
+          python3 - <<'PY'
+          import os, time
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request, urlopen
+          from xml.etree import ElementTree as ET
+          from html.parser import HTMLParser
+          root='https://funappsworld.github.io/pocket-field-tools/'
+          guides=root+'before-the-scroll/'
+          links={"quiet-room/feed.xml":"pickups.html?from=reader01","quiet-room/ephesians-5.html":"pickups.html?from=article01","prayer-paths/feed.xml":"morning-focus.html?from=reader02","prayer-paths/flowers.html":"morning-focus.html?from=article02","men-of-the-bible/feed.xml":"move-one-app.html?from=reader03","read-both/judge-not.html":"move-one-app.html?from=article03","word-in-action/feed.xml":"badges.html?from=reader04","word-in-action/focus.html":"badges.html?from=article04","bible-garden/feed.xml":"app-limit.html?from=reader05","bible-garden/vine-and-branches-john-15.html":"app-limit.html?from=article05","stand-watch/feed.xml":"night-charger.html?from=reader06","stand-watch/prayer-for-first-responder-spouse.html":"night-charger.html?from=article06","dad-readings.xml":"dinner.html?from=reader07","bible-devotions-for-dads.html":"dinner.html?from=article07","tools-of-the-trade/feed.xml":"work-handoff.html?from=reader08","tools-of-the-trade/gleaners.html":"work-handoff.html?from=article08","gospel-art/readings.xml":"digital-sabbath.html?from=reader09","gospel-art/come-away-and-rest.html":"digital-sabbath.html?from=article09","pray-and-return/second-text.xml":"sermon-mode.html?from=reader10","pray-and-return/prayer-for-returning-to-church.html":"sermon-mode.html?from=article10","before-the-toast/feed.xml":"couple-check-in.html?from=reader11","before-the-toast/first-100-days-of-marriage.html":"couple-check-in.html?from=article11","game-day/feed.xml":"group-chat.html?from=reader12","game-day/referee-postgame.html":"group-chat.html?from=article12","second-line/feed.xml":"prayer-reminder.html?from=reader13","second-line/new-year-prayer-for-my-son.html":"prayer-reminder.html?from=article13","questions-jesus-asked/feed.xml":"news-break.html?from=reader14","questions-jesus-asked/worry.html":"news-break.html?from=article14","christmas-table/readings.xml":"dad-phone-promise.html?from=reader15","christmas-table/when-a-child-asks-you-to-put-your-phone-down.html":"dad-phone-promise.html?from=article15","verse-or-saying/feed.xml":"short-fast.html?from=reader16","verse-or-saying/be-still-and-know.html":"short-fast.html?from=article16","two-chairs/feed.xml":"check-in.html?from=reader17","two-chairs/christian-accountability-questions.html":"check-in.html?from=article17","reading-desk/feed.xml":"start-again.html?from=reader18","reading-desk/restart-in-acts.html":"start-again.html?from=article18","iphone-setups/iphone-bible-study-reading-note.html":"sermon-mode.html","verse-screens/index.html":"move-one-app.html","prayer-before-work.html":"work-handoff.html","seven-day-bible-plan-for-men.html":"start-again.html","mens-bible-challenges/index.html":"pickups.html","prayer-paths/index.html":"short-fast.html","reading-desk/index.html":"morning-focus.html"}
+          class Article(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.hrefs=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='a':
+                      self.hrefs.append(dict(attrs).get('href'))
+          def get(path):
+              u=root+path+'?verified='+os.environ['GITHUB_SHA']
+              with urlopen(Request(u,headers={'User-Agent':'HonestLittleApps-LinkCheck'}),timeout=15) as r:
+                  assert r.status==200 and r.geturl()==u
+                  return r.read().decode()
+          def check(path):
+              try:
+                  body=get(path)
+                  if path.endswith('.xml'):
+                      doc=ET.fromstring(body)
+                      body=' '.join(i.text or '' for i in doc.findall('./channel/item/description'))
+                  links_found=Article()
+                  links_found.feed(body)
+                  assert guides+links[path] in links_found.hrefs
+                  print('Live:',path,flush=True)
+                  return True
+              except Exception as e:
+                  print('Waiting:',path,str(e)[:70],flush=True)
+                  return False
+          for _ in range(28):
+              if check('quiet-room/ephesians-5.html'):break
+              time.sleep(18)
+          else:raise RuntimeError('Waiting for publication')
+          todo=list(links)
+          for _ in range(6):
+              with ThreadPoolExecutor(4) as pool:
+                  todo=[k for k,ok in zip(todo,pool.map(check,todo)) if not ok]
+              if not todo:break
+              time.sleep(18)
+          assert not todo,todo
+          sitemap=ET.fromstring(get('sitemap.xml'))
+          urls=set(v.text for v in sitemap.iter() if v.tag.endswith('}loc'))
+          assert len([v for v in urls if v.startswith(guides)])>=20
+          print('Confirmed 25 links in public HTML and 18 in published RSS. The sitemap lists all 20 canonical URLs.')
+          PY

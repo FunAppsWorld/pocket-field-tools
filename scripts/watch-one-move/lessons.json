@@ -1,0 +1,594 @@
+[
+  {
+    "id": "6832183767",
+    "title": "Hear the difference between a rising and falling melody",
+    "kind": "melody",
+    "question": "Hum C, D, E, D. Which way does the last note go?",
+    "marks": [
+      "C",
+      "D",
+      "E",
+      "D"
+    ],
+    "answer": "The fourth note drops. Now hear the same opening end on G. A single note changes the direction."
+  },
+  {
+    "id": "6830919010",
+    "title": "Calculate when to walk back to a parking meter",
+    "kind": "time",
+    "question": "It is 2:10. You pay for 50 minutes. The walk back takes 12 minutes. When do you leave?",
+    "marks": [
+      "2:10 · Park",
+      "3:00 · Expires",
+      "2:48 · Walk"
+    ],
+    "answer": "Leave at 2:48. Subtract the walk from expiry, then set the reminder for when you need to move."
+  },
+  {
+    "id": "6830901901",
+    "title": "Write a family call invitation across midnight",
+    "kind": "time",
+    "question": "One clock says Sunday 11:40 pm. The other is two hours ahead. What date goes on the invitation?",
+    "marks": [
+      "Sun 11:40 pm",
+      "Add 2 hours",
+      "Mon 1:40 am"
+    ],
+    "answer": "Write both days as well as both times. The people on this call see different calendar dates."
+  },
+  {
+    "id": "6826415429",
+    "title": "Pick a weeknight dinner by cleanup time",
+    "kind": "choice",
+    "question": "There are 25 minutes until you leave. Which dinner fits if cleanup counts too?",
+    "marks": [
+      "Tray · 20 + 9 min",
+      "Pasta · 15 + 8 min",
+      "Pasta · 23 min"
+    ],
+    "answer": "The pasta leaves two minutes to spare. A 20-minute cook can still run late if nine minutes of washing up follow."
+  },
+  {
+    "id": "6830896466",
+    "title": "Turn a middle-of-the-night thought into a morning note",
+    "kind": "text",
+    "question": "An unfinished task keeps coming back at night. Can you leave yourself one specific line?",
+    "marks": [
+      "Thought · the form",
+      "Next move · find receipt",
+      "Morning · after breakfast"
+    ],
+    "answer": "Try writing “After breakfast, find the receipt for the form.” It gives tomorrow a starting point."
+  },
+  {
+    "id": "6825758988",
+    "title": "Plan a platform jump using a return ledge",
+    "kind": "steps",
+    "question": "A jump reaches two tiles. The next ledge is three away. Where would an extra step help?",
+    "marks": [
+      "Start · tile 0",
+      "Step · tile 2",
+      "Ledge · tile 3"
+    ],
+    "answer": "A step on tile two splits a three-tile gap into two shorter jumps. Look for landing places before jumping."
+  },
+  {
+    "id": "6819138224",
+    "title": "Write a hiking return note someone can use",
+    "kind": "text",
+    "question": "Two routes share the same trailhead. What would a person at home need to tell them apart?",
+    "marks": [
+      "Start · west lot",
+      "Route · blue loop",
+      "Return · 4:30 pm"
+    ],
+    "answer": "Give the named route as well as the parking place and expected return. Make sure the person receives the note."
+  },
+  {
+    "id": "6819705249",
+    "title": "Solve a turning-gate maze by tracing the exit",
+    "kind": "steps",
+    "question": "A junction has one gate. One side goes to a wall. The other reaches the pen. Which side must stay open?",
+    "marks": [
+      "Entry",
+      "Right turn",
+      "Pen"
+    ],
+    "answer": "Trace backward from the pen to the junction. Keep that connection open before moving the piece."
+  },
+  {
+    "id": "6826991814",
+    "title": "Choose who crosses a rotating bridge first",
+    "kind": "choice",
+    "question": "The bridge faces west now and east next. Two marchers are waiting. Who can cross on this turn?",
+    "marks": [
+      "West · ready now",
+      "East · next turn",
+      "West goes first"
+    ],
+    "answer": "Match the bridge to the waiting marcher before advancing. The eastern marcher gets the next opening."
+  },
+  {
+    "id": "6826941663",
+    "title": "Trace the four stops in Acts 16 in order",
+    "kind": "steps",
+    "question": "In Acts 16:11–12, which stop comes between Samothrace and Philippi?",
+    "marks": [
+      "Troas",
+      "Samothrace",
+      "Neapolis",
+      "Philippi"
+    ],
+    "answer": "Neapolis is the third stop. Read the place names in travel order before placing them on a map."
+  },
+  {
+    "id": "6824098747",
+    "title": "Hear the correction in an English pickup message",
+    "kind": "text",
+    "question": "Read the message aloud. “Meet me at gate fourteen. Sorry, forty, near the lift.” Which gate is it?",
+    "marks": [
+      "First · fourteen",
+      "Correction · forty",
+      "Landmark · the lift"
+    ],
+    "answer": "Use gate forty. The speaker replaces the earlier number and keeps the landmark."
+  },
+  {
+    "id": "6823844166",
+    "title": "Predict the second consequence of a game decision",
+    "kind": "steps",
+    "question": "The street closes for a party. The bus takes a detour. What changes for someone waiting one stop later?",
+    "marks": [
+      "Street closes",
+      "Bus detours",
+      "Pickup moves"
+    ],
+    "answer": "The later passenger also needs a new pickup spot. Follow the effect one step past the first visible change."
+  },
+  {
+    "id": "6823566932",
+    "title": "Test one change in a virtual pet habitat",
+    "kind": "choice",
+    "question": "You move both the shelter and food bowl. The creature changes its route. Which change mattered?",
+    "marks": [
+      "Two things moved",
+      "Cause unclear",
+      "Retry one change"
+    ],
+    "answer": "Put one item back, observe another round, then compare. A one-change test gives you a clearer clue."
+  },
+  {
+    "id": "6821770165",
+    "title": "Retell the Good Samaritan story in three actions",
+    "kind": "steps",
+    "question": "In Luke 10:33–35, what happened between seeing the injured traveller and arranging care at the inn?",
+    "marks": [
+      "Saw the traveller",
+      "Tended the wounds",
+      "Arranged care"
+    ],
+    "answer": "The Samaritan tended the wounds before the care at the inn. Recall the action, then check the passage."
+  },
+  {
+    "id": "6806471522",
+    "title": "Log the water you actually drank from a bottle",
+    "kind": "sum",
+    "question": "A bottle starts with 750 mL. There are 280 mL left. How much did you drink?",
+    "marks": [
+      "750 mL",
+      "− 280 mL",
+      "470 mL"
+    ],
+    "answer": "Log 470 mL if you drank the difference. The bottle’s capacity is only the starting amount."
+  },
+  {
+    "id": "6795610975",
+    "title": "Set an exit condition before opening a distracting app",
+    "kind": "text",
+    "question": "“Check messages” has no finish line. What would count as done when you open the app?",
+    "marks": [
+      "Open messages",
+      "Reply to Jo",
+      "Close after reply"
+    ],
+    "answer": "Choose the one reply first. A timed pass and a clear stopping point give the session a defined end."
+  },
+  {
+    "id": "6829238551",
+    "title": "Balance two target sums with one number move",
+    "kind": "sum",
+    "question": "Island A has 12 and needs 9. Island B has 5 and needs 8. Which number should cross?",
+    "marks": [
+      "A · 12 to 9",
+      "Move 3",
+      "B · 5 to 8"
+    ],
+    "answer": "Move 3 from A to B. The same move must cover the surplus on one side and the shortage on the other."
+  },
+  {
+    "id": "6829816144",
+    "title": "Find the next number on a target-sum path",
+    "kind": "sum",
+    "question": "Your path must hit 5 and then 9. You have already collected 2 and 3. What value comes next?",
+    "marks": [
+      "2 + 3 = 5",
+      "Next target · 9",
+      "Need 4"
+    ],
+    "answer": "Choose 4 if it is adjacent and legal. The next target is cumulative, so subtract the sum you already have."
+  },
+  {
+    "id": "6820775927",
+    "title": "Turn a proverb into a calmer first sentence",
+    "kind": "text",
+    "question": "Proverbs 15:1 describes a gentle answer. How could a group member open a tense conversation?",
+    "marks": [
+      "Notice the tension",
+      "Ask for their view",
+      "Listen to the answer"
+    ],
+    "answer": "One possible opener is “Can you tell me what happened from your side?” Give the other person room to answer."
+  },
+  {
+    "id": "6820304462",
+    "title": "Use one verse to support a Bible study observation",
+    "kind": "text",
+    "question": "A group says the father in Luke 15 welcomed his son before the speech was finished. Where would you look?",
+    "marks": [
+      "Read Luke 15:20",
+      "Compare verse 21",
+      "Show the sequence"
+    ],
+    "answer": "Verse 20 describes the father running and embracing his son. Verse 21 contains the son's speech."
+  },
+  {
+    "id": "6817125699",
+    "title": "Use a number bond to carry the leftover into the next ten",
+    "kind": "sum",
+    "question": "You have 8 and add 7. How much of that 7 fills the first ten?",
+    "marks": [
+      "8 needs 2",
+      "7 splits 2 + 5",
+      "10 + 5 = 15"
+    ],
+    "answer": "Use two first and carry five. Making ten turns the last addition into a much smaller one."
+  },
+  {
+    "id": "6819697945",
+    "title": "Read a changing marble track one hazard ahead",
+    "kind": "steps",
+    "question": "A practice track changes after the marked switch. Which part should you read before the orb reaches it?",
+    "marks": [
+      "See the switch",
+      "Check the next lane",
+      "Choose the route"
+    ],
+    "answer": "Read past the switch first. In RushOrb, changing the weather alters the course under the orb."
+  },
+  {
+    "id": "6806044403",
+    "title": "Read a sunset compass bearing before choosing a viewpoint",
+    "kind": "steps",
+    "question": "Your example sunset bearing is 285 degrees. Is that left or right of west when you face west?",
+    "marks": [
+      "West · 270°",
+      "Target · 285°",
+      "15° toward north"
+    ],
+    "answer": "Turn 15 degrees toward north from west. The actual bearing depends on your date and place."
+  },
+  {
+    "id": "6819135509",
+    "title": "Follow air from the windpipe to the air sacs",
+    "kind": "steps",
+    "question": "Air has reached the trachea. What comes before the tiny air sacs in the lungs?",
+    "marks": [
+      "Trachea",
+      "Bronchi",
+      "Bronchioles",
+      "Alveoli"
+    ],
+    "answer": "The bronchi branch into smaller bronchioles, which lead toward the alveoli. Say the route once from memory."
+  },
+  {
+    "id": "6818795908",
+    "title": "Date a historical photograph using the clues inside it",
+    "kind": "choice",
+    "question": "A photo shows a shop sign first used in 1924. A family note calls it a 1920 picture. What can you conclude?",
+    "marks": [
+      "Photo shows sign",
+      "Sign began 1924",
+      "Recheck the date"
+    ],
+    "answer": "Assuming the sign is correctly identified, 1924 is the earliest possible year. The exact year is still open."
+  },
+  {
+    "id": "6820106548",
+    "title": "Label a home repair photo so someone else can find it",
+    "kind": "text",
+    "question": "“Loose rug” matches three rooms. What would help the next person find the right one?",
+    "marks": [
+      "Hallway",
+      "By the back door",
+      "Loose corner"
+    ],
+    "answer": "Pair a fixed landmark with the detail in the photo. “Hall by back door, corner nearest hinge” points to one place."
+  },
+  {
+    "id": "6820778195",
+    "title": "Make patience observable in a small-group challenge",
+    "kind": "text",
+    "question": "Your group chooses patience for the week. What could a person actually try at dinner?",
+    "marks": [
+      "At dinner",
+      "Let them finish",
+      "Ask one question"
+    ],
+    "answer": "Choose a moment and an action you can recognize. Let one person finish their story before asking a question."
+  },
+  {
+    "id": "6814637835",
+    "title": "Write a useful symptom note for your next appointment",
+    "kind": "text",
+    "question": "You want to remember a warm spell later. Which details will tell you more than a one-word label?",
+    "marks": [
+      "When · evening",
+      "Duration · 5 min",
+      "Question · pattern?"
+    ],
+    "answer": "A dated observation and your question give you something specific to discuss at your next appointment."
+  },
+  {
+    "id": "6808798253",
+    "title": "Remember six items by grouping them into three pairs",
+    "kind": "steps",
+    "question": "Try to remember key, lock, cup, saucer, pen, paper. Which words can you pair before recalling them?",
+    "marks": [
+      "Key + lock",
+      "Cup + saucer",
+      "Pen + paper"
+    ],
+    "answer": "Picture three pairs, look away, then recall both items in each. Compare your recall with the original six."
+  },
+  {
+    "id": "6800233450",
+    "title": "Record a strength session so you can compare it later",
+    "kind": "text",
+    "question": "Last week's entry says “rows.” Which three details make a later comparison possible?",
+    "marks": [
+      "Exercise · row",
+      "Load · 12 kg",
+      "Work · 2 × 8"
+    ],
+    "answer": "Record the same variation, load and reps. Two sets of eight is a record of this example session."
+  },
+  {
+    "id": "6806461390",
+    "title": "Turn a vague second-date text into a choice",
+    "kind": "choice",
+    "question": "“We should do something” gets no plan on the calendar. Can you make it easy to answer?",
+    "marks": [
+      "Thursday",
+      "Lake walk or noodles?",
+      "Another idea?"
+    ],
+    "answer": "Try “Thursday after work: lake walk or noodles?” A day and two real choices leave room for a counteroffer."
+  },
+  {
+    "id": "6800187784",
+    "title": "Turn a client text into an appointment with setup time",
+    "kind": "time",
+    "question": "A 60-minute service begins at 2:00. Setup takes 15 minutes. When should your calendar block start?",
+    "marks": [
+      "1:45 · Set up",
+      "2:00 · Service",
+      "3:00 · Finish"
+    ],
+    "answer": "Reserve 1:45 through 3:00. Tell the client which time is arrival and which time is the service."
+  },
+  {
+    "id": "6798048163",
+    "title": "Check paid shift hours after an unpaid break",
+    "kind": "time",
+    "question": "Clock in at 9:10 and leave at 5:40. Subtract a 30-minute unpaid break. How much time remains?",
+    "marks": [
+      "8 h 30 elapsed",
+      "− 30 min break",
+      "8 h paid time"
+    ],
+    "answer": "Eight hours remain for this example. Compare like-for-like hours on the shift record and pay statement."
+  },
+  {
+    "id": "6796729890",
+    "title": "Calculate gross margin on a contractor quote",
+    "kind": "sum",
+    "question": "The quoted price is $600 and direct job costs are $420. What share of the price remains?",
+    "marks": [
+      "$600 − $420",
+      "$180 left",
+      "$180 / $600 = 30%"
+    ],
+    "answer": "Gross margin is 30% before overhead and other expenses. Dividing by cost would answer a different question."
+  },
+  {
+    "id": "6796910918",
+    "title": "Record an uncertain medication entry during a handoff",
+    "kind": "text",
+    "question": "A handoff note says “maybe taken.” Which entry preserves what is actually known?",
+    "marks": [
+      "Record · uncertain",
+      "Add the time",
+      "Clarify the record"
+    ],
+    "answer": "Keep the uncertainty visible. A missing or uncertain entry alone cannot establish whether a dose was taken."
+  },
+  {
+    "id": "6796299594",
+    "title": "Choose one first action for tomorrow before bed",
+    "kind": "text",
+    "question": "Tomorrow's list says “prepare lesson.” What could you put on the list that has an obvious finish?",
+    "marks": [
+      "Open the slides",
+      "Choose one example",
+      "Save the first slide"
+    ],
+    "answer": "Name the opening action before bed. Tomorrow you can start with one slide, then decide what comes next."
+  },
+  {
+    "id": "6795311726",
+    "title": "Compare focus scores without losing the baseline",
+    "kind": "sum",
+    "question": "You found 18 targets last week and 21 this week on the same timed task. What changed?",
+    "marks": [
+      "Last · 18",
+      "This time · 21",
+      "Difference · +3"
+    ],
+    "answer": "You found three more targets on this task. Keep timing and difficulty alike for a useful comparison."
+  },
+  {
+    "id": "6795713307",
+    "title": "Compare two reaction rounds using the middle result",
+    "kind": "sum",
+    "question": "Three practice times are 360, 280 and 300 milliseconds. Which is the middle time once sorted?",
+    "marks": [
+      "280 ms",
+      "300 ms",
+      "360 ms"
+    ],
+    "answer": "The median is 300 milliseconds. Sort the three times before taking the middle result."
+  },
+  {
+    "id": "6794488304",
+    "title": "Shrink an avoided task to a two-minute first step",
+    "kind": "text",
+    "question": "“Finish the report” feels too big to start. What action leaves a visible trace within two minutes?",
+    "marks": [
+      "Open document",
+      "Write one heading",
+      "Save it"
+    ],
+    "answer": "Choose a step you can see afterward. One saved heading gives you a specific place to resume."
+  },
+  {
+    "id": "6794421070",
+    "title": "Write a restart message after an argument",
+    "kind": "text",
+    "question": "A conversation ended badly. Can you suggest a time and own one specific thing you did?",
+    "marks": [
+      "Name your action",
+      "Offer a time",
+      "Invite their view"
+    ],
+    "answer": "Try “I interrupted you. Could we try again after dinner? I want to hear the rest.”"
+  },
+  {
+    "id": "6792827344",
+    "title": "Give a letter to your future self a meaningful opening date",
+    "kind": "time",
+    "question": "You want to remember the first rehearsal when the concert is over. When would the letter mean the most?",
+    "marks": [
+      "First rehearsal",
+      "Write one detail",
+      "Open after concert"
+    ],
+    "answer": "Tie the opening date to the event. Include one detail the future reader might otherwise forget."
+  },
+  {
+    "id": "6794772046",
+    "title": "Build a ten-minute devotional around one concrete action",
+    "kind": "time",
+    "question": "You have ten minutes with a passage. How could you reserve time to decide what you will do?",
+    "marks": [
+      "4 min · Read",
+      "3 min · Reflect",
+      "3 min · Respond"
+    ],
+    "answer": "This example leaves three minutes for a prayer and a specific action. Choose a small action for today."
+  },
+  {
+    "id": "6792393696",
+    "title": "Calculate the weekly cost of one more scroll",
+    "kind": "sum",
+    "question": "You add ten minutes after your planned stop on five evenings. What does that add up to?",
+    "marks": [
+      "10 min",
+      "× 5 evenings",
+      "50 min"
+    ],
+    "answer": "Five small extensions add up to 50 minutes. Compare the weekly total with the activity you wanted time for."
+  },
+  {
+    "id": "6792019825",
+    "title": "Write a family meeting-point description that is unambiguous",
+    "kind": "text",
+    "question": "“Meet at the library” leaves three entrances. What wording makes the meeting point identifiable?",
+    "marks": [
+      "Library",
+      "East entrance",
+      "Beside bike racks"
+    ],
+    "answer": "Use a named entrance and a fixed landmark. Confirm everyone recognizes the same place."
+  },
+  {
+    "id": "6787609925",
+    "title": "Calculate when a game upgrade pays for itself",
+    "kind": "sum",
+    "question": "An upgrade costs 120 coins and adds 6 coins per second. How long until the extra earnings cover it?",
+    "marks": [
+      "120 coins",
+      "÷ 6 per second",
+      "20 seconds"
+    ],
+    "answer": "The extra income covers the upgrade in 20 seconds if the rate stays constant."
+  },
+  {
+    "id": "6787641780",
+    "title": "When should you flip gravity in a two-lane runner?",
+    "kind": "gravity",
+    "question": "The floor is blocked first. The ceiling is blocked next. Can you time both flips?",
+    "marks": [
+      "See floor gate",
+      "Flip up",
+      "See ceiling gate",
+      "Flip down"
+    ],
+    "answer": "Pass the first gate on the ceiling. Once clear, return to the floor before the ceiling gate. Watch the two passes."
+  },
+  {
+    "id": "6788619891",
+    "title": "Find the vowel sound that changes between two words",
+    "kind": "text",
+    "question": "Say cap, then cape. What changes when you add the silent e in this pair?",
+    "marks": [
+      "cap",
+      "cape",
+      "short a → long a"
+    ],
+    "answer": "The final e changes the vowel sound in this pair. Try tap and tape to hear the pattern again."
+  },
+  {
+    "id": "6787461078",
+    "title": "Map a craving trigger to a planned response",
+    "kind": "text",
+    "question": "Your example trigger is finishing lunch. What is one small action you can decide on beforehand?",
+    "marks": [
+      "Finish lunch",
+      "Notice the cue",
+      "Walk to the door"
+    ],
+    "answer": "Write one possible response in advance and record how it went. You can change the response next time."
+  },
+  {
+    "id": "6787559121",
+    "title": "Compare subscription renewals with your next payday",
+    "kind": "time",
+    "question": "Payday is Friday the 12th. One renewal is on the 10th and another on the 14th. Which comes first?",
+    "marks": [
+      "10th · Renewal",
+      "12th · Payday",
+      "14th · Renewal"
+    ],
+    "answer": "The 10th comes before payday. List the amount and exact date before deciding what to keep."
+  }
+]

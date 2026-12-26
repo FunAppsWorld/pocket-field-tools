@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Run a listen-and-draw route exercise,,,,,,,,,,,,
+task,Draw three streets and label one starting corner.,,4,1,,,,,,,,,
+task,Give two spoken turns without showing the route.,,4,1,,,,,,,,,
+task,Have the listener mark the endpoint.,,4,1,,,,,,,,,
+task,Compare maps and replay just the turn that differed.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#run-a-listen-and-draw-route-exercise,4,1,,,,,,,,,

@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+German · Genesis	<bdi lang="de">1. Mose</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Exodus	<bdi lang="de">2. Mose</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Leviticus	<bdi lang="de">3. Mose</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Numbers	<bdi lang="de">4. Mose</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Deuteronomy	<bdi lang="de">5. Mose</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Joshua	<bdi lang="de">Josua</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Judges	<bdi lang="de">Richter</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Ruth	<bdi lang="de">Rut</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Samuel	<bdi lang="de">1. Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Samuel	<bdi lang="de">2. Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Kings	<bdi lang="de">1. Könige</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Kings	<bdi lang="de">2. Könige</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Chronicles	<bdi lang="de">1. Chronik</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Chronicles	<bdi lang="de">2. Chronik</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Ezra	<bdi lang="de">Esra</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Nehemiah	<bdi lang="de">Nehemia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Esther	<bdi lang="de">Ester</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Job	<bdi lang="de">Hiob</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Psalms	<bdi lang="de">Psalm</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Proverbs	<bdi lang="de">Sprüche</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Ecclesiastes	<bdi lang="de">Prediger</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Song of Songs	<bdi lang="de">Hohes Lied</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Isaiah	<bdi lang="de">Jesaja</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Jeremiah	<bdi lang="de">Jeremia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Lamentations	<bdi lang="de">Klagelieder</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Ezekiel	<bdi lang="de">Hesekiel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Daniel	<bdi lang="de">Daniel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Hosea	<bdi lang="de">Hosea</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Joel	<bdi lang="de">Joel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Amos	<bdi lang="de">Amos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Obadiah	<bdi lang="de">Obadja</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Jonah	<bdi lang="de">Jona</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Micah	<bdi lang="de">Micha</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Nahum	<bdi lang="de">Nahum</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Habakkuk	<bdi lang="de">Habakuk</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Zephaniah	<bdi lang="de">Zefanja</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Haggai	<bdi lang="de">Haggai</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Zechariah	<bdi lang="de">Sacharja</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Malachi	<bdi lang="de">Maleachi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Matthew	<bdi lang="de">Matthäus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Mark	<bdi lang="de">Markus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Luke	<bdi lang="de">Lukas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+German · John	<bdi lang="de">Johannes</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Acts	<bdi lang="de">Apostelgeschichte</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Romans	<bdi lang="de">Römer</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Corinthians	<bdi lang="de">1. Korinther</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Corinthians	<bdi lang="de">2. Korinther</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Galatians	<bdi lang="de">Galater</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Ephesians	<bdi lang="de">Epheser</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Philippians	<bdi lang="de">Philipper</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Colossians	<bdi lang="de">Kolosser</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Thessalonians	<bdi lang="de">1. Thessalonicher</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Thessalonians	<bdi lang="de">2. Thessalonicher</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Timothy	<bdi lang="de">1. Timotheus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Timothy	<bdi lang="de">2. Timotheus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Titus	<bdi lang="de">Titus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Philemon	<bdi lang="de">Philemon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Hebrews	<bdi lang="de">Hebräer</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+German · James	<bdi lang="de">Jakobus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 Peter	<bdi lang="de">1. Petrus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 Peter	<bdi lang="de">2. Petrus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 1 John	<bdi lang="de">1. Johannes</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 2 John	<bdi lang="de">2. Johannes</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+German · 3 John	<bdi lang="de">3. Johannes</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Jude	<bdi lang="de">Judas</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+German · Revelation	<bdi lang="de">Offenbarung</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/german.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

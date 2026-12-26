@@ -1,0 +1,329 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.235,
+          31.777
+        ]
+      },
+      "properties": {
+        "name": "Jerusalem",
+        "passage": "Acts 1:4–8",
+        "question": "Which is closer to Jerusalem, Joppa or Damascus?",
+        "study": "The directions begin with waiting in Jerusalem. Ask a new reader why a movement with such a wide horizon starts with staying put.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/jerusalem-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.313,
+          33.519
+        ]
+      },
+      "properties": {
+        "name": "Damascus",
+        "passage": "Acts 9:1–9",
+        "question": "Which is closer to Damascus, Tarsus or Caesarea?",
+        "study": "Saul enters Damascus needing someone to lead him. In a mentoring pair, trade roles and let the learner describe the next step.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/damascus-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.75,
+          32.054
+        ]
+      },
+      "properties": {
+        "name": "Joppa",
+        "passage": "Acts 9:36–43",
+        "question": "Which is closer to Joppa, Damascus or Caesarea?",
+        "study": "The visitors sent to Peter want him to come without delay. Read on through Acts 10:8 to spot another urgent invitation at this same port.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/joppa-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.892,
+          32.5
+        ]
+      },
+      "properties": {
+        "name": "Caesarea",
+        "passage": "Acts 10:1–8",
+        "question": "Which is closer to Caesarea, Damascus or Jerusalem?",
+        "study": "Cornelius chooses two servants and a soldier. Before your team reads the next scene, decide which coastal town the messengers need.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/caesarea-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.892,
+          36.918
+        ]
+      },
+      "properties": {
+        "name": "Tarsus",
+        "passage": "Acts 11:25–26",
+        "question": "Which is closer to Tarsus, Salamis or Perga?",
+        "study": "Barnabas goes looking for Saul. Ask a volunteer coordinator which missing skill would justify a special trip this week.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/tarsus-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.908,
+          35.177
+        ]
+      },
+      "properties": {
+        "name": "Salamis",
+        "passage": "Acts 13:4–5",
+        "question": "Which is closer to Salamis, Paphos or Tarsus?",
+        "study": "John helps the travelers here. Before following them across Cyprus, let your youngest group member find the first job the passage names.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/salamis-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4,
+          34.754
+        ]
+      },
+      "properties": {
+        "name": "Paphos",
+        "passage": "Acts 13:6–12",
+        "question": "Which is closer to Paphos, Perga or Joppa?",
+        "study": "The party crosses an island before setting sail again. Sketch the coast you would leave from and check the next port in Acts 13:13.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/paphos-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.905,
+          37.005
+        ]
+      },
+      "properties": {
+        "name": "Perga",
+        "passage": "Acts 13:13–14",
+        "question": "Which is closer to Perga, Ephesus or Troas?",
+        "study": "One companion turns back. Ask two friends to follow the separate destinations in the text and explain where the group divides.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/perga-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.081,
+          39.507
+        ]
+      },
+      "properties": {
+        "name": "Troas",
+        "passage": "Acts 16:8–11",
+        "question": "Which is closer to Troas, Philippi or Miletus?",
+        "study": "A vision points across the water. Find Macedonia before reading verse 11, then name the island where the crossing pauses.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/troas-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.286,
+          41.012
+        ]
+      },
+      "properties": {
+        "name": "Philippi",
+        "passage": "Acts 16:11–15",
+        "question": "Which is closer to Philippi, Thessalonica or Berea?",
+        "study": "A prayer gathering meets outside the gate. Talk with a host about what changes when the meeting moves from a public bank to a home.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/philippi-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.932,
+          40.632
+        ]
+      },
+      "properties": {
+        "name": "Thessalonica",
+        "passage": "Acts 17:1–4",
+        "question": "Which is closer to Thessalonica, Troas or Berea?",
+        "study": "Three Sabbaths fit into a few lines. Have a shift worker mark three consecutive weekends and compare the span with a single travel day.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/thessalonica-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2,
+          40.517
+        ]
+      },
+      "properties": {
+        "name": "Berea",
+        "passage": "Acts 17:10–12",
+        "question": "Which is closer to Berea, Athens or Philippi?",
+        "study": "The trip begins at night. Pair up and check the departure city in verse 10 before debating why the travelers left.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/berea-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.733,
+          37.983
+        ]
+      },
+      "properties": {
+        "name": "Athens",
+        "passage": "Acts 17:16–23",
+        "question": "Which is closer to Athens, Corinth or Ephesus?",
+        "study": "Paul spends time looking around while he waits. Take a minute before your next meeting to notice something the room tells you about its occupants.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/athens-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.878,
+          37.906
+        ]
+      },
+      "properties": {
+        "name": "Corinth",
+        "passage": "Acts 18:1–4",
+        "question": "Which is closer to Corinth, Miletus or Troas?",
+        "study": "A shared occupation makes a place to stay possible. Ask a tradesman to introduce the two workers Paul meets by name.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/corinth-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.368,
+          37.953
+        ]
+      },
+      "properties": {
+        "name": "Ephesus",
+        "passage": "Acts 19:1–10",
+        "question": "Which is closer to Ephesus, Troas or Athens?",
+        "study": "The teaching venue changes. Give the group two minutes to find both locations and compare how long Paul teaches in each.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/ephesus-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3,
+          37.5
+        ]
+      },
+      "properties": {
+        "name": "Miletus",
+        "passage": "Acts 20:15–18",
+        "question": "Which is closer to Miletus, Perga or Corinth?",
+        "study": "Paul calls for the elders instead of going to their city. Mark Ephesus on a map and explain the time pressure in Acts 20:16.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/miletus-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.295,
+          37.068
+        ]
+      },
+      "properties": {
+        "name": "Syracuse",
+        "passage": "Acts 28:11–13",
+        "question": "Which is closer to Syracuse, Rome or Corinth?",
+        "study": "The ship pauses for three days. Ask a sailor to trace the next two ports using the wind clue in verse 13.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/syracuse-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.483,
+          41.9
+        ]
+      },
+      "properties": {
+        "name": "Rome",
+        "passage": "Acts 28:14–16",
+        "question": "Which is closer to Rome, Athens or Berea?",
+        "study": "Friends walk out to meet a prisoner. Pick one place where you could meet a friend before a difficult appointment this week.",
+        "check": "https://funappsworld.github.io/pocket-field-tools/acts-map/rome-in-acts.html?via=gis#miles",
+        "credit": "Approximate points adapted from OpenBible.info via Theographic, CC BY 4.0. https://www.openbible.info/geo/ https://github.com/robertrouse/theographic-bible-metadata https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ]
+}

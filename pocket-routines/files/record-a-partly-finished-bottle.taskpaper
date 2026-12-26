@@ -1,0 +1,6 @@
+Record a partly finished bottle:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=taskpaper#record-a-partly-finished-bottle
+	- Read the starting amount on the bottle.
+	- Read the remaining amount before refilling it.
+	- Subtract the remaining volume from the starting volume.
+	- Record that difference separately from full refills.

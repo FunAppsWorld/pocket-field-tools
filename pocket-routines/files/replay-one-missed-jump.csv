@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Replay one missed jump,,,,,,,,,,,,
+task,Pause at the last safe ledge.,,4,1,,,,,,,,,
+task,"Name what missed: takeoff, direction or distance.",,4,1,,,,,,,,,
+task,Repeat from that ledge with one change.,,4,1,,,,,,,,,
+task,Keep the new cue only if the landing improves.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/games.html?via=todoist#replay-one-missed-jump,4,1,,,,,,,,,

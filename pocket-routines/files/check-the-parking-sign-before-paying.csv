@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Check the parking sign before paying,,,,,,,,,,,,
+task,Match the bay number to the nearest sign.,,4,1,,,,,,,,,
+task,Read the hours that apply today.,,4,1,,,,,,,,,
+task,Compare the maximum stay with your return time.,,4,1,,,,,,,,,
+task,Keep the payment confirmation with the bay number.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#check-the-parking-sign-before-paying,4,1,,,,,,,,,

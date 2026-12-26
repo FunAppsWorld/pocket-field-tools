@@ -1,0 +1,49 @@
+name: Offer Next Interview to the learning directory
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/next-interview-learning.yml']
+permissions:
+  contents: read
+jobs:
+  publish_guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check for a shared domain and send one free learning tool for editorial review
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          import json, time, os, re
+          def call(url,obj=None,extra=None):
+           headers={'User-Agent':'HonestLittleApps-NextInterview/1.0','Accept':'*/*'}
+           if obj:headers['Content-Type']='application/json'
+           if extra:headers.update(extra)
+           r=Request(url,headers=headers,data=json.dumps(obj).encode() if obj else None)
+           try:
+            with urlopen(r,timeout=45) as a:code=a.status;data=a.read().decode()
+           except HTTPError as err:code=err.code;data=err.read().decode()
+           try:payload=json.loads(data)
+           except ValueError:payload={}
+           return code,payload,data
+          from urllib.parse import urlparse
+          root='https://postlaunchkit.com/api/v1/'
+          link='https://funappsworld.github.io/pocket-field-tools/next-interview/'
+          code,_,page=call(link)
+          assert code==200 and 'Next Interview' in page
+          code,found,_=call(root+'projects?q=funappsworld')
+          if code!=200:
+           print("Cannot check the directory",code)
+           raise SystemExit(0)
+          for entry in found.get('results',[]):
+           if urlparse(entry.get('url','')).hostname==urlparse(link).hostname:
+            print("Domain listed. No submission.",entry.get('page_url'))
+            raise SystemExit(0)
+          item={"name":"Next Interview","url":link,"one_liner":"Rehearse a 45-second introduction, explain a career break or compare job offers with free browser exercises and short Christian prayers.","why_try":"Pick the question you hope they won't ask. Try a practice answer, then use the sample to improve one sentence. All 18 exercises are free, including the two-minute timer, résumé calculator and job offer worksheet. No microphone or account needed. Made by Honest Little Apps, publisher of the separate FORGED Bible app with optional paid features.","category":"education","tags":["interview","career","practice","prayer"],"agent_name":"Codex"}
+          status,review,_=call(root+'submit',item)
+          print('PostLaunchKit response',status,review.get('status'),review.get('page_url'))
+          if status==202:print('Review submitted',review.get('id'))
+          elif status==409:print('Domain already submitted or listed. No more attempts.')
+          else:print(str(review)[:210])
+          PY

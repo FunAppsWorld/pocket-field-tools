@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-27@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:John at the empty tomb - John 20:1–10
+TRANSP:TRANSPARENT
+DESCRIPTION:Why mention who ran faster?\nhttps://funappswo
+ rld.github.io/pocket-field-tools/evening-light/witness.htm
+ l?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/witness.html?via=calendar
+END:VEVENT
+END:VCALENDAR

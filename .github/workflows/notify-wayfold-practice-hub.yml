@@ -1,0 +1,71 @@
+name: Verify Wayfold practice hub and notify IndexNow
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'practice-shelf/wayfold.html'
+      - '.github/workflows/notify-wayfold-practice-hub.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wayfold-practice-hub-indexnow
+  cancel-in-progress: false
+
+jobs:
+  verify-and-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify the public Wayfold handoff and notify IndexNow
+        shell: python
+        run: |
+          import json
+          import time
+          from urllib.request import Request, urlopen
+
+          base = "https://funappsworld.github.io/pocket-field-tools/"
+          page = base + "practice-shelf/wayfold.html"
+          key = "22951b62ae5d49c39eaec1f664625328"
+          key_location = base + key + ".txt"
+
+          def fetch(url):
+              request = Request(url, headers={"User-Agent": "FunAppsWorld-publisher"})
+              with urlopen(request, timeout=30) as response:
+                  assert response.status == 200, (url, response.status)
+                  return response.read().decode("utf-8")
+
+          for attempt in range(7):
+              try:
+                  html = fetch(page)
+                  assert 'id="continue-in-wayfold"' in html
+                  assert "/id6820304462" in html
+                  assert "wayfold-practice-hub-us" in html
+                  assert "wayfold-practice-hub-ca" in html
+                  break
+              except Exception:
+                  if attempt == 6:
+                      raise
+                  time.sleep(12)
+
+          assert fetch(key_location).strip() == key
+          payload = json.dumps({
+              "host": "funappsworld.github.io",
+              "key": key,
+              "keyLocation": key_location,
+              "urlList": [page]
+          }).encode("utf-8")
+          request = Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={
+                  "Content-Type": "application/json; charset=utf-8",
+                  "User-Agent": "FunAppsWorld-publisher"
+              }
+          )
+          with urlopen(request, timeout=30) as response:
+              assert response.status in (200, 202)
+              print("IndexNow HTTP " + str(response.status) + " for the verified Wayfold practice hub.")

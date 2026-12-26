@@ -1,0 +1,2 @@
+# FORGED • Credits Roll • 17 December 2026
+New credits-roll/ Christmas movie discussion guides for adults, dads and church film groups. Original prompts, no film assets. Partner tools use only issued InfluTo links. Reserve movie, holiday film and faith-and-film submissions subject to invitations and recipient checks. Keep contacts private. Separate Apple campaign fgCredits and publisher sources. Measure actual first-time downloads from Dec 18 onward. No adjustments to subscription or partner terms.

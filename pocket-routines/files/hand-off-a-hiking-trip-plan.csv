@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Hand off a hiking trip plan,,,,,,,,,,,,
+task,Name the trailhead and route you expect to use.,,4,1,,,,,,,,,
+task,Tell a trusted contact your expected return time and time zone.,,4,1,,,,,,,,,
+task,Agree what they should do if you miss check-in.,,4,1,,,,,,,,,
+task,"When you return, contact that person and close the plan.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#hand-off-a-hiking-trip-plan,4,1,,,,,,,,,

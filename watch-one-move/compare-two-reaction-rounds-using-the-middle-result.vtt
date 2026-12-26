@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Three practice times are 360, 280 and 300 milliseconds. Which is the middle time once sorted?
+
+00:00:06.000 --> 00:00:09.500
+280 ms / 300 ms
+
+00:00:09.500 --> 00:00:15.500
+The median is 300 milliseconds.
+
+00:00:15.500 --> 00:00:21.000
+Sort the three times before taking the middle result.
+
+00:00:21.000 --> 00:00:28.000
+SkillArena: Focus Training. Play four quick skill challenges and try to beat your personal best.

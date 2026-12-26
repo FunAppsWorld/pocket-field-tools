@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Gather examples of kindness for a group,,,,,,,,,,,,
+task,Give the group one minute to recall a specific act.,,4,1,,,,,,,,,
+task,Ask each person to describe the action without naming the recipient.,,4,1,,,,,,,,,
+task,Choose one act the group can repeat this week.,,4,1,,,,,,,,,
+task,"At the next meeting, ask how it went.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#gather-examples-of-kindness-for-a-group,4,1,,,,,,,,,

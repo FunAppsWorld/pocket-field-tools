@@ -1,0 +1,4 @@
+In a challenge where a shorter time wins, your best is 0.72 seconds. A new round takes 690 milliseconds. Did you beat the best, and by how much?	Yes, by 30 milliseconds. Convert 0.72 seconds to 720 milliseconds and subtract 690.
+A round awards 2 points for a hit and subtracts 1 for a miss. You record 8 hits and 3 misses. What is the score?	13 points: 8 × 2 − 3 = 13.
+Two same-length rounds each have 15 attempts. You miss four in round one and two in round two. How many more hits did you score in the second?	Two more hits. The totals are 11 and 13, respectively.
+A target score must be strictly greater than 40 to set a new best. Your next three scores are 38, 40 and 41. Which earns the first new best?	41. A score of 40 ties the existing best; the rule requires a higher score.

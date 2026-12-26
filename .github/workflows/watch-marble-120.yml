@@ -1,0 +1,47 @@
+name: Verify 120 marble drop playback and search submission
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/watch-marble-120.yml']
+permissions:
+  contents: read
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 11
+    steps:
+      - name: Match public player, captions, poster and full movie to the release
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          import json,time,os,hashlib
+          root="https://funappsworld.github.io/pocket-field-tools/"
+          parent=root+'before-the-scroll/'
+          u=parent+'marble-drop/'
+          query='?version='+os.environ['GITHUB_SHA'][:10]
+          def get(url):
+            with urlopen(Request(url,headers={'User-Agent':'HonestLittleApps-PublicationCheck'}),timeout=20) as r:
+              assert r.geturl()==url and r.status==200
+              return r.read()
+          for i in range(27):
+            try:
+              assert b'marble-drop/' in get(parent+query)
+              assert b'marble-drop/' in get(parent+'sitemap.xml'+query)
+              assert b'fgMarble120' in get(u+query)
+              break
+            except Exception as ex:
+              print('Waiting for Pages',str(ex)[:50],flush=True)
+              time.sleep(16)
+          else:raise RuntimeError('Publication pending')
+          for path,digest in {'':'7b103179a18079617ee2004a274292458559636a3b334bf0f2ddaeb8ca43b333','captions.vtt':'16ac699e0c4e90ce4816d4baa97e521dffedb9f15894d5cb48a23ed5a18d9af1','poster.jpg':'9dcb5255dabaeb3296ff3b8f13c64f390e1625805e3db393c8c6e1c4c172bdae','play.mp4':'ef84e6f97871954b33e63048107f067916b10fb70ce1ac189be1bb9c0e24f8a7'}.items():
+            body=get(u+path)
+            assert hashlib.sha256(body).hexdigest()==digest
+            print('Matched',u+path,len(body),flush=True)
+          key='22951b62ae5d49c39eaec1f664625328'
+          loc=root+key+'.txt'
+          assert get(loc).decode().strip()==key
+          req=Request('https://api.indexnow.org/indexnow',data=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=loc,urlList=[u])).encode(),headers={'Content-Type':'application/json; charset=utf-8','User-Agent':'HonestLittleApps-Publisher'})
+          with urlopen(req,timeout=25) as r:
+            print('IndexNow HTTP',r.status,u)
+            assert r.status in (200,202)
+          PY

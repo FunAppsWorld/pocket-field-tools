@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Run a short phonics word chain,,,,,,,,,,,,
+task,"Start with a word the learner can sound out, such as map.",,4,1,,,,,,,,,
+task,Change the first sound to make tap.,,4,1,,,,,,,,,
+task,Change only the last sound to make tan.,,4,1,,,,,,,,,
+task,Read all three words aloud and identify each change.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#run-a-short-phonics-word-chain,4,1,,,,,,,,,

@@ -1,0 +1,5 @@
+# FORGED · When the room goes quiet · 2026-12-16
+
+Reserve quiet-room/ for 18 hands-on group studies through Galatians, Ephesians and 1 Timothy, separate partner activities and shareable group screens. Use the existing InfluTo program. No new commercial terms. Reserve new program submissions at Afftrend, AffiliatesML, AffiliateMarketer.io, ClicksAffiliate, AffiliateOffers, AffiDex and AffiliateProgramsDir unless a prior submission or restriction is found. No repeat submissions. Use public pages and free editorial options only.
+
+Compare first-time Apple downloads from fgRoomStudy, fgRoomGroup and fgRoomPin against prior group links after 14–28 days. New URLs have no prior exposure, historical app denominator unavailable. Look for 5 attributable first-time downloads and a paid conversion before scaling. Review delivery Dec 18, traffic Dec 23, paid results Dec 30–Jan 13. Missing data stays unknown.

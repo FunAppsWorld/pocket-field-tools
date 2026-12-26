@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Close the loop after a group hike,,,,,,,,,,,,
+task,Check that everyone in the group has returned.,,4,1,,,,,,,,,
+task,Tell the designated contact the trip is complete.,,4,1,,,,,,,,,
+task,Confirm they received the update.,,4,1,,,,,,,,,
+task,Remove or mark complete any trip-specific follow-up.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#close-the-loop-after-a-group-hike,4,1,,,,,,,,,

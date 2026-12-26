@@ -1,0 +1,154 @@
+#ticket|The ticket office|The lock has gone green. Ada opens the cash drawer with a teaspoon. Under the till lie seven papers and a curl of old ship paint.|K|Ada scrapes the back of the till. Under the green is a black K. “They paid for this counter with the ferry's old stern boards.”
+@6830919010|The meter with a bent hand|Somebody paid for a horse and cart to wait on the quay.
+A copper buys 12 minutes. Two went in at 8:41. When did the cart's time run out?|9:05|9:17|Twenty-four minutes after 8:41 is 9:05. The third copper is still in Ada's hand.
+The cart moved from bay B6 to B9. An invoice still says B6. Which mark belongs on the driver's return slip?|B9|B6|The slip has to get the driver back to where the cart is now.
+@6830901901|Two clocks and a gull|The clock across the water runs three hours ahead of the harbour clock.
+Ada calls at harbour 7:15 in the morning. What does the far clock show?|10:15 in the morning|4:15 in the morning|Go forward three hours to reach the other shore's clock.
+The far operator goes off duty at midnight there. Which harbour call catches her: 8:45 or 9:15 that evening?|8:45|9:15|The calls arrive at 11:45 p.m. and 12:15 a.m. Only the first beats midnight.
+@6800187784|The barber's blue pencil|The ferry barber leaves a ten-minute gap after each shave.
+A shave beginning at 2:05 lasts 25 minutes. When can the next customer sit down?|2:40|2:30|The shave ends at 2:30. The barber still has to clean the chair.
+“Move my Thursday shave to Friday, same time.” Which ledger change avoids reserving two seats?|Move Thursday's entry|Add a second entry|The customer wants one shave. Replacing the old booking frees Thursday.
+@6798048163|Pay envelope No. 4|The porter has kept his time slips folded inside his cap.
+He worked from 8:50 to 12:20 with no break. The slip says three hours. How much is missing?|30 minutes|20 minutes|Noon is three hours and ten minutes after 8:50. Another twenty makes three and a half hours.
+A second shift ran from 11:40 p.m. to 12:10 a.m. How many minutes belong to the date the shift began?|20|30|Twenty minutes come before midnight. The final ten fall on the next date.
+@6796729890|A painter's yellow bill|A painter wants to know who ordered the yellow stripe over the old name.
+The job used two tins at 8 crowns and a brush at 3. What did the materials cost?|19 crowns|22 crowns|Two tins cost 16. The single brush brings the bill to 19.
+A different job costs the painter 30 crowns. She wants to keep a quarter of the selling price. Which quote works?|40 crowns|37½ crowns|At 40 crowns she keeps 10. Ten is one quarter of the selling price.
+@6787559121|The reading-room renewal|A recurring charge has kept the ferry's newspaper arriving at an empty pier.
+A four-crown charge runs every month. How much leaves the till over three months?|12 crowns|16 crowns|Three charges of four crowns total twelve.
+A receipt shows the paper is paid through Friday. A note says “renew on Saturday.” Which date is the next payment?|Saturday|Friday|Friday is the last day already covered. The renewal is a separate event.
+@6787609925|The ticket stamper|Ada's hand press squeaks on every sixth ticket.
+It stamps three tickets each minute. The line needs twelve. How long will the press take?|4 minutes|3 minutes|Four runs of three stamps fill all twelve requests.
+A foot pedal costs eight tokens and saves two tokens per crossing. On which crossing does it pay for itself?|Fourth|Sixth|Four crossings save eight tokens, exactly the purchase price.
+#engine|The engine flat|Down the ladder, Len has made a table out of an old hatch. Seven little mechanisms sit under a cloth. Every one once belonged to the same boat.|E|Len rubs a thumb over the hatch rim. A painted E appears between two bolt holes. “That's her second letter. My father sawed the board himself.”
+@6787641780|The upside-down trolley|A toy trolley runs on either face of a rail. Pulling its brass bead flips it.
+The trolley starts underneath. Pull the bead twice. Which face is it on?|Underneath|On top|One flip takes it up. The second puts it back under the rail.
+A block closes the top rail at the first post and the bottom at the second. Which order gets through?|Bottom then top|Top then bottom|At each post the trolley must take the face opposite the block.
+@6825758988|The gecko cast|A little stage gecko leaves its paper skin exactly where it sheds.
+The gap is two squares wide. A skin stays on the first square as a step. Which square still needs crossing?|The second|The first|The skin supports the first square. The far square remains open water.
+The gecko sheds before the red ledge, then climbs. Which ledge holds the old skin?|The ledge below|The red ledge|The skin stays at the shedding point and the gecko moves on.
+@6819705249|The iron gate model|Len sets a loose washer at the north tip of a gate. The hinge is in the middle.
+The tip turns a quarter-turn clockwise from north. Which way does the washer travel around the hinge?|Toward east|Toward west|On a clock face the movement is from twelve toward three.
+The washer must move west from north this time. Which turn should Len choose?|A quarter-turn left|A quarter-turn right|A left turn carries the north-pointing arm toward the west.
+@6819697945|Rain in a biscuit tin|Tilt Len's tin and a marble rolls toward the lower edge.
+The east rim sits on a book. The west rim touches the table. Which gutter catches the marble?|West|East|The book lifts the east rim, leaving the west gutter lower.
+Rain drops Lane A's shutter. Sun drops Lane B's shutter. The lamp switches from sun to rain. Which lane is open now?|Lane B|Lane A|Rain closes A. The other shutter lifts.
+@6829238551|Two lead islands|A hinged strip transfers just one brass bead between the islands.
+Left holds five and right holds one. Both labels ask for three. How many beads must move right?|Two|Three|Moving two leaves three on the left and makes three on the right.
+Now the islands hold two and four. Could both finish with four by moving beads alone?|No|Yes|There are six beads. Two groups of four would require eight.
+@6829816144|The chalk path|A square tray has four tiles: A B on top, C D below. A chalk line may only cross a shared side.
+From A, which is a legal first move: B or D?|B|D|B shares an edge with A. D touches it at a corner.
+Len has traced A to B to D. Which tile completes the tray without crossing an old mark?|C|A|C is the only unvisited tile, and D shares its left edge with C.
+@6817125699|The two brass pans|Len needs two pans to weigh exactly ten buttons apiece.
+One pan holds six. Which little bag should go on it: four or five?|Four|Five|Six and four make ten. Five would tip the pan to eleven.
+The other pan holds seven. The loose bags are one, two and four. Which pair finishes it?|One and two|One and four|Seven needs three more. The one- and two-button bags supply it.
+#wireless|The wireless cabin|Ruth keeps the wireless tuned to the empty landing. Tonight it answers. Somebody across the water is also looking for the missing ferry.|S|Ruth lifts the receiver cord. An S is scratched into its copper reel. The far operator hears her laugh and asks her to spell it twice.
+@6824098747|The corrected message|Ruth's first transcript reads “East pier, nine bells.” The next line is smudged.
+“East pier at nine—sorry, west pier, still nine.” Which entry actually changed?|The pier|The time|The speaker replaced east with west and kept nine.
+“Wait for Bell, the porter. Don't wait for the bell.” Who starts the loading?|The porter|The bell keeper ringing once|The speaker names a person and rules out the sound.
+@6832183767|The sticky middle key|Three keys play C, E and G in order. The middle one has been filed down a semitone.
+Which note has changed?|E|G|E is the middle key in the given order. The other two keys are untouched.
+Ruth plays a low note, a higher one, then exactly the first note again. Which shape did she draw?|Up then down|Up then level|Ending where she began requires a descent from the second note.
+@6826991814|The punched roll|A paper roll moves one column with each tick. A hole plays a note and a blank stays silent.
+The roll reads hole, blank, hole, hole. How many notes does Ruth hear?|Three|Four|Only three columns have holes. A silent tick still takes time.
+Two holes sit above each other in one column. What happens as that column passes?|Two notes together|Two notes one tick apart|The reader reaches both holes at the same horizontal position.
+@6808798253|The operator's pockets|Ruth empties her pockets in order: key, plum, thimble, coin.
+Which object sat between the plum and the coin?|Thimble|Key|The thimble was third in a line of four.
+She puts them back in reverse. Which object goes in immediately after the thimble?|Plum|Coin|The new order is coin, thimble, plum, key.
+@6795311726|One crooked flag|Three signal strips hang from a hook. Two read red-blue-red. One reads red-red-blue.
+Where does the odd strip first disagree with the other two?|Second flag|Third flag|The first flag is red on every strip. Position two is the first difference.
+Ruth turns a red-blue-red strip end for end. Which colour is in the middle now?|Blue|Red|Reversing a three-flag strip leaves its centre in place.
+@6795713307|Best of three knocks|Ruth keeps only her quickest clean time for tapping a code.
+She records 9, 7 and 8 seconds, all clean. What goes on the card?|7 seconds|8 seconds|A smaller time wins. Seven was clean and quicker than eight or nine.
+Tomorrow she taps it in 6 seconds with a missed letter, then 8 seconds clean. Does her 7-second record stand?|It stands|Replace it with 6|A missed letter disqualifies the six-second run. Eight is slower than seven.
+@6795610975|The speaking hatch|A sliding cover opens for six minutes each time the operator winds the timer.
+Ruth opens it at 10:18. When does the spring close it?|10:24|10:26|Add the six minutes on the timer to eighteen minutes past.
+The clock reads 10:22. A caller wants three full minutes before the 10:24 closure. Is there time?|No, two remain|Yes, three remain|Only two minutes separate 10:22 and 10:24.
+#lounge|The passenger lounge|An old passenger named Kit has come back for a red mitten. Beneath the cushion where she lost it, somebody has stitched a letter into the seat.|T|Kit unpicks one loose stitch. The T underneath is in her mother's hand. “She sewed that cover on the boat the winter I was born.”
+@6806461390|Two theatre stubs|Kit offered a friend the matinee or the evening show. The answer says “the early one, if the boat is back.”
+Which seat can Kit tentatively hold?|Matinee|Evening|“The early one” selects the matinee. The boat condition still applies.
+The next note reads “The boat is back. Balcony, please.” Which detail has just been specified?|Where to sit|Which show|The early show was already chosen. Balcony settles the seat location.
+@6794421070|The cooling cup|Two passengers left a disagreement unfinished. One promised to come back to the table in twenty minutes.
+The note was written at 6:50. What time did it promise?|7:10|7:20|Ten minutes reach seven o'clock and ten more reach 7:10.
+A second note must honour the promise. Which line names an action the writer controls?|I'll be at the table at ten past.|You'll be calm at ten past.|The writer can return to the table. The other person's feelings are theirs.
+@6792827344|The waxed envelope|“For Kit, when the harbour clock next strikes twelve noon.” It is sealed Monday at 1 p.m.
+When should Kit break the seal?|Tuesday noon|Monday midnight|Monday noon has passed and midnight is not noon.
+A separate letter is sealed for “a week after Monday.” Which day of the week opens it?|Monday|Sunday|Seven days carry a weekday back to itself.
+@6830896466|A thought in the hatbox|Kit wrote “Ask the painter about the spare key at breakfast” and put the slip away for the night.
+Which part tells tomorrow's Kit when to act?|At breakfast|The spare key|Breakfast is the cue. The spare key is the subject.
+At breakfast the painter is away until noon. Which replacement keeps the next action concrete?|Ask the painter at noon.|Remember the whole thing.|The first note keeps both a person to ask and a time to ask.
+@6796299594|The steward's last round|Before bed, the steward winds the clock, folds the rugs, then puts out the lamp.
+The clock is wound and the lamp is still lit. Which job belongs between them?|Fold the rugs|Wind the clock again|The written order puts the rugs after the clock and before the lamp.
+His morning list says “open the hatch before coffee.” Which job must happen first?|Open the hatch|Make coffee|The word “before” fixes their order.
+@6794488304|The five-minute patch|A curtain ring has come loose. Kit has five minutes and the sewing box is shut.
+Which first step can she finish immediately?|Open the sewing box.|Replace every curtain.|Opening the box is one action that starts the repair.
+She starts the five-minute timer at 4:58. What time does it ring?|5:03|5:08|Two minutes take her to five, leaving three.
+@6792393696|The borrowed lamp oil|Cabin rules give each reader twenty minutes of lamplight tomorrow. Borrowed minutes come off that allowance.
+Kit borrows seven minutes tonight. How many remain tomorrow?|13|27|The borrowing rule subtracts seven from twenty.
+Another reader has thirteen minutes left and borrows four more from that balance. What remains?|9|17|Thirteen minus four leaves nine minutes.
+#mess|The crew mess|The cook has saved the last bowl for a deckhand who never signs her name. Seven objects on the table say more about her than a signature.|R|The cook rolls back the oilcloth. An R in old gold shines through a ring left by the sugar bowl. “She always sat right there.”
+@6826415429|Dinner at the little stove|There is one burner, cooked rice, peas and a clean frying pan. The oven is cold and its door is stuck.
+Which supper can the cook begin with the equipment in reach?|Rice and peas in the pan|A baked pie in the oven|The pan fits the working burner. The jammed oven cannot take the pie.
+Two sailors need one bowl each. A pan holds four bowls. How many portions can be kept for later after both eat?|Two|Three|Four portions minus two served leaves two.
+@6806471522|The dented water bottle|A blue bottle holds 400 mL when full; a red one holds 250 mL.
+The log records two full blue bottles. What volume is recorded?|800 mL|650 mL|Both entries used the 400 mL bottle.
+The steward entered a full red bottle twice for a single pour. What volume should be removed?|250 mL|500 mL|One entry was correct. Only the duplicated pour comes off the log.
+@6800233450|The chalked training rota|The cook's lifting club meets on Monday and Thursday. Each member marks their own attendance.
+The cook attended Monday and watched from the doorway Thursday. How many sessions did she complete?|One|Two|Only Monday has an attendance mark for the cook.
+A crate holds two 3 kg plates and a 2 kg bar. How heavy is the assembled bar?|8 kg|5 kg|Both plates and the bar count: three plus three plus two.
+@6796910918|The carbon-copy ledger|The ship's stores ledger records who reported each handoff. A carbon copy repeats a report without creating a second event.
+Two slips share the same stamped event number and reporter. How many distinct recorded handoffs are there?|One|Two|The shared event number identifies a single handoff copied onto two slips.
+One line has no signature. Which label preserves what the ledger actually shows?|Reporter unknown|Reported by the cook|An empty signature line cannot identify the reporter.
+@6814637835|The small green diary|Kit logged a headache on Tuesday and a quiet Thursday. Wednesday's page is blank.
+What can the steward copy for Wednesday?|No entry|No headache|A blank page records nothing about how Wednesday felt.
+Kit adds “started after lunch, lasted until tea.” Which useful detail is still unspecified?|Exact clock times|Whether it followed lunch|The note gives two meal markers without putting a number on the clock.
+@6819135509|The anatomy lantern|A teaching lantern shows a skull above a rib cage. The labels have fallen into the tray.
+Which label belongs on the bones around the chest?|Rib cage|Skull|The cage of ribs forms the bony outline shown around the chest.
+A second slide labels the joint between the upper arm and forearm. Which label fits?|Elbow|Wrist|The elbow joins the upper arm and forearm. The wrist sits at the hand end.
+@6787461078|The biscuit habit|Len recorded “saw the blue tin, wanted a biscuit, walked out to the deck.”
+Which detail came before the urge?|Seeing the blue tin|Walking onto the deck|The written order places the tin first and the walk after the urge.
+A second entry reads “wanted a biscuit” and ends there. What can the cook conclude?|The urge was recorded.|Len ate the biscuit.|The second line describes a feeling. It says nothing about what Len did next.
+#shore|The shore office|Across the gangplank, the night clerk knows a ferry by the people it brings back. Her bottom drawer smells of wet wool and old varnish.|E|The drawer jams on an enamel E. The clerk sets it on the counter beside the earlier rubbings. Two Es, and they have different screw holes.
+@6819138224|The return card|A walker left a card: “Out by Birch Path. Turn at noon. Expected at the quay at two.”
+Which time belongs in the turnaround box?|Noon|Two o'clock|Noon is the point for turning. Two is the expected return.
+A new note changes the return to three and keeps the same path. Which field needs updating?|Expected return|Outbound route|The time changed. Birch Path remains the named route.
+@6806044403|The shadow post|The old camera faces west. A chart puts sunset at 6:12. The photographer wants to set up 20 minutes earlier.
+What time should the camera be ready?|5:52|6:32|Count twenty minutes back from 6:12.
+A second chart also says 6:12, but it is dated a month earlier. Which sheet is the better record for tonight?|The sheet dated today|The older one with the same time|The current date matches the crossing. A coincidentally equal time does not establish the same date.
+@6818795908|The two launch dates|A handwritten launch log is dated 1908. A 1938 postcard says “launched twenty years ago.”
+Which item records the event in its own year?|The 1908 log|The 1938 postcard|The postcard is a later recollection. The log carries the date of the launch being investigated.
+A repair receipt is dated 1911, a repaint invoice 1914 and a sale notice 1912. Which came immediately after the repair?|The sale notice|The repaint invoice|Ordering the three dates gives 1911, 1912, 1914.
+@6820106548|The wrong cupboard|Two cabins have green cupboards. The repair photo shows a cracked hinge and the brass number 4.
+Which detail separates this cupboard from the other green one?|Cabin number 4|The green paint|Both cupboards are green. Only the photographed one is identified as cabin four.
+A later photo shows the replacement hinge fitted. Which label distinguishes that picture from the first?|After repair|Second green cupboard|The later photo shows the completed repair on the same cupboard.
+@6792019825|The shore contact card|The office card names May at the harbour desk as the first contact and Len as the backup.
+May answers the first call. Which name goes beside “reached”?|May|Len|May actually answered. Len is listed only as the alternate.
+The typewritten card says “old desk 14”; a signed correction says “desk 41, effective today.” Which number should be copied onto today's card?|41|14|The dated correction supersedes the old entry.
+@6823844166|The borrowed bunting|Kit borrowed bunting from Ada, who then borrowed ribbon from the baker. The baker had no ribbon for a cake box.
+What kicked off this chain of favours?|Kit borrowing bunting|The cake box arriving|The shortage appears at the end. Kit's request came first.
+Ada finds her own bunting before she borrows ribbon. Which later event loses its stated cause?|The baker running short of ribbon|Kit asking for bunting|Ada no longer needs the baker's ribbon. Kit's original request already happened.
+@6823566932|The grove in the window|Two clockwork hatchlings live in boxes, one beside a bell and one beside a lamp.
+The clerk swaps only the bell for a whistle. Which box has changed?|The bell box|The lamp box|The lamp stayed where it was. Only the sound in the first box changed.
+Both hatchlings next move to larger boxes and receive different food. Can a new habit be pinned on box size alone?|No, two things changed.|Yes, the boxes were bigger.|Food changed too. Either change could matter.
+#reading|The reading room|In the chapel's lending room, a shelf leans a little toward the water. Seven bookmarks have been left where the old ferry crew stopped reading.|L|A brass L drops out of the dictionary. The librarian was saving it for the day someone came to ask the boat's name. She presses it into your hand.
+@6826941663|The pencilled itinerary|A Bible atlas bookmark lists three stops in order: Nazareth, Cana, Capernaum.
+Which stop is between the other two on this bookmark?|Cana|Nazareth|Cana is the second stop in the written list.
+Read the same bookmark backwards. Where does the reader finish?|Nazareth|Capernaum|The first stop in the original order becomes the last on the return.
+@6821770165|The quiz master's slips|The quiz master has sorted three slips into a round: a name, a place, then an object.
+The slips read Ruth, Bethlehem and a cord. Which slip belongs second?|Bethlehem|A cord|The round asks for a place in its second slot.
+A pencilled answer says “Bethlehem” but the question asks “Who?” What needs checking first?|The kind of answer requested|The order of letters in Bethlehem|The word names a place. The question calls for a person.
+@6820304462|The verse finder|A reader notes chapter 3, verses 2 through 5. Her answer cites chapter 3, verse 4.
+Does the cited verse fall inside the passage?|Yes|No|Four lies between two and five in the same chapter.
+Another answer points to chapter 4, verse 3. Which part of the reference changed from chapter 3, verse 3?|Chapter|Verse|The verse number stays three while the chapter moves from three to four.
+@6820775927|The borrowed coat|In the librarian's little story, Kit promises to return a borrowed coat before rain and hangs it beside the door.
+Which detail turns her intention into a deadline?|Before rain|Beside the door|The first phrase tells her when it is due. The second tells her where it is.
+Rain is already on the glass. Which action fulfils Kit's promise most directly?|Take the coat back now.|Write a second reminder.|The promise was to return the coat. A reminder by itself leaves it on the peg.
+@6820778195|The patience bookmark|A group chose patience for the crossing. Their rule is “let each speaker finish.”
+Ada pauses halfway through a sentence to find her place. Which action follows the group's rule?|Wait for Ada to finish.|Supply the rest for her.|A pause does not mean Ada has finished speaking.
+At the end the group wants a concrete example from the meeting. Which note gives one?|Kit waited through Ada's pause.|Patience matters to everyone.|The first line names something someone did at this meeting.
+@6794772046|Ten minutes at the shelf|The deckhand reserved ten minutes before duty for reading. Her watch starts at 7:47.
+When does the reading slot end?|7:57|8:07|Add ten to forty-seven minutes past the hour.
+The reading took six minutes. How much of the same slot remains for writing one reflection?|4 minutes|6 minutes|Ten minutes in the slot minus six spent reading leaves four.
+@6788619891|Six fares for the library cat|The children's slate shows two rows of three paper fares. A cat has put its paw over one row.
+How many fares are in the two full rows together?|Six|Five|Two groups of three make six, even with one group hidden.
+The children give one fare away and split the remaining five between two envelopes as evenly as possible. How many go in the fuller envelope?|Three|Four|A split of three and two differs by one. Four and one would differ by three.

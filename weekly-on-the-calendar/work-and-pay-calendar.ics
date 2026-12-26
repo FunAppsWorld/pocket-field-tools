@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//A Little Every Week//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Work and pay
+BEGIN:VEVENT
+UID:work-and-pay-calendar-6800187784@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:Find the moment a proposed booking becomes confirmed
+DESCRIPTION:Draft the preparation timeline and leave space for the customer
+ ’s reply.\nOpen the free activity and related iPhone app:\nhttps://funap
+ psworld.github.io/pocket-field-tools/weekly-on-the-calendar/work-and-pay-c
+ alendar.html?via=ics#app-6800187784
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/work-and-pay-calendar.html?via=ics#app-6800187784
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+BEGIN:VEVENT
+UID:work-and-pay-calendar-6798048163@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:Find out which shift pays more after the break
+DESCRIPTION:Enter both options and compare paid time\, then look at the dif
+ ference.\nOpen the free activity and related iPhone app:\nhttps://funappsw
+ orld.github.io/pocket-field-tools/weekly-on-the-calendar/work-and-pay-cale
+ ndar.html?via=ics#app-6798048163
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/work-and-pay-calendar.html?via=ics#app-6798048163
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+BEGIN:VEVENT
+UID:work-and-pay-calendar-6796729890@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Find the cost one quote forgot
+DESCRIPTION:Split labour\, materials\, and the trip cost before you decide 
+ what the job should cover.\nOpen the free activity and related iPhone app:
+ \nhttps://funappsworld.github.io/pocket-field-tools/weekly-on-the-calendar
+ /work-and-pay-calendar.html?via=ics#app-6796729890
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/work-and-pay-calendar.html?via=ics#app-6796729890
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+BEGIN:VEVENT
+UID:work-and-pay-calendar-6787559121@funappsworld.github.io
+DTSTAMP:20261130T010000Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Find the subscription that renews first
+DESCRIPTION:Arrange three fictional dates and decide which renewal to revie
+ w this week.\nOpen the free activity and related iPhone app:\nhttps://funa
+ ppsworld.github.io/pocket-field-tools/weekly-on-the-calendar/work-and-pay-
+ calendar.html?via=ics#app-6787559121
+URL:https://funappsworld.github.io/pocket-field-tools/weekly-on-the-calenda
+ r/work-and-pay-calendar.html?via=ics#app-6787559121
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;INTERVAL=4
+END:VEVENT
+END:VCALENDAR

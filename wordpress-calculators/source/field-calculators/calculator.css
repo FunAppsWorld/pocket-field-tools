@@ -1,0 +1,19 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+.hla-fc{box-sizing:border-box;max-width:48rem;margin:1.75em 0;padding:clamp(1rem,3vw,1.8rem);border:1px solid #b7c6bd;border-top:5px solid #27694f;border-radius:.65rem;background:#fff;color:#172d24;line-height:1.55}
+.hla-fc h3{margin:0;color:inherit;font:inherit;font-size:clamp(1.4rem,3vw,1.8rem);font-weight:700;line-height:1.17}
+.hla-fc p{margin:.7rem 0}
+.hla-fc a{color:#145c41;text-decoration:underline;text-underline-offset:.15em;font-weight:600}
+.hla-fc :focus-visible{outline:3px solid #2162a6;outline-offset:3px}
+.hla-fc-example{margin:1rem 0;padding:.85rem 1rem;background:#edf4ee;border-radius:.4rem}
+.hla-fc-example dl{margin:.45rem 0 .7rem}
+.hla-fc-example dl div{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid #ccd9cf;padding:.2rem 0}
+.hla-fc-example dt,.hla-fc-example dd{margin:0}
+.hla-fc-example dd,.hla-fc-value output{font-variant-numeric:tabular-nums}
+.hla-fc-example p{margin:.45rem 0 0}
+.hla-fc-inputs[hidden]{display:none!important}
+.hla-fc-inputs summary{cursor:pointer;color:#145c41;font-weight:700;padding:.45rem 0}
+.hla-fc-inputs label{display:block;margin:.7rem 0}
+.hla-fc-inputs input{display:block;box-sizing:border-box;width:min(100%,16rem);min-height:2.6rem;margin:.2rem 0;padding:.35rem .55rem;border:1px solid #76867b;border-radius:.25rem;background:white;color:#172d24;font:inherit}
+.hla-fc-inputs input[aria-invalid=true]{border:2px solid #a2302c}
+.hla-fc-value output{display:block;font-weight:700;font-size:1.18em}
+.hla-fc-bridge{border-top:1px solid #cfdbd1;padding-top:.8rem}

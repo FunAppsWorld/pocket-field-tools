@@ -1,0 +1,282 @@
+[
+  {
+    "app": "EarnCheck",
+    "title": "Which short shift earns the most after the unpaid break?",
+    "prompt": "All three shifts pay $18 an hour for time worked. Rank their gross pay from lowest to highest. Each break shown is unpaid.",
+    "items": ["Saturday: 5 hours, 45-minute break", "Thursday: 5 hours, 30-minute break", "Tuesday: 5 hours 15 minutes, 30-minute break"],
+    "why": "Saturday has 4 hours 15 minutes of paid time for $76.50. Thursday pays $81 for 4 hours 30 minutes. Tuesday pays $85.50 for 4 hours 45 minutes."
+  },
+  {
+    "app": "EarnCheck",
+    "title": "Put three overnight clock punches on one timeline",
+    "prompt": "A shift starts on Friday evening and ends Saturday morning. The export drops the dates and lists only the clock times. Restore the order in which these punches happened.",
+    "items": ["10:48 p.m. · shift started", "11:57 p.m. · break started", "12:17 a.m. · break ended"],
+    "why": "The two p.m. entries are Friday night. The 12:17 a.m. entry is Saturday, 20 minutes after the break started."
+  },
+  {
+    "app": "EarnCheck",
+    "title": "Find the largest missing shift premium",
+    "prompt": "A sample pay agreement adds $2 per eligible hour. Each worker's payslip includes only the premium hours listed. Sort from the smallest missing premium to the largest.",
+    "items": ["Ari worked 5 eligible hours and was credited for 4", "Lin worked 7½ eligible hours and was credited for 5", "Noor worked 8 eligible hours and was credited for 4½"],
+    "why": "Ari is missing 1 hour of premium ($2). Lin is missing 2½ hours ($5). Noor is missing 3½ hours ($7). The regular hourly wage is irrelevant to this comparison."
+  },
+  {
+    "app": "EarnCheck",
+    "title": "Rank three corrections to a sample timesheet",
+    "prompt": "A timesheet was first entered using the times on the left. Corrections are on the right. Rank the changes from the biggest loss of paid minutes to the biggest gain. Everything else on the shift stays the same.",
+    "items": ["Start time: 8:05 → 8:22", "Unpaid break: 30 minutes → 20 minutes", "End time: 4:40 → 5:05"],
+    "why": "Starting 17 minutes later removes 17 paid minutes. Shortening the unpaid break restores 10. Extending the shift from 4:40 to 5:05 adds 25."
+  },
+  {
+    "app": "ScopeBid",
+    "title": "Which fixed-price job leaves the most per hour?",
+    "prompt": "Each quote covers one job. Subtract materials from the quoted amount, then divide by the stated labor hours. Rank the jobs from lowest to highest dollars left per labor hour.",
+    "items": ["Gate repair: $360 quote, $120 materials, 6 hours", "Cabinet adjustment: $265 quote, $40 materials, 5 hours", "Shelf fitting: $270 quote, $90 materials, 3 hours"],
+    "why": "The gate leaves $240 ÷ 6 = $40 per hour. The cabinet leaves $225 ÷ 5 = $45. The shelves leave $180 ÷ 3 = $60. These figures are before overhead and tax."
+  },
+  {
+    "app": "ScopeBid",
+    "title": "Sort supplier offers by delivered price",
+    "prompt": "A job needs exactly six identical brackets. These offers all supply six. Rank the total delivered cost from cheapest to most expensive, excluding tax.",
+    "items": ["North: six at $10 each, free pickup next door", "Central: two packs of three at $22 each, $18 delivery", "West: six at $9 each, $12 delivery"],
+    "why": "North totals $60. Central is $44 plus $18, or $62. West has the lowest single-bracket price but totals $66 after delivery."
+  },
+  {
+    "app": "ScopeBid",
+    "title": "Set the order of three quote follow-ups",
+    "prompt": "The office sends its first reminder exactly three calendar days before each quote expires, even on weekends. Convert the expiry dates to reminder dates and put the reminders in sending order.",
+    "items": ["Hallway paint · expires May 2", "Fence stain · expires May 4", "Office trim · expires May 7"],
+    "why": "The reminders fall on April 29, May 1 and May 4 respectively. Counting back from May 2 crosses the month boundary."
+  },
+  {
+    "app": "ScopeBid",
+    "title": "Which invoice has the largest balance left?",
+    "prompt": "The customer has already paid each deposit. A signed change order is added to the original quote. Rank the remaining balances from smallest to largest, ignoring tax.",
+    "items": ["Mudroom: $720 quote, $300 deposit, $40 addition", "Pantry: $680 quote, $200 deposit, $25 addition", "Porch: $950 quote, $400 deposit, $90 addition"],
+    "why": "Mudroom is $720 − $300 + $40 = $460. Pantry is $505. Porch is $640. The original quote alone would put the pantry first."
+  },
+  {
+    "app": "BookingSolved",
+    "title": "Find the earliest appointment start after setup",
+    "prompt": "A stylist needs both the client and the prepared chair. Add setup time to the chair's release time, then wait for the client if needed. Order these options by earliest possible start.",
+    "items": ["Blue chair: free at 10:00, 8 minutes of setup, client at 10:12", "Gold chair: free at 10:04, 11 minutes of setup, client at 10:10", "Green chair: free at 10:09, 5 minutes of setup, client at 10:18"],
+    "why": "Blue is ready at 10:08 but waits until 10:12. Gold is ready at 10:15, after its client arrives. Green is ready at 10:14 and waits until 10:18."
+  },
+  {
+    "app": "BookingSolved",
+    "title": "Rank three rescheduling requests by their actual deadlines",
+    "prompt": "It is Tuesday at noon. These are the clients' latest acceptable reply times, all in the same time zone. Sort by when a reply is actually due.",
+    "items": ["“By half past two today, please.”", "“Any time in the next four hours works.”", "“Before my 8:00 a.m. class tomorrow.”"],
+    "why": "Half past two is Tuesday at 2:30 p.m. Four hours from noon is Tuesday at 4 p.m. The last deadline is Wednesday morning."
+  },
+  {
+    "app": "BookingSolved",
+    "title": "Which appointment leaves the smallest gap before lunch?",
+    "prompt": "Everyone must be out by noon. For each booking, add the service time and cleanup to the start time. Sort by minutes left before noon, tightest first.",
+    "items": ["11:05 start · 38-minute service · 12-minute cleanup", "10:50 start · 50-minute service · 8-minute cleanup", "10:58 start · 37-minute service · 6-minute cleanup"],
+    "why": "The rooms clear at 11:55, 11:48 and 11:41. That leaves 5, 12 and 19 minutes respectively before lunch."
+  },
+  {
+    "app": "BookingSolved",
+    "title": "Untangle three booking messages that all say Friday",
+    "prompt": "The studio is reviewing messages on Friday, April 9. A message's weekday words refer to the day it was sent. Sort by the appointment date the client explicitly requested, earliest first.",
+    "items": ["Sent Thursday, April 8: “Tomorrow at 3.”", "Sent Friday, April 9: “One week from today at 3.”", "Sent Friday, April 9: “Two weeks from today at 3.”"],
+    "why": "The three bookings are April 9, April 16 and April 23. Keeping the original sending date beside the wording makes each request unambiguous."
+  },
+  {
+    "app": "MoneyShield",
+    "title": "Which subscription takes the most cash out in April?",
+    "prompt": "Count successful charges dated April 1–30 inclusive. Rank the three sample subscriptions from the least cash charged in April to the most.",
+    "items": ["Archive: $48 yearly, next charge May 1", "Maps: $29 monthly on April 30", "Audio: $6 every seven days beginning April 2"],
+    "why": "Archive charges $0 in April and Maps charges $29. Audio charges on April 2, 9, 16, 23 and 30 for $30 in total. The fifth weekly charge puts Audio one dollar ahead of Maps."
+  },
+  {
+    "app": "MoneyShield",
+    "title": "Which free trial decision comes first?",
+    "prompt": "These example services spell out exactly when a trial decision must be made. All dates use local time. Sort by the decision deadline, not by the first paid charge.",
+    "items": ["Photo editor bills June 6 at noon; decide 48 hours earlier", "Language app bills June 5 at 8 p.m.; decide 24 hours earlier", "Music archive bills June 5 at noon; decide 3 hours earlier"],
+    "why": "The three cutoffs are June 4 at noon, June 4 at 8 p.m. and June 5 at 9 a.m. The latest billing date creates the earliest decision deadline here."
+  },
+  {
+    "app": "MoneyShield",
+    "title": "Compare subscription price increases over twelve months",
+    "prompt": "All three increases take effect before the next charge and remain in place for a full year. Rank the extra dollars paid over that year from smallest to largest.",
+    "items": ["Recipe app: annual price rises from $38 to $46", "Cloud space: monthly price rises from $3.25 to $4.00", "Design library: quarterly price rises from $18 to $21"],
+    "why": "The annual increase adds $8 once. The extra $0.75 a month adds $9 in twelve charges. The extra $3 a quarter adds $12 in four charges."
+  },
+  {
+    "app": "MoneyShield",
+    "title": "Read a subscription receipt when the refund lands later",
+    "prompt": "For each service, count only the charge and refund transactions posted by August 31. Sort by net August cost from smallest to largest.",
+    "items": ["Notes: $14 charge August 5, $14 refund August 27", "Maps: $18 charge August 2, $7 refund August 30", "Audio: $15 charge August 29, $15 refund September 2"],
+    "why": "Notes nets to $0 and Maps to $11. Audio still shows $15 in August because the refund posts in September."
+  },
+  {
+    "app": "Family Ready",
+    "title": "Put the family pickup changes in the order they arrived",
+    "prompt": "A shared household note says the last message wins. The wall clock is on 24-hour time, but one message uses a 12-hour clock. Sort the messages by arrival, oldest first.",
+    "items": ["14:08 · Lee can collect the art bag", "2:41 p.m. · Leave the art bag at reception", "15:04 · Pat has collected the art bag"],
+    "why": "2:41 p.m. is 14:41, between 14:08 and 15:04. The final note says Pat already has the bag."
+  },
+  {
+    "app": "Family Ready",
+    "title": "Which household contact card needs review first?",
+    "prompt": "Each household contact card has its own review rule. Sort by the next review date. Days are calendar days after the date given.",
+    "items": ["School office · checked September 26 · review in 10 days", "Building contact · checked September 18 · review in 21 days", "Activity desk · checked September 12 · review in 30 days"],
+    "why": "September has 30 days. The reviews are due October 6, October 9 and October 12 respectively."
+  },
+  {
+    "app": "Family Ready",
+    "title": "Rebuild a family handoff from three receipts",
+    "prompt": "A household passes one spare key along. It starts with Noor and must finish with Ellis. Put these signed handoffs in the only possible order.",
+    "items": ["Noor handed the key to Pat", "Pat handed the key to Jo", "Jo handed the key to Ellis"],
+    "why": "Only Noor can make the first handoff. Pat can pass the key only after receiving it, and Jo then delivers it to Ellis."
+  },
+  {
+    "app": "Family Ready",
+    "title": "Fit three household errands around closing times",
+    "prompt": "Leave at 4:00 p.m. Each errand takes exactly 15 minutes including travel, with no waiting. To complete every errand by its stated closing time, which order works?",
+    "items": ["Collect the parcel · counter closes 4:20", "Return the library kit · desk closes 4:35", "Collect the art folder · reception closes 4:50"],
+    "why": "Finish at 4:15, 4:30 and 4:45. The parcel misses its cutoff in the second slot, and the library misses its cutoff in the third."
+  },
+  {
+    "app": "Now",
+    "title": "Which task can you finish before a kettle clicks off?",
+    "prompt": "You have four minutes. Estimate each task using the concrete times given and rank from shortest to longest. Count setup as part of the task.",
+    "items": ["Rename two files · 20 seconds each plus 10 seconds to open the folder", "Clear four tabs · 25 seconds each plus 15 seconds to open the browser", "Sort six photos · 35 seconds each plus 40 seconds to open the album"],
+    "why": "The tasks take 50 seconds, 115 seconds and 250 seconds. Only the photo sort exceeds the four-minute window."
+  },
+  {
+    "app": "Now",
+    "title": "Find the first doable step in a blank-page task",
+    "prompt": "You have a blank slide and a paper list of three costs. The chart tool accepts a table, and the caption must name the chart's tallest bar. Arrange the work so each step has its required input.",
+    "items": ["Enter the three costs in a table", "Build a bar chart from the table", "Write the caption naming the tallest bar"],
+    "why": "Typing the first number is enough to start. The chart needs the table, and its tallest bar supplies the evidence for the caption."
+  },
+  {
+    "app": "Now",
+    "title": "Sort a one-minute start, a five-minute start and a ten-minute start",
+    "prompt": "A desk reset begins with just one shelf. Put the three stopping points in elapsed-time order. The clock starts at 9:52 a.m. and keeps running.",
+    "items": ["At 9:53, set one loose receipt in the tray", "At 9:57, clear the left side of the shelf", "At 10:02, put the labeled box back"],
+    "why": "Crossing the hour can make the last time look deceptively close. These checkpoints are 1, 5 and 10 minutes after the start."
+  },
+  {
+    "app": "Now",
+    "title": "Break a stuck email into steps that unlock each other",
+    "prompt": "A draft must quote one number from a receipt and save a copy of the exact text that was sent. The receipt is currently unopened. Put the three actions in dependency order.",
+    "items": ["Read the total on the receipt", "Send a one-sentence reply containing that total", "File a copy of the sent reply with the receipt"],
+    "why": "Opening the receipt gives the reply its missing detail. Filing the sent version comes last because an unsent draft can still change."
+  },
+  {
+    "app": "FocusPass",
+    "title": "When do overlapping focus windows let each app reopen?",
+    "prompt": "A blocked app reopens only when every window covering it has ended. Order these apps by the first time each is free, earliest first.",
+    "items": ["News · blocked 8:00–8:25 and 8:15–8:32", "Video · blocked 8:05–8:40", "Games · blocked 8:00–8:30 and 8:28–8:47"],
+    "why": "The overlapping windows keep News blocked until 8:32 and Games until 8:47. Video becomes available between them at 8:40."
+  },
+  {
+    "app": "FocusPass",
+    "title": "Which app allowance runs out first?",
+    "prompt": "Compare three independent examples. In each, continuous use starts at noon. Rank the examples by how soon the remaining allowance is used up.",
+    "items": ["Feed · 20-minute allowance, 16 minutes already used", "Clips · 15-minute allowance, 9 minutes already used", "Games · 30-minute allowance, 19 minutes already used"],
+    "why": "The balances are 4, 6 and 11 minutes. Starting at noon makes their cutoff times 12:04, 12:06 and 12:11."
+  },
+  {
+    "app": "FocusPass",
+    "title": "Choose the longest uninterrupted reading window",
+    "prompt": "Each study room is booked for half an hour and has one interruption. Rank the rooms by the longest single stretch of reading available, shortest stretch first.",
+    "items": ["Oak · 2:00–2:30, interrupted 2:10–2:20", "Elm · 2:00–2:30, interrupted 2:13–2:15", "Ash · 2:00–2:30, interrupted 2:06–2:08"],
+    "why": "Oak offers two 10-minute stretches. Elm's longer stretch is 15 minutes after the interruption. Ash gives a 22-minute stretch from 2:08 to 2:30."
+  },
+  {
+    "app": "FocusPass",
+    "title": "Schedule a screen-free block backward from a train",
+    "prompt": "Three commuters each want a single uninterrupted session ending exactly at their departure time. Rank their required start times from earliest to latest.",
+    "items": ["Train at 7:45 · wants 28 minutes", "Train at 7:40 · wants 17 minutes", "Train at 8:02 · wants 32 minutes"],
+    "why": "Subtracting the session lengths gives 7:17, 7:23 and 7:30. The earliest train does not require the earliest start in this example."
+  },
+  {
+    "app": "Attention Age",
+    "title": "Spot the transposed digits in a reference code",
+    "prompt": "The reference code is 58142. Compare each candidate one position at a time. Sort by the number of positions that differ, fewest first.",
+    "items": ["58149", "51842", "85241"],
+    "why": "58149 differs only at position 5. In 51842, positions 2 and 3 differ. In 85241, positions 1, 2, 3 and 5 differ."
+  },
+  {
+    "app": "Attention Age",
+    "title": "Find the letter pair hiding in a train board",
+    "prompt": "Treat each label as a string of letters. Find the first occurrence of the consecutive pair TR. Rank by its starting position, nearest the left edge first.",
+    "items": ["ATRIUM", "OUTRIDER", "CENTRE"],
+    "why": "TR starts at position 2 in ATRIUM, 3 in OUTRIDER and 4 in CENTRE. Count positions starting with the first letter as 1."
+  },
+  {
+    "app": "Attention Age",
+    "title": "Count rule switches in three symbol strings",
+    "prompt": "Moving left to right, count one switch whenever the next symbol differs from the previous symbol. Rank the strings from fewest switches to most.",
+    "items": ["AAABBB", "AABBAA", "ABBAAB"],
+    "why": "AAABBB switches once, AABBAA twice, and ABBAAB three times. Repeated copies of the same symbol do not add a switch."
+  },
+  {
+    "app": "Attention Age",
+    "title": "Which departure time is visually closest to 18:38?",
+    "prompt": "The target is 18:38. Count different digit positions, ignoring the colon. Rank by fewest mismatched positions instead of elapsed clock time.",
+    "items": ["18:39", "13:33", "03:33"],
+    "why": "18:39 changes one digit. 13:33 changes the second and fourth digits. 03:33 changes the first, second and fourth digits."
+  },
+  {
+    "app": "SkillArena",
+    "title": "Rebuild a three-token memory sequence from two clues",
+    "prompt": "Three tokens appear once each. The bell was immediately after the leaf. The star was earlier than the leaf. Rebuild the sequence from first appearance to last.",
+    "items": ["Star", "Leaf", "Bell"],
+    "why": "Leaf and bell form an inseparable pair. Putting the star earlier leaves only star, leaf, bell."
+  },
+  {
+    "app": "SkillArena",
+    "title": "Rank rehearsal rounds by correct responses per minute",
+    "prompt": "These practice rounds have different lengths. Divide correct responses by time in minutes, then rank the rounds from lowest to highest rate.",
+    "items": ["Round Amber · 9 correct in 90 seconds", "Round Violet · 6 correct in 45 seconds", "Round Teal · 5 correct in 30 seconds"],
+    "why": "Amber averages 6 correct per minute. Violet averages 8, and Teal averages 10. The longest round has the largest raw count and the lowest rate."
+  },
+  {
+    "app": "SkillArena",
+    "title": "Follow three checkpoints on a coordinate grid",
+    "prompt": "Start at (0,0). Move right three squares, up two, then left two. Coordinates increase rightward and upward. Order the marked checkpoints by when you first cross them.",
+    "items": ["Silver marker at (2,0)", "Bronze marker at (3,1)", "Copper marker at (2,2)"],
+    "why": "The rightward leg crosses (2,0), the upward leg crosses (3,1), and the leftward leg crosses (2,2)."
+  },
+  {
+    "app": "SkillArena",
+    "title": "Read a relay timer that includes a false start",
+    "prompt": "Each relay result adds the stated penalty to the raw time. Put the final standings in order, fastest corrected time first.",
+    "items": ["Lime · 18.8 seconds plus 0.5", "Indigo · 19.6 seconds with no penalty", "Copper · 18.2 seconds plus 2.0"],
+    "why": "The corrected times are 19.3, 19.6 and 20.2 seconds. Copper had the fastest raw time but finishes third after its penalty."
+  },
+  {
+    "app": "Time Debt",
+    "title": "Which repeated screen check costs the most time in a week?",
+    "prompt": "In each example, the same amount of time is spent on every check. Multiply the duration by checks per day and the number of days, then rank from fewest minutes to most.",
+    "items": ["Scoreboard · 3 minutes, twice a day, 4 days", "Short clips · 2 minutes, 3 times a day, 5 days", "Group chat · 4 minutes, twice a day, 6 days"],
+    "why": "The scoreboard takes 24 minutes, the clips 30 and the group chat 48. Frequency changes the ranking even when a single check feels short."
+  },
+  {
+    "app": "Time Debt",
+    "title": "Combine overlapping screen-time intervals without double-counting",
+    "prompt": "Two timers ran each day. Count each minute only once when the intervals overlap. Rank the days by total covered minutes, lowest first.",
+    "items": ["Monday · 8:00–8:12 and 8:08–8:17", "Wednesday · 8:00–8:10 and 8:15–8:25", "Friday · 8:00–8:18 and 8:12–8:24"],
+    "why": "Monday covers one 17-minute stretch. Wednesday has two separate 10-minute stretches, totaling 20. Friday covers a continuous 24 minutes."
+  },
+  {
+    "app": "Time Debt",
+    "title": "Which screen-time change returns the most minutes?",
+    "prompt": "Compare each week's total before and after a change. Rank the three changes by minutes recovered per week, smallest first.",
+    "items": ["Lunch feed · 12 to 8 minutes on each of 5 days", "Bedtime browsing · 21 to 13 minutes on each of 3 days", "Weekend clips · 38 to 23 minutes on each of 2 days"],
+    "why": "Lunch returns 4 × 5 = 20 minutes. Bedtime returns 8 × 3 = 24. Weekend clips return 15 × 2 = 30."
+  },
+  {
+    "app": "Time Debt",
+    "title": "Choose the first day a saved-time goal is reached",
+    "prompt": "Starting Monday, each person saves the same number of minutes every day and begins with zero saved. Rank them by the first day their own goal is reached.",
+    "items": ["Rowan · save 8 minutes a day toward 20", "Lee · save 7 minutes a day toward 25", "Mina · save 6 minutes a day toward 28"],
+    "why": "Rowan passes 20 on day 3, Wednesday. Lee passes 25 on day 4, Thursday. Mina passes 28 on day 5, Friday."
+  }
+]

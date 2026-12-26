@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gravity Flip Reaction Test — How Fast Is Your Tap?</title>
+  <meta name="description" content="Test your tap reaction time across five gravity flips. See your best, average and consistency score in milliseconds. Free, private and no account required.">
+  <link rel="canonical" href="https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gravity Flip Reaction Test">
+  <meta property="og:description" content="Can your thumb beat 300 ms? Five flips. One clean score.">
+  <meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#07111c">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Gravity Flip Reaction Test","url":"https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html","applicationCategory":"GameApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free five-round tap reaction-time test with best, average and consistency scores.","isAccessibleForFree":true}
+  </script>
+  <style>
+    :root{--ink:#f5f7fb;--muted:#a9b5c4;--panel:#0d1b29;--line:#22384c;--cyan:#69e2ff;--lime:#b8ff6a;--amber:#ffc96b;--red:#ff7979;--bg:#07111c}
+    *{box-sizing:border-box}
+    html{background:var(--bg);color:var(--ink);font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+    body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% -10%,#183652 0,transparent 38rem),var(--bg)}
+    a{color:inherit}
+    .wrap{width:min(760px,calc(100% - 28px));margin:auto;padding:24px 0 64px}
+    .eyebrow{margin:0 0 10px;color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{max-width:690px;margin:0;font-size:clamp(2.35rem,8vw,5.4rem);line-height:.94;letter-spacing:-.055em}
+    .lead{max-width:580px;margin:18px 0 26px;color:var(--muted);font-size:clamp(1.05rem,3vw,1.25rem)}
+    .game{overflow:hidden;border:1px solid var(--line);border-radius:28px;background:rgba(13,27,41,.92);box-shadow:0 24px 80px rgba(0,0,0,.32)}
+    .statusbar{display:flex;justify-content:space-between;gap:12px;padding:17px 20px;border-bottom:1px solid var(--line);color:var(--muted);font-size:.9rem}
+    .statusbar strong{color:var(--ink);font-variant-numeric:tabular-nums}
+    .arena{position:relative;display:grid;place-items:center;min-height:360px;padding:28px;text-align:center;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+    .arena:focus-visible{outline:3px solid var(--cyan);outline-offset:-5px}
+    .arena::before,.arena::after{content:"";position:absolute;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+    .arena::before{top:21%}.arena::after{bottom:21%}
+    .orb{position:relative;width:122px;height:122px;margin:0 auto 23px;border:2px solid var(--cyan);border-radius:50%;background:radial-gradient(circle at 35% 30%,#dffaff 0 6%,var(--cyan) 7% 16%,#1e7593 17% 44%,#0c2333 45%);box-shadow:0 0 0 12px rgba(105,226,255,.05),0 0 50px rgba(105,226,255,.2);transition:.22s ease}
+    .orb::after{content:"↓";position:absolute;inset:0;display:grid;place-items:center;color:#06111c;font-size:3rem;font-weight:950;text-shadow:0 1px rgba(255,255,255,.4)}
+    .ready .orb{transform:translateY(-38px) rotate(180deg);border-color:var(--lime);box-shadow:0 0 0 16px rgba(184,255,106,.07),0 0 70px rgba(184,255,106,.35)}
+    .ready .orb::after{content:"↓"}
+    .early .orb{border-color:var(--red);box-shadow:0 0 0 16px rgba(255,121,121,.07),0 0 55px rgba(255,121,121,.25)}
+    .instruction{position:relative;z-index:2;margin:0;font-size:clamp(1.55rem,5vw,2.4rem);font-weight:900;letter-spacing:-.03em}
+    .sub{position:relative;z-index:2;margin:8px 0 0;color:var(--muted)}
+    .ready .instruction{color:var(--lime)}
+    .early .instruction{color:var(--red)}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;padding:0 20px 20px}
+    button,.store{appearance:none;border:0;border-radius:14px;padding:14px 18px;font:inherit;font-weight:850;text-decoration:none;cursor:pointer}
+    button{min-width:170px;background:var(--ink);color:#08121d}
+    button.secondary{border:1px solid var(--line);background:#132536;color:var(--ink)}
+    button:focus-visible,.store:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+    .results{display:none;margin-top:20px;padding:22px;border:1px solid var(--line);border-radius:24px;background:rgba(13,27,41,.72)}
+    .results.show{display:block}
+    .results h2{margin:0 0 5px;font-size:1.55rem}
+    .result-line{margin:0;color:var(--muted)}
+    .scoregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+    .score{padding:16px;border:1px solid var(--line);border-radius:16px;background:#0a1723}
+    .score span{display:block;color:var(--muted);font-size:.77rem;text-transform:uppercase;letter-spacing:.09em}
+    .score strong{display:block;margin-top:4px;font-size:1.4rem;font-variant-numeric:tabular-nums}
+    .rounds{margin:0;padding-left:1.25rem;color:var(--muted)}
+    .rounds li{margin:4px 0;font-variant-numeric:tabular-nums}
+    .cta{margin-top:24px;padding:22px;border-radius:20px;background:linear-gradient(145deg,#16334a,#0c2232);border:1px solid #31506a}
+    .cta h3{margin:0 0 8px;font-size:1.35rem}
+    .cta p{margin:0 0 16px;color:#c7d3df}
+    .stores{display:flex;flex-wrap:wrap;gap:10px}
+    .store{background:var(--cyan);color:#06111c}
+    .store.ca{background:var(--lime)}
+    .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 0;padding:0;list-style:none}
+    .facts li{padding:14px 16px;border:1px solid var(--line);border-radius:16px;color:var(--muted)}
+    .facts strong{display:block;color:var(--ink)}
+    .fine{margin-top:22px;color:#8392a2;font-size:.84rem}
+    footer{margin-top:34px;color:#8392a2;font-size:.84rem}
+    footer a{color:#b8c4d0}
+    @media(max-width:560px){.scoregrid{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.arena{min-height:330px}.actions button{width:100%}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">Free five-flip benchmark</p>
+    <h1>Can your thumb beat 300 ms?</h1>
+    <p class="lead">Wait for gravity to flip, then tap. Five rounds reveal your best time, average and consistency. Nothing is uploaded.</p>
+
+    <section class="game" aria-labelledby="game-title">
+      <div class="statusbar"><span id="game-title">Gravity flip reaction test</span><span>Round <strong id="round">0</strong>/5</span></div>
+      <div id="arena" class="arena" role="button" tabindex="0" aria-live="polite" aria-label="Start the gravity flip reaction test">
+        <div>
+          <div class="orb" aria-hidden="true"></div>
+          <p class="instruction" id="instruction">Tap to begin</p>
+          <p class="sub" id="sub">Five clean flips. No sign-in.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="start" type="button">Start 5 flips</button>
+        <button id="reset" type="button" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="results" id="results" aria-live="polite">
+      <h2 id="verdict">Your reaction profile</h2>
+      <p class="result-line" id="resultLine"></p>
+      <div class="scoregrid">
+        <div class="score"><span>Best</span><strong id="best">—</strong></div>
+        <div class="score"><span>Average</span><strong id="average">—</strong></div>
+        <div class="score"><span>Consistency</span><strong id="consistency">—</strong></div>
+      </div>
+      <ol class="rounds" id="rounds"></ol>
+      <div class="actions" style="padding:18px 0 0">
+        <button id="share" type="button">Share result</button>
+        <button id="again" type="button" class="secondary">Run it again</button>
+      </div>
+      <aside class="cta">
+        <h3>Ready for moving obstacles?</h3>
+        <p>Fluxo turns the same one-tap decision into an offline gravity runner with Quick Play, Daily Challenge, Classic, Hyper and Zen modes. Free to download; optional upgrades are one-time purchases, not a subscription.</p>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;ct=fluxo-gravity-reflex-us&amp;mt=8" rel="noopener">Get Fluxo · US</a>
+          <a class="store ca" href="https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;ct=fluxo-gravity-reflex-ca&amp;mt=8" rel="noopener">Get Fluxo · Canada</a>
+        </div>
+      </aside>
+    </section>
+
+    <ul class="facts" aria-label="About this test">
+      <li><strong>Private by default</strong>Runs entirely in this browser.</li>
+      <li><strong>Honest score</strong>Early taps restart the round.</li>
+      <li><strong>One simple input</strong>Mouse, keyboard or touchscreen.</li>
+      <li><strong>Useful comparison</strong>Best, average and spread in ms.</li>
+    </ul>
+    <p class="fine">Reaction time varies with device latency, fatigue and attention. This is a casual game benchmark, not a medical or neurological test.</p>
+  </main>
+  <footer class="wrap"><a href="./">Pocket Field Tools</a> · A small, free browser exercise from Honest Little Apps.</footer>
+  <script>
+    (() => {
+      const arena = document.getElementById('arena');
+      const instruction = document.getElementById('instruction');
+      const sub = document.getElementById('sub');
+      const roundEl = document.getElementById('round');
+      const start = document.getElementById('start');
+      const reset = document.getElementById('reset');
+      const again = document.getElementById('again');
+      const share = document.getElementById('share');
+      const results = document.getElementById('results');
+      const times = [];
+      let state = 'idle', timer = null, shownAt = 0;
+
+      function setState(next){
+        state = next;
+        arena.classList.toggle('ready', next === 'ready');
+        arena.classList.toggle('early', next === 'early');
+      }
+
+      function begin(){
+        clearTimeout(timer); times.length = 0; results.classList.remove('show'); roundEl.textContent = '1'; start.disabled = true; queueRound();
+      }
+
+      function queueRound(){
+        setState('waiting');
+        instruction.textContent = 'Hold…';
+        sub.textContent = 'Tap only when gravity flips.';
+        const delay = 900 + Math.random() * 1700;
+        timer = setTimeout(() => {
+          setState('ready'); shownAt = performance.now();
+          instruction.textContent = 'FLIP'; sub.textContent = 'Tap now.';
+          if (navigator.vibrate) navigator.vibrate(18);
+        }, delay);
+      }
+
+      function hit(){
+        if(state === 'idle' || state === 'done'){ begin(); return; }
+        if(state === 'waiting'){
+          clearTimeout(timer); setState('early'); instruction.textContent = 'Too soon'; sub.textContent = 'This round restarts in a moment.';
+          timer = setTimeout(queueRound, 950); return;
+        }
+        if(state !== 'ready') return;
+        const ms = Math.round(performance.now() - shownAt); times.push(ms);
+        instruction.textContent = ms + ' ms'; sub.textContent = times.length < 5 ? 'Good. Resetting the signal…' : 'Five flips complete.';
+        setState('between');
+        if(times.length === 5){ timer = setTimeout(finish, 450); }
+        else { roundEl.textContent = String(times.length + 1); timer = setTimeout(queueRound, 700); }
+      }
+
+      function finish(){
+        setState('done'); start.disabled = false; roundEl.textContent = '5';
+        const best = Math.min(...times); const avg = Math.round(times.reduce((a,b)=>a+b,0)/times.length);
+        const spread = Math.max(...times) - best;
+        document.getElementById('best').textContent = best + ' ms';
+        document.getElementById('average').textContent = avg + ' ms';
+        document.getElementById('consistency').textContent = '±' + Math.round(spread/2) + ' ms';
+        const verdict = avg < 230 ? 'Lightning fast' : avg < 300 ? 'Sharp reflexes' : avg < 380 ? 'Steady timing' : 'A clean baseline';
+        document.getElementById('verdict').textContent = verdict;
+        document.getElementById('resultLine').textContent = `Average ${avg} ms across five gravity flips.`;
+        document.getElementById('rounds').innerHTML = times.map((v,i)=>`<li>Flip ${i+1}: ${v} ms</li>`).join('');
+        results.classList.add('show'); results.scrollIntoView({behavior:'smooth',block:'nearest'});
+      }
+
+      function resetGame(){ clearTimeout(timer); times.length=0; setState('idle'); roundEl.textContent='0'; instruction.textContent='Tap to begin'; sub.textContent='Five clean flips. No sign-in.'; results.classList.remove('show'); start.disabled=false; }
+
+      arena.addEventListener('click', hit);
+      arena.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){e.preventDefault();hit();} });
+      start.addEventListener('click', e => {e.stopPropagation();begin();});
+      reset.addEventListener('click', resetGame); again.addEventListener('click', begin);
+      share.addEventListener('click', async () => {
+        if(!times.length) return;
+        const avg = Math.round(times.reduce((a,b)=>a+b,0)/times.length); const best = Math.min(...times);
+        const text = `Gravity Flip Reaction Test: ${avg} ms average, ${best} ms best. Can you beat it?`;
+        try{ if(navigator.share) await navigator.share({title:'Gravity Flip Reaction Test',text,url:location.href}); else {await navigator.clipboard.writeText(text+' '+location.href); share.textContent='Copied'; setTimeout(()=>share.textContent='Share result',1500);} }catch(_e){}
+      });
+    })();
+  </script>
+</body>
+</html>

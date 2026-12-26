@@ -1,0 +1,60 @@
+name: Notify First Move Library
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/notify-first-move-library.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: first-move-library-indexnow
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify the live exercise and notify IndexNow
+        shell: python
+        run: |
+          import json
+          from urllib.parse import urlparse
+          from urllib.request import Request, urlopen
+
+          base = "https://headless-kejpdfswobu-simpletonfacts-140e.wix-site-host.com"
+          page = base + "/first-move-classroom.html"
+          key = "1f7f37408cc13e3399701227c1699577"
+          key_location = base + "/" + key + ".txt"
+
+          def fetch(url):
+              request = Request(url, headers={"User-Agent": "FunAppsWorld-publisher"})
+              with urlopen(request, timeout=30) as response:
+                  assert response.status == 200, (url, response.status)
+                  return response.read().decode("utf-8")
+
+          assert fetch(key_location).strip() == key
+          html = fetch(page)
+          assert 'id="quiz-my-page"' in html
+          assert "/id6843106693" in html
+          assert "hla-first-move-quiz-my-page-us" in html
+          assert "hla-first-move-quiz-my-page-ca" in html
+
+          payload = json.dumps({
+              "host": urlparse(base).netloc,
+              "key": key,
+              "keyLocation": key_location,
+              "urlList": [page]
+          }).encode("utf-8")
+          request = Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={
+                  "Content-Type": "application/json; charset=utf-8",
+                  "User-Agent": "FunAppsWorld-publisher"
+              }
+          )
+          with urlopen(request, timeout=30) as response:
+              print("IndexNow HTTP " + str(response.status) + " for 1 verified First Move Library URL.")

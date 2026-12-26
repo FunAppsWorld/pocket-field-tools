@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Separate a Bible map label from a guess,,,,,,,,,,,,
+task,Copy the place name exactly as the passage gives it.,,4,1,,,,,,,,,
+task,Find the map legend and date.,,4,1,,,,,,,,,
+task,Check whether the location is marked as approximate.,,4,1,,,,,,,,,
+task,Keep any uncertain identification in your notes as a question.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#separate-a-bible-map-label-from-a-guess,4,1,,,,,,,,,

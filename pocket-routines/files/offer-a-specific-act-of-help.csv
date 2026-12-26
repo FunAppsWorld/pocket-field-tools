@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Offer a specific act of help,,,,,,,,,,,,
+task,Ask what part of the task feels hardest.,,4,1,,,,,,,,,
+task,Choose one action you can actually finish.,,4,1,,,,,,,,,
+task,Agree on the time and place.,,4,1,,,,,,,,,
+task,Check back once the agreed action is complete.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/people.html?via=todoist#offer-a-specific-act-of-help,4,1,,,,,,,,,

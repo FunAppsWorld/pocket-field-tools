@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Appointment read-back script",
+    "text": "Let me read that back. I have [date and time], under [name], at [location]. You said to use [entrance or instruction]. Have I got that right?",
+    "keyword": ":note-readback"
+  },
+  {
+    "name": "Missing-addend number talk",
+    "text": "The whole is [whole]. I can see [part]. The hidden part is [missing]. I know because [reason]. Another way to make the whole is [other pair].",
+    "keyword": ":note-bond"
+  },
+  {
+    "name": "History source comparison",
+    "text": "Question: [question]. Source A says [observation]. Source B adds [difference]. They agree on [shared point]. I still cannot verify [gap].",
+    "keyword": ":note-source"
+  },
+  {
+    "name": "Count-back change practice",
+    "text": "The price is [price]. The customer hands over [tender]. Count to the next whole dollar with [first jump], then up to the amount paid with [second jump]. Change due: [total].",
+    "keyword": ":note-change"
+  },
+  {
+    "name": "Delayed-recall practice note",
+    "text": "Three cues: [items]. First recall: [first try]. After [interval], I remembered [second try]. The association that helped: [association].",
+    "keyword": ":note-recall"
+  },
+  {
+    "name": "Body atlas study card",
+    "text": "Structure: [name]. Find it in [source or diagram]. An adjacent structure is [neighbour]. My recall question: [question]. Check the answer against [reference].",
+    "keyword": ":note-body"
+  }
+]

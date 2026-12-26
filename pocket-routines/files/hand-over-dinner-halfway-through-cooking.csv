@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Hand over dinner halfway through cooking,,,,,,,,,,,,
+task,Point out which pans are in use.,,4,1,,,,,,,,,
+task,Show the next timer and what it refers to.,,4,1,,,,,,,,,
+task,Identify the ingredients still waiting on the counter.,,4,1,,,,,,,,,
+task,Agree who will check the recipe’s final step.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/home.html?via=todoist#hand-over-dinner-halfway-through-cooking,4,1,,,,,,,,,

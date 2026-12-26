@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-22@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:O King of the Nations - Ephesians 2:13–22
+TRANSP:TRANSPARENT
+DESCRIPTION:Who gets called a stranger at your table?\nhtt
+ ps://funappsworld.github.io/pocket-field-tools/evening-lig
+ ht/king.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/king.html?via=calendar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,5 @@
+# Honest Little Apps · December 16, 2026
+
+Reserve /field-tests/ and ten publisher screenshot features. Wayfold: Understand the Bible (6820304462), Fluxo: Gravity Runner (6787641780), ScopeBid: Estimate & Invoice (6796729890), Now: ADHD Task Starter (6794488304), Dear You: Daily Letters (6792827344), Cash Empire Clicker (6787609925), FocusPass: App Blocker (6795610975), Cognilo: Brain Training Games (6808798253), Asterfold: Sunset Planner (6806044403), Quiz My Page (6843106693). Ruth 2 private instruction, consecutive gravity changes, job discount recovery, laundry starter, December keepsake, arcade vault, exit cue, memory reversal, shadow bearing, Spanish false friends. Public brand Pins, relevant tool directories and editorial discovery. No personal outreach or paid activity. Preserve existing campaigns.
+
+Measure by app and channel. Delivery Dec 18, referrals Dec 23 and first-time downloads Dec 30–Jan 13. Exclude verification visits. Compare Dec 17–30 against Dec 2–15 where available. Target five campaign first downloads and one paid action before repeating the format. Baselines and outcomes stay private.

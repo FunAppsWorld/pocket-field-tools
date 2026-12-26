@@ -1,0 +1,75 @@
+// Habit tracking examples and daily log practice
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6830896466
+::A thought to revisit tomorrow::At night you remember an email you meant to send. Which short note preserves the next action without requiring you to write the email now? {
+~Remember everything
+=Tomorrow after breakfast, reply to Sam about Friday
+~Be more organized tomorrow
+####The first note names a cue, a person and the subject. You can pick it up later without reconstructing the thought.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6819135509
+::What did the diagram actually label?::A study sketch uses an arrow pointing to the elbow joint. Your notes say only “arm.” What label best matches the level of detail the arrow picked out? {
+~Entire upper limb
+~Whole skeleton
+=Elbow joint
+####The arrow singles out a joint. Matching the label to the arrow makes the sketch easier to study later.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6820106548
+::A repair note someone can act on::You photograph a curled mat edge near the back door. Which task would let someone find and check the same spot afterward? {
+=Back door, mat corner nearest the hinge, check after fixing
+~Fix floors
+~Look at the photo sometime
+####Room, object and exact spot identify the issue again. A follow-up check lets the household record whether the work is finished.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6814637835
+::A note for the next appointment::A person wants to discuss waking during the night. Which diary entry best preserves what they actually observed? {
+~The cause is definitely hormonal
+=Tuesday, woke twice, wrote down the times, tired at breakfast
+~This always happens
+####The entry separates what happened and when from possible explanations. It supplies details to discuss at the appointment.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6800233450
+::What changed between two sessions?::Your log shows 2 sets of 8 repetitions on Monday and 2 sets of 9 at the same weight on Thursday. How many more repetitions did you record on Thursday? {
+~1
+~4
+=2
+####Monday totals 16 repetitions and Thursday totals 18. The extra rep happened in each of two sets.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6806471522
+::What goes in the bottle log?::You fill a 750 mL bottle and drink until 250 mL remains. You did not refill it. What amount did you drink from that bottle? {
+=500 mL
+~750 mL
+~250 mL
+####Subtract the amount left from the amount you started with. Logging the bottle’s capacity would count the water still inside.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6796910918
+::Which status matches the evidence?::A reminder appeared at 8\:00. At 9\:00 the person reviewing the log cannot confirm whether the dose was taken. Which status accurately describes that record? {
+=Unconfirmed
+~Taken at 8\:00
+~Definitely skipped
+####A reminder records a prompt. By itself it cannot establish what happened afterward. This question concerns the record only.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6796299594
+::What belongs on tomorrow’s list?::At the end of the day, a task reads “school.” The task you actually need to do is return a signed form. Which rewrite is easiest to act on? {
+=Put the signed field trip form in the backpack
+~Be ready for school
+~Do all the school things
+####It names an object, an action and a destination. Tomorrow you can tell whether the task is done.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/daily-habit-log-examples.html?via=class#q-6787461078
+::Which trigger note is most specific?::During a quit attempt, a person wants to compare situations when an urge appeared. Which note supplies a repeatable context? {
+=After lunch, waiting outside the office with coworkers
+~Bad afternoon
+~It came out of nowhere, probably always will
+####Time, place and company give the person details to compare across entries without assuming a cause.
+}

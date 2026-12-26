@@ -1,0 +1,79 @@
+name: Check Next Interview and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-next-interview.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - name: Verify all 45 public files and App Store paths
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlparse,parse_qs
+          from concurrent.futures import ThreadPoolExecutor
+          import hashlib,json,time,os,re,html
+          from xml.etree import ElementTree as ET
+          repo="https://funappsworld.github.io/pocket-field-tools/"
+          base=repo+"next-interview/"
+          hashes={"job-interview-prayer.html":"88550d41fe336e5104dd4a6e14c118a21ad5756b5e510dc19aee805297c98b39","questions-to-ask.html":"2ae4fdd6fbd61f38363c243bdfca0b775539d4ab67bdb9a3a63bb32b88242477","sitemap.xml":"239a62890f1a470f01d2f3ea0c20d2a78503d5753e992124938de4c1b8fc08c4","style.css":"552430de33d8d2128e5077a793371b3d3268addc0872289af68aee4ece9f0491","index.html":"bcd698caaf6feae4381c0cd009e65935d9b2b11832750c68049993866b50b1bb","ask-for-reference.html":"81030eedd962abd3a1398d3fdd44357d66f6fba6ed6333722bebfe7bafc31dfa","study.png":"a121e0468c75c8a7a106aab9ea4f9f7a6aff743bd342a4d0199afad8560bd9b5","why-did-you-leave.html":"46f14be69b88f1ea7fd53c6fdc32a1f36a172e0ede6b6c8db5efd04a7eb17603","drills.js":"85341ae241bead295949215e5ed7f439c511840918e2142a4f35b34c0a9f19cd","weekend-availability.html":"aa362d1ffe4a02387821c1b0a4bf85de19954e991e99f5a3f3529002e0120d85","job-rejection-prayer.html":"8d1ead014644babc02c77a3a9131949914abc8beaa4bb888c18204b72e67240b","resume-honesty.html":"56995eb4ec9a5e67458fc10cfee70d73f17d7b32ac13524d8207339879b76ca7","choosing-between-job-offers.html":"28ca3dc331385fbfd205ee4177046a0df8ab9c2114023eb8f0992bac16aa211b","greatest-weakness.html":"67cddd108459049df0407da24aa44a7089c9af78e8492eab250c40104d244ec7","video-interview.html":"2314d968abff5869d07577c9cbdb36a0cd4a9a3c01e6ae8a38f97424e1c80796","thank-you-email.html":"1e4969f4420cf9eb0f32c3b4ceb965f9c03abaf6b96cf32c51ed713cba779373","career-change.html":"beb3f448ddd368e3c013b8197cf5dce6112f5b1f8f7cfe6ee6713a66f9c1513e","partners.html":"13301d16d0b5df30d773020a59bfec686a5590f995d302113b99d7f5040ad5cc","feed.xml":"4913f47470da8ead620daa23c34376d1909fad6c8ed4efd61f6002226d88159d","teamwork-star-example.html":"fe038470d3860a09f6a93c095e62acf82553369fb58d230326ace0706ed1f08e","waiting-after-interview.html":"49863f7b7a32a33ec84c57f5ac3333f3991a47ed1712190e51c6045ade444001","no-experience.html":"330bf1b1f7cb2f3ddd3940b7df07c004136ec8116db4bfaa77e1e4060e3cd9d2","explain-employment-gap.html":"dcb74fcdd1d658aec5e3efe8cb67834b3de78a68d1de176a3e48de781dffa7ac","prayer.png":"80e109690824885c521ed153bf6f79707a287cf8a1e1c2bc3c34a7b513afd83c","ask-for-referral.html":"8b641b70324e812f00b24e7b30ca7d3ec0fd76af58d5f77eee54e0b7da06a26d","tell-me-about-yourself.html":"9175124692b5f706dc871838627cac28bd603b89bf9e783b654fa81130265698","cards/06.png":"9e8d906ee8015ce398c389708a65fc02284e845369ff414607b5e6b0457543cc","cards/08.png":"f9b6b2ba1382717e96181f9e8e1811efbf24661c2bb8975f95028e119d11973d","cards/05.png":"4e371da907bc18fe510e13bb5d0b3046a07cfeee1270db9533194b1a87aa614e","cards/14.png":"a6776920a6cd7b6e6493847ee76f70151ca58f7d1fbd4b1a137fa69c5f173690","cards/07.png":"a2301a59bd1351dec136a678236e1fccfc0804e79e4d0568d355c39b71aab88c","cards/18.png":"b26e1a63ea5193c2c3afedf18ef3698c216e33dce2c07c10de2cc2dc45f70778","cards/15.png":"7e9635c96784dcd000c31a79e384af9e34512ee2235fe18113b4e568de28c67b","cards/16.png":"59693e539153a39e6066a6ce57e09a652e316e19219ccbfaeddda51f1f7dcc1d","cards/04.png":"1ebee35825fc5d73084cd983a1f2f6f7f42d12e19187303d7c8705de4bc5b964","cards/17.png":"29ee14fab660d15edcff5d06c2d25945dd2ab217c5ab01730dedd4c0caf00f75","cards/12.png":"bfe37f48f717eb468a911f7b7cdef627c46b371e9426c940688b98e98f2a49d7","cards/13.png":"1aa6c3500b74c4d93424a0fdfbbf212e083b4eb7eff9e2a1101bd5b0b36be227","cards/02.png":"83172737010932646398883cb62d699c939ae431d6ef4c6e7cff787287578418","cards/10.png":"c50a0db4ca5e5419bdc65f5b9a2390aa69377126bcc4c0a45764c4b09fdcd94c","cards/00.png":"471a002c018000d2601a96b58bb2f6ed9946d1faf0c952ed8a91000fe8958080","cards/09.png":"196b1ce143ae4241917b378977f29bda1dc4c9c717f285360907c45dfa59a43f","cards/01.png":"ed2405a2043a45c548750a0e99bae121553245285dc3fb4c11d04caefff34939","cards/11.png":"b7f7de2faf155a34b8830e7641eb079599c6094c59a68ccc8cf390bd8edfb39c","cards/03.png":"b9322e278845e1fa2fc57a77411091cbcf26219ba3215a5a915cf9769cedbef2"}
+          def get(url):
+           with urlopen(Request(url,headers={"User-Agent":"HonestLittleApps-PublicationCheck"}),timeout=22) as r:
+            assert r.status==200 and r.geturl()==url
+            return r.read()
+          def check(path):
+           try:
+            url=base+('' if path=='index.html' else path)
+            data=get(url+'?edition='+os.environ['GITHUB_SHA'][:12])
+            assert hashlib.sha256(data).hexdigest()==hashes[path]
+            if path.endswith('.html'):
+             s=data.decode()
+             assert '<link rel="canonical" href="'+url+'">' in s and 'noindex' not in s
+             if path=='partners.html':
+              assert 'influ.to/join/' in s and s.count('data-pick=')==18 and 'commission' in s
+             else:
+              a=urlparse(html.unescape(re.search('id="store"[^>]+href="([^"]+)"',s).group(1)))
+              assert a.netloc=='apps.apple.com' and a.path=='/app/id6794772046'
+              q=parse_qs(a.query)
+              assert q['pt']==['129123876'] and q['ct']==['fgInterview'] and q['mt']==['8'] and 'Days 2–90 require Premium' in s
+            elif path.endswith('.xml'):ET.fromstring(data)
+            print('Live',url)
+            return True
+           except Exception as err:
+            print('Waiting for',path,err)
+            return False
+          for k in range(27):
+           if check('index.html'):break
+           time.sleep(15)
+          else:raise RuntimeError('Publication not yet visible')
+          pending=list(hashes)
+          for _ in range(4):
+           with ThreadPoolExecutor(5) as ex:pending=[p for p,ok in zip(pending,ex.map(check,pending)) if not ok]
+           if not pending:break
+           time.sleep(10)
+          assert not pending,pending
+          print('Verified all',len(hashes),'files')
+          PY
+      - name: Submit the 20 verified canonical links to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from urllib.request import Request,urlopen
+          import xml.etree.ElementTree as ET
+          repo="https://funappsworld.github.io/pocket-field-tools/"
+          urls=[e.text for e in ET.fromstring(urlopen(repo+'next-interview/sitemap.xml',timeout=20).read()).iter() if e.tag.endswith('}loc')]
+          assert len(set(urls))==len(urls)==20 and all(u.startswith(repo+'next-interview/') for u in urls)
+          key='22951b62ae5d49c39eaec1f664625328'
+          keyurl=repo+key+'.txt'
+          assert urlopen(keyurl,timeout=25).read().decode().strip()==key
+          req=Request('https://api.indexnow.org/indexnow',data=json.dumps(dict(host='funappsworld.github.io',key=key,keyLocation=keyurl,urlList=urls)).encode(),headers={'Content-Type':'application/json; charset=utf-8','User-Agent':'HonestLittleApps-Publisher'})
+          with urlopen(req,timeout=30) as r:
+           assert r.status in (200,202)
+           msg=f'IndexNow responded HTTP {r.status} for 20 URLs'
+           print(msg)
+           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:print(msg,*urls,sep='\n',file=f)
+          PY

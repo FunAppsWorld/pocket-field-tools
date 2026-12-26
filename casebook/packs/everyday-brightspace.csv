@@ -1,0 +1,64 @@
+NewQuestion,MC
+Title,Read a two-hour parking limit
+QuestionText,You arrive at 9:40. The sign allows two hours in this space. What time marks two hours?
+Points,1
+Option,0,12:00
+Option,100,11:40
+Feedback,"<p>Start with the actual arrival time. The posted sign governs any other restrictions.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/parking-meter-blocks-and-garage-pickup-notes.html?from=brightspace#read-a-two-hour-parking-limit"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Which day is the video call?
+QuestionText,It is Monday at 10 pm for you. Your cousin is six hours ahead. Which day should their invitation show?
+Points,1
+Option,100,Tuesday
+Option,0,Monday
+Feedback,"<p>Six hours after 10 pm is 4 am the following day.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/family-call-windows-across-time-zones.html?from=brightspace#which-day-is-the-video-call"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose a hotel dinner with no heat source
+QuestionText,"The room has no fridge, kettle or microwave. Which unopened shelf-stable combination works immediately?"
+Points,1
+Option,0,"Dry rice, frozen peas and raw lentils"
+Option,100,"Pull-tab beans, crackers and a whole tomato"
+Feedback,"<p>The first meal can be assembled without cooking. Choose ready-to-eat beans and a single-meal portion.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/dinner-portions-leftovers-and-batch-planning.html?from=brightspace#choose-a-hotel-dinner-with-no-heat-source"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Sort the two parts of the word anatomy
+QuestionText,Which word refers to the study of body structure?
+Points,1
+Option,100,Anatomy
+Option,0,Chronology
+Feedback,"<p>Anatomy concerns structures. Chronology concerns the order of events.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/anatomy-vocabulary-and-diagram-legends.html?from=brightspace#sort-the-two-parts-of-the-word-anatomy"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Identify a diagram viewed from the side
+QuestionText,A profile drawing shows one ear and one side of the nose. Which view is it?
+Points,1
+Option,0,Front-on
+Option,100,Lateral
+Feedback,"<p>Lateral refers to the side in anatomical description.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/anatomy-vocabulary-and-diagram-legends.html?from=brightspace#identify-a-diagram-viewed-from-the-side"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose a maintenance note that can be closed
+QuestionText,Which task includes a specific follow-up?
+Points,1
+Option,100,Ask building maintenance about the loose handle and record its reply
+Option,0,Fix everything in the room someday
+Feedback,"<p>A named issue and a recorded response give the owner an observable next step.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/room-walkthrough-and-maintenance-notes.html?from=brightspace#choose-a-maintenance-note-that-can-be-closed"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Avoid double-counting a refill
+QuestionText,Your bottle held 500 ml. You drank 200 ml and topped it back up. What amount did you actually drink before refilling?
+Points,1
+Option,0,500 ml
+Option,100,200 ml
+Feedback,"<p>A filled container is inventory. The logged amount is what you drank.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/water-bottle-logs-and-volume-conversion.html?from=brightspace#avoid-double-counting-a-refill"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose the more precise collection point
+QuestionText,Two doors face different streets. Which note identifies one door unambiguously?
+Points,1
+Option,100,Library door on Elm Street beside the returns slot
+Option,0,Meet at the building
+Feedback,"<p>The street and landmark help identify the same door.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/household-meeting-points-and-contact-notes.html?from=brightspace#choose-the-more-precise-collection-point"">Replay the exercise</a></p>",HTML
+

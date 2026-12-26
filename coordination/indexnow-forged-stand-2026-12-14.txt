@@ -1,0 +1,12 @@
+armor-of-god/index.html
+armor-of-god/marbles.html
+armor-of-god/matching-game.html
+armor-of-god/seven-day-plan.html
+armor-of-god/phone-wallpaper.html
+armor-of-god/prayer.html
+armor-of-god/small-group-study.html
+armor-of-god/bible-quiz.html
+armor-of-god/two-readers.html
+armor-of-god/give-credit.html
+armor-of-god/verse-practice.html
+armor-of-god/group-kit.html

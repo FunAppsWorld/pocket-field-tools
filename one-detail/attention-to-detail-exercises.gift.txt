@@ -1,0 +1,43 @@
+// Attention to detail and task switching exercises
+// Original questions by Honest Little Apps. Source: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html
+// This original question set may be reused, edited and shared in classes and groups with credit to Honest Little Apps.
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html?via=class#q-6795311726
+::Compare like with like::You finish a 20-item check in 50 seconds with 18 correct. Yesterday’s check had only 10 items. Which comparison accounts for the different lengths? {
+~Raw number correct on each check
+~Total time alone
+=Correct answers as a fraction of items on each check
+####Eighteen out of twenty is 90%. Dividing each score by its own item count gives comparable accuracy. Task difficulty can still differ.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html?via=class#q-6795713307
+::Switch the sorting rule::For the first two turns choose the larger number. From the third turn onward choose the smaller. Turn 3 shows 7 and 4. What do you pick? {
+~7
+~Neither number
+=4
+####The switch takes effect on turn 3 itself. Carrying the old rule forward by one turn gives the wrong choice.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html?via=class#q-6794488304
+::Give the first step a finish line::The task is “start my application.” You have two minutes and the form is already open. Which first step can you tell you have finished? {
+~Prepare my whole future
+~Improve my application
+=Fill in the name field and stop there
+####One named field has a visible end. That turns a vague project into something you can start and finish now.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html?via=class#q-6795610975
+::What does the pass cover?::For this exercise, a 12-minute app pass begins at 7\:46. Your next planned break starts at 8\:10. When does the pass itself end? {
+~8\:10
+~8\:02
+=7\:58
+####Add 12 minutes to the pass start. The next break is a separate event and does not extend the pass.
+}
+
+// Companion: https://funappsworld.github.io/pocket-field-tools/one-detail/attention-to-detail-exercises.html?via=class#q-6792393696
+::Put a week of overruns together::Your screen-time log ran 8 minutes over plan on Monday, 12 on Tuesday and 5 on Wednesday. How much time would those overruns occupy together? {
+~20 minutes
+~30 minutes
+=25 minutes
+####Eight plus twelve is twenty. Adding Wednesday gives twenty-five minutes, long enough to mark as one block on a calendar.
+}

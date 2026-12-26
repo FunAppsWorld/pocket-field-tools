@@ -1,0 +1,13 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,"A quote is $440. Listed costs are $180, $120 and $40. What remains before other costs?",$120,$100,$140,,30,2
+2,A visit pays $75. Materials cost $18. What is the largest travel cost that leaves $30?,$30,$57,$27,,30,3
+3,09:00–17:00 with a 30-minute unpaid break gives how many worked minutes?,450,480,420,,30,1
+4,Starts are 13:00 and 14:00. Leave ten minutes between. How long can the first booking last?,60 minutes,50 minutes,70 minutes,,30,2
+5,Monthly is $8; annual is $72. After how many months is the annual price first strictly cheaper?,9,8,10,,30,3
+6,"Across five weekdays, what daily overrun adds up to exactly an hour?",12 minutes,10 minutes,15 minutes,,30,1

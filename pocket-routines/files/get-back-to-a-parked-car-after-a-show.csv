@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Get back to a parked car after a show,,,,,,,,,,,,
+task,Photograph the aisle letter and level together.,,4,1,,,,,,,,,
+task,Find the pedestrian exit closest to that aisle.,,4,1,,,,,,,,,
+task,Send your companion the level and exit name.,,4,1,,,,,,,,,
+task,"After the show, follow the exit signs back to that level.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#get-back-to-a-parked-car-after-a-show,4,1,,,,,,,,,

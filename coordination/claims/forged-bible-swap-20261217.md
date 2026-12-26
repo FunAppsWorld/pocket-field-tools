@@ -1,0 +1,3 @@
+# FORGED • Bible Swap • 17 December 2026
+
+Claim for /bible-swap/ and Two Trails play.html's requested GameSpa frame treatment and Puzzlday recheck only. 18 pairs of accounts with misplaced facts, independent discussion choices, creator formats and direct Day 1 continuation. $0. Target first-time downloads, tagged fgSwapWeb, fgSwapFriend, fgSwapHosts, fgSwapPress and fgSwapGame. Compare first full 7 days with prior 7-day app totals, check delivery Dec 19, traffic Dec 24 and attribution Dec 31–Jan 14. New campaign, no baseline or known denominator. Worth extending at 5 attributable first-time downloads, then check purchasing. No affiliate contract changes. Verify previous receipts before contacts.

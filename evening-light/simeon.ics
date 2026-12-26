@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-29@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Simeon’s prayer after Christmas - Luke 2:25–35
+TRANSP:TRANSPARENT
+DESCRIPTION:What was Simeon willing to wait for?\nhttps://
+ funappsworld.github.io/pocket-field-tools/evening-light/si
+ meon.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/simeon.html?via=calendar
+END:VEVENT
+END:VCALENDAR

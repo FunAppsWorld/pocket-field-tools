@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Reconcile two entries in a medication log,,,,,,,,,,,,
+task,Find the two dates and times in the record.,,4,1,,,,,,,,,
+task,Compare the labels and who made each entry.,,4,1,,,,,,,,,
+task,Mark anything uncertain for the pharmacist or care team.,,4,1,,,,,,,,,
+task,Record their clarification separately from the original entries.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#reconcile-two-entries-in-a-medication-log,4,1,,,,,,,,,

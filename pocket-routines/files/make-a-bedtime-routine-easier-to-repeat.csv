@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Make a bedtime routine easier to repeat,,,,,,,,,,,,
+task,Pick a realistic start time for tonight.,,4,1,,,,,,,,,
+task,Choose three quiet actions in the order you want them.,,4,1,,,,,,,,,
+task,Place the items for the first action within reach.,,4,1,,,,,,,,,
+task,"In the morning, note which step actually happened.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#make-a-bedtime-routine-easier-to-repeat,4,1,,,,,,,,,

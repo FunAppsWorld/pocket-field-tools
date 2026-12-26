@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Make a strength log comparable across sessions,,,,,,,,,,,,
+task,Identify the exact exercise and equipment.,,4,1,,,,,,,,,
+task,Record the load and the reps you completed.,,4,1,,,,,,,,,
+task,"Note the seat, grip or other setup detail.",,4,1,,,,,,,,,
+task,Compare only with a set that used the same setup.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#make-a-strength-log-comparable-across-sessions,4,1,,,,,,,,,

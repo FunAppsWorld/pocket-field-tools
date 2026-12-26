@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Pattern lab</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Crack the three-letter code</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Each letter takes one step forward in the alphabet, then the whole word reverses. What does CAT become?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;CAT shifts to DBU. Read those three letters backward to get UBD.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=crack-the-three-letter-code&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>UBE</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>DBU</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>UBD</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Solve the shelf-order puzzle</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A shell, a cup and a key sit in a row. The shell is somewhere left of the cup, and the key touches neither end. What sits on the right?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The key must take the middle. Of the two end spaces, the shell needs the left one, leaving the cup on the right.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=solve-the-shelf-order-puzzle&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>The cup</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The shell</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>The key</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Count only the exact letter pairs</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Read the tiles left to right. How many say AB exactly? AB · BA · AA · AB · BB · BA · AB&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Tiles 1, 4 and 7 read AB. The two BA tiles have the same letters in the opposite order.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=count-only-the-exact-letter-pairs&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Two</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Four</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Three</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Catch the swapped digits</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The master code is 428671. Which copy has exactly two neighboring digits trading places?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;In 426871, the 8 and 6 have swapped places. The other copies change a single digit or match the master exactly.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=catch-the-swapped-digits&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>426871</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>428674</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>428671</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Switch rules halfway through a pattern</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Count odd digits before the bar and even digits after it. How many hits? 3 4 7 8 | 9 6 2 4&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The first group contributes 3 and 7. The second contributes 6, 2 and 4, for five hits altogether.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=switch-rules-halfway-through-a-pattern&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Four</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Five</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Six</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Track a token across a grid</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Start at the center of a 3-by-3 grid. Move one square left, one up, then two right. Where does the token finish?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;You reach middle left, then top left. Two steps across the top row put the token in the top-right corner.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=track-a-token-across-a-grid&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Middle right</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Top middle</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Top right</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Start an expense claim in ninety seconds</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The reimbursement form is open. You have ninety seconds and want one line finished before the bus comes. Which task has a visible finish?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Tuesday’s fare is one entry you can finish and recognize when you reopen the form.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=start-an-expense-claim-in-ninety-seconds&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Sort out the expenses</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Enter Tuesday’s bus fare</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Work on the claim</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Which errand can start right now?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You need a parcel label, its QR code and a drop-off. The counter is closed and the QR code appears only after you make the label. What can you do now?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Making the label unlocks the code. The drop-off can wait for the counter to open.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=which-errand-can-start-right-now&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Show the QR code</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Hand over the parcel</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Make the label</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Count the app openings a block catches</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In one study session, Maya opened chat five times, video seven times and maps twice. If she blocks only video tomorrow and repeats the pattern, how many openings would hit the block?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Only the seven video openings match the rule. The other seven are outside it.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=count-the-app-openings-a-block-catches&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>7</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>14</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>12</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fit a focus block around pickup</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You need 25 uninterrupted minutes. Pickup calls arrive at 3:10 and 3:50. Which block fits between the calls?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;3:15 to 3:40 gives you the full 25 minutes with five minutes clear after the first call.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=fit-a-focus-block-around-pickup&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>3:00–3:25</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>3:30–3:55</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>3:15–3:40</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Find the screen time counted twice</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A report shows 40 minutes of social apps, including 15 on one photo app. Games account for 20 separate minutes. What is the combined total?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The photo app’s 15 minutes are already inside the social total. Add 40 and 20 once.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=find-the-screen-time-counted-twice&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>75 minutes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>45 minutes</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>60 minutes</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Balance a weekly screen budget</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The weekly cap is 140 minutes. After four days you’ve used 86. What equal daily allowance would use the rest over the final three days?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;There are 54 minutes left. Splitting them over three days gives 18 minutes per day.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/pattern-lab.html?round=balance-a-weekly-screen-budget&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>14 minutes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>27 minutes</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>18 minutes</text>
+    </answer>
+  </question>
+</quiz>

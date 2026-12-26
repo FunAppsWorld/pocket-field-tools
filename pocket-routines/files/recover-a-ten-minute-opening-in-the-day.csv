@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Recover a ten-minute opening in the day,,,,,,,,,,,,
+task,Choose a repeated phone session from yesterday.,,4,1,,,,,,,,,
+task,Identify what you intended to do before it started.,,4,1,,,,,,,,,
+task,Reserve the first ten minutes of that slot for the intended task.,,4,1,,,,,,,,,
+task,"Afterward, record the time you actually used.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#recover-a-ten-minute-opening-in-the-day,4,1,,,,,,,,,

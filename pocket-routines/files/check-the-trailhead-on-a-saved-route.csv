@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Check the trailhead on a saved route,,,,,,,,,,,,
+task,Read the full trailhead name on the route map.,,4,1,,,,,,,,,
+task,Compare it with the access road and parking area.,,4,1,,,,,,,,,
+task,Save the correct map for offline use.,,4,1,,,,,,,,,
+task,Show your companion where the planned walk starts.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#check-the-trailhead-on-a-saved-route,4,1,,,,,,,,,

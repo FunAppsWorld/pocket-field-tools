@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Prepare a pay discrepancy query,,,,,,,,,,,,
+task,Choose a single shift to reconcile.,,4,1,,,,,,,,,
+task,Place the roster and payslip entry side by side.,,4,1,,,,,,,,,
+task,Mark the hours or break entry that differs.,,4,1,,,,,,,,,
+task,"Send the date, both figures and a request to check.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#prepare-a-pay-discrepancy-query,4,1,,,,,,,,,

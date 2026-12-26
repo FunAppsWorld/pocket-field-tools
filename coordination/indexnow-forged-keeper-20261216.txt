@@ -1,0 +1,3 @@
+open-the-scroll/deduction/index.html
+open-the-scroll/deduction/ja/index.html
+open-the-scroll/index.html

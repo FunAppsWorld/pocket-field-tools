@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Repair an interruption without restarting the argument,,,,,,,,,,,,
+task,Name the moment when you spoke over the other person.,,4,1,,,,,,,,,
+task,Acknowledge its effect in one sentence.,,4,1,,,,,,,,,
+task,Invite them to finish their original thought.,,4,1,,,,,,,,,
+task,Listen to the end before offering your response.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/people.html?via=todoist#repair-an-interruption-without-restarting-the-argument,4,1,,,,,,,,,

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
+  <channel>
+    <title>Watch One Move — Outdoors</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    <language>en</language>
+    <description>Follow the outdoors lessons from Honest Little Apps. Each short video presents a question, a worked answer and its companion iPhone app.</description>
+    <copyright>Honest Little Apps</copyright>
+    <itunes:author>Honest Little Apps</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:image href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg" />
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/topic-feeds/trip.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>18e2a6d6-9df9-5fad-8960-475c57acb0aa</podcast:guid>
+    <image>
+      <url>https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg</url>
+      <title>Watch One Move — Outdoors</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    </image>
+    <item>
+      <title>Calculate when to walk back to a parking meter</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.html</link>
+      <guid isPermaLink="false">urn:uuid:ea95b405-d06d-52c5-800e-65120f9e296b</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;It is 2:10. You pay for 50 minutes. The walk back takes 12 minutes. When do you leave? Leave at 2:48. Subtract the walk from expiry, then set the reminder for when you need to move.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: AheadSignal: Parking Timer. &lt;a href="https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/aheadsignal-parking-timer/id6830919010?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.mp4" length="121563" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6830919010.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate when to walk back to a parking meter" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.jpg" />
+        <psc:chapter start="9.5" title="Leave at 2:48" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/ce/4c/07ce4c4f-03d0-639c-638c-5dae6ed13844/01_ticket.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-when-to-walk-back-to-a-parking-meter.html?t=9.5" />
+        <psc:chapter start="21" title="Open AheadSignal on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/80/fa/f280fa39-af7f-1ec0-c8eb-c87c6124dc0d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6830919010?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Write a family call invitation across midnight</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.html</link>
+      <guid isPermaLink="false">urn:uuid:14caba17-c028-51d8-ba90-b4ab6438a9df</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;One clock says Sunday 11:40 pm. The other is two hours ahead. What date goes on the invitation? Write both days as well as both times. The people on this call see different calendar dates.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Blip: Family Time Zone Clock. &lt;a href="https://apps.apple.com/us/app/blip-family-time-zone-clock/id6830901901?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/blip-family-time-zone-clock/id6830901901?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.mp4" length="121061" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6830901901.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a family call invitation across midnight" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.jpg" />
+        <psc:chapter start="9.5" title="Name both local days" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/c1/5f/ccc15f1e-9dec-7d7f-0dc4-41dbd6377a6a/01_everyone_under_their_own_sky.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-family-call-invitation-across-midnight.html?t=9.5" />
+        <psc:chapter start="21" title="Open Blip on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/15/66/b1156628-1a1b-43d7-9ce3-8fb7b8348b2e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6830901901?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Write a hiking return note someone can use</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html</link>
+      <guid isPermaLink="false">urn:uuid:f2b59e88-0e81-5ed3-8c12-1aac61503cb4</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Two routes share the same trailhead. What would a person at home need to tell them apart? Give the named route as well as the parking place and expected return. Make sure the person receives the note.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Leaveword: Hiking Trip Planner. &lt;a href="https://apps.apple.com/us/app/leaveword-hiking-trip-planner/id6819138224?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/leaveword-hiking-trip-planner/id6819138224?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.mp4" length="124065" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6819138224.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Write a hiking return note someone can use" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.jpg" />
+        <psc:chapter start="9.5" title="Name the route and return time" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/18/c5/bd18c538-a74c-98ba-919e-14d20022d839/01_slip.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html?t=9.5" />
+        <psc:chapter start="21" title="Open Leaveword on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/74/9b/d9749ba4-fd22-80c3-d036-c169a98e939d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6819138224?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Read a sunset compass bearing before choosing a viewpoint</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html</link>
+      <guid isPermaLink="false">urn:uuid:78acd1ea-92c0-5736-a9e4-b47446da8178</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your example sunset bearing is 285 degrees. Is that left or right of west when you face west? Turn 15 degrees toward north from west. The actual bearing depends on your date and place.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Asterfold: Sunset Planner. &lt;a href="https://apps.apple.com/us/app/asterfold-sunset-planner/id6806044403?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/asterfold-sunset-planner/id6806044403?pt=129123876&amp;amp;ct=wom-rss-trip&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.mp4" length="119273" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6806044403.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Read a sunset compass bearing before choosing a viewpoint" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.jpg" />
+        <psc:chapter start="9.5" title="Turn 15 degrees north of west" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/4b/95/a04b9565-be37-a3d6-4750-5611f3de0c8f/01_see_the_sun_s_path.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/read-a-sunset-compass-bearing-before-choosing-a-viewpoint.html?t=9.5" />
+        <psc:chapter start="21" title="Open Asterfold on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/9c/85/cf9c85bc-66a2-9115-6eac-d933e35ce211/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6806044403?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    </channel>
+</rss>

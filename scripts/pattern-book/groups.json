@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "6823566932",
+    "slug": "virtual-pet-habitat-change-log",
+    "title": "Virtual pet habitat change log",
+    "hook": "Move one object in a virtual habitat and keep a note you can compare tomorrow.",
+    "task": "Describe what your creature did before the move, what you changed, and the first thing it did afterward.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Before the change",
+          "Two visits to the stump in three minutes"
+        ],
+        [
+          "One change",
+          "Moved the moss cushion beside the stump"
+        ],
+        [
+          "First observation afterward",
+          "Curled up beside the cushion once"
+        ]
+      ],
+      "template": "Grove observation\nBefore: {0}.\nChanged: {1}.\nAfter: {2}.\nNext visit: keep the layout and watch the same spot again."
+    },
+    "note": "Recording one short observation leaves room for an unexpected habit on your next visit.",
+    "cta": "Change one detail in Puffgrove and watch which habit appears."
+  },
+  {
+    "id": "6823566932",
+    "slug": "cozy-pet-game-fair-test",
+    "title": "How to test what a virtual pet likes",
+    "hook": "A creature starts sleeping by the lantern. Did the light draw it there, or did the room change?",
+    "task": "In this pretend grove, the lantern and bed moved on the same turn. Pick the next two-round comparison that isolates the lantern's position.",
+    "kind": "pick",
+    "data": [
+      "Keep the bed fixed and move only the lantern between rounds",
+      "Move the lantern and swap the bed for a basket",
+      "Leave the lantern still and change the pet and bed"
+    ],
+    "note": "Keep observation time and the other objects the same. A repeated difference gives you a lead to test again.",
+    "cta": "Try a one-object grove change in Puffgrove."
+  },
+  {
+    "id": "6823566932",
+    "slug": "creature-game-observation-or-guess",
+    "title": "Creature journal game for young naturalists",
+    "hook": "Can you tell a seen detail from a prediction? Three field notes describe the same tiny creature.",
+    "task": "Give each note its job. A count records a visible event, a guess offers a possible explanation and a prediction says what you expect next.",
+    "kind": "match",
+    "data": [
+      [
+        "It sat under the leaf twice.",
+        "Count"
+      ],
+      [
+        "Maybe the leaf feels cooler.",
+        "Possible explanation"
+      ],
+      [
+        "I think it will return when the leaf moves.",
+        "Prediction"
+      ]
+    ],
+    "note": "A creature journal can hold all three. Labeling them lets the next observation change your mind.",
+    "cta": "Watch a Puffgrove creature and test your prediction on the next visit."
+  },
+  {
+    "id": "6823566932",
+    "slug": "design-a-tiny-creature-habitat",
+    "title": "Design a tiny creature habitat",
+    "hook": "Give a friend a three-detail design brief for a cozy game habitat they can picture.",
+    "task": "Choose a resting place, an object to investigate and a small behaviour to look for. The finished brief makes a prediction you can revisit.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Resting place",
+          "a hollow log with a moss roof"
+        ],
+        [
+          "Object to investigate",
+          "a blue button beside the entrance"
+        ],
+        [
+          "Behaviour to watch for",
+          "a pause at the button before the afternoon nap"
+        ]
+      ],
+      "template": "My grove has {0}. At the entrance I placed {1}. If you visit, look for {2}. Tell me the first thing you notice instead."
+    },
+    "note": "A distinctive landmark makes it easier for someone else to find the detail you describe.",
+    "cta": "Build out a grove in Puffgrove and watch what its creature chooses."
+  },
+  {
+    "id": "6819697945",
+    "slug": "weather-switch-runner-gate-puzzle",
+    "title": "Weather switch timing puzzle",
+    "hook": "Three gates want three different skies. The mistake is spending a switch before the gate reads it.",
+    "task": "In this paper course, each gate reads your weather as you enter. You start in sun. Gate 1 accepts sun, gate 2 accepts rain and gate 3 accepts wind. Which plan clears all three?",
+    "kind": "pick",
+    "data": [
+      "Keep sun through gate 1, set rain before gate 2, then wind before gate 3",
+      "Set rain before gate 1, then hold rain until gate 3",
+      "Keep sun through gate 2 and set wind before gate 3"
+    ],
+    "note": "Holding the starting weather clears the first gate for free. The two changes belong in the two gaps.",
+    "cta": "Try switching the weather during a RushOrb run."
+  },
+  {
+    "id": "6819697945",
+    "slug": "one-button-runner-replay-log",
+    "title": "Make a replay note for a one-button runner",
+    "hook": "A useful replay note tells your next run where to switch and what to watch.",
+    "task": "Enter a visible landmark, the input you used and the outcome. Copy the note before starting another run.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Landmark",
+          "the second striped arch"
+        ],
+        [
+          "Input",
+          "switched as the orb crossed the shadow"
+        ],
+        [
+          "Result",
+          "reached the next slope with time to spare"
+        ]
+      ],
+      "template": "Replay cue: {0}.\nI {1} and {2}.\nNext run, repeat the cue once before changing the timing."
+    },
+    "note": "Visible landmarks are easier to relocate than a rough count of seconds.",
+    "cta": "Pick a landmark and replay a weather switch in RushOrb."
+  },
+  {
+    "id": "6819697945",
+    "slug": "runner-checkpoint-route-order",
+    "title": "Put the runner checkpoints in order",
+    "hook": "Recover a missing route from three short clues. You only get to use each landmark once.",
+    "task": "On this imagined four-stop course, the arch starts the run. The bend is immediately after the ramp. The tunnel is after the bend. Arrange the course.",
+    "kind": "order",
+    "data": [
+      "Arch",
+      "Ramp",
+      "Bend",
+      "Tunnel"
+    ],
+    "note": "With the arch first and the ramp-bend pair held together, the tunnel can only finish the route.",
+    "cta": "Look for your own sequence of course landmarks during a RushOrb run."
+  },
+  {
+    "id": "6819697945",
+    "slug": "timing-game-early-late-inputs",
+    "title": "Timing game for early and late inputs",
+    "hook": "Read three replay timestamps and identify the one that hit the gate exactly.",
+    "task": "This practice gate samples the weather at 4.0 seconds. A touch changes it immediately. Match each touch time to its position relative to the sample.",
+    "kind": "match",
+    "data": [
+      [
+        "Touch at 3.7 seconds",
+        "Before the sample"
+      ],
+      [
+        "Touch at 4.0 seconds",
+        "At the sample"
+      ],
+      [
+        "Touch at 4.2 seconds",
+        "After the sample"
+      ]
+    ],
+    "note": "The comparison comes from the recorded times. A later sample can make the same touch feel completely different.",
+    "cta": "Try another timing cue in RushOrb's weather-changing course."
+  },
+  {
+    "id": "6826941663",
+    "slug": "paul-route-troas-to-philippi",
+    "title": "Paul's route from Troas to Philippi",
+    "hook": "Trace four stops from Acts 16 without mistaking the island for the mainland port.",
+    "task": "Acts 16:11–12 opens in Troas. The party calls at Samothrace before reaching Neapolis and continues from the port to Philippi. Lay the stops in travel order.",
+    "kind": "order",
+    "data": [
+      "Troas",
+      "Samothrace",
+      "Neapolis",
+      "Philippi"
+    ],
+    "note": "Read the two verses with your finger on a map. The short leg after Neapolis is easy to overlook in a single reading.",
+    "cta": "Trace another journey in VerseInView's Bible atlas."
+  },
+  {
+    "id": "6826941663",
+    "slug": "boaz-obed-jesse-david-family-tree",
+    "title": "Boaz to David family tree puzzle",
+    "hook": "Find the missing generation between Boaz and David with the family record in Ruth.",
+    "task": "In Ruth 4:21–22, Boaz is Obed's father, Obed is Jesse's father and Jesse is David's father. Who is David’s grandfather on this branch?",
+    "kind": "pick",
+    "data": [
+      "Obed",
+      "Boaz",
+      "Jesse"
+    ],
+    "note": "Go up from David to Jesse once and to Obed a second time. Boaz sits one generation further back.",
+    "cta": "Follow another branch of a Bible family tree in VerseInView."
+  },
+  {
+    "id": "6826941663",
+    "slug": "bible-map-passage-pin-note",
+    "title": "Make a Bible map study note",
+    "hook": "Pin a scene to a named place and give your discussion group something specific to look for.",
+    "task": "Fill in a location, the passage reference and one detail you could point to in that passage. Use the sample or a place from your own reading.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Place",
+          "Capernaum"
+        ],
+        [
+          "Passage",
+          "Mark 2:1–4"
+        ],
+        [
+          "Scene detail",
+          "The doorway was crowded when the men arrived with the mat"
+        ]
+      ],
+      "template": "Map stop — {0}\nReading — {1}\nDetail to find — {2}.\nGroup prompt — Where do the people move within this scene?"
+    },
+    "note": "A place name and verse reference let someone else find the same scene in a different Bible edition.",
+    "cta": "Locate another Bible scene in VerseInView."
+  },
+  {
+    "id": "6826941663",
+    "slug": "bible-atlas-map-legend-practice",
+    "title": "Bible atlas map legend practice",
+    "hook": "A line, a dot and a shaded area can tell three different stories on the same map.",
+    "task": "For this practice map, a dot marks a settlement, a dashed line shows a journey, and shading covers a region. Match each feature to the mark you would use.",
+    "kind": "match",
+    "data": [
+      [
+        "A town visited on the journey",
+        "Dot"
+      ],
+      [
+        "Movement from one town to another",
+        "Dashed line"
+      ],
+      [
+        "An area containing several towns",
+        "Shading"
+      ]
+    ],
+    "note": "Legend symbols vary by atlas. Read the key before tracing the path.",
+    "cta": "Open a journey in VerseInView and look for the places along the way."
+  },
+  {
+    "id": "6794772046",
+    "slug": "mens-devotional-one-action-card",
+    "title": "Turn a men's devotional into one action",
+    "hook": "Leave your morning reading with something you can actually do before dinner.",
+    "task": "Choose a passage, a moment in today's schedule and a small response you can complete yourself. Read the sample as a plan for an ordinary workday.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Passage",
+          "James 1:19–22"
+        ],
+        [
+          "Moment today",
+          "the first team check-in"
+        ],
+        [
+          "Action",
+          "let a colleague finish and ask one follow-up question"
+        ]
+      ],
+      "template": "Today's reading: {0}.\nWhen I reach {1}, I will {2}.\nTonight's question: What happened when I tried it?"
+    },
+    "note": "An action you control is easier to revisit than a promise about how another person will respond.",
+    "cta": "Open FORGED for a men's devotional with a reading, prayer and daily challenge."
+  },
+  {
+    "id": "6794772046",
+    "slug": "mens-bible-study-check-in-text",
+    "title": "Men's Bible study check-in text",
+    "hook": "Invite a friend into a short reading without leaving him to guess what the meeting involves.",
+    "task": "Fill in a passage, a time and the one question you want to discuss. Copy the invitation and send it only if it sounds like you.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Reading",
+          "Mark 2:1–12"
+        ],
+        [
+          "Time",
+          "Thursday at 7:30 after dinner"
+        ],
+        [
+          "Question",
+          "Which action in the story caught your attention?"
+        ]
+      ],
+      "template": "I’m reading {0}. Have ten minutes to talk on {1}? I’d love to hear your take on this: {2} Another time works too."
+    },
+    "note": "Naming the reading and one question gives your friend an easy way to prepare or suggest a different time.",
+    "cta": "Choose the next short reading in FORGED."
+  },
+  {
+    "id": "6794772046",
+    "slug": "devotional-prayer-observation-action",
+    "title": "Prayer, observation or action? A devotional exercise",
+    "hook": "Separate three lines from a devotional journal so tomorrow’s action is easy to find.",
+    "task": "One line describes a scene in Mark 2, one addresses God and one commits the writer to a task. Match each line to its role.",
+    "kind": "match",
+    "data": [
+      [
+        "Four people carry the man to the house.",
+        "Passage observation"
+      ],
+      [
+        "God, help me notice who needs a hand today.",
+        "Prayer"
+      ],
+      [
+        "I will call Luis after lunch to offer a lift.",
+        "Personal action"
+      ]
+    ],
+    "note": "A passage detail can spark a prayer. A specific action gives the reflection a place in the rest of your day.",
+    "cta": "Bring the same three-part rhythm to a devotional in FORGED."
+  },
+  {
+    "id": "6794772046",
+    "slug": "small-group-follow-through-question",
+    "title": "Choose a follow-up question for men's group",
+    "hook": "A friend says he tried listening more at home. Ask a question he can answer from one real moment.",
+    "task": "Your goal is to invite a specific example while leaving him free to describe how it went. Which follow-up does that?",
+    "kind": "pick",
+    "data": [
+      "What happened the next time you gave someone room to finish?",
+      "How many perfect conversations did you have this week?",
+      "Did everyone agree that you had changed?"
+    ],
+    "note": "Asking what happened leaves room for both a helpful moment and an awkward one.",
+    "cta": "Use a FORGED daily challenge as the starting point for your next check-in."
+  },
+  {
+    "id": "6820775927",
+    "slug": "misread-group-text-reply",
+    "title": "Draft a reply when a group text sounds sharp",
+    "hook": "Answer a terse message without guessing why the other person sent it.",
+    "task": "Enter their exact request in your own words, one detail you want clarified and a time you can respond. Use the finished text to reopen the conversation.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Request you heard",
+          "you need the room ready earlier"
+        ],
+        [
+          "Detail to clarify",
+          "whether you mean before setup or before guests arrive"
+        ],
+        [
+          "When you can reply",
+          "by four this afternoon"
+        ]
+      ],
+      "template": "I hear that {0}. Can I check {1}? I can get back to you {2}."
+    },
+    "note": "A checkable detail gives the other person something concrete to answer before the tone takes over.",
+    "cta": "Try an everyday conversation choice in Lampstep, then read the accompanying verse."
+  },
+  {
+    "id": "6820775927",
+    "slug": "forgot-to-give-credit-apology",
+    "title": "Write an apology for forgetting someone's contribution",
+    "hook": "Repair the actual omission after a colleague’s idea goes uncredited in a meeting.",
+    "task": "Name what you missed, the correction you can make and when you'll make it. Leave out explanations about your intentions.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "What I missed",
+          "crediting your draft in today's meeting"
+        ],
+        [
+          "Correction",
+          "add your name to the slides and mention your work in the recap"
+        ],
+        [
+          "When",
+          "before I send the recap this afternoon"
+        ]
+      ],
+      "template": "I missed {0}. I’m sorry. I will {1} {2}. Is there a detail about your contribution I should include?"
+    },
+    "note": "The repair belongs to the person making the apology. The final question gives the contributor a say in how their work is described.",
+    "cta": "Explore another real-life response and verse in Lampstep."
+  },
+  {
+    "id": "6820775927",
+    "slug": "listen-before-advice-scenario",
+    "title": "Listen before giving advice: a conversation exercise",
+    "hook": "A friend says, “Can I vent for a minute?” Practice the first reply before reaching for a solution.",
+    "task": "Your friend explicitly wants to be heard and hasn't asked for suggestions. Which opening acknowledges both facts?",
+    "kind": "pick",
+    "data": [
+      "I'm listening. Which part has been weighing on you?",
+      "Here's what I would do first thing tomorrow.",
+      "Before you start, have you tried my usual fix?"
+    ],
+    "note": "The opening accepts the request. You can ask later whether suggestions would help.",
+    "cta": "Explore the choices around a tense everyday moment in Lampstep."
+  },
+  {
+    "id": "6820775927",
+    "slug": "observation-assumption-request-practice",
+    "title": "Observation, assumption or request?",
+    "hook": "Sort three lines from one missed meeting before you answer the person who missed it.",
+    "task": "An observation is something a calendar or clock could confirm. An assumption assigns a motive. A request asks for a next action. Label each line.",
+    "kind": "match",
+    "data": [
+      [
+        "Our call was set for ten, and no one joined by ten fifteen.",
+        "Observation"
+      ],
+      [
+        "You must have thought the call was pointless.",
+        "Assumption"
+      ],
+      [
+        "Could we pick another time today?",
+        "Request"
+      ]
+    ],
+    "note": "Keeping the observable event separate from the motive lets someone explain what happened.",
+    "cta": "Use Lampstep to explore another difficult conversation and its verse."
+  },
+  {
+    "id": "6820778195",
+    "slug": "fruit-of-the-spirit-patience-plan",
+    "title": "Make a patience plan for the next interruption",
+    "hook": "Choose the exact pause you want to practice when someone interrupts you.",
+    "task": "Name the common trigger, a small response and a phrase you can actually say. The finished card is a rehearsal for one real moment.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Trigger",
+          "a second question arrives while I'm still answering the first"
+        ],
+        [
+          "My pause",
+          "put down my pen and take one quiet beat"
+        ],
+        [
+          "Words to try",
+          "Let me finish this thought, then I want to hear yours."
+        ]
+      ],
+      "template": "When {0}, I’ll {1}.\nWords I can use: “{2}”\nAfterward I’ll recall one thing I heard."
+    },
+    "note": "A short phrase makes this practice portable enough for a conversation you did not plan.",
+    "cta": "Choose patience as your next everyday practice in Ninefruit."
+  },
+  {
+    "id": "6820778195",
+    "slug": "fruit-of-the-spirit-joy-with-a-friend",
+    "title": "A joy practice for a friend's good news",
+    "hook": "Congratulate someone in a way that remembers what the good news cost them.",
+    "task": "Add the specific news, a detail you noticed along the way and a question you genuinely want answered. Copy the note in your own voice.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Their good news",
+          "your first public reading"
+        ],
+        [
+          "Detail I remember",
+          "how often you rewrote that opening paragraph"
+        ],
+        [
+          "Follow-up question",
+          "Which line felt best to read aloud?"
+        ]
+      ],
+      "template": "I’m glad to hear about {0}. I remember {1}. {2}"
+    },
+    "note": "A remembered detail tells the other person you noticed their effort as well as the outcome.",
+    "cta": "Use Ninefruit to choose another small way to practice joy."
+  },
+  {
+    "id": "6820778195",
+    "slug": "fruit-of-the-spirit-faithfulness-activity",
+    "title": "Faithfulness activity for keeping a small promise",
+    "hook": "You offered to bring one thing to a community supper. Which response actually keeps that promise?",
+    "task": "You promised to bring cups by six. You will arrive at seven, but your neighbour can deliver the cups at five thirty. Choose the plan that still gets the cups there on time.",
+    "kind": "pick",
+    "data": [
+      "Give the cups to the neighbour and confirm the handoff with the host",
+      "Bring them at seven without updating anyone",
+      "Offer a bigger pack next week and leave tonight's plan open"
+    ],
+    "note": "In this example the useful promise is about the cups and their arrival time. Confirming who carries them lets the host plan.",
+    "cta": "Choose a concrete faithfulness practice in Ninefruit."
+  },
+  {
+    "id": "6820778195",
+    "slug": "fruit-of-the-spirit-practice-cards",
+    "title": "Fruit of the Spirit practice cards for a group",
+    "hook": "Guess which practice each volunteer chose from the clue they left on the table.",
+    "task": "Use these session definitions: patience leaves time for a turn, kindness offers a useful favour and self-control holds back an impulsive response. Match each example.",
+    "kind": "match",
+    "data": [
+      [
+        "Let the newest player finish their turn at their own pace.",
+        "Patience"
+      ],
+      [
+        "Carry the extra chair for the person balancing two trays.",
+        "Kindness"
+      ],
+      [
+        "Save the angry group-chat draft and return to it later.",
+        "Self-control"
+      ]
+    ],
+    "note": "The qualities can overlap in real life. The definitions let this group discuss one part of each action at a time. See Galatians 5:22–23.",
+    "cta": "Choose the practice you want to take into tomorrow in Ninefruit."
+  },
+  {
+    "id": "6821770165",
+    "slug": "mark-two-roof-story-sequence",
+    "title": "Mark 2 Bible story sequencing game",
+    "hook": "A doorway, a roof and a mat tell one story. Put the four moments in order.",
+    "task": "In Mark 2:1–12 the crowd blocks the doorway. The carriers make an opening overhead so the man can reach Jesus. He later leaves carrying the mat. Arrange the four scene cards.",
+    "kind": "order",
+    "data": [
+      "Find the doorway blocked",
+      "Open the roof",
+      "Lower the mat",
+      "The man carries the mat away"
+    ],
+    "note": "The mat changes hands in the story. It arrives bearing a person and leaves in that person's hands.",
+    "cta": "Retell the next Bible story through a short Scrollway game."
+  },
+  {
+    "id": "6821770165",
+    "slug": "parable-lost-coin-close-reading",
+    "title": "Lost coin Bible quiz: which detail belongs?",
+    "hook": "Two stories sit side by side in Luke 15. Can you keep their details straight?",
+    "task": "Luke 15:4–10 pairs a shepherd looking for a sheep with a woman looking for a coin. Both celebrate afterward. Which action identifies the coin story?",
+    "kind": "pick",
+    "data": [
+      "Sweeping the house during the search",
+      "Carrying the lost one on the shoulders",
+      "Leaving a flock behind to search"
+    ],
+    "note": "Luke 15:8–9 places the search inside a house. The shared celebration makes a weaker clue than the sweeping.",
+    "cta": "Try another short Bible recall game in Scrollway."
+  },
+  {
+    "id": "6821770165",
+    "slug": "parable-sower-three-soils-memory",
+    "title": "Parable of the sower soil matching game",
+    "hook": "Match the three obstacles from Matthew 13 before the final seed reaches good soil.",
+    "task": "In Matthew 13:3–8 birds visit the path, seedlings on shallow ground wither, and thorns crowd other plants. Pair each setting with what happens there.",
+    "kind": "match",
+    "data": [
+      [
+        "The path",
+        "Birds take the seed"
+      ],
+      [
+        "Shallow soil on rock",
+        "The young growth withers"
+      ],
+      [
+        "Ground with thorns",
+        "Other growth crowds the seedlings"
+      ]
+    ],
+    "note": "The concrete images make the three scenes easier to retell. Ask a partner to name the missing fourth setting.",
+    "cta": "Practice another Bible story detail in Scrollway."
+  },
+  {
+    "id": "6821770165",
+    "slug": "make-a-bible-quiz-clue",
+    "title": "Make a three-line Bible quiz for a friend",
+    "hook": "Write a clue that someone can check in their own Bible as soon as they make a guess.",
+    "task": "Choose a passage reference, an original clue in your words and the answer. Copy the question first and keep the two lines under the fold for the reveal.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Reference",
+          "Luke 15:8–9"
+        ],
+        [
+          "Clue",
+          "Which missing object sends someone looking through a house with a lamp?"
+        ],
+        [
+          "Answer",
+          "One lost coin"
+        ]
+      ],
+      "template": "Bible quiz\n{1}\n\nAnswer — {2}\nRead it together — {0}"
+    },
+    "note": "A specific reference makes it easy for a second player to settle the question and write the next one.",
+    "cta": "Try a Scrollway mini-game before writing another clue."
+  },
+  {
+    "id": "6820304462",
+    "slug": "bible-study-evidence-question-builder",
+    "title": "Bible study discussion question builder",
+    "hook": "Give your group a question they can answer by pointing to a line on the page.",
+    "task": "Enter a passage, an observable detail and an open question about it. The discussion card asks participants to bring a verse back to the table.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Passage",
+          "Mark 2:1–12"
+        ],
+        [
+          "Detail to watch",
+          "who is carrying the mat at the beginning and at the end"
+        ],
+        [
+          "Open question",
+          "What changes between those two scenes?"
+        ]
+      ],
+      "template": "Read {0}.\nAs you read, notice {1}.\nDiscuss: {2}\nWhich verse most influenced your answer?"
+    },
+    "note": "An observable detail gives a quiet reader a way into the discussion before anyone offers a larger interpretation.",
+    "cta": "Lead a chapter discussion with verse-supported answers in Wayfold."
+  },
+  {
+    "id": "6820304462",
+    "slug": "bible-study-fact-or-inference",
+    "title": "Bible study fact or inference exercise",
+    "hook": "Two readers imagine the lost coin in different places. Which claim does the passage settle?",
+    "task": "In Luke 15:8–9 a woman searches the house with a lamp and a broom, finds the coin and calls others to celebrate. Which statement is supported by those details?",
+    "kind": "pick",
+    "data": [
+      "She searched inside the house.",
+      "The coin was underneath the table.",
+      "The search lasted until the following morning."
+    ],
+    "note": "The room layout and search duration are left open. A reader can imagine them while recognizing the difference between a scene detail and an inference.",
+    "cta": "Explore more verse-supported questions in Wayfold."
+  },
+  {
+    "id": "6820304462",
+    "slug": "small-group-bible-study-question-types",
+    "title": "Three kinds of small-group Bible questions",
+    "hook": "Build a discussion that starts with what happened and ends with a choice for the week.",
+    "task": "Use three labels. Observation asks what the text says. Interpretation asks what it means. Application asks what a reader could do. Sort these questions about Mark 2.",
+    "kind": "match",
+    "data": [
+      [
+        "Who brought the man to the house?",
+        "Observation"
+      ],
+      [
+        "What might the carriers' actions suggest about trust?",
+        "Interpretation"
+      ],
+      [
+        "Whom could our group offer practical help this week?",
+        "Application"
+      ]
+    ],
+    "note": "Different readers can give different interpretations. Ask each person which part of the passage led them there.",
+    "cta": "Use Wayfold to follow up a group's answer with a verse."
+  },
+  {
+    "id": "6820304462",
+    "slug": "small-group-bible-study-question-parking-lot",
+    "title": "Save an unanswered Bible study question",
+    "hook": "Keep one good unfinished question without letting it take over the rest of the meeting.",
+    "task": "Record the exact question, the passage the group was reading and one place to restart next time. Copy the result into the group notes.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Question to revisit",
+          "What part does the crowd play in this scene?"
+        ],
+        [
+          "Passage",
+          "Mark 2:1–12"
+        ],
+        [
+          "Where to begin",
+          "compare what the crowd does at the doorway and at the end"
+        ]
+      ],
+      "template": "For our next meeting\nQuestion: {0}\nReading: {1}\nStart here: {2}.\nBring one verse and one reason it matters to this question."
+    },
+    "note": "A restart point helps the person leading next week pick up the actual conversation.",
+    "cta": "Continue the chapter discussion in Wayfold."
+  },
+  {
+    "id": "6792827344",
+    "slug": "letter-to-future-self-moving-day",
+    "title": "Letter to your future self on moving day",
+    "hook": "Before the boxes disappear, save one detail your future home will never look like again.",
+    "task": "Enter an object in today's room, a sound you hear and a question for your settled-in self. Keep the defaults or make the letter sound like home.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Thing in the room",
+          "the blue mug on the only unpacked shelf"
+        ],
+        [
+          "Sound today",
+          "packing tape peeling in the hallway"
+        ],
+        [
+          "Question for later",
+          "Where did the blue mug end up living?"
+        ]
+      ],
+      "template": "Dear future me,\nToday I can see {0}. I can hear {1}. This place is still half boxes. When you read this, tell me: {2}\nLove, me"
+    },
+    "note": "Ordinary objects can bring back a moment better than a general summary of the move.",
+    "cta": "Seal your moving-day letter for a future date in Dear You."
+  },
+  {
+    "id": "6792827344",
+    "slug": "future-self-letter-first-day-at-work",
+    "title": "First day at work time capsule letter",
+    "hook": "Catch a first-day question while you still remember what it felt like to ask it.",
+    "task": "Name one unfamiliar thing, one small welcome and a question to reopen after you know your way around.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Something unfamiliar",
+          "which door leads back to the staff room"
+        ],
+        [
+          "Small welcome",
+          "Sam saving me a seat at lunch"
+        ],
+        [
+          "Question to reopen",
+          "What do you now do without asking for directions?"
+        ]
+      ],
+      "template": "A note from my first day\nToday I’m still figuring out {0}. I want to remember {1}. When this day feels ordinary, answer this: {2}"
+    },
+    "note": "A first-day letter can preserve both the uncertainty and the welcome. Give it an opening date that feels meaningful to you.",
+    "cta": "Pick an opening date and save this note in Dear You."
+  },
+  {
+    "id": "6792827344",
+    "slug": "ordinary-sunday-memory-letter",
+    "title": "Write an ordinary Sunday memory letter",
+    "hook": "Leave yourself a snapshot of an uneventful day before it blends into the others.",
+    "task": "Capture something on the table, one line somebody said and what happened just afterward. Your three details become a short time-capsule letter.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "On the table",
+          "a crossword with one square still empty"
+        ],
+        [
+          "One spoken line",
+          "I think the clue means a bird"
+        ],
+        [
+          "What happened next",
+          "we made toast and argued cheerfully about the last letter"
+        ]
+      ],
+      "template": "Dear later me,\nOn the table there was {0}. Somebody said, “{1}.” Then {2}.\nThat was our ordinary Sunday. I hope this puts you back in the room."
+    },
+    "note": "Try one concrete noun in each detail. It gives your future self something to see when the letter opens.",
+    "cta": "Choose when this ordinary Sunday should return in Dear You."
+  },
+  {
+    "id": "6792827344",
+    "slug": "future-self-question-writing-game",
+    "title": "Choose a question your future self can answer",
+    "hook": "A good time capsule leaves room for your plans to change.",
+    "task": "You are writing on the first day of a pottery class and opening the letter after the last session. Pick the question that invites a concrete memory regardless of how skilled you feel by then.",
+    "kind": "pick",
+    "data": [
+      "Which piece or moment do you remember most clearly?",
+      "Did you become the best potter in the room?",
+      "Why did your first bowl win the class prize?"
+    ],
+    "note": "The first question works through a great term, a frustrating one or an unexpected detour. It invites a memory either way.",
+    "cta": "Pair the question with today's first impression and seal it in Dear You."
+  },
+  {
+    "id": "6826415429",
+    "slug": "one-burner-dinner-menu-puzzle",
+    "title": "Pick a one-burner dinner without an oven",
+    "hook": "There's one burner, one pan and no microwave. Find the dinner that fits the actual kitchen.",
+    "task": "Tonight's three written recipes must be followed as listed. You have one frying pan, one burner and no other heating equipment. Which dish can you make?",
+    "kind": "pick",
+    "data": [
+      "White beans and cherry tomatoes, warmed together in the frying pan",
+      "Baked potatoes that spend the final half hour in an oven",
+      "Pasta and a pan sauce that each need a separate burner at the same time"
+    ],
+    "note": "Look at the equipment in the method as well as the ingredient list. The beans and tomatoes share the one available pan.",
+    "cta": "Pick a dinner for the cooking and cleanup you can manage in DinnerHandy."
+  },
+  {
+    "id": "6826415429",
+    "slug": "customizable-taco-night-menu-note",
+    "title": "Build a taco night menu for the table",
+    "hook": "One shared filling and two topping bowls can make different plates without separate dinners.",
+    "task": "Choose your filling, a topping to serve separately and a second topping. Copy the finished menu for the people who will be eating.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Shared filling",
+          "black beans and roasted sweet potato"
+        ],
+        [
+          "First topping bowl",
+          "lime slaw"
+        ],
+        [
+          "Second topping bowl",
+          "crumbled cheese"
+        ]
+      ],
+      "template": "Tonight's taco bar\nFilling: {0}.\nSet out separate bowls of {1} and {2}.\nEveryone builds their own plate at the table."
+    },
+    "note": "Naming the shared filling first makes it clear which parts of the meal each person can change.",
+    "cta": "Find another dinner that fits the evening in DinnerHandy."
+  },
+  {
+    "id": "6826415429",
+    "slug": "leftover-ingredients-dinner-vote",
+    "title": "Write a two-option dinner vote using leftovers",
+    "hook": "Settle the dinner thread with two realistic choices and a reply deadline.",
+    "task": "Write down two meals you can already make and the time you need to start. The text gives undecided eaters a short, fair choice.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "First dinner",
+          "rice bowls with beans and lime"
+        ],
+        [
+          "Second dinner",
+          "bean and cheddar quesadillas"
+        ],
+        [
+          "Decision time",
+          "5:40"
+        ]
+      ],
+      "template": "Dinner vote: A — {0}. B — {1}. Both are doable with what we have. Reply A or B by {2} so I can start."
+    },
+    "note": "Two workable choices keep the reply useful. If the cupboards change, replace either option before sending.",
+    "cta": "Use DinnerHandy to choose two dinner ideas for the vote."
+  },
+  {
+    "id": "6826415429",
+    "slug": "kitchen-cleanup-menu-matching-game",
+    "title": "Match dinner plans to the dishes they use",
+    "hook": "Guess the washing-up pile before you choose tonight's meal.",
+    "task": "Use the equipment listed in these recipe cards. Match each dish to the cookware it leaves behind, ignoring plates and cutlery.",
+    "kind": "match",
+    "data": [
+      [
+        "Pesto pasta, boiled in a pot and drained through a colander",
+        "Pot and colander"
+      ],
+      [
+        "Sheet-pan vegetables, tossed directly on the tray",
+        "Baking tray"
+      ],
+      [
+        "Pan toasties, turned with a spatula",
+        "Frying pan and spatula"
+      ]
+    ],
+    "note": "In these examples, the cooking method predicts cleanup better than the number of ingredients.",
+    "cta": "Pick a meal by the amount of washing up you can face in DinnerHandy."
+  },
+  {
+    "id": "6819138224",
+    "slug": "hiking-route-note-for-a-friend",
+    "title": "Write a hiking route note for a friend",
+    "hook": "Two trails leave the same car park. Tell your contact which one you intend to take.",
+    "task": "Name the meeting point precisely, list the planned path and enter the expected return with the date and local time. This drafts the note for you to review and share.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Starting point",
+          "North gate, beside the blue trail map"
+        ],
+        [
+          "Planned path",
+          "Cedar Loop clockwise to the old bridge, returning to the north gate"
+        ],
+        [
+          "Expected return",
+          "Saturday 14 March at 3:30 p.m. local time"
+        ]
+      ],
+      "template": "My walk starts at {0}.\nI plan to follow {1}.\nExpected return: {2}.\nPlease let me know that this note reached you."
+    },
+    "note": "Place names and the direction around a loop help someone distinguish two walks that start in the same place.",
+    "cta": "Record your planned hike and expected return in Leaveword."
+  },
+  {
+    "id": "6819138224",
+    "slug": "trailhead-meetup-pin-description",
+    "title": "Trailhead meetup description builder",
+    "hook": "A pin names the park. One good landmark tells your friends where to meet inside it.",
+    "task": "Describe an entrance, a visible meeting landmark and a second nearby detail that distinguishes it. Check the labels against your actual meeting place before sharing.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Entrance",
+          "the south picnic entrance on Birch Road"
+        ],
+        [
+          "Meeting landmark",
+          "the wooden kiosk beside the bicycle rack"
+        ],
+        [
+          "Nearby detail",
+          "a board labelled Orchard Loop"
+        ]
+      ],
+      "template": "Use {0}. Meet at {1}. You should also see {2}. Text me if the signs you see are different."
+    },
+    "note": "A second detail helps distinguish two similar kiosks without giving a long set of directions.",
+    "cta": "Add the meetup point to the route you plan in Leaveword."
+  },
+  {
+    "id": "6819138224",
+    "slug": "trail-route-update-message",
+    "title": "Write a trail route change message",
+    "hook": "A changed picnic stop is easy to miss in yesterday's thread. Put the old plan and the new one in one message.",
+    "task": "Enter the superseded route, the new route, and the revised meeting or return time with its date. Review the finished update before you share it.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Previous plan",
+          "Meadow Loop to the picnic lawn"
+        ],
+        [
+          "Updated plan",
+          "Orchard Loop from the south gate and back"
+        ],
+        [
+          "Updated time",
+          "Saturday at 2:45 p.m. local time"
+        ]
+      ],
+      "template": "Plan update. My earlier note said {0}. The current route is {1}. The new return time is {2}. Please use this version and reply when you've seen it."
+    },
+    "note": "Naming the superseded route makes it easier for the reader to discard yesterday's information.",
+    "cta": "Keep the current route and expected return together in Leaveword."
+  },
+  {
+    "id": "6819138224",
+    "slug": "read-a-loop-trail-itinerary",
+    "title": "Read a loop trail itinerary",
+    "hook": "Rebuild a four-landmark loop from a walking partner's note.",
+    "task": "This fictional walk starts at Oak Gate. Mill Bridge is immediately after Oak Gate. The pond comes between Mill Bridge and Quarry Steps. Put the four landmarks in visit order.",
+    "kind": "order",
+    "data": [
+      "Oak Gate",
+      "Mill Bridge",
+      "Pond",
+      "Quarry Steps"
+    ],
+    "note": "The starting point and the two position clues determine every stop. A return to Oak Gate would close the loop after the four listed landmarks.",
+    "cta": "Record a real walk's route and expected return in Leaveword."
+  },
+  {
+    "id": "6806044403",
+    "slug": "sunset-photo-scouting-note",
+    "title": "Write a sunset photo scouting note",
+    "hook": "Record the foreground and the horizon gap you want in the same frame.",
+    "task": "Name your camera position, a foreground subject and the horizon feature you want the light near. The note gives you a composition to check at the viewpoint.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Camera position",
+          "the broad paving stone beside the bench"
+        ],
+        [
+          "Near subject",
+          "the forked maple branch"
+        ],
+        [
+          "Horizon feature",
+          "the gap just right of the boathouse roof"
+        ]
+      ],
+      "template": "Viewpoint note\nStand at {0}. Frame {1} against {2}. Before settling in, check where the sun will set from this spot."
+    },
+    "note": "The note describes your composition. Sunset direction depends on where and when you look.",
+    "cta": "Use Asterfold to plan which way to face at that viewpoint."
+  },
+  {
+    "id": "6806044403",
+    "slug": "sunset-bearing-viewpoint-choice",
+    "title": "Which viewpoint faces the sunset bearing?",
+    "hook": "Three viewing gaps face west. Only one includes the bearing on tonight's plan.",
+    "task": "For this fictional evening the planned sunset bearing is 284°. The three openings cover 250–265°, 278–289° and 295–310°. Which opening contains the planned bearing?",
+    "kind": "pick",
+    "data": [
+      "Bench gap, 278–289°",
+      "Lower steps, 250–265°",
+      "Upper rail, 295–310°"
+    ],
+    "note": "284 falls between 278 and 289. A broad label such as west can hide the difference between two narrow openings.",
+    "cta": "Check the planned sunset direction for your own viewpoint in Asterfold."
+  },
+  {
+    "id": "6806044403",
+    "slug": "photo-walk-shot-list-at-sunset",
+    "title": "Build a three-frame sunset shot list",
+    "hook": "Return from a photo walk with more than three versions of the same horizon.",
+    "task": "Pick a wide scene, a middle-distance subject and one close detail. The finished shot list gives each frame a different job.",
+    "kind": "write",
+    "data": {
+      "fields": [
+        [
+          "Wide scene",
+          "the river bend and both banks"
+        ],
+        [
+          "Middle-distance subject",
+          "the ferry crossing the bright water"
+        ],
+        [
+          "Close detail",
+          "light on the chipped paint of the rail"
+        ]
+      ],
+      "template": "My sunset shot list\nWide: {0}.\nMiddle distance: {1}.\nClose detail: {2}.\nAt the viewpoint, check the planned sunset direction before framing the wide shot."
+    },
+    "note": "The three scales give the walk a visual sequence even when clouds change the light.",
+    "cta": "Plan the direction for the wide frame with Asterfold."
+  },
+  {
+    "id": "6806044403",
+    "slug": "horizon-obstruction-camera-position-puzzle",
+    "title": "Sunset framing puzzle with three horizon gaps",
+    "hook": "Find the camera position that fits both the subject and the horizon in the frame.",
+    "task": "You want the lighthouse on the left and a clear horizon on the right. Scout notes say the pier puts the lighthouse on the left with clear water right, the slip puts it on the right, and the terrace puts trees across the right horizon. Which position fits both conditions?",
+    "kind": "pick",
+    "data": [
+      "Pier",
+      "Slip",
+      "Terrace"
+    ],
+    "note": "The slip fails the subject-position test. The terrace fails the clear-horizon test. Both conditions hold at the pier in this scouting note.",
+    "cta": "Choose your viewpoint and check the sunset direction in Asterfold."
+  }
+]

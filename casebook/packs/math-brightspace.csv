@@ -1,0 +1,96 @@
+NewQuestion,MC
+Title,Find the only pair that makes sixteen
+QuestionText,Use two distinct digits from 1 to 9. Which pair sums to 16?
+Points,1
+Option,0,8 and 8
+Option,100,7 and 9
+Feedback,"<p>Both pairs total sixteen, but only seven and nine are distinct.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/kakuro-style-sums-with-distinct-digits.html?from=brightspace#find-the-only-pair-that-makes-sixteen"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Which sum forces a 1 and 2?
+QuestionText,Use two different digits from 1 to 9. Which total has only one possible pair?
+Points,1
+Option,100,3
+Option,0,5
+Feedback,"<p>Three can only be one plus two. Five can be one plus four or two plus three.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/kakuro-style-sums-with-distinct-digits.html?from=brightspace#which-sum-forces-a-1-and-2"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Finish a three-cell sum of twenty-four
+QuestionText,A distinct-digit run already contains 7 and 8. Which final digit reaches 24?
+Points,1
+Option,0,6
+Option,100,9
+Feedback,"<p>Twenty-four minus seven minus eight is nine.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/kakuro-style-sums-with-distinct-digits.html?from=brightspace#finish-a-three-cell-sum-of-twenty-four"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose the path that lands on twelve
+QuestionText,You already hold 5. Pick a two-step route that finishes on 12.
+Points,1
+Option,100,3 then 4
+Option,0,2 then 4
+Feedback,"<p>Five plus three plus four equals twelve.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/number-path-targets-and-no-repeat-routes.html?from=brightspace#choose-the-path-that-lands-on-twelve"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Spot the impossible target before moving
+QuestionText,"You have 9 points and one tile left. Available tiles are 2, 4 and 6. Which total is unreachable?"
+Points,1
+Option,0,15
+Option,100,14
+Feedback,"<p>Fourteen needs a five. Fifteen can be reached with six.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/number-path-targets-and-no-repeat-routes.html?from=brightspace#spot-the-impossible-target-before-moving"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose the legal turn on a no-repeat path
+QuestionText,Your route is A→B→C. From C you can enter B or D. Which keeps every tile unique?
+Points,1
+Option,100,D
+Option,0,B
+Feedback,"<p>B was already used on the previous move.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/number-path-targets-and-no-repeat-routes.html?from=brightspace#choose-the-legal-turn-on-a-no-repeat-path"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the missing part of fourteen
+QuestionText,A ten-frame is full and four more counters sit beside it. Split fourteen into 8 and what?
+Points,1
+Option,0,4
+Option,100,6
+Feedback,"<p>Eight plus six makes fourteen. Four is the part left only when the first part is ten.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/missing-addends-and-make-ten-practice.html?from=brightspace#find-the-missing-part-of-fourteen"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Bridge through ten to add seven and six
+QuestionText,Seven needs three to reach ten. How many of the six are left?
+Points,1
+Option,100,3
+Option,0,4
+Feedback,"<p>Split six into three and three. Seven plus three plus three gives thirteen.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/missing-addends-and-make-ten-practice.html?from=brightspace#bridge-through-ten-to-add-seven-and-six"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose the better first upgrade per coin spent
+QuestionText,Upgrade A costs 60 and adds 6 coins per second. B costs 90 and adds 12. Which buys more income per coin?
+Points,1
+Option,0,A
+Option,100,B
+Feedback,"<p>B adds about 0.133 coins per second per coin spent. A adds 0.1.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/idle-game-upgrades-and-payback-maths.html?from=brightspace#choose-the-better-first-upgrade-per-coin-spent"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Count change after a two-dollar purchase
+QuestionText,A snack costs $1.35. You hand over $2.00. What change should you get?
+Points,1
+Option,100,65 cents
+Option,0,75 cents
+Feedback,"<p>From $1.35 add 5 cents to $1.40, then 60 cents to $2.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/pocket-money-change-and-shopping-maths.html?from=brightspace#count-change-after-a-two-dollar-purchase"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Read a price tag with two items
+QuestionText,A pencil is 45 cents and an eraser is 35 cents. Can you buy both with 75 cents?
+Points,1
+Option,0,"Yes, with 5 cents left"
+Option,100,"No, you need 5 more cents"
+Feedback,"<p>Together they cost 80 cents. Seventy-five is five cents short.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/pocket-money-change-and-shopping-maths.html?from=brightspace#read-a-price-tag-with-two-items"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the better deal for a classroom pencil box
+QuestionText,Four pencils cost 80 cents. Five cost 90 cents. Which pack has the lower price per pencil?
+Points,1
+Option,100,The five-pack
+Option,0,The four-pack
+Feedback,"<p>The five-pack costs 18 cents per pencil. The four-pack costs 20 cents each.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/pocket-money-change-and-shopping-maths.html?from=brightspace#find-the-better-deal-for-a-classroom-pencil-box"">Replay the exercise</a></p>",HTML
+

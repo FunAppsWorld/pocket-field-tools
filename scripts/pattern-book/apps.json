@@ -1,0 +1,737 @@
+[
+  {
+    "id": "6830919010",
+    "name": "AheadSignal: Parking Timer",
+    "date": "2026-11-27",
+    "slug": "aheadsignal-parking-timer",
+    "g": "admin",
+    "job": "Find the parking bay again before the meter runs out.",
+    "us": "https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010",
+    "ca": "https://apps.apple.com/ca/app/aheadsignal-parking-timer/id6830919010",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/f2/e4/6df2e497-503f-0e9d-7237-93f160c69877/01_ticket.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/d8/f1/9bd8f183-f451-b4b7-46db-eea29c2c9ac6/02_rules.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/52/b7/f952b736-20a5-5676-81c2-2cb15a07fa4f/03_walk_back.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6830901901",
+    "name": "Blip: Family Time Zone Clock",
+    "date": "2026-11-27",
+    "slug": "blip-family-time-zone-clock",
+    "g": "admin",
+    "job": "See whether someone abroad is awake and free for a call.",
+    "us": "https://apps.apple.com/us/app/blip-family-time-zone-clock/id6830901901",
+    "ca": "https://apps.apple.com/ca/app/blip-family-time-zone-clock/id6830901901",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/c1/5f/ccc15f1e-9dec-7d7f-0dc4-41dbd6377a6a/01_everyone_under_their_own_sky.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/b5/3e/a7b53e7c-90a7-bb58-6a53-179fbb6ad13a/02_slide_to_find_a_good_moment.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/26/66/4626661a-dcfa-c50a-f244-2255b9202e1c/03_their_day_next_to_yours.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6832183767",
+    "name": "GrimeBloom: Island Songs",
+    "date": "2026-11-27",
+    "slug": "grimebloom-island-songs",
+    "g": "games",
+    "job": "Place one note per beat to bring a silent island back to life.",
+    "us": "https://apps.apple.com/us/app/grimebloom-island-songs/id6832183767",
+    "ca": "https://apps.apple.com/ca/app/grimebloom-island-songs/id6832183767",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/f4/d7/43f4d778-ec81-01c8-44a4-5ec9067e442b/01-perform-the-island.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/46/c8/cf46c854-5152-674b-319a-ec3b47230a5b/02-keep-chords-off-briars.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/7a/4a/617a4ae5-42a3-6b26-e53f-35ca5c0c7ade/03-every-island-a-song.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6826415429",
+    "name": "DinnerHandy: Easy Dinner Ideas",
+    "date": "2026-11-26",
+    "slug": "dinnerhandy-easy-dinner-ideas",
+    "g": "home",
+    "job": "Pick tonight’s dinner by how much cooking and washing up you can face.",
+    "us": "https://apps.apple.com/us/app/dinnerhandy-easy-dinner-ideas/id6826415429",
+    "ca": "https://apps.apple.com/ca/app/dinnerhandy-easy-dinner-ideas/id6826415429",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/a3/f6/b0a3f648-c18e-d4f2-ee45-730a46df1112/01_tonights_pick.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/3a/c3/d33ac3a0-b94b-b7bc-1309-8947c430d70d/02_energy_check_in.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/f0/e9/91f0e94a-d651-ce41-a0b5-1f3112fdec42/03_not_this.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6830896466",
+    "name": "DozeFold: Fall Back Asleep",
+    "date": "2026-11-26",
+    "slug": "dozefold-fall-back-asleep",
+    "g": "routine",
+    "job": "Put a racing thought aside when you wake in the night.",
+    "us": "https://apps.apple.com/us/app/dozefold-fall-back-asleep/id6830896466",
+    "ca": "https://apps.apple.com/ca/app/dozefold-fall-back-asleep/id6830896466",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/2b/e4/4b2be432-5e92-313b-fc45-a31e338d8ba4/01_night_kit.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/7d/bc/787dbc8f-02d9-bd24-74a2-da8c5e14bb1f/02_fold_a_thought.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/8b/fd/c38bfd5b-8dd1-9543-92d0-43b012d8432b/03_morning_desk.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6825758988",
+    "name": "Gecko Gulp: Eat & Grow",
+    "date": "2026-11-26",
+    "slug": "gecko-gulp-eat-grow",
+    "g": "games",
+    "job": "Eat, grow and leave a shed skin where it can change your next jump.",
+    "us": "https://apps.apple.com/us/app/gecko-gulp-eat-grow/id6825758988",
+    "ca": "https://apps.apple.com/ca/app/gecko-gulp-eat-grow/id6825758988",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/41/ee/5e41eec4-e8b9-b4e2-37ce-da14cd42302f/03_adaptations.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/3e/a3/9f3ea33b-c5ae-0277-91fb-d9468e7b5348/01_eat_pop.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/ac/4c/e2ac4ced-dc49-b458-b8a8-cb2651112087/04_photo_mode.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6819138224",
+    "name": "Leaveword: Hiking Trip Planner",
+    "date": "2026-11-26",
+    "slug": "leaveword-hiking-trip-planner",
+    "g": "home",
+    "job": "Leave your route and expected return with someone before a hike.",
+    "us": "https://apps.apple.com/us/app/leaveword-hiking-trip-planner/id6819138224",
+    "ca": "https://apps.apple.com/ca/app/leaveword-hiking-trip-planner/id6819138224",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/18/c5/bd18c538-a74c-98ba-919e-14d20022d839/01_slip.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/66/c4/3f66c4ce-c03e-a9b8-8364-9b0692c02e9d/02_builder.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/1e/38/8a1e38f5-ad07-057a-7c23-8426bc4609aa/03_live.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6819705249",
+    "name": "MazeFang: Gate Logic Puzzle",
+    "date": "2026-11-26",
+    "slug": "mazefang-gate-logic-puzzle",
+    "g": "learning",
+    "job": "Turn a gate to move a sleeping Fang into its pen.",
+    "us": "https://apps.apple.com/us/app/mazefang-gate-logic-puzzle/id6819705249",
+    "ca": "https://apps.apple.com/ca/app/mazefang-gate-logic-puzzle/id6819705249",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/18/60/d5186098-2623-6a6e-19ed-f591b06a43a0/01_swing_the_gates.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/2a/f4/992af4df-e3e2-3f0b-63ca-407f4e908d06/02_keeper_s_note.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/37/d7/1737d71c-8283-ff21-3eb3-2b81943a3396/03_room_sealed.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6826991814",
+    "name": "Moteparade",
+    "date": "2026-11-26",
+    "slug": "moteparade",
+    "g": "games",
+    "job": "Decide which wind-up creature crosses a turning bridge first.",
+    "us": "https://apps.apple.com/us/app/moteparade/id6826991814",
+    "ca": "https://apps.apple.com/ca/app/moteparade/id6826991814",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/e7/d5/16e7d564-4127-9b55-8f1b-d72eba56bceb/01_song_in_progress.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/6e/66/ef6e66bb-12e1-2f7e-aed9-f9c797240fe1/02_song_solved.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/51/b3/5b51b324-6991-2194-d8d7-e25845c01bbc/03_songbook.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6826941663",
+    "name": "VerseInView: Bible Atlas",
+    "date": "2026-11-26",
+    "slug": "verseinview-bible-atlas",
+    "g": "reflect",
+    "job": "Trace a Bible journey on a map or follow a family tree.",
+    "us": "https://apps.apple.com/us/app/verseinview-bible-atlas/id6826941663",
+    "ca": "https://apps.apple.com/ca/app/verseinview-bible-atlas/id6826941663",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/98/05/14980579-13df-3f53-f62b-5a2464d68036/01_atlas.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/f4/72/0ef4728b-ed3f-2e6e-7c8b-b8501d8fa35e/02_journey.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/33/24/e3332420-9d5b-6307-276f-bd31c326327f/03_event_page.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6824098747",
+    "name": "EchoMallow: English Listening",
+    "date": "2026-11-25",
+    "slug": "echomallow-english-listening",
+    "g": "learning",
+    "job": "Hear a short English message and choose what the speaker meant.",
+    "us": "https://apps.apple.com/us/app/echomallow-english-listening/id6824098747",
+    "ca": "https://apps.apple.com/ca/app/echomallow-english-listening/id6824098747",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/86/6f/fb866f23-b66f-15d4-465e-33032c27ed45/01_01_case_brief.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/df/f9/0fdff9b7-28d3-b2ce-6716-742b3aa4e7ff/02_02_find_the_evidence.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/a8/d6/d2a8d64c-046d-144a-bed1-dbe3682eff67/03_03_act_in_the_scene.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6823844166",
+    "name": "Oopsville: Big Consequences",
+    "date": "2026-11-25",
+    "slug": "oopsville-big-consequences",
+    "g": "focus",
+    "job": "Start a block party and watch which neighbours still remember it.",
+    "us": "https://apps.apple.com/us/app/oopsville-big-consequences/id6823844166",
+    "ca": "https://apps.apple.com/ca/app/oopsville-big-consequences/id6823844166",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/07/30/b807307b-86f4-02a2-55bf-0ed590b41b45/01_meet_the_neighbours.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/6e/67/776e67cd-ee76-3bbc-3ee3-c51f28bf4baf/02_the_town_remembers.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/45/1f/43451fcb-a8a9-8059-7660-d7e2d99cb1c0/03_every_ripple_explained.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6823566932",
+    "name": "Puffgrove: Grove Creatures",
+    "date": "2026-11-04",
+    "slug": "puffgrove-grove-creatures",
+    "g": "games",
+    "job": "See which habit a tiny pet learns after you change its grove.",
+    "us": "https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932",
+    "ca": "https://apps.apple.com/ca/app/puffgrove-grove-creatures/id6823566932",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/b8/91/55b891b8-2434-37f9-0d48-f301faefce90/01_your_grove.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/b2/4f/09b24ffc-3779-5827-e38e-464a3c05b2f3/02_every_choice_has_a_reason.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/a5/6d/2ba56d7f-c24f-19c9-490d-d504360deb6d/03_discoveries_with_causes.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6821770165",
+    "name": "Scrollway: Bible Study Game",
+    "date": "2026-11-04",
+    "slug": "scrollway-bible-study-game",
+    "g": "reflect",
+    "job": "Practice Bible stories through short quizzes and mini-games.",
+    "us": "https://apps.apple.com/us/app/scrollway-bible-study-game/id6821770165",
+    "ca": "https://apps.apple.com/ca/app/scrollway-bible-study-game/id6821770165",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/d3/52/7ed352fe-0919-3455-c2bc-af1e137db015/05_games.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/f2/e0/37f2e0b2-95a7-20c3-230b-a15e4f0b3bd0/04_garden.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/48/15/d1481587-92d6-347d-10a8-176af9af2606/03_lesson.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6829238551",
+    "name": "Number Puzzles: Sumbriska",
+    "date": "2026-11-02",
+    "slug": "number-puzzles-sumbriska",
+    "g": "learning",
+    "job": "Move a number across a bridge until both islands reach their sums.",
+    "us": "https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551",
+    "ca": "https://apps.apple.com/ca/app/number-puzzles-sumbriska/id6829238551",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/3c/90/3e3c901f-3ced-f1f8-3526-947a2363eac1/01_flip_bridges.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/47/d4/9947d4ab-9b7a-f0f1-35d2-5bb141110519/02_build_a_world.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/fa/21/cffa21f8-1d34-9d1e-6a11-a6c9d31a59aa/03_two_tides.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6829816144",
+    "name": "Sumthread: Number Path Puzzle",
+    "date": "2026-11-02",
+    "slug": "sumthread-number-path-puzzle",
+    "g": "learning",
+    "job": "Trace one path through a grid while hitting each target sum in order.",
+    "us": "https://apps.apple.com/us/app/sumthread-number-path-puzzle/id6829816144",
+    "ca": "https://apps.apple.com/ca/app/sumthread-number-path-puzzle/id6829816144",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/95/10/3595104f-9a8c-3130-2fac-e231eeb92441/01_a_clever_little_break.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/d7/2a/51d72a92-13a6-f0d3-9187-7e93fa33697d/02_one_path_every_number.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/28/56/7828569c-c915-a3f1-3304-0047d448ad79/03_simple_rules_deeper_puzzles.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6820775927",
+    "name": "Lampstep: Bible for Real Life",
+    "date": "2026-10-20",
+    "slug": "lampstep-bible-for-real-life",
+    "g": "reflect",
+    "job": "Choose how to handle a tense everyday moment, then read the verse.",
+    "us": "https://apps.apple.com/us/app/lampstep-bible-for-real-life/id6820775927",
+    "ca": "https://apps.apple.com/ca/app/lampstep-bible-for-real-life/id6820775927",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/fd/25/43fd2518-7396-cdde-27ec-54cb9a344ec3/01_hero_what_would_you_do.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/78/b6/b478b6c8-52ed-e9cc-d4f0-db1614d11296/02_scripture_reveal.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d9/47/25d947eb-2f36-b6ef-834a-38e65fb83068/03_sos_verse_right_now.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6820304462",
+    "name": "Wayfold: Understand the Bible",
+    "date": "2026-10-20",
+    "slug": "wayfold-understand-the-bible",
+    "g": "reflect",
+    "job": "Lead a chapter discussion with a verse to support each answer.",
+    "us": "https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462",
+    "ca": "https://apps.apple.com/ca/app/wayfold-understand-the-bible/id6820304462",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/9c/d8/999cd887-9662-ac18-8d3a-9195e21eb957/01_study_home.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/1c/e8/f71ce8ce-6459-9d56-1112-44bfbde6a5b4/02_trace.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/a6/44/46a644ec-e489-6967-e9b1-28549e98f4ee/03_leader_guide.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6817125699",
+    "name": "Number Beasts: Bond Lab",
+    "date": "2026-10-15",
+    "slug": "number-beasts-bond-lab",
+    "g": "learning",
+    "job": "Launch a number at a beast and carry the leftover into the next bond.",
+    "us": "https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699",
+    "ca": "https://apps.apple.com/ca/app/number-beasts-bond-lab/id6817125699",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/e1/82/c1e182ce-cbe6-818a-d5bc-6c1f86a01108/01_hero_aim.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/82/34/308234a3-de0e-9539-f737-1e7413d83469/02_bond_clear.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/31/79/1b317901-e0d3-97ae-7e7c-5fe68d69754a/03_three_worlds.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6819697945",
+    "name": "RushOrb: Storm Atlas",
+    "date": "2026-10-15",
+    "slug": "rushorb-storm-atlas",
+    "g": "games",
+    "job": "Switch the weather mid-run to change the course under your orb.",
+    "us": "https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945",
+    "ca": "https://apps.apple.com/ca/app/rushorb-storm-atlas/id6819697945",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/f8/5c/07f85c0c-37b5-958f-8268-4d425582aff4/01_weather_dial_gameplay.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/23/6d/86236d92-0621-f06e-361e-8f1eef64cde6/02_call_the_weather.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/b4/c3/a3b4c3a8-9758-9791-870c-8292469d0c1a/03_storm_atlas_map.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6806044403",
+    "name": "Asterfold: Sunset Planner",
+    "date": "2026-10-14",
+    "slug": "asterfold-sunset-planner",
+    "g": "home",
+    "job": "Plan which way to face for sunset at a favourite viewpoint.",
+    "us": "https://apps.apple.com/us/app/asterfold-sunset-planner/id6806044403",
+    "ca": "https://apps.apple.com/ca/app/asterfold-sunset-planner/id6806044403",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/4b/95/a04b9565-be37-a3d6-4750-5611f3de0c8f/01_see_the_sun_s_path.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/04/27/00042782-4e5b-6f45-ea4b-f5f8b8cc6194/02_find_your_sunset_angle.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/0d/3d/bc0d3d29-8403-19ad-6a56-166a3aceef89/03_your_favourite_viewpoints.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6819135509",
+    "name": "Body Unpacked: Health Atlas",
+    "date": "2026-10-14",
+    "slug": "body-unpacked-health-atlas",
+    "g": "routine",
+    "job": "Study a body system and see what you remember in the atlas.",
+    "us": "https://apps.apple.com/us/app/body-unpacked-health-atlas/id6819135509",
+    "ca": "https://apps.apple.com/ca/app/body-unpacked-health-atlas/id6819135509",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/48/b3/5948b388-7724-3a5b-b388-583387bfb0a0/01_body_atlas.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/4e/5a/ab4e5a18-1f67-9bc7-f782-8ba7c3ea229b/02_daily_review.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/7d/49/b97d4918-0474-2311-ae7b-cb357b3ff6a4/03_system_mastery.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6818795908",
+    "name": "PastRush: History Detective",
+    "date": "2026-10-14",
+    "slug": "pastrush-history-detective",
+    "g": "learning",
+    "job": "Put historical exhibits in order and decide which claim they support.",
+    "us": "https://apps.apple.com/us/app/pastrush-history-detective/id6818795908",
+    "ca": "https://apps.apple.com/ca/app/pastrush-history-detective/id6818795908",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/6d/c2/716dc2c4-ef35-c2c3-4a89-234dd4f239b9/01_case_files.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/f5/c5/53f5c584-f655-6528-d1d4-9c094f04c9cb/02_exhibits.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/ac/2a/d4ac2ac2-d9b5-a78a-e298-d392b36f00c3/03_chronology.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6820106548",
+    "name": "RoomMend: Safer Home Plans",
+    "date": "2026-10-14",
+    "slug": "roommend-safer-home-plans",
+    "g": "home",
+    "job": "Turn a photo of a loose mat or awkward step into a room-by-room fix list.",
+    "us": "https://apps.apple.com/us/app/roommend-safer-home-plans/id6820106548",
+    "ca": "https://apps.apple.com/ca/app/roommend-safer-home-plans/id6820106548",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/30/1e/b1301e15-8ba0-51e1-03b4-b8b94f6b179b/01_home_atlas.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/bf/68/2cbf68d5-f6c1-4606-b9c7-1892af1232b0/02_walkthrough.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/9a/1b/349a1b24-00ba-a87a-b378-e93d73f67cc1/03_photo_markers.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6820778195",
+    "name": "Ninefruit: Fruit of the Spirit",
+    "date": "2026-10-13",
+    "slug": "ninefruit-fruit-of-the-spirit",
+    "g": "reflect",
+    "job": "Pick one way to practice patience, kindness or another fruit of the Spirit.",
+    "us": "https://apps.apple.com/us/app/ninefruit-fruit-of-the-spirit/id6820778195",
+    "ca": "https://apps.apple.com/ca/app/ninefruit-fruit-of-the-spirit/id6820778195",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/70/3a/f9703a53-338f-01a9-2352-f157128769c6/01_today.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/40/60/cf40607b-a434-2b72-6b90-617394988872/02_what_would_you_do.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/81/92/84819271-1823-3e8f-19c4-8bb7f919e1c6/03_bible_in_plain_words.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6814637835",
+    "name": "My Midlife Story: Menopause",
+    "date": "2026-09-25",
+    "slug": "my-midlife-story-menopause",
+    "g": "routine",
+    "job": "Collect symptoms and questions for your next menopause appointment.",
+    "us": "https://apps.apple.com/us/app/my-midlife-story-menopause/id6814637835",
+    "ca": "https://apps.apple.com/ca/app/my-midlife-story-menopause/id6814637835",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/82/53/c782538c-e73e-3a4f-c359-0342257ad063/01_track_menopause_one_tap.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/f1/e5/7df1e5bd-b724-fb16-c972-c19b7a875ade/02_walk_in_prepared.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/14/f4/c214f447-e59e-1816-c245-c26613b89fe9/03_one_page_pdf.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6808798253",
+    "name": "Cognilo: Brain Training Games",
+    "date": "2026-09-14",
+    "slug": "cognilo-brain-training-games",
+    "g": "focus",
+    "job": "Play five short puzzles across memory, words, numbers and space.",
+    "us": "https://apps.apple.com/us/app/cognilo-brain-training-games/id6808798253",
+    "ca": "https://apps.apple.com/ca/app/cognilo-brain-training-games/id6808798253",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/25/92/e32592fe-c6e8-1469-2f9e-2f243ca6910d/01_five_puzzles.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/92/54/2f925444-022e-dd35-f761-82a52099ae70/02_untimed.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/2d/f4/c42df447-cd5d-4b2f-e6ce-69f2b11390b2/03_six_skills.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6800233450",
+    "name": "Sturdy: Strength on GLP-1",
+    "date": "2026-09-13",
+    "slug": "sturdy-strength-on-glp-1",
+    "g": "routine",
+    "job": "Plan a strength session and log protein during a GLP-1 routine.",
+    "us": "https://apps.apple.com/us/app/sturdy-strength-on-glp-1/id6800233450",
+    "ca": "https://apps.apple.com/ca/app/sturdy-strength-on-glp-1/id6800233450",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/04/b1/0804b142-eb2e-293e-74fb-39ee2f0a872a/01_weekly_planner.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/b5/41/37b54177-b6fc-2519-3438-02eda6fdf885/02_guided_session.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/e9/8a/39e98a14-437a-95df-e000-b1d11f235ee7/03_protein_logging.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6806461390",
+    "name": "SecondYes: Second Date Planner",
+    "date": "2026-09-10",
+    "slug": "secondyes-second-date-planner",
+    "g": "home",
+    "job": "Turn a good first date into a private invitation with three ideas.",
+    "us": "https://apps.apple.com/us/app/secondyes-second-date-planner/id6806461390",
+    "ca": "https://apps.apple.com/ca/app/secondyes-second-date-planner/id6806461390",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/d9/78/58d978c7-654e-1637-de93-c6273dbbfda9/01_home_hero.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/85/e6/df85e6bf-dac2-abb3-7c82-f26b2df73dbe/02_ready_3.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/36/69/85366934-0eab-add2-924f-78e87025f3cd/03_instant_3.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6806471522",
+    "name": "Dropkin: Water Reminder",
+    "date": "2026-09-01",
+    "slug": "dropkin-water-reminder",
+    "g": "routine",
+    "job": "Log the bottle you actually finished in ounces or millilitres.",
+    "us": "https://apps.apple.com/us/app/dropkin-water-reminder/id6806471522",
+    "ca": "https://apps.apple.com/ca/app/dropkin-water-reminder/id6806471522",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/dd/1e/04dd1e7a-9fe9-558d-bd23-b4d94ef6b25a/01_drink_water_watch_it_bloom.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/f8/ff/ecf8ff17-b835-9c43-2733-e4d1832f1d82/02_your_bottles_one_tap.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/8c/a3/d58ca3fb-6d75-db76-dee0-359481afa4a4/03_water_tracking_you_can_feel.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6800187784",
+    "name": "BookingSolved: Client Booking",
+    "date": "2026-08-18",
+    "slug": "bookingsolved-client-booking",
+    "g": "admin",
+    "job": "Turn a client’s text into a proposed Apple Calendar appointment.",
+    "us": "https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784",
+    "ca": "https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/aa/27/b6aa27ee-2a46-5d16-dc5b-b5b340e81823/01_booking_result.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/d9/4e/f3d94e04-16f4-372d-e270-ac4c47f61f53/02_availability_reply.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/b0/9f/c4b09f2e-5af8-d129-e070-59601b636285/03_recent_undo.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6798048163",
+    "name": "EarnCheck: Shift & Pay Tracker",
+    "date": "2026-08-15",
+    "slug": "earncheck-shift-pay-tracker",
+    "g": "admin",
+    "job": "Compare the shifts you actually worked with the hours on your pay statement.",
+    "us": "https://apps.apple.com/us/app/earncheck-shift-pay-tracker/id6798048163",
+    "ca": "https://apps.apple.com/ca/app/earncheck-shift-pay-tracker/id6798048163",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/bc/be/67bcbee1-60e5-1569-2cd2-1e9e3ffc3fb1/01_payday_check.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/f0/b6/1df0b6bb-c00b-db5c-49ec-1b806fa53989/02_one_tap_confirm.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/7a/07/677a07a9-0981-beb1-8281-46ee3c36db10/03_live_forecast.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6796729890",
+    "name": "ScopeBid: Estimate & Invoice",
+    "date": "2026-08-15",
+    "slug": "scopebid-estimate-invoice",
+    "g": "admin",
+    "job": "Reuse a past job’s pricing and see the margin before sending a quote.",
+    "us": "https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890",
+    "ca": "https://apps.apple.com/ca/app/scopebid-estimate-invoice/id6796729890",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/30/73/c330730c-f3df-6fcf-5761-da0df1b2653e/01_hero_price_reveal.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/a5/d3/0ca5d31b-486a-7278-e4a7-fd3412458b95/02_know_your_margin.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/86/83/a08683db-6d48-a47e-cdc5-4de1cd9f3598/03_repeat_past_jobs.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6796910918",
+    "name": "DoseBeacon: Pill Reminder",
+    "date": "2026-08-12",
+    "slug": "dosebeacon-pill-reminder",
+    "g": "routine",
+    "job": "Record whether a dose was reported taken, delayed or uncertain.",
+    "us": "https://apps.apple.com/us/app/dosebeacon-pill-reminder/id6796910918",
+    "ca": "https://apps.apple.com/ca/app/dosebeacon-pill-reminder/id6796910918",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/ed/7a/21ed7a16-58ce-4659-974d-ead0b832d29d/01_senior_reminder.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/bd/42/8cbd4238-b849-33af-27e7-bd4674d7ea26/02_caregiver_today.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/f9/26/d8f9260b-da1b-ad37-17d9-40249e50d1b6/03_dose_history.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6796299594",
+    "name": "Sleepward: Bedtime Routine",
+    "date": "2026-08-12",
+    "slug": "sleepward-bedtime-routine",
+    "g": "home",
+    "job": "Close out the day and choose tomorrow’s three priorities.",
+    "us": "https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594",
+    "ca": "https://apps.apple.com/ca/app/sleepward-bedtime-routine/id6796299594",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b3/fb/ecb3fb9f-d343-265d-04a6-d2eb7b9b7eaf/01_evening_reset.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/a8/85/a2a885f0-3904-08d5-361e-4fa8ead766ef/02_your_hour.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/f9/a3/7df9a382-50a5-5b86-a85f-4999307c3021/03_tomorrow_safe.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6795311726",
+    "name": "Attention Age: Focus Test",
+    "date": "2026-08-10",
+    "slug": "attention-age-focus-test",
+    "g": "focus",
+    "job": "Compare this week’s focus challenge with your own earlier result.",
+    "us": "https://apps.apple.com/us/app/attention-age-focus-test/id6795311726",
+    "ca": "https://apps.apple.com/ca/app/attention-age-focus-test/id6795311726",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/5d/af/785daf7e-3af3-028a-700d-61a7c75cc972/01_baseline.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/24/1f/bd241f91-29b7-555e-1cfb-5ce37ec4f1a2/02_clear_results.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/34/95/8f349560-b22f-36ea-48fb-63a0b6afbf5e/03_daily_signal.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6795713307",
+    "name": "SkillArena: Focus Training",
+    "date": "2026-08-07",
+    "slug": "skillarena-focus-training",
+    "g": "focus",
+    "job": "Play four quick skill challenges and try to beat your personal best.",
+    "us": "https://apps.apple.com/us/app/skillarena-focus-training/id6795713307",
+    "ca": "https://apps.apple.com/ca/app/skillarena-focus-training/id6795713307",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/00/d8/e900d83f-3bb7-f794-9794-edc9c1d5f7d8/01_today_s_arena.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/af/ee/deafeef4-9904-6d63-08b5-ff915075692c/02_live_training.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/4b/e0/2f4be047-7180-de7b-79f2-885ba1aa1d0a/03_skill_profile.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6794488304",
+    "name": "Now: ADHD Task Starter",
+    "date": "2026-08-06",
+    "slug": "now-adhd-task-starter",
+    "g": "focus",
+    "job": "Break the task you’re avoiding into one first step and start a timer.",
+    "us": "https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304",
+    "ca": "https://apps.apple.com/ca/app/now-adhd-task-starter/id6794488304",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/ce/9e/bbce9e65-1d3b-3b45-8596-58b26df2883c/01_now_screen.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/a2/5a/ada25a58-e13f-bae8-e201-5fb2a67e1a39/02_two_minute_timer.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/07/11/d40711d6-81b9-d6fa-d95d-b826f7f5ed13/03_stuck_sheet.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6795610975",
+    "name": "FocusPass: App Blocker",
+    "date": "2026-08-05",
+    "slug": "focuspass-app-blocker",
+    "g": "focus",
+    "job": "Put a timed pass between you and the app you keep opening.",
+    "us": "https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975",
+    "ca": "https://apps.apple.com/ca/app/focuspass-app-blocker/id6795610975",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/7f/09/217f09fd-a264-a346-c8eb-4fe7a0276b71/01_home_wallet.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/f9/bf/96f9bf0d-c8f9-81cb-a3e6-1abc1976e80e/02_use_a_pass.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/7b/1c/227b1c66-b382-e9e2-f4d3-59103c093fac/03_deep_focus.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6794421070",
+    "name": "UnFight: Couples & Marriage",
+    "date": "2026-07-31",
+    "slug": "unfight-couples-marriage",
+    "g": "home",
+    "job": "Find calmer words before restarting a difficult conversation.",
+    "us": "https://apps.apple.com/us/app/unfight-couples-marriage/id6794421070",
+    "ca": "https://apps.apple.com/ca/app/unfight-couples-marriage/id6794421070",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/57/19/585719e3-b90b-6e7b-9180-d129d6b47e95/01_home.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/b7/00/2fb7008b-3cc8-b0b9-f1c4-f99dcb1335b8/02_calm_down.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/38/cc/cf38ccb9-7ceb-618f-221c-e136c58a545e/03_say_it_right.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6792827344",
+    "name": "Dear You: Daily Letters",
+    "date": "2026-07-28",
+    "slug": "dear-you-daily-letters",
+    "g": "reflect",
+    "job": "Seal a letter to your future self for a date you choose.",
+    "us": "https://apps.apple.com/us/app/dear-you-daily-letters/id6792827344",
+    "ca": "https://apps.apple.com/ca/app/dear-you-daily-letters/id6792827344",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/97/03/9897038d-dc17-5572-e9d1-43851a6e15f0/01-opened-daily-letter.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/41/1902412b-d563-9e87-9f0c-fd7922ee696d/02-need-selection.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/d5/05/9bd505a2-02da-b45d-1079-b448145190f3/03-letter-sky.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6794772046",
+    "name": "FORGED: Daily Bible for Men",
+    "date": "2026-07-28",
+    "slug": "forged-daily-bible-for-men",
+    "g": "reflect",
+    "job": "Start a ten-minute men’s devotional with a passage, prayer and challenge.",
+    "us": "https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046",
+    "ca": "https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/61/a5/6e61a5fb-5478-e565-e110-85dceda822af/01_today_hero_day_1.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/27/c4/9d27c459-b3f2-341b-2001-13582e896449/02_the_brief_scripture.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/f4/2d/02f42d8b-f980-f2a9-1d8d-bd849489ffa0/03_badges_and_armor.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6792393696",
+    "name": "Time Debt: Screen Time Limit",
+    "date": "2026-07-26",
+    "slug": "time-debt-screen-time-limit",
+    "g": "focus",
+    "job": "See what ten extra minutes on your phone would cost tomorrow.",
+    "us": "https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696",
+    "ca": "https://apps.apple.com/ca/app/time-debt-screen-time/id6792393696",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/00/0a/62000adb-c386-4440-621f-802b651fe7aa/01_mechanism.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/97/80/829780f7-d24f-00da-96e2-ec1028b5b8e0/02_time_you_get_back.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/a1/f4/b4a1f470-0db0-962e-0272-80a8cdb17331/03_today_dashboard.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6792019825",
+    "name": "Family Ready: Emergency Plan",
+    "date": "2026-07-24",
+    "slug": "family-ready-emergency-plan",
+    "g": "admin",
+    "job": "Keep household contacts together on an offline emergency card.",
+    "us": "https://apps.apple.com/us/app/family-ready-emergency-plan/id6792019825",
+    "ca": "https://apps.apple.com/ca/app/family-ready-emergency-plan/id6792019825",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/43/70/40437041-c917-cb31-4a1e-44fe42d712b3/01_home_readiness.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/43/15/b2431568-ef6e-112e-c806-3e426a6ec17e/02_emergency_card.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/4c/d9/ec4cd9ec-dc54-c8b2-78e9-0558ebaee631/03_emergency_mode.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6787609925",
+    "name": "Cash Empire Clicker",
+    "date": "2026-07-23",
+    "slug": "cash-empire-clicker",
+    "g": "games",
+    "job": "Build a cash-printing business and decide when to automate it.",
+    "us": "https://apps.apple.com/us/app/cash-empire-clicker/id6787609925",
+    "ca": "https://apps.apple.com/ca/app/cash-empire-clicker/id6787609925",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/6a/06/8e6a065c-d96b-112c-3215-80c4f8cef575/01_tap_to_print.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/6f/86/ec6f865e-b955-ea0b-446c-25d016853d66/02_research_lab.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/bc/8e/27bc8e05-33e3-b575-c664-17933a400989/03_arcade_games.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6787641780",
+    "name": "Fluxo: Gravity Runner",
+    "date": "2026-07-23",
+    "slug": "fluxo-gravity-runner",
+    "g": "games",
+    "job": "Flip from floor to ceiling before the next obstacle reaches you.",
+    "us": "https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780",
+    "ca": "https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/9c/5c/939c5c67-9edc-0a25-5a0f-4bd1fb20cfd3/01_gameplay.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/06/82/af0682c9-e26f-2d35-48e1-6a607b06506d/02_fever.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/f3/3d/d7f33d8e-64d8-c257-a136-98e865392bc1/03_daily_challenge.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6788619891",
+    "name": "Brainy Bucks: Math & Reading",
+    "date": "2026-07-17",
+    "slug": "brainy-bucks-math-reading",
+    "g": "learning",
+    "job": "Bring a short math, reading or phonics quest into the after-school routine.",
+    "us": "https://apps.apple.com/us/app/brainy-bucks-math-reading/id6788619891",
+    "ca": "https://apps.apple.com/ca/app/brainy-bucks-math-reading/id6788619891",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/ec/45/72ec4588-f6e6-a937-7eff-0c6ee7c85505/01_quest_hub.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/18/af/e418af24-9135-4a0e-40cc-597f57df5919/02_quest_session.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/2a/68/6a2a682b-c2d6-7efc-3e83-c79e7da189a4/03_parent_report.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6787461078",
+    "name": "CraveBreaker: Quit Vaping",
+    "date": "2026-07-15",
+    "slug": "cravebreaker-quit-vaping",
+    "g": "routine",
+    "job": "Start a short craving reset and keep track of your own triggers.",
+    "us": "https://apps.apple.com/us/app/cravebreaker-quit-vaping/id6787461078",
+    "ca": "https://apps.apple.com/ca/app/cravebreaker-quit-vaping/id6787461078",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/2c/03/b62c03e0-dc95-25ba-e1b0-f023f25c02ea/01_craving_rescue.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/47/82/ff47825b-9d71-f463-c30e-1bb858b089f4/02_coping_activity.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/75/7c/c3757ce1-0279-68e3-b8ce-1131acfba7dd/03_quit_plan.png/600x1300bb.webp"
+    ]
+  },
+  {
+    "id": "6787559121",
+    "name": "MoneyShield: Sub Tracker",
+    "date": "2026-07-15",
+    "slug": "moneyshield-sub-tracker",
+    "g": "admin",
+    "job": "Spot the next subscription renewal before deciding what to keep.",
+    "us": "https://apps.apple.com/us/app/moneyshield-sub-tracker/id6787559121",
+    "ca": "https://apps.apple.com/ca/app/moneyshield-sub-tracker/id6787559121",
+    "screens": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/63/a5/8163a5a6-3074-b906-9ca6-44d73cdf72ba/111.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/2d/37/db2d37f0-653c-3ca9-0b6d-e09c3bebc67d/222.png/600x1300bb.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/11/93/14119302-61d2-f9be-f8fc-9a24e909a029/333.png/600x1300bb.webp"
+    ]
+  }
+]

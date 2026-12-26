@@ -1,0 +1,8 @@
+#separator:Tab
+#html:true
+#notetype:Basic
+#deck:Everyday Rehearsals::Study and family learning
+A diagram key defines anterior as toward the front and posterior as toward the back. A second figure shows a person’s back. Which caption fits?	Posterior view — Posterior is the direction toward the back in the stated key.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/body-unpacked.html?via=anki#identify-the-anatomical-view-from-a-diagram-caption">Open activity</a>
+A receipt reads “12 June 1898, Bell Street Bakery, four loaves, paid.” Which exhibit caption could the receipt support by itself?	Four loaves were paid for at Bell Street Bakery on June 12. — The date, seller, quantity and payment all appear on the receipt.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/pastrush.html?via=anki#which-claim-does-this-1898-shop-receipt-support">Open activity</a>
+A tray holds three rods worth ten each and fourteen loose unit cubes. How many units are on the tray?	44 — Thirty plus fourteen is 44. Ten loose cubes can become a fourth rod, with four cubes left.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/brainy-bucks.html?via=anki#solve-a-tens-and-ones-classroom-puzzle">Open activity</a>
+A pretend till starts with 8 counters. A child adds some, then gives away 3. The till ends with 10. How many counters did the child add?	5 counters — Just before giving away 3, the till held 13. Going from 8 to 13 required 5 more.<br><a href="https://funappsworld.github.io/pocket-field-tools/rehearsals/paired-practice.html?via=anki#spot-the-missing-number-in-an-after-school-shop-game">Open activity</a>

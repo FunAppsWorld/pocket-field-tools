@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Set up a low-light bedside note,,,,,,,,,,,,
+task,Put a pencil and one small notebook within reach.,,4,1,,,,,,,,,
+task,Open to a blank page before lights out.,,4,1,,,,,,,,,
+task,Choose a short heading for overnight thoughts.,,4,1,,,,,,,,,
+task,"In the morning, move only actionable items to your list.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#set-up-a-low-light-bedside-note,4,1,,,,,,,,,

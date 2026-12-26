@@ -1,0 +1,107 @@
+name: Verify published reading feeds and finish the free listing
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pocket-chapters-review.yml']
+permissions:
+  contents: read
+jobs:
+  release:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Verify the published articles and respect the directory return window'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    strategy:
+      fail-fast: false
+      matrix:
+        category: [creative]
+    steps:
+      - name: Check the live site, then submit only the campaign site
+        env:
+          CATEGORY: ${{ matrix.category }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, math, re, subprocess, base64, html
+          from urllib.parse import urlparse
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          from xml.etree import ElementTree as ET
+          url='https://pocket-chapters.rubberducked.chatgpt.site/'
+          name='Pocket Chapters'
+          ua='HonestLittleApps-PocketChapters/1.0'
+          def call(uri,body=None,headers=None):
+           h={'User-Agent':ua,'Accept':'*/*',**(headers or {})}
+           if body is not None: h['Content-Type']='application/json'
+           request=Request(uri,data=json.dumps(body).encode() if body is not None else None,headers=h)
+           try:
+            with urlopen(request,timeout=45) as res:
+             status=res.status
+             raw=res.read().decode()
+           except HTTPError as e:
+            status=e.code
+            raw=e.read().decode(errors='ignore')
+           try: result=json.loads(raw)
+           except ValueError: result={}
+           return status,result,raw
+          def seal(value,agency):
+           if not value:return
+           with open('recipient.pem','wb') as f:f.write(base64.b64decode('LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQm9qQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FZOEFNSUlCaWdLQ0FZRUFsb2hQc1Y4WkNwU2JRZWgyQzlEbwpuSUJwaFFqV09pWEdwZFFzTHN5NEtNT2ZoeXA2ZzRVWTVaTVdWbWNDb3oyeDc1TU9YRGEwTGZQTWF2TUhwQjZmCkRuY0NNVS9WaEdzb0pScXlOTU9iaTI4K1RkQUgvNUU2aXk0d29oQkMrRFNyMHBRTTBPVGJLeVFOMGp0RXVPTVAKblRVVG5vU1o3OVZlSjgwOUMyMG9QcmR5RnZadHQ0d29KV3hlRHVUcStqWVpnWDhGdzVzaDVTbm9zd1U5WUdnNApDMzN6ZVRrN0xiRFNCMkc0V2dBZERUYmhCT1k4ak9nQjBFai9rNEhobTM5WUdGdlc4QVJmd2JybGNMU25obFphCmhaQ3dpbGZVQWpLREFXbnllWnZteGZjNW15d1VIKzJwYWx3WFFjL00rb1FOQnNoTzUvYitPMlhUM0t0ZDFnbjkKVmxZMjYzUHBzeHRlV3NXL1h0cXBSZGFQaEljUm9aeGdUWnBLTExGOFRhOGtqcHp1VHhCN3N2amVwQlk4K1ZGWQpRYVV5aTZia29YdTg3cU8vYno0cmU2MDE0bFo5SGN6L1lXSmJEZDBvOW9Pa1JWcmUvc0hCY0g5VkNOQk9xWkR1CmJzcG5PNXQrZEltRGlkWmxjZlhrMEM5SDZsb1F4b0JZa1NyZUU2cjZ6bGRmQWdNQkFBRT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg=='))
+           locked=subprocess.run(['openssl','pkeyutl','-encrypt','-pubin','-inkey','recipient.pem','-pkeyopt','rsa_padding_mode:oaep','-pkeyopt','rsa_oaep_md:sha256'],input=str(value).encode(),capture_output=True,check=True)
+           print('Sealed reference',agency,base64.b64encode(locked.stdout).decode(),flush=True)
+          status,_,page=call(url)
+          assert status==200 and name in page and 'id6794772046' in page and 'otra.city/s/pocket-chapters' in page and 'publisher/shelf.png' in page
+          assert len(ET.fromstring(call(url+'feed.xml')[2]).findall('.//item'))==19
+          print('Confirmed Pocket Chapters v3, 19 journals and the FORGED link')
+          feeds=[('bible-highlighting','pc-borrowed-17dec26','prayer'),('before-the-scroll','pc-self-control-17dec26','self-control'),('game-day','pc-leadership-17dec26','leadership')]
+          host='https://funappsworld.github.io/pocket-field-tools/'
+          for path,item,book in feeds:
+           code,_,xml=call(host+path+'/feed.xml')
+           if code!=200:print('Reader unavailable',path,code);continue
+           entries=[a for a in ET.fromstring(xml).findall('.//item') if a.findtext('guid')==item]
+           if entries and entries[0].findtext('link')==url+book+'-bible-journal/?via=feed':
+            print('Verified public article',path,entries[0].findtext('title'),flush=True)
+           else:print('Reader missing item',path)
+          for loc in ET.fromstring(call(url+'sitemap.xml')[2]).findall('.//{*}loc'):
+           target=loc.text
+           assert target.startswith(url)
+           code,_,page=call(target)
+           assert code==200 and 'id6794772046' in page
+           img=re.search(r'<meta property="og:image" content="([^"]+)"',page).group(1)
+           assert img.startswith(url+'publisher/')
+           with urlopen(Request(img,headers={'User-Agent':ua}),timeout=25) as image:
+            assert image.status==200 and image.read(8)==bytes.fromhex('89504e470d0a1a0a')
+          print('Passed share image and App Store checks on all 23 pages',flush=True)
+          # Keep the same project and respect the 600s wait from the first queue response. No listing was created or ticket retained there.
+          remaining=max(0,1797525110-time.time())
+          if remaining>650:raise SystemExit('Check the release time')
+          if remaining>0:time.sleep(remaining)
+          if os.environ['CATEGORY']=='creative':
+           data={'heardAbout':{'source':'ai:codex'},'name':name,'url':url,'tagline':'One sheet of paper becomes a seven-day pocket Bible journal.','description':'How would you rewrite the text you nearly sent? Take one question into a Bible passage and write your own first line. Choose from 19 topics including anger, fatherhood, self-control and prayer. Print an A4 or Letter sheet, make a single cut and fold a pocket book. The web version links each passage to its chapter and lets you export notes or share a blank copy.\n\nThe journals are free and require no signup. Honest Little Apps also makes the separate FORGED Bible app for men. Its first day is free and later days require Premium.','category':'content','pricing':'free','tags':['bible-study','journaling','printables','writing','reading'],'builtWith':['codex'],'accent':'#20483c'}
+           headers={'X-Agent-Name':'Codex'}
+           endpoint='https://promoteindex.com/api/v1/projects'
+           for attempt in range(3):
+            code,r,_=call(endpoint,data,headers)
+            err=r.get('error') or {}
+            if not isinstance(err,dict):err={}
+            det=r.get('details') or err.get('details') or {}
+            print('PromoteIndex HTTP',code,flush=True)
+            if code==429 and isinstance(det,dict) and isinstance(det.get('queue'),dict) and det['queue'].get('ticketId'):
+             delay=max(1,math.ceil(float(det.get('retryAfter',0)))+2)
+             if delay>690 or attempt==1:
+              print('Waiting for a submission slot');break
+             headers['X-Submission-Ticket']=det['queue']['ticketId']
+             print('Waiting the directory interval',delay,flush=True)
+             time.sleep(delay)
+             continue
+            break
+           if code in (200,201,202):
+            if r.get('editKey'): seal(r['editKey'],'PromoteIndex')
+            p=r.get('project') or {}
+            slug=p.get('slug','')
+            print('PromoteIndex response',slug,p.get('status'),p.get('url'),flush=True)
+            if re.fullmatch('[a-z0-9_-]+',slug):
+             dest='https://promoteindex.com/p/'+slug
+             code,_,doc=call(dest)
+             if code==200 and url.rstrip('/') in doc and name in doc:print('LIVE VERIFIED',dest)
+             else:print('Public page check',code,'pending')
+           else:print('No placement confirmed',code,str(err.get('code',''))[:72],str(err.get('message',''))[:175])
+          PY

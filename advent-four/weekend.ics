@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Advent Weekend 2026//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Three readings for Advent IV 2026
+BEGIN:VEVENT
+UID:advent4-house-2026-12-18@funappsworld.github.io
+DTSTAMP:20261217T151900Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:One room you would change · 2 Samuel 7:1–5
+TRANSP:TRANSPARENT
+DESCRIPTION:David sees cedar walls around him and a tent around the ark. Wa
+ lk into a room someone else uses. What is one small change you think would
+  help? Ask the person before you act.\n\nCompare the readings with a frien
+ d.\nhttps://funappsworld.github.io/pocket-field-tools/advent-four/house.ht
+ ml?via=calendar#q
+URL:https://funappsworld.github.io/pocket-field-tools/advent-four/house.htm
+ l?via=calendar#q
+END:VEVENT
+BEGIN:VEVENT
+UID:advent4-house-2026-12-19@funappsworld.github.io
+DTSTAMP:20261217T151900Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Draw the second house · 2 Samuel 7:11\, 16
+TRANSP:TRANSPARENT
+DESCRIPTION:Try drawing a house without a roof or walls. Which words in ver
+ se 16 tell you what to draw? Put a throne on the page\, then a family tree
+ . Leave space for tomorrow’s name.\n\nCompare the readings with a friend
+ .\nhttps://funappsworld.github.io/pocket-field-tools/advent-four/house.htm
+ l?via=calendar#readers
+URL:https://funappsworld.github.io/pocket-field-tools/advent-four/house.htm
+ l?via=calendar#readers
+END:VEVENT
+BEGIN:VEVENT
+UID:advent4-house-2026-12-20@funappsworld.github.io
+DTSTAMP:20261217T151900Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Whose throne? · Luke 1:26–38
+TRANSP:TRANSPARENT
+DESCRIPTION:Listen for a king’s name when Gabriel speaks to Mary. Put it 
+ beside 2 Samuel 7:16. Who does the building in that promise? Before Monday
+ \, ask one person what would actually help this week.\n\nCompare the readi
+ ngs with a friend.\nhttps://funappsworld.github.io/pocket-field-tools/adve
+ nt-four/house.html?via=calendar#readers\n\nOptional next step from Honest 
+ Little Apps. Try FORGED Day 1 with Joshua 1:9 free on iPhone and iPad. Day
+ s 2–90 require Premium.\nhttps://apps.apple.com/app/forged-daily-bible-f
+ or-men/id6794772046?pt=129123876&ct=fgHouseCal&mt=8
+URL:https://funappsworld.github.io/pocket-field-tools/advent-four/house.htm
+ l?via=calendar#readers
+END:VEVENT
+END:VCALENDAR

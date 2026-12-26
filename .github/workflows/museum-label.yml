@@ -1,0 +1,22 @@
+name: Check public Museum Label games and App Store handoffs
+on:
+  push:
+    branches: [main]
+    paths: ['checks/museum-label.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            checks/museum-label.py
+            museum-label
+          sparse-checkout-cone-mode: false
+      - name: Verify the 39 pages, four QR assets, scripts, style, RSS and sitemap
+        run: python3 checks/museum-label.py

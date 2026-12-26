@@ -1,0 +1,5 @@
+two-yeses/eli-or-samuel.html
+two-yeses/noah-or-ezra.html
+two-yeses/levi-or-asher.html
+two-yeses/caleb-or-joshua.html
+two-yeses/index.html

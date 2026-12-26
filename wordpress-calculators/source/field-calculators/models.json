@@ -1,0 +1,2974 @@
+{
+  "aheadsignal": {
+    "id": "6830919010",
+    "app": "AheadSignal",
+    "appName": "AheadSignal: Parking Timer",
+    "title": "Garage exit comparison: stairs or lift?",
+    "intro": "Two routes lead from the parked car to the same street door. Time the walking part of each route, then add the usual wait for the lift.",
+    "bridge": "Save the entrance you used and a photo of the bay in AheadSignal so you can retrace the same route after the visit.",
+    "labels": [
+      "Stair route, door to door",
+      "Lift route without queue",
+      "Expected lift queue"
+    ],
+    "units": [
+      "sec",
+      "sec",
+      "sec"
+    ],
+    "limits": [
+      [
+        0,
+        3600
+      ],
+      [
+        0,
+        3600
+      ],
+      [
+        0,
+        1800
+      ]
+    ],
+    "defaults": [
+      190,
+      110,
+      45
+    ],
+    "resultLabel": "Seconds saved by taking the lift",
+    "resultUnit": "sec",
+    "tree": [
+      "Sub",
+      [
+        "Sub",
+        "A",
+        "B"
+      ],
+      "C"
+    ],
+    "example": 35,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/garage-exit-comparison-stairs-or-lift.html",
+    "topic": "Parking, hikes & sunset"
+  },
+  "blip": {
+    "id": "6830901901",
+    "app": "Blip",
+    "appName": "Blip: Family Time Zone Clock",
+    "title": "Whose turn is it to choose the family call time?",
+    "intro": "One family always gets breakfast and another gets bedtime. Number the households and give each the same number of consecutive turns choosing the time.",
+    "bridge": "Once the next host picks a time, check both sides of the call in Blip before sending the invitation.",
+    "labels": [
+      "Households in the rotation",
+      "Calls already held",
+      "Calls per household's turn"
+    ],
+    "units": [
+      "households",
+      "calls",
+      "calls"
+    ],
+    "limits": [
+      [
+        2,
+        24
+      ],
+      [
+        0,
+        1000
+      ],
+      [
+        1,
+        12
+      ]
+    ],
+    "defaults": [
+      4,
+      5,
+      2
+    ],
+    "resultLabel": "Next household in the numbered list",
+    "resultUnit": "#",
+    "tree": [
+      "Add",
+      1,
+      [
+        "MOD",
+        [
+          "INT",
+          [
+            "Div",
+            "B",
+            "C"
+          ]
+        ],
+        "A"
+      ]
+    ],
+    "example": 3,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/whose-turn-is-it-to-choose-the-family-call-time.html",
+    "topic": "Calls, invitations & letters"
+  },
+  "grimebloom": {
+    "id": "6832183767",
+    "app": "GrimeBloom",
+    "appName": "GrimeBloom: Island Songs",
+    "title": "Count the chords on a three-row note palette",
+    "intro": "Build a tiny composition game. Choose one key from a low row, one from a middle row and one from a high row. Each row contains distinct pitches, and the rows never share a pitch.",
+    "bridge": "Listen to how your note choice changes an island puzzle in GrimeBloom after trying a few stacks at the keys.",
+    "labels": [
+      "Low-row choices",
+      "Middle-row choices",
+      "High-row choices"
+    ],
+    "units": [
+      "keys",
+      "keys",
+      "keys"
+    ],
+    "limits": [
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        12
+      ]
+    ],
+    "defaults": [
+      2,
+      3,
+      4
+    ],
+    "resultLabel": "Distinct three-note stacks",
+    "resultUnit": "stacks",
+    "tree": [
+      "Mult",
+      [
+        "Mult",
+        "A",
+        "B"
+      ],
+      "C"
+    ],
+    "example": 24,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/count-the-chords-on-a-three-row-note-palette.html",
+    "topic": "Chord & melody games"
+  },
+  "dinnerhandy": {
+    "id": "6826415429",
+    "app": "DinnerHandy",
+    "appName": "DinnerHandy: Easy Dinner Ideas",
+    "title": "How much sauce fits in this rectangular baking dish?",
+    "intro": "You have the ingredients for dinner and a different dish from the one in the recipe. Estimate how much the dish holds up to the fill line you choose.",
+    "bridge": "Open DinnerHandy when the decision is what to cook with the equipment and effort you have tonight.",
+    "labels": [
+      "Inside length",
+      "Inside width",
+      "Chosen fill depth"
+    ],
+    "units": [
+      "cm",
+      "cm",
+      "mm"
+    ],
+    "limits": [
+      [
+        3,
+        80
+      ],
+      [
+        3,
+        80
+      ],
+      [
+        1,
+        150
+      ]
+    ],
+    "defaults": [
+      28,
+      18,
+      35
+    ],
+    "resultLabel": "Volume to the chosen line",
+    "resultUnit": "mL",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          [
+            "Mult",
+            "A",
+            "B"
+          ],
+          "C"
+        ],
+        10
+      ],
+      0
+    ],
+    "example": 1764.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-much-sauce-fits-in-this-rectangular-baking-dish.html",
+    "topic": "Dinner, repairs, bills & family plans"
+  },
+  "dozefold": {
+    "id": "6830896466",
+    "app": "DozeFold",
+    "appName": "DozeFold: Fall Back Asleep",
+    "title": "Design a short, silent picture loop",
+    "intro": "Picture a cup, a key and a button on a plain table. Give each object a few quiet counts and leave a little blank space as you move between them.",
+    "bridge": "DozeFold has a silent picture activity for nights when you'd like a quiet scene without choosing the next image.",
+    "labels": [
+      "Pictures in the loop",
+      "Counts on each picture",
+      "Blank counts between pictures"
+    ],
+    "units": [
+      "pictures",
+      "counts",
+      "counts"
+    ],
+    "limits": [
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "defaults": [
+      3,
+      4,
+      2
+    ],
+    "resultLabel": "Length of one pass",
+    "resultUnit": "counts",
+    "tree": [
+      "Add",
+      [
+        "Mult",
+        "A",
+        "B"
+      ],
+      [
+        "Mult",
+        [
+          "Sub",
+          "A",
+          1
+        ],
+        "C"
+      ]
+    ],
+    "example": 16,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/design-a-short-silent-picture-loop.html",
+    "topic": "Before bed & after waking"
+  },
+  "gecko-gulp": {
+    "id": "6825758988",
+    "app": "Gecko Gulp",
+    "appName": "Gecko Gulp: Eat & Grow",
+    "title": "Gecko footprint puzzle: how many floor tiles are marked?",
+    "intro": "Invent a shedding gecko that leaves a straight print of the same length each time. Put the first print anywhere on a long row of tiles and move the same number of tiles before making each new one.",
+    "bridge": "Gecko Gulp leaves an old skin where the gecko grows. Play a run and watch what those skins do in its world.",
+    "labels": [
+      "Number of prints",
+      "Length of one print",
+      "Distance between print starts"
+    ],
+    "units": [
+      "prints",
+      "tiles",
+      "tiles"
+    ],
+    "limits": [
+      [
+        1,
+        100
+      ],
+      [
+        1,
+        50
+      ],
+      [
+        1,
+        100
+      ]
+    ],
+    "defaults": [
+      4,
+      5,
+      2
+    ],
+    "resultLabel": "Different tiles covered",
+    "resultUnit": "tiles",
+    "tree": [
+      "Add",
+      "B",
+      [
+        "Mult",
+        [
+          "Sub",
+          "A",
+          1
+        ],
+        [
+          "MIN",
+          "B",
+          "C"
+        ]
+      ]
+    ],
+    "example": 11,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/gecko-footprint-puzzle-how-many-floor-tiles-are-marked.html",
+    "topic": "Gravity, weather & growth"
+  },
+  "leaveword": {
+    "id": "6819138224",
+    "app": "Leaveword",
+    "appName": "Leaveword: Hiking Trip Planner",
+    "title": "Trailhead carpool seat shortfall",
+    "intro": "Before you finalize the trip note, find out how many walkers still need a lift. Count drivers among the travellers and include each driver's seat in the vehicle capacity.",
+    "bridge": "After arranging rides, put the actual meeting and route details in Leaveword for the contact expecting your trip plan.",
+    "labels": [
+      "People going, including drivers",
+      "Cars confirmed",
+      "Usable seats in each car"
+    ],
+    "units": [
+      "people",
+      "cars",
+      "seats"
+    ],
+    "limits": [
+      [
+        1,
+        200
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        1,
+        15
+      ]
+    ],
+    "defaults": [
+      13,
+      3,
+      4
+    ],
+    "resultLabel": "People still needing a seat",
+    "resultUnit": "people",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "Sub",
+        "A",
+        [
+          "Mult",
+          "B",
+          "C"
+        ]
+      ]
+    ],
+    "example": 1,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/trailhead-carpool-seat-shortfall.html",
+    "topic": "Parking, hikes & sunset"
+  },
+  "mazefang": {
+    "id": "6819705249",
+    "app": "MazeFang",
+    "appName": "MazeFang: Gate Logic Puzzle",
+    "title": "Gate puzzle turn budget: can you afford a reset?",
+    "intro": "Design a practice maze with a fixed number of swings. Some gates need one swing. Each reset gate must swing once for entry and once more to restore its position.",
+    "bridge": "Open MazeFang to try its own rooms, where the choice of gate changes how a Fang reaches its pen.",
+    "labels": [
+      "Swings allowed",
+      "One-swing gates",
+      "Gates that must reset"
+    ],
+    "units": [
+      "swings",
+      "gates",
+      "gates"
+    ],
+    "limits": [
+      [
+        1,
+        200
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "defaults": [
+      12,
+      3,
+      4
+    ],
+    "resultLabel": "Swings left after required moves",
+    "resultUnit": "swings",
+    "tree": [
+      "Sub",
+      [
+        "Sub",
+        "A",
+        "B"
+      ],
+      [
+        "Mult",
+        2,
+        "C"
+      ]
+    ],
+    "example": 1,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/gate-puzzle-turn-budget-can-you-afford-a-reset.html",
+    "topic": "Paths, bridges & number bonds"
+  },
+  "moteparade": {
+    "id": "6826991814",
+    "app": "Moteparade",
+    "appName": "Moteparade",
+    "title": "How many note columns fit on a paper music strip?",
+    "intro": "Lay out a practice strip for a handmade melody. Keep an equal blank margin at each end and use one fixed distance between adjacent note columns.",
+    "bridge": "Try Moteparade for a playable music-box puzzle where sending travellers in a different order changes the tune.",
+    "labels": [
+      "Strip length",
+      "Margin at each end",
+      "Gap between column centres"
+    ],
+    "units": [
+      "mm",
+      "mm",
+      "mm"
+    ],
+    "limits": [
+      [
+        60,
+        1000
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        1,
+        40
+      ]
+    ],
+    "defaults": [
+      160,
+      10,
+      7
+    ],
+    "resultLabel": "Available note columns",
+    "resultUnit": "columns",
+    "tree": [
+      "Add",
+      1,
+      [
+        "INT",
+        [
+          "Div",
+          [
+            "Sub",
+            "A",
+            [
+              "Mult",
+              2,
+              "B"
+            ]
+          ],
+          "C"
+        ]
+      ]
+    ],
+    "example": 21,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-note-columns-fit-on-a-paper-music-strip.html",
+    "topic": "Chord & melody games"
+  },
+  "verseinview": {
+    "id": "6826941663",
+    "app": "VerseInView",
+    "appName": "VerseInView: Bible Atlas",
+    "title": "Count travel legs across three Bible journeys",
+    "intro": "You're making a map for a group reading. Start a separate place list for each journey. Write another place when the traveller moves, including a return to an earlier place. Merge consecutive mentions at the same location.",
+    "bridge": "Use VerseInView's atlas and journey views to check which places the passage names and where each movement belongs.",
+    "labels": [
+      "Stops in the first journey",
+      "Stops in the second journey",
+      "Stops in the third journey"
+    ],
+    "units": [
+      "stops",
+      "stops",
+      "stops"
+    ],
+    "limits": [
+      [
+        0,
+        150
+      ],
+      [
+        0,
+        150
+      ],
+      [
+        0,
+        150
+      ]
+    ],
+    "defaults": [
+      7,
+      4,
+      2
+    ],
+    "resultLabel": "Travel legs described",
+    "resultUnit": "legs",
+    "tree": [
+      "Add",
+      [
+        "Add",
+        [
+          "MAX",
+          0,
+          [
+            "Sub",
+            "A",
+            1
+          ]
+        ],
+        [
+          "MAX",
+          0,
+          [
+            "Sub",
+            "B",
+            1
+          ]
+        ]
+      ],
+      [
+        "MAX",
+        0,
+        [
+          "Sub",
+          "C",
+          1
+        ]
+      ]
+    ],
+    "example": 10,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/count-travel-legs-across-three-bible-journeys.html",
+    "topic": "Bible maps, reading & trivia"
+  },
+  "echomallow": {
+    "id": "6824098747",
+    "app": "EchoMallow",
+    "appName": "EchoMallow: English Listening",
+    "title": "How many listens does an English detail take?",
+    "intro": "Play a short English scene and stop after each replay to jot down newly understood details. Put each detail in the group for the first pass on which you understood it.",
+    "bridge": "EchoMallow gives you English listening scenes where catching a particular phrase can change your answer.",
+    "labels": [
+      "First heard on pass one",
+      "First heard on pass two",
+      "First heard on pass three"
+    ],
+    "units": [
+      "details",
+      "details",
+      "details"
+    ],
+    "limits": [
+      [
+        0,
+        100
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "defaults": [
+      6,
+      3,
+      1
+    ],
+    "resultLabel": "Average passes per understood detail",
+    "resultUnit": "passes",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Add",
+          [
+            "Add",
+            "A",
+            [
+              "Mult",
+              2,
+              "B"
+            ]
+          ],
+          [
+            "Mult",
+            3,
+            "C"
+          ]
+        ],
+        [
+          "MAX",
+          1,
+          [
+            "Add",
+            [
+              "Add",
+              "A",
+              "B"
+            ],
+            "C"
+          ]
+        ]
+      ],
+      2
+    ],
+    "example": 1.5,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-listens-does-an-english-detail-take.html",
+    "topic": "Listening, history, anatomy & early learning"
+  },
+  "oopsville": {
+    "id": "6823844166",
+    "app": "Oopsville",
+    "appName": "Oopsville: Big Consequences",
+    "title": "The town rumour puzzle: who heard both stories?",
+    "intro": "Make up a town where one group heard the bakery rumour and another heard the parade rumour. Everybody in those two groups lives in the town, and each resident counts once per group.",
+    "bridge": "Open Oopsville to see how a small decision plays out among the residents of its comedy town.",
+    "labels": [
+      "Town population",
+      "Residents who heard the bakery story",
+      "Residents who heard the parade story"
+    ],
+    "units": [
+      "people",
+      "people",
+      "people"
+    ],
+    "limits": [
+      [
+        20,
+        100
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "defaults": [
+      24,
+      16,
+      14
+    ],
+    "resultLabel": "Minimum who heard both stories",
+    "resultUnit": "people",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "Sub",
+        [
+          "Add",
+          "B",
+          "C"
+        ],
+        "A"
+      ]
+    ],
+    "example": 6,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/the-town-rumour-puzzle-who-heard-both-stories.html",
+    "topic": "Towns, habitats & idle games"
+  },
+  "asterfold": {
+    "id": "6806044403",
+    "app": "Asterfold",
+    "appName": "Asterfold: Sunset Planner",
+    "title": "Where to crop a sunset photo for a lower-third horizon",
+    "intro": "Keep the width fixed and choose how much photo height to retain. This estimates how many pixels to remove from the top so the horizon falls two thirds of the way down the cropped image.",
+    "bridge": "Use Asterfold to plan where the sun will set from your next viewpoint before framing another shot.",
+    "labels": [
+      "Original photo height",
+      "Horizon from original top",
+      "Height to keep"
+    ],
+    "units": [
+      "px",
+      "%",
+      "%"
+    ],
+    "limits": [
+      [
+        100,
+        16000
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        5,
+        100
+      ]
+    ],
+    "defaults": [
+      3000,
+      64,
+      60
+    ],
+    "resultLabel": "Pixels to trim from the top",
+    "resultUnit": "px",
+    "tree": [
+      "ROUND",
+      [
+        "MAX",
+        0,
+        [
+          "MIN",
+          [
+            "Mult",
+            "A",
+            [
+              "Sub",
+              1,
+              [
+                "Div",
+                "C",
+                100
+              ]
+            ]
+          ],
+          [
+            "Sub",
+            [
+              "Div",
+              [
+                "Mult",
+                "A",
+                "B"
+              ],
+              100
+            ],
+            [
+              "Div",
+              [
+                "Mult",
+                [
+                  "Mult",
+                  2,
+                  "A"
+                ],
+                "C"
+              ],
+              300
+            ]
+          ]
+        ]
+      ],
+      0
+    ],
+    "example": 720.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/where-to-crop-a-sunset-photo-for-a-lower-third-horizon.html",
+    "topic": "Parking, hikes & sunset"
+  },
+  "attention-age": {
+    "id": "6795311726",
+    "app": "Attention Age",
+    "appName": "Attention Age: Focus Test",
+    "title": "Build an oddball attention round",
+    "intro": "Design a classroom signal game. Most cards say WAIT. At one regular interval, a card says TAP. Count the targets before dealing the deck.",
+    "bridge": "Attention Age offers short attention circuits for the next round when you want the app to present and score the cues.",
+    "labels": [
+      "Cards in the round",
+      "Interval from target to target",
+      "First target on card"
+    ],
+    "units": [
+      "cards",
+      "positions",
+      "card"
+    ],
+    "limits": [
+      [
+        1,
+        200
+      ],
+      [
+        1,
+        50
+      ],
+      [
+        1,
+        200
+      ]
+    ],
+    "defaults": [
+      32,
+      5,
+      3
+    ],
+    "resultLabel": "TAP cards in the round",
+    "resultUnit": "cards",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "Add",
+        1,
+        [
+          "INT",
+          [
+            "Div",
+            [
+              "Sub",
+              "A",
+              "C"
+            ],
+            "B"
+          ]
+        ]
+      ]
+    ],
+    "example": 6,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/build-an-oddball-attention-round.html",
+    "topic": "Attention & memory games"
+  },
+  "body-unpacked": {
+    "id": "6819135509",
+    "app": "Body Unpacked",
+    "appName": "Body Unpacked: Health Atlas",
+    "title": "What are the odds of a mixed anatomy draw?",
+    "intro": "A study group shuffles one pile of heart, lung and skeleton cards. Draw two without replacing the first. How often will the pair cover two different topics?",
+    "bridge": "Body Unpacked has system-by-system anatomy reviews and quizzes for building the next set of study questions.",
+    "labels": [
+      "Heart cards",
+      "Lung cards",
+      "Skeleton cards"
+    ],
+    "units": [
+      "cards",
+      "cards",
+      "cards"
+    ],
+    "limits": [
+      [
+        1,
+        100
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        1,
+        100
+      ]
+    ],
+    "defaults": [
+      4,
+      3,
+      2
+    ],
+    "resultLabel": "Chance of two different topics",
+    "resultUnit": "%",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          200,
+          [
+            "Add",
+            [
+              "Add",
+              [
+                "Mult",
+                "A",
+                "B"
+              ],
+              [
+                "Mult",
+                "A",
+                "C"
+              ]
+            ],
+            [
+              "Mult",
+              "B",
+              "C"
+            ]
+          ]
+        ],
+        [
+          "Mult",
+          [
+            "Add",
+            [
+              "Add",
+              "A",
+              "B"
+            ],
+            "C"
+          ],
+          [
+            "Sub",
+            [
+              "Add",
+              [
+                "Add",
+                "A",
+                "B"
+              ],
+              "C"
+            ],
+            1
+          ]
+        ]
+      ],
+      1
+    ],
+    "example": 72.2,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/what-are-the-odds-of-a-mixed-anatomy-draw.html",
+    "topic": "Listening, history, anatomy & early learning"
+  },
+  "bookingsolved": {
+    "id": "6800187784",
+    "app": "BookingSolved",
+    "appName": "BookingSolved: Client Booking",
+    "title": "Time a week's worth of booking replies",
+    "intro": "Try the same fictional client message two ways. Time a reply drafted from scratch and one checked against a saved format. Use your own timings to see whether the format earns its place.",
+    "bridge": "BookingSolved turns client requests into Apple Calendar appointments and drafts replies. Time it with your own workflow if you want a real comparison.",
+    "labels": [
+      "Requests in a typical week",
+      "Seconds per reply from scratch",
+      "Seconds per reply using a format"
+    ],
+    "units": [
+      "requests",
+      "sec",
+      "sec"
+    ],
+    "limits": [
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1800
+      ],
+      [
+        1,
+        1800
+      ]
+    ],
+    "defaults": [
+      24,
+      95,
+      55
+    ],
+    "resultLabel": "Weekly change in reply time",
+    "resultUnit": "min saved",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          "A",
+          [
+            "Sub",
+            "B",
+            "C"
+          ]
+        ],
+        60
+      ],
+      1
+    ],
+    "example": 16.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/time-a-week-s-worth-of-booking-replies.html",
+    "topic": "Bookings, estimates & shift pay"
+  },
+  "brainy-bucks": {
+    "id": "6788619891",
+    "app": "Brainy Bucks",
+    "appName": "Brainy Bucks: Math & Reading",
+    "title": "Count the names in an alien word machine",
+    "intro": "Make a silly-name game for early readers. Choose a beginning card, a vowel card and an ending card. Children can sound out the result even when it is an invented word.",
+    "bridge": "Brainy Bucks offers short reading and maths quests when a child wants another word or number activity.",
+    "labels": [
+      "Different beginnings",
+      "Different vowel choices",
+      "Different endings"
+    ],
+    "units": [
+      "cards",
+      "cards",
+      "cards"
+    ],
+    "limits": [
+      [
+        1,
+        25
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        25
+      ]
+    ],
+    "defaults": [
+      4,
+      3,
+      5
+    ],
+    "resultLabel": "Possible three-card combinations",
+    "resultUnit": "names",
+    "tree": [
+      "Mult",
+      [
+        "Mult",
+        "A",
+        "B"
+      ],
+      "C"
+    ],
+    "example": 60,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/count-the-names-in-an-alien-word-machine.html",
+    "topic": "Listening, history, anatomy & early learning"
+  },
+  "cash-empire-clicker": {
+    "id": "6787609925",
+    "app": "Cash Empire Clicker",
+    "appName": "Cash Empire Clicker",
+    "title": "How many full deliveries fit in the pretend vault?",
+    "intro": "Your imaginary factory sends crates of game coins to a vault. Each delivery must fit whole. Find the delivery that would first need more room.",
+    "bridge": "Cash Empire Clicker lets you return to a fictional factory, choose upgrades and collect idle earnings.",
+    "labels": [
+      "Coins already in the vault",
+      "Coins in one delivery",
+      "Vault capacity"
+    ],
+    "units": [
+      "coins",
+      "coins",
+      "coins"
+    ],
+    "limits": [
+      [
+        0,
+        100000
+      ],
+      [
+        1,
+        10000
+      ],
+      [
+        1,
+        100000
+      ]
+    ],
+    "defaults": [
+      140,
+      25,
+      300
+    ],
+    "resultLabel": "Whole deliveries that still fit",
+    "resultUnit": "deliveries",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "INT",
+        [
+          "Div",
+          [
+            "Sub",
+            "C",
+            "A"
+          ],
+          "B"
+        ]
+      ]
+    ],
+    "example": 6,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-full-deliveries-fit-in-the-pretend-vault.html",
+    "topic": "Towns, habitats & idle games"
+  },
+  "cognilo": {
+    "id": "6808798253",
+    "app": "Cognilo",
+    "appName": "Cognilo: Brain Training Games",
+    "title": "Where does the counter land on a twelve-place dial?",
+    "intro": "Put a counter on a clock face. Give it one clockwise move and one anticlockwise move. Predict the final numeral before moving the piece.",
+    "bridge": "Cognilo mixes short logic and memory puzzles, with untimed play by default when you want to work through another pattern.",
+    "labels": [
+      "Starting numeral",
+      "Clockwise steps",
+      "Anticlockwise steps"
+    ],
+    "units": [
+      "on dial",
+      "steps",
+      "steps"
+    ],
+    "limits": [
+      [
+        1,
+        12
+      ],
+      [
+        0,
+        250
+      ],
+      [
+        0,
+        250
+      ]
+    ],
+    "defaults": [
+      11,
+      8,
+      4
+    ],
+    "resultLabel": "Final numeral",
+    "resultUnit": "on dial",
+    "tree": [
+      "Add",
+      [
+        "MOD",
+        [
+          "Sub",
+          [
+            "Add",
+            [
+              "Sub",
+              "A",
+              1
+            ],
+            "B"
+          ],
+          "C"
+        ],
+        12
+      ],
+      1
+    ],
+    "example": 3,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/where-does-the-counter-land-on-a-twelve-place-dial.html",
+    "topic": "Attention & memory games"
+  },
+  "cravebreaker": {
+    "id": "6787461078",
+    "app": "CraveBreaker",
+    "appName": "CraveBreaker: Quit Vaping",
+    "title": "How much time would your cue diary actually take?",
+    "intro": "You want to note a few everyday moments associated with vaping. Before choosing how detailed to be, test one sample entry and estimate the writing time for the week.",
+    "bridge": "CraveBreaker offers a quit plan and an on-demand craving exercise for anyone who wants a place to return to when the cue occurs.",
+    "labels": [
+      "Planned entries per day",
+      "Days of notes",
+      "Seconds to write one entry"
+    ],
+    "units": [
+      "entries",
+      "days",
+      "sec"
+    ],
+    "limits": [
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        90
+      ],
+      [
+        1,
+        600
+      ]
+    ],
+    "defaults": [
+      3,
+      7,
+      35
+    ],
+    "resultLabel": "Total planned writing time",
+    "resultUnit": "min",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          [
+            "Mult",
+            "A",
+            "B"
+          ],
+          "C"
+        ],
+        60
+      ],
+      1
+    ],
+    "example": 12.3,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-much-time-would-your-cue-diary-actually-take.html",
+    "topic": "Daily health logs & reminders"
+  },
+  "dear-you": {
+    "id": "6792827344",
+    "app": "Dear You",
+    "appName": "Dear You: Daily Letters",
+    "title": "Place the last letter on a future timeline",
+    "intro": "You want a sequence of letters to reach future you at equally spaced intervals. Number today as day zero. Place the last envelope before deciding how many to write.",
+    "bridge": "Dear You lets you write to your future self and seal a letter for a date you choose.",
+    "labels": [
+      "Number of letters",
+      "Gap between openings",
+      "First opening after today"
+    ],
+    "units": [
+      "letters",
+      "days",
+      "days"
+    ],
+    "limits": [
+      [
+        1,
+        100
+      ],
+      [
+        1,
+        365
+      ],
+      [
+        0,
+        3650
+      ]
+    ],
+    "defaults": [
+      5,
+      14,
+      7
+    ],
+    "resultLabel": "Last opening after today",
+    "resultUnit": "days",
+    "tree": [
+      "Add",
+      "C",
+      [
+        "Mult",
+        [
+          "Sub",
+          "A",
+          1
+        ],
+        "B"
+      ]
+    ],
+    "example": 63,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/place-the-last-letter-on-a-future-timeline.html",
+    "topic": "Calls, invitations & letters"
+  },
+  "dosebeacon": {
+    "id": "6796910918",
+    "app": "DoseBeacon",
+    "appName": "DoseBeacon: Pill Reminder",
+    "title": "Score agreement in a fictional reminder-record exercise",
+    "intro": "Two trainees label the same made-up handoff records independently. Some records show only a reminder. Others contain a person's report. Count how often the two labels match.",
+    "bridge": "DoseBeacon supports family reminders and a shared record of reported doses. Accurate labels help readers tell those events apart.",
+    "labels": [
+      "Both marked reminder only",
+      "Both marked report present",
+      "Records where labels differed"
+    ],
+    "units": [
+      "records",
+      "records",
+      "records"
+    ],
+    "limits": [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ]
+    ],
+    "defaults": [
+      7,
+      3,
+      2
+    ],
+    "resultLabel": "Practice records with matching labels",
+    "resultUnit": "%",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          100,
+          [
+            "Add",
+            "A",
+            "B"
+          ]
+        ],
+        [
+          "MAX",
+          1,
+          [
+            "Add",
+            [
+              "Add",
+              "A",
+              "B"
+            ],
+            "C"
+          ]
+        ]
+      ],
+      1
+    ],
+    "example": 83.3,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/score-agreement-in-a-fictional-reminder-record-exercise.html",
+    "topic": "Daily health logs & reminders"
+  },
+  "dropkin": {
+    "id": "6806471522",
+    "app": "Dropkin",
+    "appName": "Dropkin: Water Reminder",
+    "title": "Will the filled bottle fit your bag's weight allowance?",
+    "intro": "You have set aside part of a bag's weight budget for a water bottle. Weigh the empty bottle with its lid, then choose how much water to carry.",
+    "bridge": "Once you know which bottle is going with you, Dropkin can save its size for logging drinks as a full, half or quarter bottle.",
+    "labels": [
+      "Empty bottle with lid",
+      "Water added",
+      "Weight budget for bottle"
+    ],
+    "units": [
+      "g",
+      "mL",
+      "g"
+    ],
+    "limits": [
+      [
+        1,
+        5000
+      ],
+      [
+        0,
+        10000
+      ],
+      [
+        1,
+        15000
+      ]
+    ],
+    "defaults": [
+      220,
+      650,
+      1000
+    ],
+    "resultLabel": "Weight left in the bottle allowance",
+    "resultUnit": "g",
+    "tree": [
+      "Sub",
+      [
+        "Sub",
+        "C",
+        "A"
+      ],
+      "B"
+    ],
+    "example": 130,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/will-the-filled-bottle-fit-your-bag-s-weight-allowance.html",
+    "topic": "Daily health logs & reminders"
+  },
+  "earncheck": {
+    "id": "6798048163",
+    "app": "EarnCheck",
+    "appName": "EarnCheck: Shift & Pay Tracker",
+    "title": "Compare a shift with its round-trip commute included",
+    "intro": "Two shifts can pay the same hourly rate and take different amounts of your day. Compare scheduled paid minutes with the extra time you spend getting there and back.",
+    "bridge": "EarnCheck records worked shifts and lets you compare estimated gross earnings with a pay statement. Keep commute time outside the paid-hours entry.",
+    "labels": [
+      "Hourly base rate",
+      "Paid time on the shift",
+      "Round-trip unpaid commute"
+    ],
+    "units": [
+      "$/hour",
+      "min",
+      "min"
+    ],
+    "limits": [
+      [
+        1,
+        500
+      ],
+      [
+        1,
+        1440
+      ],
+      [
+        0,
+        1440
+      ]
+    ],
+    "defaults": [
+      24,
+      360,
+      90
+    ],
+    "resultLabel": "Gross base pay per hour of combined time",
+    "resultUnit": "$/hour",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          "A",
+          "B"
+        ],
+        [
+          "Add",
+          "B",
+          "C"
+        ]
+      ],
+      2
+    ],
+    "example": 19.2,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/compare-a-shift-with-its-round-trip-commute-included.html",
+    "topic": "Bookings, estimates & shift pay"
+  },
+  "family-ready": {
+    "id": "6792019825",
+    "app": "Family Ready",
+    "appName": "Family Ready: Emergency Plan",
+    "title": "How many kit drawers can the family check this week?",
+    "intro": "A household kit spans drawers and shelves. Count each storage spot once, then set a number of spots the household can check in one short session.",
+    "bridge": "Family Ready includes a household kit checklist so the family can keep track of what it found as it works through those spots.",
+    "labels": [
+      "Storage spots still unchecked",
+      "Spots checked per session",
+      "Sessions you can fit this week"
+    ],
+    "units": [
+      "spots",
+      "spots",
+      "sessions"
+    ],
+    "limits": [
+      [
+        0,
+        500
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        0,
+        50
+      ]
+    ],
+    "defaults": [
+      17,
+      4,
+      3
+    ],
+    "resultLabel": "Spots left after the planned sessions",
+    "resultUnit": "spots",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "Sub",
+        "A",
+        [
+          "Mult",
+          "B",
+          "C"
+        ]
+      ]
+    ],
+    "example": 5,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-kit-drawers-can-the-family-check-this-week.html",
+    "topic": "Dinner, repairs, bills & family plans"
+  },
+  "fluxo": {
+    "id": "6787641780",
+    "app": "Fluxo",
+    "appName": "Fluxo: Gravity Runner",
+    "title": "What’s a typical gravity-runner score across three tries?",
+    "intro": "You scored a personal best on the first bus ride home. Enter three runs from the same mode to see the middle score.",
+    "bridge": "In Fluxo you can race the ghost of your best run. Keep the middle score beside it for a second target.",
+    "labels": [
+      "First run score",
+      "Second run score",
+      "Third run score"
+    ],
+    "units": [
+      "points",
+      "points",
+      "points"
+    ],
+    "limits": [
+      [
+        0,
+        1000000
+      ],
+      [
+        0,
+        1000000
+      ],
+      [
+        0,
+        1000000
+      ]
+    ],
+    "defaults": [
+      410,
+      925,
+      470
+    ],
+    "resultLabel": "Middle score",
+    "resultUnit": "points",
+    "tree": [
+      "Sub",
+      [
+        "Sub",
+        [
+          "Add",
+          [
+            "Add",
+            "A",
+            "B"
+          ],
+          "C"
+        ],
+        [
+          "MIN",
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      [
+        "MAX",
+        "A",
+        "B",
+        "C"
+      ]
+    ],
+    "example": 470,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/what-s-a-typical-gravity-runner-score-across-three-tries.html",
+    "topic": "Gravity, weather & growth"
+  },
+  "focuspass": {
+    "id": "6795610975",
+    "app": "FocusPass",
+    "appName": "FocusPass: App Blocker",
+    "title": "How much time do unplanned app checks add up to?",
+    "intro": "During a study day you counted the times you opened an app without a reason. Use a timed sample to estimate a week like that.",
+    "bridge": "Choose the app you counted in FocusPass and put a Screen Time shield on it. A short pass can cover a visit that does have a purpose.",
+    "labels": [
+      "Unplanned checks per day",
+      "Typical time per check",
+      "Days to project"
+    ],
+    "units": [
+      "checks",
+      "seconds",
+      "days"
+    ],
+    "limits": [
+      [
+        0,
+        200
+      ],
+      [
+        1,
+        1800
+      ],
+      [
+        1,
+        31
+      ]
+    ],
+    "defaults": [
+      8,
+      45,
+      5
+    ],
+    "resultLabel": "Estimated time checking",
+    "resultUnit": "min",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          [
+            "Mult",
+            "A",
+            "B"
+          ],
+          "C"
+        ],
+        60
+      ],
+      1
+    ],
+    "example": 30.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-much-time-do-unplanned-app-checks-add-up-to.html",
+    "topic": "Starting tasks & screen time"
+  },
+  "forged": {
+    "id": "6794772046",
+    "app": "FORGED",
+    "appName": "FORGED: Daily Bible for Men",
+    "title": "How long will a Scripture reading and quiet prayer take?",
+    "intro": "You’re choosing a passage to read aloud at a men’s breakfast. Estimate how much of the meeting to reserve before the discussion starts.",
+    "bridge": "FORGED pairs a Scripture passage with a practical challenge and a quiet prayer timer. Try Day 1 to see how that routine fits your group.",
+    "labels": [
+      "Passage word count",
+      "Your reading pace",
+      "Quiet prayer afterward"
+    ],
+    "units": [
+      "words",
+      "words/min",
+      "min"
+    ],
+    "limits": [
+      [
+        1,
+        10000
+      ],
+      [
+        30,
+        350
+      ],
+      [
+        0,
+        60
+      ]
+    ],
+    "defaults": [
+      280,
+      110,
+      3
+    ],
+    "resultLabel": "Reading and prayer time",
+    "resultUnit": "min",
+    "tree": [
+      "ROUND",
+      [
+        "Add",
+        [
+          "Div",
+          "A",
+          "B"
+        ],
+        "C"
+      ],
+      1
+    ],
+    "example": 5.5,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-long-will-a-scripture-reading-and-quiet-prayer-take.html",
+    "topic": "Daily Christian practice"
+  },
+  "lampstep": {
+    "id": "6820775927",
+    "app": "Lampstep",
+    "appName": "Lampstep: Bible for Real Life",
+    "title": "How long is a verse-memory practice round?",
+    "intro": "You have a few verses to practise before a difficult conversation. Time a single attempt, including checking the words, then plan your round.",
+    "bridge": "Open Ready Verses in Lampstep to practise Scripture and revisit it with spaced review.",
+    "labels": [
+      "Verses to practise",
+      "Attempts per verse",
+      "Time per attempt"
+    ],
+    "units": [
+      "verses",
+      "attempts",
+      "sec"
+    ],
+    "limits": [
+      [
+        1,
+        50
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        300
+      ]
+    ],
+    "defaults": [
+      3,
+      2,
+      40
+    ],
+    "resultLabel": "Practice time",
+    "resultUnit": "min",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Mult",
+          [
+            "Mult",
+            "A",
+            "B"
+          ],
+          "C"
+        ],
+        60
+      ],
+      1
+    ],
+    "example": 4.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-long-is-a-verse-memory-practice-round.html",
+    "topic": "Daily Christian practice"
+  },
+  "moneyshield": {
+    "id": "6787559121",
+    "app": "MoneyShield",
+    "appName": "MoneyShield: Sub Tracker",
+    "title": "Is an annual subscription cheaper if I only need it for a season?",
+    "intro": "The annual offer is on screen, but you only need the service for part of the year. Compare both prices for the months you expect to use.",
+    "bridge": "Keep the upcoming renewal in MoneyShield so you can revisit the choice before the service charges again.",
+    "labels": [
+      "Annual price",
+      "Monthly price",
+      "Months you expect to use"
+    ],
+    "units": [
+      "currency",
+      "currency",
+      "months"
+    ],
+    "limits": [
+      [
+        1,
+        100000
+      ],
+      [
+        1,
+        10000
+      ],
+      [
+        1,
+        12
+      ]
+    ],
+    "defaults": [
+      84,
+      12,
+      5
+    ],
+    "resultLabel": "Extra cost of annual billing",
+    "resultUnit": "currency units",
+    "tree": [
+      "Sub",
+      "A",
+      [
+        "Mult",
+        "B",
+        "C"
+      ]
+    ],
+    "example": 24,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/is-an-annual-subscription-cheaper-if-i-only-need-it-for-a-season.html",
+    "topic": "Dinner, repairs, bills & family plans"
+  },
+  "my-midlife-story": {
+    "id": "6814637835",
+    "app": "My Midlife Story",
+    "appName": "My Midlife Story: Menopause",
+    "title": "Average time awake across three recorded nights",
+    "intro": "You want to describe three nights with dated notes at a visit. Enter the estimated minutes awake from each note and keep the dates next to the result.",
+    "bridge": "My Midlife Story lets you keep dated observations and select the notes you want in a one-page appointment brief.",
+    "labels": [
+      "Minutes awake on night one",
+      "Minutes awake on night two",
+      "Minutes awake on night three"
+    ],
+    "units": [
+      "min",
+      "min",
+      "min"
+    ],
+    "limits": [
+      [
+        0,
+        720
+      ],
+      [
+        0,
+        720
+      ],
+      [
+        0,
+        720
+      ]
+    ],
+    "defaults": [
+      15,
+      40,
+      20
+    ],
+    "resultLabel": "Average for these three nights",
+    "resultUnit": "min/night",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Add",
+          [
+            "Add",
+            "A",
+            "B"
+          ],
+          "C"
+        ],
+        3
+      ],
+      1
+    ],
+    "example": 25.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/average-time-awake-across-three-recorded-nights.html",
+    "topic": "Daily health logs & reminders"
+  },
+  "ninefruit": {
+    "id": "6820778195",
+    "app": "Ninefruit",
+    "appName": "Ninefruit: Fruit of the Spirit",
+    "title": "Equal listening turns for a patience discussion",
+    "intro": "Your group is practising patience by letting each person finish speaking. Set aside closing time first, then split what remains into equal turns.",
+    "bridge": "Ninefruit has a patience practice plan and everyday situations to discuss when everyone has had a turn.",
+    "labels": [
+      "People taking a turn",
+      "Discussion time available",
+      "Time reserved for closing"
+    ],
+    "units": [
+      "people",
+      "min",
+      "min"
+    ],
+    "limits": [
+      [
+        1,
+        100
+      ],
+      [
+        1,
+        180
+      ],
+      [
+        0,
+        180
+      ]
+    ],
+    "defaults": [
+      7,
+      16,
+      2
+    ],
+    "resultLabel": "Speaking time per person",
+    "resultUnit": "sec",
+    "tree": [
+      "INT",
+      [
+        "Div",
+        [
+          "Mult",
+          [
+            "MAX",
+            0,
+            [
+              "Sub",
+              "B",
+              "C"
+            ]
+          ],
+          60
+        ],
+        "A"
+      ]
+    ],
+    "example": 120,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/equal-listening-turns-for-a-patience-discussion.html",
+    "topic": "Daily Christian practice"
+  },
+  "now": {
+    "id": "6794488304",
+    "app": "Now",
+    "appName": "Now: ADHD Task Starter",
+    "title": "How many pages belong in each paperwork session?",
+    "intro": "A stack of forms is due in a few days. Divide the pages into small batches so the first work session has a visible finish.",
+    "bridge": "Now can give the first visible action, such as opening the first form, a two-minute start.",
+    "labels": [
+      "Pages left",
+      "Sessions available per day",
+      "Days available"
+    ],
+    "units": [
+      "pages",
+      "sessions",
+      "days"
+    ],
+    "limits": [
+      [
+        1,
+        10000
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        365
+      ]
+    ],
+    "defaults": [
+      19,
+      2,
+      4
+    ],
+    "resultLabel": "Pages per full session",
+    "resultUnit": "pages",
+    "tree": [
+      "INT",
+      [
+        "Div",
+        [
+          "Sub",
+          [
+            "Add",
+            "A",
+            [
+              "Mult",
+              "B",
+              "C"
+            ]
+          ],
+          1
+        ],
+        [
+          "Mult",
+          "B",
+          "C"
+        ]
+      ]
+    ],
+    "example": 3,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-pages-belong-in-each-paperwork-session.html",
+    "topic": "Starting tasks & screen time"
+  },
+  "number-beasts": {
+    "id": "6817125699",
+    "app": "Number Beasts",
+    "appName": "Number Beasts: Bond Lab",
+    "title": "How many make-ten pairs can your 4, 5 and 6 cards form?",
+    "intro": "A teacher has a mixed pile of number cards. Build as many pairs totalling ten as possible, using each card once.",
+    "bridge": "Number Beasts takes that make-ten decision onto a board where the number you launch and the target you hit both matter.",
+    "labels": [
+      "Cards showing 4",
+      "Cards showing 6",
+      "Cards showing 5"
+    ],
+    "units": [
+      "cards",
+      "cards",
+      "cards"
+    ],
+    "limits": [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ]
+    ],
+    "defaults": [
+      7,
+      4,
+      5
+    ],
+    "resultLabel": "Complete make-ten pairs",
+    "resultUnit": "pairs",
+    "tree": [
+      "Add",
+      [
+        "MIN",
+        "A",
+        "B"
+      ],
+      [
+        "INT",
+        [
+          "Div",
+          "C",
+          2
+        ]
+      ]
+    ],
+    "example": 6,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-make-ten-pairs-can-your-4-5-and-6-cards-form.html",
+    "topic": "Paths, bridges & number bonds"
+  },
+  "number-puzzles": {
+    "id": "6829238551",
+    "app": "Number Puzzles",
+    "appName": "Number Puzzles: Sumbriska",
+    "title": "Find the missing target on a three-island number puzzle",
+    "intro": "You are drawing three islands and have smudged the third target. The total supply stays fixed when a bridge moves a number.",
+    "bridge": "In Sumbriska, flip bridges to change neighbouring island totals and see which configurations satisfy every target.",
+    "labels": [
+      "Total supply on the board",
+      "First island target",
+      "Second island target"
+    ],
+    "units": [
+      "units",
+      "units",
+      "units"
+    ],
+    "limits": [
+      [
+        1,
+        10000
+      ],
+      [
+        0,
+        10000
+      ],
+      [
+        0,
+        10000
+      ]
+    ],
+    "defaults": [
+      24,
+      9,
+      8
+    ],
+    "resultLabel": "Required third target",
+    "resultUnit": "units",
+    "tree": [
+      "Sub",
+      [
+        "Sub",
+        "A",
+        "B"
+      ],
+      "C"
+    ],
+    "example": 7,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/find-the-missing-target-on-a-three-island-number-puzzle.html",
+    "topic": "Paths, bridges & number bonds"
+  },
+  "pastrush": {
+    "id": "6818795908",
+    "app": "PastRush",
+    "appName": "PastRush: History Detective",
+    "title": "How far apart should two dates sit on a history timeline?",
+    "intro": "An exhibit label gives a year for each of two objects. Work out the distance between their marks before laying out the rest of your timeline.",
+    "bridge": "PastRush gives you historical investigations and chronology puzzles to try after mapping your own dates.",
+    "labels": [
+      "Earlier or later year",
+      "Other year",
+      "Years represented per centimetre"
+    ],
+    "units": [
+      "year CE",
+      "year CE",
+      "yr/cm"
+    ],
+    "limits": [
+      [
+        1,
+        3000
+      ],
+      [
+        1,
+        3000
+      ],
+      [
+        1,
+        500
+      ]
+    ],
+    "defaults": [
+      1880,
+      1940,
+      15
+    ],
+    "resultLabel": "Distance between year marks",
+    "resultUnit": "cm",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "ABS",
+          [
+            "Sub",
+            "A",
+            "B"
+          ]
+        ],
+        "C"
+      ],
+      2
+    ],
+    "example": 4.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-far-apart-should-two-dates-sit-on-a-history-timeline.html",
+    "topic": "Listening, history, anatomy & early learning"
+  },
+  "puffgrove": {
+    "id": "6823566932",
+    "app": "Puffgrove",
+    "appName": "Puffgrove: Grove Creatures",
+    "title": "How much of a tiny grove fits inside a border path?",
+    "intro": "Sketch a square-tile habitat with a path of equal width along all four edges. Find out how much room that leaves in the middle.",
+    "bridge": "In Puffgrove, hatch a creature and shape its home. Bring one idea from your sketch, such as giving its favourite corner more room.",
+    "labels": [
+      "Grove width",
+      "Grove height",
+      "Border width on each side"
+    ],
+    "units": [
+      "tiles",
+      "tiles",
+      "tiles"
+    ],
+    "limits": [
+      [
+        1,
+        200
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "defaults": [
+      10,
+      8,
+      1
+    ],
+    "resultLabel": "Interior habitat area",
+    "resultUnit": "tiles",
+    "tree": [
+      "Mult",
+      [
+        "MAX",
+        0,
+        [
+          "Sub",
+          "A",
+          [
+            "Mult",
+            2,
+            "C"
+          ]
+        ]
+      ],
+      [
+        "MAX",
+        0,
+        [
+          "Sub",
+          "B",
+          [
+            "Mult",
+            2,
+            "C"
+          ]
+        ]
+      ]
+    ],
+    "example": 48,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-much-of-a-tiny-grove-fits-inside-a-border-path.html",
+    "topic": "Towns, habitats & idle games"
+  },
+  "roommend": {
+    "id": "6820106548",
+    "app": "RoomMend",
+    "appName": "RoomMend: Safer Home Plans",
+    "title": "Will the hallway fixes fit into Saturday?",
+    "intro": "The hooks are up and the rug has moved. Give each finished item a few minutes for a walk-through and a follow-up photo.",
+    "bridge": "Use RoomMend to reopen the photo and fix-list entry for each room while you do the checks.",
+    "labels": [
+      "Time set aside",
+      "Items to revisit",
+      "Minutes per item"
+    ],
+    "units": [
+      "min",
+      "items",
+      "min"
+    ],
+    "limits": [
+      [
+        0,
+        480
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        1,
+        60
+      ]
+    ],
+    "defaults": [
+      25,
+      4,
+      5
+    ],
+    "resultLabel": "Time left after checks",
+    "resultUnit": "min",
+    "tree": [
+      "Sub",
+      "A",
+      [
+        "Mult",
+        "B",
+        "C"
+      ]
+    ],
+    "example": 5,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/will-the-hallway-fixes-fit-into-saturday.html",
+    "topic": "Dinner, repairs, bills & family plans"
+  },
+  "rushorb": {
+    "id": "6819697945",
+    "app": "RushOrb",
+    "appName": "RushOrb: Storm Atlas",
+    "title": "Is the beacon detour worth the seconds?",
+    "intro": "On a RushOrb practice run, a detour could save you a replay. Try your own estimate for how often skipping it would make you repeat the stage.",
+    "bridge": "Try the route in RushOrb and see where changing the weather opens a cleaner passage to the next beacon.",
+    "labels": [
+      "Detour time",
+      "Time lost to one replay",
+      "Chance of that replay if skipped"
+    ],
+    "units": [
+      "sec",
+      "sec",
+      "%"
+    ],
+    "limits": [
+      [
+        0,
+        600
+      ],
+      [
+        1,
+        3600
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "defaults": [
+      8,
+      50,
+      30
+    ],
+    "resultLabel": "Average time saved by taking detour",
+    "resultUnit": "sec",
+    "tree": [
+      "ROUND",
+      [
+        "Sub",
+        [
+          "Div",
+          [
+            "Mult",
+            "B",
+            "C"
+          ],
+          100
+        ],
+        "A"
+      ],
+      1
+    ],
+    "example": 7.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/is-the-beacon-detour-worth-the-seconds.html",
+    "topic": "Gravity, weather & growth"
+  },
+  "scopebid": {
+    "id": "6796729890",
+    "app": "ScopeBid",
+    "appName": "ScopeBid: Estimate & Invoice",
+    "title": "How long before a callback uses the job allowance?",
+    "intro": "You left some money in a quote for a return visit. See how many full minutes that amount covers with everyone on site.",
+    "bridge": "Put the return visit beside the other labour and material lines in ScopeBid before you send the estimate.",
+    "labels": [
+      "Return-visit allowance",
+      "People on the visit",
+      "Hourly cost per person"
+    ],
+    "units": [
+      "$",
+      "people",
+      "$/hr"
+    ],
+    "limits": [
+      [
+        0,
+        100000
+      ],
+      [
+        1,
+        50
+      ],
+      [
+        1,
+        1000
+      ]
+    ],
+    "defaults": [
+      90,
+      2,
+      45
+    ],
+    "resultLabel": "Whole crew minutes covered",
+    "resultUnit": "min",
+    "tree": [
+      "INT",
+      [
+        "Div",
+        [
+          "Mult",
+          "A",
+          60
+        ],
+        [
+          "Mult",
+          "B",
+          "C"
+        ]
+      ]
+    ],
+    "example": 60,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-long-before-a-callback-uses-the-job-allowance.html",
+    "topic": "Bookings, estimates & shift pay"
+  },
+  "scrollway": {
+    "id": "6821770165",
+    "app": "Scrollway",
+    "appName": "Scrollway: Bible Study Game",
+    "title": "Does quiz night need more question cards?",
+    "intro": "Three tables are coming to Bible quiz night. Each table gets its own questions so overheard answers won’t spoil the next round.",
+    "bridge": "Use Scrollway’s Bible trivia and event-order rounds when a table is ready for another challenge.",
+    "labels": [
+      "Tables playing",
+      "Fresh questions per table",
+      "Unused questions on hand"
+    ],
+    "units": [
+      "tables",
+      "questions",
+      "questions"
+    ],
+    "limits": [
+      [
+        1,
+        60
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        0,
+        6000
+      ]
+    ],
+    "defaults": [
+      3,
+      5,
+      11
+    ],
+    "resultLabel": "New questions to prepare",
+    "resultUnit": "questions",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "Sub",
+        [
+          "Mult",
+          "A",
+          "B"
+        ],
+        "C"
+      ]
+    ],
+    "example": 4,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/does-quiz-night-need-more-question-cards.html",
+    "topic": "Bible maps, reading & trivia"
+  },
+  "secondyes": {
+    "id": "6806461390",
+    "app": "SecondYes",
+    "appName": "SecondYes: Second Date Planner",
+    "title": "Coffee before the booked date?",
+    "intro": "You have a gallery entry booked. Work out how long you could sit at the café and still get to the meeting point with the buffer you chose.",
+    "bridge": "SecondYes lets you offer the café plan and other date ideas through a link the other person can open in a browser.",
+    "labels": [
+      "Time until booked entry",
+      "Café-to-gallery travel",
+      "Arrival buffer"
+    ],
+    "units": [
+      "min",
+      "min",
+      "min"
+    ],
+    "limits": [
+      [
+        0,
+        1440
+      ],
+      [
+        0,
+        720
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "defaults": [
+      70,
+      18,
+      10
+    ],
+    "resultLabel": "Time available at the café",
+    "resultUnit": "min",
+    "tree": [
+      "Sub",
+      [
+        "Sub",
+        "A",
+        "B"
+      ],
+      "C"
+    ],
+    "example": 42,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/coffee-before-the-booked-date.html",
+    "topic": "Calls, invitations & letters"
+  },
+  "skillarena": {
+    "id": "6795713307",
+    "app": "SkillArena",
+    "appName": "SkillArena: Focus Training",
+    "title": "What final score beats your three-round target?",
+    "intro": "Two scores are in. Set a target average and see the lowest whole-number third score that would put you ahead.",
+    "bridge": "Use this as a personal target for three comparable SkillArena rounds. Pick the same activity each time.",
+    "labels": [
+      "Target three-round average",
+      "First round score",
+      "Second round score"
+    ],
+    "units": [
+      "points",
+      "points",
+      "points"
+    ],
+    "limits": [
+      [
+        0,
+        10000
+      ],
+      [
+        0,
+        10000
+      ],
+      [
+        0,
+        10000
+      ]
+    ],
+    "defaults": [
+      80,
+      78,
+      82
+    ],
+    "resultLabel": "Minimum third score",
+    "resultUnit": "points",
+    "tree": [
+      "MAX",
+      0,
+      [
+        "Sub",
+        [
+          "Sub",
+          [
+            "Add",
+            [
+              "Mult",
+              3,
+              "A"
+            ],
+            1
+          ],
+          "B"
+        ],
+        "C"
+      ]
+    ],
+    "example": 81,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/what-final-score-beats-your-three-round-target.html",
+    "topic": "Attention & memory games"
+  },
+  "sleepward": {
+    "id": "6796299594",
+    "app": "Sleepward",
+    "appName": "Sleepward: Bedtime Routine",
+    "title": "How many tracks fit before the quiet part?",
+    "intro": "You want music for part of the evening and silence at the end. See how many complete plays of a favourite track would fit.",
+    "bridge": "Sleepward offers a bedtime routine and wind-down sounds when you want to follow your own evening sequence.",
+    "labels": [
+      "Time until lights-out",
+      "Quiet time at the end",
+      "Length of one track"
+    ],
+    "units": [
+      "min",
+      "min",
+      "min"
+    ],
+    "limits": [
+      [
+        0,
+        720
+      ],
+      [
+        0,
+        720
+      ],
+      [
+        1,
+        180
+      ]
+    ],
+    "defaults": [
+      25,
+      10,
+      4
+    ],
+    "resultLabel": "Complete track plays",
+    "resultUnit": "plays",
+    "tree": [
+      "INT",
+      [
+        "Div",
+        [
+          "MAX",
+          0,
+          [
+            "Sub",
+            "A",
+            "B"
+          ]
+        ],
+        "C"
+      ]
+    ],
+    "example": 3,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/how-many-tracks-fit-before-the-quiet-part.html",
+    "topic": "Before bed & after waking"
+  },
+  "sturdy": {
+    "id": "6800233450",
+    "app": "Sturdy",
+    "appName": "Sturdy: Strength on GLP-1",
+    "title": "What load belongs in the workout log?",
+    "intro": "A note says ‘two 10s a side’ but leaves out the bar. Reconstruct the total used in a completed set before you file the entry.",
+    "bridge": "Keep the exercise and the unit together in Sturdy’s strength workout log when you record the session.",
+    "labels": [
+      "Empty bar mass",
+      "Identical plates per side",
+      "Mass of each plate"
+    ],
+    "units": [
+      "kg",
+      "plates",
+      "kg"
+    ],
+    "limits": [
+      [
+        0,
+        100
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        1,
+        100
+      ]
+    ],
+    "defaults": [
+      20,
+      2,
+      10
+    ],
+    "resultLabel": "Recorded total load",
+    "resultUnit": "kg",
+    "tree": [
+      "Add",
+      "A",
+      [
+        "Mult",
+        [
+          "Mult",
+          2,
+          "B"
+        ],
+        "C"
+      ]
+    ],
+    "example": 60,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/what-load-belongs-in-the-workout-log.html",
+    "topic": "Daily health logs & reminders"
+  },
+  "sumthread": {
+    "id": "6829816144",
+    "app": "Sumthread",
+    "appName": "Sumthread: Number Path Puzzle",
+    "title": "What average tile does the checkpoint need?",
+    "intro": "Your number path must reach its target in an exact number of moves. See the average value those next tiles would have to carry.",
+    "bridge": "Trace a continuous path in Sumthread and check whether those tile values can reach the checkpoints in order.",
+    "labels": [
+      "Next checkpoint total",
+      "Running total now",
+      "Tiles before checkpoint"
+    ],
+    "units": [
+      "points",
+      "points",
+      "tiles"
+    ],
+    "limits": [
+      [
+        0,
+        100000
+      ],
+      [
+        0,
+        100000
+      ],
+      [
+        1,
+        1000
+      ]
+    ],
+    "defaults": [
+      27,
+      12,
+      3
+    ],
+    "resultLabel": "Required average per tile",
+    "resultUnit": "points",
+    "tree": [
+      "ROUND",
+      [
+        "Div",
+        [
+          "Sub",
+          "A",
+          "B"
+        ],
+        "C"
+      ],
+      2
+    ],
+    "example": 5.0,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/what-average-tile-does-the-checkpoint-need.html",
+    "topic": "Paths, bridges & number bonds"
+  },
+  "time-debt": {
+    "id": "6792393696",
+    "app": "Time Debt",
+    "appName": "Time Debt: Screen Time Limit",
+    "title": "What daily allowance is left in your week?",
+    "intro": "Choose a weekly screen-minute budget for one app and subtract everything you have used so far. Divide what remains over the full days left.",
+    "bridge": "Use Time Debt when deciding whether borrowing extra minutes today is worth reducing tomorrow’s allowance.",
+    "labels": [
+      "Personal weekly budget",
+      "Minutes already used",
+      "Full days left"
+    ],
+    "units": [
+      "min",
+      "min",
+      "days"
+    ],
+    "limits": [
+      [
+        0,
+        10080
+      ],
+      [
+        0,
+        10080
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "defaults": [
+      140,
+      83,
+      3
+    ],
+    "resultLabel": "Whole minutes per remaining day",
+    "resultUnit": "min/day",
+    "tree": [
+      "INT",
+      [
+        "Div",
+        [
+          "MAX",
+          0,
+          [
+            "Sub",
+            "A",
+            "B"
+          ]
+        ],
+        "C"
+      ]
+    ],
+    "example": 19,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/what-daily-allowance-is-left-in-your-week.html",
+    "topic": "Starting tasks & screen time"
+  },
+  "unfight": {
+    "id": "6794421070",
+    "app": "UnFight",
+    "appName": "UnFight: Couples & Marriage",
+    "title": "Give both people an uninterrupted turn",
+    "intro": "You both want to revisit a routine disagreement before a fixed stop time. Reserve time to open the conversation and agree on what happens next.",
+    "bridge": "UnFight has prompts for finding a first sentence and a Calm Down exercise for a pause before returning to the topic.",
+    "labels": [
+      "Total time agreed",
+      "Time for opening together",
+      "Time for closing together"
+    ],
+    "units": [
+      "min",
+      "min",
+      "min"
+    ],
+    "limits": [
+      [
+        0,
+        180
+      ],
+      [
+        0,
+        180
+      ],
+      [
+        0,
+        180
+      ]
+    ],
+    "defaults": [
+      18,
+      3,
+      5
+    ],
+    "resultLabel": "Whole minutes per speaking turn",
+    "resultUnit": "min",
+    "tree": [
+      "INT",
+      [
+        "Div",
+        [
+          "MAX",
+          0,
+          [
+            "Sub",
+            [
+              "Sub",
+              "A",
+              "B"
+            ],
+            "C"
+          ]
+        ],
+        2
+      ]
+    ],
+    "example": 5,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/give-both-people-an-uninterrupted-turn.html",
+    "topic": "Calls, invitations & letters"
+  },
+  "wayfold": {
+    "id": "6820304462",
+    "app": "Wayfold",
+    "appName": "Wayfold: Understand the Bible",
+    "title": "Split a passage without losing the connecting verse",
+    "intro": "A reading group wants short sections. Let each reader hear a line or two from the preceding section before moving into the new verses.",
+    "bridge": "Wayfold’s chapter questions point back to specific verses. Pick one for the group after each section is read.",
+    "labels": [
+      "Verses in the passage",
+      "Maximum verses per section",
+      "Overlap between sections"
+    ],
+    "units": [
+      "verses",
+      "verses",
+      "verses"
+    ],
+    "limits": [
+      [
+        1,
+        500
+      ],
+      [
+        3,
+        100
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "defaults": [
+      21,
+      6,
+      1
+    ],
+    "resultLabel": "Reading sections needed",
+    "resultUnit": "sections",
+    "tree": [
+      "Add",
+      1,
+      [
+        "INT",
+        [
+          "Div",
+          [
+            "Sub",
+            [
+              "Sub",
+              [
+                "Add",
+                [
+                  "MAX",
+                  0,
+                  [
+                    "Sub",
+                    "A",
+                    "B"
+                  ]
+                ],
+                "B"
+              ],
+              "C"
+            ],
+            1
+          ],
+          [
+            "Sub",
+            "B",
+            "C"
+          ]
+        ]
+      ]
+    ],
+    "example": 4,
+    "url": "https://funappsworld.github.io/pocket-field-tools/number-studio/split-a-passage-without-losing-the-connecting-verse.html",
+    "topic": "Bible maps, reading & trivia"
+  }
+}

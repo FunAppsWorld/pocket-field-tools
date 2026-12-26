@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Open one app for one purpose,,,,,,,,,,,,
+task,Say the one thing you opened the phone to do.,,4,1,,,,,,,,,
+task,Open the needed app directly.,,4,1,,,,,,,,,
+task,Complete that action before checking another tab.,,4,1,,,,,,,,,
+task,Close the app when the action is finished.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/routine.html?via=todoist#open-one-app-for-one-purpose,4,1,,,,,,,,,

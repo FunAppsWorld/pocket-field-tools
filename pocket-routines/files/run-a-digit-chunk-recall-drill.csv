@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Run a digit-chunk recall drill,,,,,,,,,,,,
+task,Write six digits in groups of two.,,4,1,,,,,,,,,
+task,"Read the groups once, then cover the line.",,4,1,,,,,,,,,
+task,Write the digits from memory in their original order.,,4,1,,,,,,,,,
+task,Uncover and mark the first mismatch.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#run-a-digit-chunk-recall-drill,4,1,,,,,,,,,

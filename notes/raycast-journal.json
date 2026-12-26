@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Middle-of-the-night parking note",
+    "text": "Tomorrow I can deal with [thought] when [cue]. The first thing to check is [small action].",
+    "keyword": ":note-night"
+  },
+  {
+    "name": "A letter about an ordinary moment",
+    "text": "Dear [person], today you [small moment]. What I want to remember is [specific detail]. It made me think of [connection]. Love, [signature]",
+    "keyword": ":note-letter"
+  },
+  {
+    "name": "Habit cue observation note",
+    "text": "At [time] I noticed [cue]. I was [setting]. My next action was [action]. One detail I want to remember is [detail].",
+    "keyword": ":note-urge"
+  },
+  {
+    "name": "Pharmacy refill inquiry",
+    "text": "Hello, I am checking the status of [refill reference]. I requested it on [date]. Could you confirm [question] and the best time to [pickup or call back]?",
+    "keyword": ":note-refill"
+  },
+  {
+    "name": "Water bottle refill tally",
+    "text": "Bottle capacity: [size]. Full bottles finished: [count]. Last bottle started at [amount] and ended at [amount left]. Total consumed from these bottles: [total].",
+    "keyword": ":note-bottle"
+  },
+  {
+    "name": "Appointment question list",
+    "text": "Since [when], I have noticed [observation]. It matters to me because [impact]. My main question is [question]. Before I leave, I want to write down [follow-up].",
+    "keyword": ":note-visit"
+  },
+  {
+    "name": "Bedtime routine handoff",
+    "text": "Tonight we start with [first step], then [second step]. The familiar ending is [last step]. If the usual item is missing, [backup].",
+    "keyword": ":note-bed"
+  },
+  {
+    "name": "Strength session repeat note",
+    "text": "Movement: [exercise]. Setup: [equipment and position]. Completed sets × reps: [record]. One detail that affected the comparison: [detail]. Next time record [measure].",
+    "keyword": ":note-lift"
+  }
+]

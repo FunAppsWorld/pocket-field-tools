@@ -1,0 +1,3 @@
+# FORGED · Verse Key to Day 1 · 2026-12-16 Toronto
+
+Scope: Verse Key public daily page and its Day 1 preview Apple buttons only. Protect existing Wordleverse, other apps and unrelated preview routing. Preserve the campaign tag for a real puzzle visitor who chooses the preview first. No personal data or storage. Baseline: direct daily visitors see vkDaily, ordinary preview exits switch to generic sg-forged-day1. Attributed installs and preview visitors unavailable. Success is the first five first-time downloads for a channel and a repeat result vs comparable prior period, with QA excluded. Check delivery now, reach and first downloads in the existing Verse Key reviews Dec 21, Dec 28 and Jan 11. No duplicate submissions or outreach.

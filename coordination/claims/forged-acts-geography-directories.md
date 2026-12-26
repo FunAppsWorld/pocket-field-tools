@@ -1,0 +1,1 @@
+Closed Dec 15. [Two public pages and two editorial queues](../receipts/forged-acts-bearings-2026-12-15.md). No repeat submissions.

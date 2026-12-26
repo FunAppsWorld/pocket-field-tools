@@ -1,0 +1,2 @@
+# FORGED • Two Gates | 2026-12-16
+Reserved /two-gates/ for 18 switch-track marble puzzles with Bible decision studies, companion leader packs, illustrated puzzle cards and matching distribution. App 6794772046. Campaigns fgGatesStudy, fgGatesHost, fgGatesCard, fgGatesRun, fgGatesYT. No email outreach. Reservation only until deployment verified.

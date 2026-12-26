@@ -1,0 +1,1439 @@
+[
+ {
+  "id": "6832183767",
+  "app": "GrimeBloom: Island Songs",
+  "us": "https://apps.apple.com/us/app/grimebloom-island-songs/id6832183767",
+  "ca": "https://apps.apple.com/ca/app/grimebloom-island-songs/id6832183767",
+  "offer": "Compose in Studio and play the first 24 islands free. The Full Score adds 24 more islands, more voices and unlimited saved sketches. Choose monthly, annual or lifetime access.",
+  "description": "Place one note per beat to bring a silent island back to life.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/a3/bb/0ea3bbd9-b4d9-09ff-1af1-2e5b94f75058/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Melody contour and note patterns",
+  "cards": [
+   [
+    "Four beats go C, E, G, rest. How many notes will you hear if the bar repeats three times?",
+    "Nine notes. Each pass has three sounded beats and one silent beat."
+   ],
+   [
+    "In C major, the scale goes C, D, E, F, G, A, B. Move the phrase D–F–E up one scale step. What do you play?",
+    "E–G–F. Move each note to the next name in the scale, keeping the rhythm."
+   ],
+   [
+    "A chord puzzle accepts only C, E or G on the last beat. Your melody ends A, F, __. Which allowed note is one scale step below F?",
+    "E. It is immediately below F in the C major scale and belongs to the allowed chord."
+   ],
+   [
+    "A four-beat phrase starts on beat 1 and lasts one bar. You hear an attack on beats 1, 3 and 4. Write the missing beat as a rest.",
+    "Note, rest, note, note. Beat 2 is the only beat without an attack in this pattern."
+   ],
+   [
+    "A melody uses C, E, G, E on four beats. Play its pitches in reverse order while keeping the same beat lengths. Which note lands on beat 3?",
+    "E. The reversed phrase is E, G, E, C, so the third beat is E."
+   ]
+  ]
+ },
+ {
+  "id": "6830919010",
+  "app": "AheadSignal: Parking Timer",
+  "us": "https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010",
+  "ca": "https://apps.apple.com/ca/app/aheadsignal-parking-timer/id6830919010",
+  "offer": "The parking timer and walk-back reminder are free. AheadSignal Plus adds parking history, monthly spending totals and CSV export on a monthly or annual plan.",
+  "description": "Find the parking bay again before the meter runs out.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/d1/7b/b1d17bc2-ab5d-1c92-7cc6-9357790f4b4e/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "trip",
+  "title": "Parking meter return-time practice",
+  "cards": [
+   [
+    "A photo shows a blue lift marked B2 East, and the pillar beside the car says E17. Which three details distinguish this spot from E17 on another level?",
+    "Level B2, East lift and pillar E17. The bay number on its own could repeat on another floor."
+   ],
+   [
+    "The meter runs from 10:42 to 11:27. At 11:04, how much time is still paid for?",
+    "23 minutes. From 11:04 to 11:24 is 20 minutes, then add three."
+   ],
+   [
+    "A sample parking receipt charges $1.50 per 30 minutes, with each started block charged in full. What is the receipt total for 65 minutes?",
+    "$4.50. Sixty-five minutes starts a third 30-minute block."
+   ],
+   [
+    "You log garage visits of 35, 55 and 70 minutes. How many hours and minutes did you park there in total?",
+    "2 hours 40 minutes. The visits add to 160 minutes."
+   ],
+   [
+    "The lift lobby lists streets beside its exits: East goes to Pine, West to King. You entered from King and parked beside that lift. Which exit description belongs in your note?",
+    "West lift, King Street exit. The street name confirms which of the two lobbies you used."
+   ]
+  ]
+ },
+ {
+  "id": "6830901901",
+  "app": "Blip: Family Time Zone Clock",
+  "us": "https://apps.apple.com/us/app/blip-family-time-zone-clock/id6830901901",
+  "ca": "https://apps.apple.com/ca/app/blip-family-time-zone-clock/id6830901901",
+  "offer": "Follow up to three people free and get shared-time alerts for one. Blip Plus adds alerts for everyone, unlimited people and a seven-day call planner on a monthly or annual plan.",
+  "description": "See whether someone abroad is awake and free for a call.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/a4/42/9ea44289-21d7-812b-6eb9-e678a86058d1/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "trip",
+  "title": "Time-zone call planning",
+  "cards": [
+   [
+    "For this call, Ana is three hours ahead of Jules. Jules is free 3–5 p.m.; Ana is free 7–8 p.m. in her own time. What is their shared hour on Jules's clock?",
+    "4–5 p.m. Ana's 7–8 p.m. is 4–5 p.m. for Jules."
+   ],
+   [
+    "A weekly call is fixed at 6 p.m. in Bea's city. The other city moves from two hours ahead to three hours ahead next week. What local start should the second person write down for next week?",
+    "9 p.m. Keep Bea's 6 p.m. fixed and add the new three-hour difference."
+   ],
+   [
+    "At 14:00 in city A, city B reads 19:30. A call lasts 40 minutes and starts at that moment. What time does it end in B?",
+    "20:10. Add 30 minutes to 19:30 to reach 20:00, then another ten."
+   ],
+   [
+    "One person can talk for 25 minutes starting at 12:15 UTC. The other is free from 12:30 to 13:00 UTC. Can they fit a 15-minute call?",
+    "No. Their common window is 12:30–12:40 UTC, which is ten minutes."
+   ],
+   [
+    "A relative wants a call between 8 and 9 a.m. local time. Their clock is seven hours behind yours today. Which one-hour slot should you reserve on your clock?",
+    "3–4 p.m. Their morning window plus seven hours gives your afternoon window."
+   ]
+  ]
+ },
+ {
+  "id": "6826415429",
+  "app": "DinnerHandy: Easy Dinner Ideas",
+  "us": "https://apps.apple.com/us/app/dinnerhandy-easy-dinner-ideas/id6826415429",
+  "ca": "https://apps.apple.com/ca/app/dinnerhandy-easy-dinner-ideas/id6826415429",
+  "offer": "DinnerHandy Premium has monthly and yearly options.",
+  "description": "Pick tonight’s dinner by how much cooking and washing up you can face.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/d1/eb/f2d1eb91-c5ca-afc6-7535-4569f47b6ed2/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "people",
+  "title": "Dinner timing and kitchen cleanup",
+  "cards": [
+   [
+    "Rice needs 15 minutes on the hob. The vegetables need 7 minutes in a second pan. When should the vegetables go on if both must finish together?",
+    "Eight minutes after the rice starts. The rice then has seven minutes left."
+   ],
+   [
+    "A two-serving wrap recipe uses 6 tortillas and 1 cup of beans. What do you set out for three servings?",
+    "9 tortillas and 1½ cups of beans. Multiply both ingredients by 3/2."
+   ],
+   [
+    "Dinner serves four. One person wants no chilli, and the other three want it hot. The chilli can be stirred in at the end. When should you split the pot?",
+    "After cooking the shared base and before adding chilli. Set aside one quarter of the base, then season the remaining three quarters."
+   ],
+   [
+    "The meal plan calls for 900 g of vegetables. You have 350 g of broccoli and two 200 g bags of peas. How much more do you need?",
+    "150 g. The broccoli and peas total 750 g; 900 minus 750 is 150."
+   ],
+   [
+    "You own one oven shelf. Dish A needs 18 minutes, dish B needs 12, and the trays cannot share the shelf. Both can rest. If the oven is hot at 6:05, what is the earliest both are out?",
+    "6:35. The shelf must be occupied for 30 minutes in total, whichever tray goes first."
+   ]
+  ]
+ },
+ {
+  "id": "6830896466",
+  "app": "DozeFold: Fall Back Asleep",
+  "us": "https://apps.apple.com/us/app/dozefold-fall-back-asleep/id6830896466",
+  "ca": "https://apps.apple.com/ca/app/dozefold-fall-back-asleep/id6830896466",
+  "offer": "",
+  "description": "Put a racing thought aside when you wake in the night.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/f7/3a/71f73a6a-95a4-0198-aea0-0ddb536c8800/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "focus",
+  "title": "Writing a nighttime reminder",
+  "cards": [
+   [
+    "At night you write, “Ask for details.” By morning you remember neither the person nor the subject. Which two concrete details would make that note usable?",
+    "Name the person and the question. For example, “Ask Noor which hall the rehearsal uses” preserves both."
+   ],
+   [
+    "You wrote “Ask Jo about rehearsal on Friday.” Which word makes the timing ambiguous, and what are the two possible meanings?",
+    "“Friday” could be the day to ask Jo or the day of rehearsal. Either reading fits the sentence."
+   ],
+   [
+    "You leave two lines: “Worried the hall is booked twice” and “Check booking email after breakfast.” Which one names an action you could mark complete?",
+    "The second. You can tell whether you checked the email; the first states a worry."
+   ],
+   [
+    "A bedside note has room for six words. Keep the object, its location and the next action from “I should take the blue folder from the hall shelf.” Give one six-word-or-shorter version.",
+    "“Take blue folder from hall shelf.” It uses six words and keeps the action, object and location."
+   ]
+  ]
+ },
+ {
+  "id": "6825758988",
+  "app": "Gecko Gulp: Eat & Grow",
+  "us": "https://apps.apple.com/us/app/gecko-gulp-eat-grow/id6825758988",
+  "ca": "https://apps.apple.com/ca/app/gecko-gulp-eat-grow/id6825758988",
+  "offer": "",
+  "description": "Eat, grow and leave a shed skin where it can change your next jump.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/64/33/3864335b-df33-98d6-1b42-605c3aefbd2a/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Jump distances and return routes",
+  "cards": [
+   [
+    "In a practice platformer, landing on a berry adds one segment and landing on an empty tile adds none. You start at length two and land berry, empty, berry, berry. What is your length?",
+    "Five segments. Three berries add three to the starting length of two."
+   ],
+   [
+    "A gecko puzzle starts you facing right. The controls are move one tile forward, turn around, move two forward. Starting on tile 5, which tile do you finish on?",
+    "Tile 4. Step to 6, reverse direction, then pass 5 and finish on 4."
+   ],
+   [
+    "In this practice level a shed shell holds a floor switch only while the shell stays on it. You need the gate open as you walk through. Where must the shell stay?",
+    "On the switch. Putting it beside the gate leaves the switch unpressed once you walk away."
+   ],
+   [
+    "A test level spends one stored berry for each shed. You start with two berries, shed once, collect two and shed twice more. How many berries remain?",
+    "One. The sequence is 2 − 1 + 2 − 2 = 1."
+   ]
+  ]
+ },
+ {
+  "id": "6819138224",
+  "app": "Leaveword: Hiking Trip Planner",
+  "us": "https://apps.apple.com/us/app/leaveword-hiking-trip-planner/id6819138224",
+  "ca": "https://apps.apple.com/ca/app/leaveword-hiking-trip-planner/id6819138224",
+  "offer": "",
+  "description": "Leave your route and expected return with someone before a hike.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/ba/99/47ba9924-1f2e-bf4a-9ff3-cc19a88c3a5a/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "trip",
+  "title": "Hiking trip-note practice",
+  "cards": [
+   [
+    "Two trails are both called Cedar Loop. Your map lists “Cedar Loop, North Lake trailhead” and “Cedar Loop, Mill Road trailhead.” What one extra detail makes your route note distinguish them?",
+    "The trailhead name. Pairing Cedar Loop with North Lake or Mill Road identifies which of these two trails you mean."
+   ],
+   [
+    "A route note says Saturday at 16:30. You change the return to Sunday at 09:00. What two fields must be updated so the old plan cannot be mistaken for the new one?",
+    "Update both day and time. “Sunday, 09:00” replaces the complete Saturday entry."
+   ],
+   [
+    "A loop sketch runs lodge → pond → ridge → lodge. You plan to walk it in reverse from the lodge. What is the first landmark after the lodge?",
+    "The ridge. The reversed order is lodge → ridge → pond → lodge."
+   ],
+   [
+    "Your party follows the 3 km Lake Trail out and back along the same track. A friend reads the one-way length as the total. What distance should the route note show?",
+    "6 km total. The outward and return legs are each 3 km."
+   ]
+  ]
+ },
+ {
+  "id": "6819705249",
+  "app": "MazeFang: Gate Logic Puzzle",
+  "us": "https://apps.apple.com/us/app/mazefang-gate-logic-puzzle/id6819705249",
+  "ca": "https://apps.apple.com/ca/app/mazefang-gate-logic-puzzle/id6819705249",
+  "offer": "",
+  "description": "Turn a gate to move a sleeping Fang into its pen.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/f9/e7/b8f9e7af-31ca-68da-6cd5-07b986751a34/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Turning gates and maze logic",
+  "cards": [
+   [
+    "A gate turns one quarter-turn clockwise per tap. Its arrow points west. After three taps, which way does it point?",
+    "South. West turns to north, then east, then south."
+   ],
+   [
+    "A straight gate joins opposite sides only. A Fang enters from the south. Which exit is available if the gate is lined up north–south?",
+    "North. South is the entry end of that same straight passage."
+   ],
+   [
+    "A pen can be entered only from its west side. If the Fang is immediately east of the pen, which side must it reach before its final move?",
+    "The west side. From there it can enter the pen by moving east."
+   ],
+   [
+    "A gate repeats four positions A, B, C, D. Starting at C, what is the fewest forward turns that will return it to B?",
+    "Three. The forward positions are D, A, then B."
+   ]
+  ]
+ },
+ {
+  "id": "6826991814",
+  "app": "Moteparade",
+  "us": "https://apps.apple.com/us/app/moteparade/id6826991814",
+  "ca": "https://apps.apple.com/ca/app/moteparade/id6826991814",
+  "offer": "",
+  "description": "Decide which wind-up creature crosses a turning bridge first.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/80/86/32808666-98dd-43f4-5c94-890e22127594/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Bridge order and turn-taking",
+  "cards": [
+   [
+    "In a parade puzzle, the bridge takes one creature per beat. Finch must cross after Mouse, and Beetle must cross after Finch. Who crosses second?",
+    "Finch. The only order that satisfies both clues is Mouse, Finch, Beetle."
+   ],
+   [
+    "A practice bridge opens on beats 2, 5 and 8. If that spacing continues, what is the next open beat after 8?",
+    "Beat 11. Each opening is three beats after the previous one."
+   ],
+   [
+    "Two clockwork toys each take a step on beat 1. The hare steps every two beats thereafter; the snail steps every three. What is the next beat when both step?",
+    "Beat 7. The hare steps on 3, 5 and 7; the snail steps on 4 and 7."
+   ],
+   [
+    "Three marchers need 1, 3 and 2 beats respectively to cross a single-file bridge. Nobody may enter until the last marcher is off. How many beats does the crossing occupy?",
+    "Six beats. Their crossing times add because the bridge cannot serve two marchers together."
+   ]
+  ]
+ },
+ {
+  "id": "6826941663",
+  "app": "VerseInView: Bible Atlas",
+  "us": "https://apps.apple.com/us/app/verseinview-bible-atlas/id6826941663",
+  "ca": "https://apps.apple.com/ca/app/verseinview-bible-atlas/id6826941663",
+  "offer": "",
+  "description": "Trace a Bible journey on a map or follow a family tree.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/57/14/98571456-ff5e-ac6e-a7c2-51ba9633b0db/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "faith",
+  "title": "Bible journeys and map reading",
+  "cards": [
+   [
+    "On a route card for Ruth 1:22, label the departure region and the arrival town for Naomi and Ruth's journey. Which names go at the two ends?",
+    "Moab at departure and Bethlehem at arrival. The verse also places their arrival at the beginning of the barley harvest."
+   ],
+   [
+    "Genesis 12:4–5 lists Abram, Sarai and Lot leaving Haran. If a map legend uses circles for people and squares for places, which of these four labels needs a square?",
+    "Haran. The other three names identify travellers."
+   ],
+   [
+    "In Ruth 1:3–4, Naomi is the mother of the two men who marry Ruth and Orpah. What family relationship links Naomi to those two women?",
+    "Naomi is their mother-in-law. Each woman married one of her sons."
+   ],
+   [
+    "For Genesis 12:8, a sketch puts Abram's camp between Bethel to the west and Ai to the east. With north at the top, which place label goes on the right of the camp?",
+    "Ai. East is right on a north-up map; Bethel belongs on the left."
+   ]
+  ]
+ },
+ {
+  "id": "6824098747",
+  "app": "EchoMallow: English Listening",
+  "us": "https://apps.apple.com/us/app/echomallow-english-listening/id6824098747",
+  "ca": "https://apps.apple.com/ca/app/echomallow-english-listening/id6824098747",
+  "offer": "EchoMallow Plus has monthly and yearly options.",
+  "description": "Hear a short English message and choose what the speaker meant.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/0e/b0/db0eb0a4-bd20-dbde-de2f-92d7fa066f1d/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "English listening for everyday details",
+  "cards": [
+   [
+    "Read the message aloud: “I can drop the keys off unless Pat has already collected them.” If Pat has collected the keys, what does the speaker expect to skip?",
+    "Dropping off the keys. “Unless” introduces the condition that cancels that plan."
+   ],
+   [
+    "The voicemail says, “Leave the envelope under the mat by the side door, not the one out front.” Where should the envelope go?",
+    "Under the mat at the side door. The front-door mat is specifically ruled out."
+   ],
+   [
+    "The host says, “We used to meet on Mondays. These days it's every other Thursday.” Which day is current, and how often do they meet?",
+    "Thursday, every two weeks. “Used to” marks Monday as the old arrangement."
+   ],
+   [
+    "A caller says, “I'll take whichever is earlier: the 8:50 bus or the 9:15 train.” Which service did the caller choose, and by how many minutes?",
+    "The 8:50 bus. It leaves 25 minutes before the train."
+   ]
+  ]
+ },
+ {
+  "id": "6823844166",
+  "app": "Oopsville: Big Consequences",
+  "us": "https://apps.apple.com/us/app/oopsville-big-consequences/id6823844166",
+  "ca": "https://apps.apple.com/ca/app/oopsville-big-consequences/id6823844166",
+  "offer": "",
+  "description": "Start a block party and watch which neighbours still remember it.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/62/1f/5a621f40-1bb9-f08b-320c-1414fc2293b1/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Cause and effect in a town",
+  "cards": [
+   [
+    "In a town story, Nina lends Omar a ladder; Omar lends it to Paz. Nina wants it back. If each borrower returns it to the person who lent it, who gets the ladder immediately before Nina?",
+    "Omar. The return chain is Paz → Omar → Nina."
+   ],
+   [
+    "A fictional bakery makes 12 pies. A festival order takes 8, and a late bus brings 6 customers who each want one. How many customers cannot buy a pie?",
+    "Two. Four pies remain for six customers."
+   ],
+   [
+    "A town game gives one memory token to each neighbour who witnessed a prank. Lee and Sol saw it; Jo only heard about it later. Who gets tokens under that rule?",
+    "Lee and Sol. Jo was told afterwards and did not witness it."
+   ],
+   [
+    "At a picnic in a town game, the drummer's slot follows the poet's, and the choir follows the drummer. Rain cancels only the final slot. Which act is cancelled?",
+    "The choir. The clues put the poet first, the drummer second and the choir last."
+   ]
+  ]
+ },
+ {
+  "id": "6823566932",
+  "app": "Puffgrove: Grove Creatures",
+  "us": "https://apps.apple.com/us/app/puffgrove-grove-creatures/id6823566932",
+  "ca": "https://apps.apple.com/ca/app/puffgrove-grove-creatures/id6823566932",
+  "offer": "",
+  "description": "See which habit a tiny pet learns after you change its grove.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/46/8a/c1468aca-1030-f051-ed3b-7e3ed10dc958/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Changing one habitat variable",
+  "cards": [
+   [
+    "A virtual pet visits the pond on 2 of 6 rounds before a new path opens and 4 of 6 after. By how many visits did its count change over the same number of rounds?",
+    "Two more visits. The later count is four and the earlier count is two."
+   ],
+   [
+    "A grove log records nest, pond, nest, berry bush, nest, pond. Which place was visited most often, and how many times?",
+    "The nest, three times. The pond appears twice and the berry bush once."
+   ],
+   [
+    "Two virtual groves run for different lengths. A creature drinks on 4 of 8 rounds in Grove A and 6 of 12 in Grove B. Which has the larger share of drinking rounds?",
+    "Neither. Each share simplifies to one half."
+   ],
+   [
+    "A pet can reach only places linked by paths. The links are den–tree, tree–pond and pond–fern. The tree–pond link closes. Starting at the den, which named places can it still reach without crossing the closed link?",
+    "The den and tree. Reaching the pond or fern would require the missing tree–pond connection."
+   ]
+  ]
+ },
+ {
+  "id": "6821770165",
+  "app": "Scrollway: Bible Study Game",
+  "us": "https://apps.apple.com/us/app/scrollway-bible-study-game/id6821770165",
+  "ca": "https://apps.apple.com/ca/app/scrollway-bible-study-game/id6821770165",
+  "offer": "",
+  "description": "Practice Bible stories through short quizzes and mini-games.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/bc/7e/17bc7ece-985a-5c72-7b7c-f7b4f60bc257/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "faith",
+  "title": "Bible story sequence practice",
+  "cards": [
+   [
+    "A storyteller mixes up two sisters in Luke 10:38–40. Who is seated listening to Jesus, and who is occupied with serving?",
+    "Mary is listening; Martha is serving. Those two actions distinguish the sisters in the scene."
+   ],
+   [
+    "In the lost-coin story in Luke 15:8–9, what does the woman do after finding her coin that involves other people?",
+    "She gathers her friends and neighbours and asks them to celebrate with her."
+   ],
+   [
+    "In Mark 4:35–39, arrange these scene cards: the wind dies down; Jesus is asleep in the boat; the disciples wake him.",
+    "Jesus is asleep, the disciples wake him, and the wind dies down after he addresses the storm."
+   ],
+   [
+    "In Mark 2:2–4, the friends cannot get through the crowded doorway. Which part of the house becomes their route to Jesus?",
+    "The roof. They make an opening and lower their friend's mat through it."
+   ]
+  ]
+ },
+ {
+  "id": "6806471522",
+  "app": "Dropkin: Water Reminder",
+  "us": "https://apps.apple.com/us/app/dropkin-water-reminder/id6806471522",
+  "ca": "https://apps.apple.com/ca/app/dropkin-water-reminder/id6806471522",
+  "offer": "",
+  "description": "Log the bottle you actually finished in ounces or millilitres.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/b3/3b/1fb33bc8-74fd-b163-cb20-c0a2a2d9760b/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Bottle volume and refill math",
+  "cards": [
+   [
+    "A bottle is marked in 125 mL divisions. The level drops exactly three divisions during class, and there were no spills. What volume was drunk?",
+    "375 mL. Three divisions multiplied by 125 mL gives 375 mL."
+   ],
+   [
+    "Your log already includes a 300 mL drink. The same drink is mistakenly entered again, producing a daily total of 1,150 mL. What is the corrected total?",
+    "850 mL. Remove the single duplicate entry of 300 mL."
+   ],
+   [
+    "A jug holds 1.5 L. You pour three full 250 mL glasses from it. How much water stays in the jug?",
+    "750 mL. Start with 1,500 mL and subtract 3 × 250 mL."
+   ],
+   [
+    "Two bottles show 12 US fluid ounces and 16 US fluid ounces. You finish half of the first and one quarter of the second. What total should you enter in US fluid ounces?",
+    "10 US fl oz. Half of 12 is 6, one quarter of 16 is 4, and 6 + 4 = 10."
+   ]
+  ]
+ },
+ {
+  "id": "6795610975",
+  "app": "FocusPass: App Blocker",
+  "us": "https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975",
+  "ca": "https://apps.apple.com/ca/app/focuspass-app-blocker/id6795610975",
+  "offer": "FocusPass Pro has monthly and yearly options.",
+  "description": "Put a timed pass between you and the app you keep opening.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/c8/1c/6ec81c5f-2f39-9226-044e-84c980876956/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "focus",
+  "title": "Setting limits on phone sessions",
+  "cards": [
+   [
+    "A practice pass starts at 3:48 p.m. and lasts 17 minutes. If it runs without a pause, when does it end?",
+    "4:05 p.m. Twelve minutes reaches 4:00, leaving five minutes."
+   ],
+   [
+    "A student grants four six-minute passes on Monday and three nine-minute passes on Tuesday. Which day grants more minutes, and by how many?",
+    "Tuesday by three minutes. Monday totals 24 minutes; Tuesday totals 27."
+   ],
+   [
+    "You want a 30-minute writing block starting at 10:00. A five-minute message check must finish before the block begins. What is the latest it can start?",
+    "9:55. A pass from 9:55 through 10:00 leaves the full writing block intact."
+   ],
+   [
+    "A focus log shows seven app-opening attempts. Two were cancelled at the prompt, one was postponed without opening, and the rest went through. How many sessions actually opened?",
+    "Four. Three of the seven attempts never became sessions."
+   ]
+  ]
+ },
+ {
+  "id": "6829238551",
+  "app": "Number Puzzles: Sumbriska",
+  "us": "https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551",
+  "ca": "https://apps.apple.com/ca/app/number-puzzles-sumbriska/id6829238551",
+  "offer": "",
+  "description": "Move a number across a bridge until both islands reach their sums.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/0a/06/6d0a0635-c18f-2e85-fb56-aaaec695f6e4/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Number transfers and target sums",
+  "cards": [
+   [
+    "An island holds 2, 4 and 7. Its target is 9. Which single tile must leave so the island reaches its target?",
+    "The 4. The island totals 13, and removing 4 leaves 9."
+   ],
+   [
+    "Two islands hold 8 and 11 in total. Their targets are 10 and 10. Can moving tiles between them reach both targets without creating or discarding a tile?",
+    "No. The starting total is 19 and the targets sum to 20; transfers preserve the total."
+   ],
+   [
+    "Island A has a 6-tile and island B has a 2-tile. You swap these two tiles. By how much do the islands' totals change?",
+    "A drops by 4; B rises by 4. A gives up 6 and receives 2, while B does the reverse."
+   ],
+   [
+    "Island A must send exactly 7 across a bridge in two tiles. Its available tiles are 2, 3, 4 and 6, with one of each. Which pair works?",
+    "3 and 4. They total 7; there is no 1 to pair with 6 and no 5 to pair with 2."
+   ]
+  ]
+ },
+ {
+  "id": "6829816144",
+  "app": "Sumthread: Number Path Puzzle",
+  "us": "https://apps.apple.com/us/app/sumthread-number-path-puzzle/id6829816144",
+  "ca": "https://apps.apple.com/ca/app/id6829816144",
+  "offer": "",
+  "description": "Trace one path through a grid while hitting each target sum in order.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/11/7c/23117c9e-5cfd-f193-820b-469a7525c058/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Number path and running totals",
+  "cards": [
+   [
+    "A number path must land exactly on checkpoints 6 and then 11. Starting from zero, which sequence works: 2, 4, 5 or 5, 4, 2?",
+    "2, 4, 5. Its running totals are 2, 6 and 11. The other sequence reaches 11 without ever landing on 6."
+   ],
+   [
+    "In this small grid you may move horizontally or vertically only. The top row is 1, 2; the bottom row is 4, 8. Starting at 1 and using exactly two moves without revisiting, how can you total 11 including the start?",
+    "Go right to 2, then down to 8. The path sum is 1 + 2 + 8 = 11."
+   ],
+   [
+    "You stand on a path with a running sum of 8. All remaining tiles are positive, and the next checkpoint is 10. Can you take a 3-tile now and still land on 10 later?",
+    "No. Taking 3 raises the sum to 11, and positive tiles cannot bring it back down."
+   ],
+   [
+    "A path uses tiles 4, 1, 3 and 2 in that order. A checkpoint flashes the first time the running sum reaches 8. Which numbered step makes it flash?",
+    "Step 3. The running totals are 4, 5, 8 and 10."
+   ]
+  ]
+ },
+ {
+  "id": "6820775927",
+  "app": "Lampstep: Bible for Real Life",
+  "us": "https://apps.apple.com/us/app/lampstep-bible-for-real-life/id6820775927",
+  "ca": "https://apps.apple.com/ca/app/lampstep-bible-for-real-life/id6820775927",
+  "offer": "",
+  "description": "Choose how to handle a tense everyday moment, then read the verse.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/2a/35/e52a3571-4e6e-851d-79e5-0ca0c42c35d2/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "faith",
+  "title": "Choosing words in tense moments",
+  "cards": [
+   [
+    "A teammate texts an angry complaint. You can either send your rebuttal now or first ask what happened and wait for the answer. Which choice puts the listening advice in James 1:19 into practice?",
+    "Ask what happened and wait. James emphasizes readiness to listen and restraint in speaking and anger."
+   ],
+   [
+    "A group is choosing a meeting time. One proposal works only for the organizer; the other asks each member when they can attend. Which action illustrates Philippians 2:4?",
+    "Ask each member. The verse asks readers to consider the interests of others as well as their own."
+   ],
+   [
+    "Two friends offer to carry a box. One carries it the required distance and offers another stretch. Which image in Matthew 5:41 does the extra stretch recall?",
+    "Going a second mile after being pressed into going one. The extra stretch is the matching detail."
+   ],
+   [
+    "A classmate has apologized. Which response most directly reflects the forgiveness in Colossians 3:13: repeating the grievance at lunch or accepting the apology and letting that grievance go?",
+    "Accepting the apology and letting the grievance go. The verse addresses forgiving one another when there is a complaint."
+   ]
+  ]
+ },
+ {
+  "id": "6820304462",
+  "app": "Wayfold: Understand the Bible",
+  "us": "https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462",
+  "ca": "https://apps.apple.com/ca/app/wayfold-understand-the-bible/id6820304462",
+  "offer": "",
+  "description": "Lead a chapter discussion with a verse to support each answer.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/e2/b3/f5e2b3f6-29f9-4c5f-f748-0fdd8f275142/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "faith",
+  "title": "Reading a Bible passage closely",
+  "cards": [
+   [
+    "A reader of Mark 4:38 claims, “Jesus was asleep in the boat.” Another adds, “He was dreaming about home.” Which claim can the group check directly against that verse?",
+    "The first. Verse 38 describes Jesus asleep on a cushion; it gives no account of a dream."
+   ],
+   [
+    "In Luke 15:8–9 a leader asks, “What changes between the two verses?” Name one action from the search and one from after the discovery.",
+    "The woman searches the house, then gathers friends and neighbours to celebrate. Sweeping or lighting a lamp also counts as a search action."
+   ],
+   [
+    "Read Luke 10:39–40. Which reference supports Mary's listening, and which supports Martha's concern about serving?",
+    "Verse 39 supports Mary's listening. Verse 40 describes Martha's service and what she says to Jesus."
+   ],
+   [
+    "A participant says Ruth 1:22 tells us the exact calendar date of the arrival in Bethlehem. What time detail can the verse actually support?",
+    "The arrival was at the beginning of the barley harvest. The verse supplies a seasonal marker and gives no numbered day or month."
+   ]
+  ]
+ },
+ {
+  "id": "6817125699",
+  "app": "Number Beasts: Bond Lab",
+  "us": "https://apps.apple.com/us/app/number-beasts-bond-lab/id6817125699",
+  "ca": "https://apps.apple.com/ca/app/number-beasts-bond-lab/id6817125699",
+  "offer": "",
+  "description": "Launch a number at a beast and carry the leftover into the next bond.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/26/52/9b2652ce-6af0-f800-0bcf-6331ef548957/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Making ten with number bonds",
+  "cards": [
+   [
+    "A beast needs a bond of 15. Your first tile is 9. Which single number completes the bond?",
+    "6. Subtract 9 from 15, or count up from 9 to 15."
+   ],
+   [
+    "You have a 13-tile. The first target needs 5 and the next needs 6. Split off exactly what each target needs. What remains?",
+    "2. After the first split 8 remain; after the next split 2 remain."
+   ],
+   [
+    "A puzzle offers two tiles, 7 and 8. The target is 12 and one tile must stay whole. If you keep the 8 whole, how much of the 7 do you use and how much is left?",
+    "Use 4 and leave 3. Eight plus four makes 12, and seven minus four leaves three."
+   ],
+   [
+    "A chain starts with 4, then adds the same number twice to finish at 14. What number belongs in both empty spaces?",
+    "5. The missing total is 14 − 4 = 10; two equal parts of 10 are 5 and 5."
+   ]
+  ]
+ },
+ {
+  "id": "6819697945",
+  "app": "RushOrb: Storm Atlas",
+  "us": "https://apps.apple.com/us/app/rushorb-storm-atlas/id6819697945",
+  "ca": "https://apps.apple.com/ca/app/rushorb-storm-atlas/id6819697945",
+  "offer": "",
+  "description": "Switch the weather mid-run to change the course under your orb.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/92/5f/5c925f4c-4893-1c1f-6286-893cf3c4725d/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Reading a changing marble track",
+  "cards": [
+   [
+    "In this practice marble run, Rain opens the blue lane and Sun opens the gold lane. The next two gates are gold then blue. Which weather settings do you need in order?",
+    "Sun, then Rain. Match the first weather to gold and the second to blue."
+   ],
+   [
+    "An orb course repeats coast, climb, jump in that order, starting with coast on tile 1. What is on tile 8?",
+    "Climb. Tiles 1, 4 and 7 are coast, so the next tile is climb."
+   ],
+   [
+    "A track splits into red and green lanes. Red is clear at the first barrier but blocked at the second. Green is blocked at the first but clear at the second. You may switch once between barriers. Which route works?",
+    "Enter red, then switch to green between barriers. Each lane is clear at the barrier where you use it."
+   ],
+   [
+    "A practice storm lasts three beats, including the beat it starts on. To cover both beats 6 and 8, on which beat must you trigger it?",
+    "Beat 6. A three-beat storm starting on 6 covers 6, 7 and 8 exactly."
+   ]
+  ]
+ },
+ {
+  "id": "6806044403",
+  "app": "Asterfold: Sunset Planner",
+  "us": "https://apps.apple.com/us/app/asterfold-sunset-planner/id6806044403",
+  "ca": "https://apps.apple.com/ca/app/asterfold-sunset-planner/id6806044403",
+  "offer": "",
+  "description": "Plan which way to face for sunset at a favourite viewpoint.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/68/14/36681418-4a78-8bcd-fa72-a2c3e8868702/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "trip",
+  "title": "Sunset direction and map bearings",
+  "cards": [
+   [
+    "A viewpoint map has north at the top. The sunset marker lies halfway between south and west. Which corner of the map should you examine?",
+    "The lower-left corner, southwest. South is down and west is left."
+   ],
+   [
+    "Tonight's example sunset is 7:42 p.m. You want to be at the viewpoint 18 minutes earlier; the walk from the car takes 11 minutes. When should you leave the car?",
+    "7:13 p.m. Arrive at 7:24, then subtract the 11-minute walk."
+   ],
+   [
+    "Two hills block different slices of the horizon. Birch Hill spans bearings 248° to 258°; Pine Hill spans 269° to 279°. If the sunset bearing is 254°, which hill is in that direction?",
+    "Birch Hill. The example bearing of 254° lies inside 248°–258°."
+   ],
+   [
+    "From the pier, a lighthouse is at 267° and the predicted sunset is at 272°. How many degrees apart will their directions be from that spot?",
+    "5°. Subtract 267° from 272°; both bearings use the same position and north reference."
+   ]
+  ]
+ },
+ {
+  "id": "6819135509",
+  "app": "Body Unpacked: Health Atlas",
+  "us": "https://apps.apple.com/us/app/body-unpacked-health-atlas/id6819135509",
+  "ca": "https://apps.apple.com/ca/app/body-unpacked-health-atlas/id6819135509",
+  "offer": "",
+  "description": "Study a body system and see what you remember in the atlas.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/97/84/f99784c3-c074-3b7a-a232-ea7ba88ebbca/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Body systems and anatomy recall",
+  "cards": [
+   [
+    "An atlas labels two connectors at a joint. One joins a muscle to bone; the other joins one bone to another. Which one is the tendon?",
+    "The muscle-to-bone connector. The bone-to-bone connector is a ligament."
+   ],
+   [
+    "A diagram shows one vessel carrying blood away from the heart and another bringing it back. Without using colour as a clue, which one is an artery?",
+    "The vessel carrying blood away from the heart. Direction of flow distinguishes an artery from a vein."
+   ],
+   [
+    "A digestion diagram has three labels out of order: stomach, small intestine, esophagus. Put them in the order swallowed food reaches them.",
+    "Esophagus, stomach, small intestine. The esophagus carries swallowed food to the stomach, which empties into the small intestine."
+   ],
+   [
+    "In an atlas of muscle types, match these locations to skeletal, smooth or cardiac muscle: the heart wall, the biceps, and the muscular wall of the intestine.",
+    "Heart wall: cardiac. Biceps: skeletal. Intestinal wall: smooth."
+   ]
+  ]
+ },
+ {
+  "id": "6818795908",
+  "app": "PastRush: History Detective",
+  "us": "https://apps.apple.com/us/app/pastrush-history-detective/id6818795908",
+  "ca": "https://apps.apple.com/ca/app/pastrush-history-detective/id6818795908",
+  "offer": "",
+  "description": "Put historical exhibits in order and decide which claim they support.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/69/da/8a69da4e-615e-c069-ea24-35c4c83d5520/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Dating historical evidence",
+  "cards": [
+   [
+    "A railway timetable printed in May lists a September opening. A passenger diary dated October describes taking the train. Which source shows that someone actually rode?",
+    "The October diary describes a ride. The timetable establishes the planned opening. Neither gives the date of the first ride."
+   ],
+   [
+    "A letter dated June 2 says the bridge has yet to open. A June 18 receipt records a toll for crossing it. What opening window do these clues support?",
+    "After the June 2 letter and no later than the June 18 crossing, assuming both refer to the same bridge."
+   ],
+   [
+    "An 1890 portrait is reproduced in a 1972 exhibition catalogue. Which date belongs beside the portrait and which beside the printed copy?",
+    "Label the original portrait 1890 and the catalogue reproduction 1972. Keep both dates attached to their respective objects."
+   ],
+   [
+    "Two museum captions describe the same 1910 fair. Both cite the same anonymous postcard. How many independent underlying accounts have you found?",
+    "One. Follow both citations back and they end at the same postcard. A second independent account would need a different source."
+   ]
+  ]
+ },
+ {
+  "id": "6820106548",
+  "app": "RoomMend: Safer Home Plans",
+  "us": "https://apps.apple.com/us/app/roommend-safer-home-plans/id6820106548",
+  "ca": "https://apps.apple.com/ca/app/roommend-safer-home-plans/id6820106548",
+  "offer": "",
+  "description": "Turn a photo of a loose mat or awkward step into a room-by-room fix list.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/8f/69/888f6977-36b8-f4ef-e029-6a3096c4dd45/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Describing a repair location",
+  "cards": [
+   [
+    "A photo of a hallway shows a cable across the walking route. A note says, 'The dog probably pulled it there.' Which detail belongs under observed?",
+    "A cable crosses the hallway walking route. The explanation involving the dog is a guess and can be recorded separately if relevant."
+   ],
+   [
+    "A repair list says 'replace knob' twice. One is the pantry door and one is the upstairs linen door. Give each a label that a helper can match to a photo.",
+    "For example, 'Kitchen pantry door — loose knob' and 'Upstairs landing linen door — loose knob.' Each label names a distinct door and the issue."
+   ],
+   [
+    "A helper has bought a replacement bulb for the dark landing but hasn't installed it. Is the item ready to close? What status fits?",
+    "Keep it open. Record 'replacement purchased; installation pending.' The purchase confirms the material is ready, not that the landing is lit."
+   ],
+   [
+    "Yesterday's photo showed a storage box in front of a doorway. Today's photo shows an empty doorway, but you can't tell which doorway it is. What would make the comparison usable?",
+    "Take the after photo from the original viewpoint with the same doorway landmark visible. Then the two photos can support a change at that location."
+   ]
+  ]
+ },
+ {
+  "id": "6820778195",
+  "app": "Ninefruit: Fruit of the Spirit",
+  "us": "https://apps.apple.com/us/app/ninefruit-fruit-of-the-spirit/id6820778195",
+  "ca": "https://apps.apple.com/ca/app/ninefruit-fruit-of-the-spirit/id6820778195",
+  "offer": "",
+  "description": "Pick one way to practice patience, kindness or another fruit of the Spirit.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/af/fd/30affdee-c6b9-17f3-b441-8fe944c65918/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "faith",
+  "title": "Practising the fruit of the Spirit",
+  "cards": [
+   [
+    "A group chooses gentleness. A teammate posts the wrong meeting date. Write a correction they could read without feeling publicly singled out.",
+    "One example is 'I have Thursday the 8th on my calendar. Could we check which date everyone should use?' A usable answer corrects the detail without labeling the person."
+   ],
+   [
+    "You choose kindness for a week and hear that a neighbour is back from a long trip. Turn 'be helpful' into one specific offer the neighbour can accept or decline.",
+    "For example, 'I am going to the grocery store this afternoon. Would you like me to pick up anything?' It names a concrete offer and leaves the choice to them."
+   ],
+   [
+    "A small group plans to practice faithfulness. A member promised to send the meeting address by Tuesday. Which event would show that promise was kept?",
+    "Sending the correct address to the intended people by Tuesday. The promise has an action, recipients and deadline you can check."
+   ],
+   [
+    "A message makes you want to reply sharply. Your chosen fruit is self-control. Name one action you could recognize in your own account afterward.",
+    "For example, 'I saved the reply as a draft, read it again after a short break, and removed the insult before sending.' The account names something you actually did."
+   ]
+  ]
+ },
+ {
+  "id": "6814637835",
+  "app": "My Midlife Story: Menopause",
+  "us": "https://apps.apple.com/us/app/my-midlife-story-menopause/id6814637835",
+  "ca": "https://apps.apple.com/ca/app/my-midlife-story-menopause/id6814637835",
+  "offer": "",
+  "description": "Collect symptoms and questions for your next menopause appointment.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/fc/d3/30fcd301-0117-f465-4610-221d595487ba/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Keeping a clear symptom diary",
+  "cards": [
+   [
+    "On Thursday you remember being awake around dawn on Tuesday, but you never checked the time. How would you log it without creating a false timestamp?",
+    "Record 'Tuesday, approximately dawn; exact time unknown' and, if helpful, mark Thursday as the day the note was written."
+   ],
+   [
+    "A note reads 'I woke three times, so late coffee caused it.' Separate the part you can report as an observation from the part you could ask about.",
+    "Observation: 'I remember waking three times and had late coffee.' Question: 'Could the timing of coffee be relevant?' The note alone does not establish a cause."
+   ],
+   [
+    "You recorded two nights with disrupted sleep and left the following night blank. Can a summary say 'no disruption on night three'?",
+    "No. Mark the third night 'no entry' or 'unknown.' A blank does not tell you whether you slept through."
+   ],
+   [
+    "You have thirty seconds to bring up a change at an appointment. A log shows five mornings with a new headache over two weeks. What one-line opener preserves the facts?",
+    "For example, 'I recorded headaches on five mornings in the last two weeks; what would you like to know about them?' Give the count, interval and question."
+   ]
+  ]
+ },
+ {
+  "id": "6808798253",
+  "app": "Cognilo: Brain Training Games",
+  "us": "https://apps.apple.com/us/app/cognilo-brain-training-games/id6808798253",
+  "ca": "https://apps.apple.com/ca/app/cognilo-brain-training-games/id6808798253",
+  "offer": "",
+  "description": "Play five short puzzles across memory, words, numbers and space.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/13/0a/ad130a82-a47f-d48d-3a3d-97c5301f273b/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Working memory and grouping",
+  "cards": [
+   [
+    "Start with the letters B–D–C–A. Read them backward, then swap the first two letters of that result. What sequence remains?",
+    "C–A–D–B. Reversing gives A–C–D–B, then swapping its first two letters gives the answer."
+   ],
+   [
+    "A three-by-three grid has a dot in the top-left square. Rotate the whole grid clockwise a quarter-turn, then reflect it across its horizontal middle line. Where is the dot?",
+    "Bottom right. The rotation moves the dot to top right; reflecting top to bottom moves it to bottom right."
+   ],
+   [
+    "Look at the list pear, drum, lime, harp, fig. Cover it. Which items occupied positions two and four, in that order?",
+    "Drum, then harp. Both are instruments, and the question asks for their original order."
+   ],
+   [
+    "A code repeats two moves: add 3, then subtract 1. Starting at 4, the first three results are 7, 6, 9. What are the next two results?",
+    "8 and 11. The next move after reaching 9 is subtract 1; adding 3 then produces 11."
+   ]
+  ]
+ },
+ {
+  "id": "6800233450",
+  "app": "Sturdy: Strength on GLP-1",
+  "us": "https://apps.apple.com/us/app/sturdy-strength-on-glp-1/id6800233450",
+  "ca": "https://apps.apple.com/ca/app/sturdy-strength-on-glp-1/id6800233450",
+  "offer": "",
+  "description": "Plan a strength session and log protein during a GLP-1 routine.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/5f/0f/de5f0fab-7c91-da9a-45ec-dee4f3898d25/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Comparing strength-training logs",
+  "cards": [
+   [
+    "One set in your log reads '6 left, 6 right.' If tomorrow's summary uses total individual repetitions, what number represents that set?",
+    "12 individual repetitions. Preserve the '6 each side' wording as well so someone reading it knows the counting convention."
+   ],
+   [
+    "You planned three sets of eight and completed sets of eight, eight and six. How many completed repetitions go in the log?",
+    "22 completed repetitions. The planned total was 24. Keeping the two numbers separate preserves what happened."
+   ],
+   [
+    "A yogurt label lists 12 g of protein per 150 g tub. You ate half the tub. What amount belongs in a food log for that serving?",
+    "6 g, assuming the portion was half the labeled serving. Half of 12 is 6."
+   ],
+   [
+    "One entry says '10 kg each hand'; another says '20 kg total' for the same two-dumbbell exercise. How would you rewrite the first entry for a like-for-like comparison?",
+    "Write '10 kg per hand, 20 kg combined.' The two load entries then agree; reps and sets still need separate comparison."
+   ]
+  ]
+ },
+ {
+  "id": "6806461390",
+  "app": "SecondYes: Second Date Planner",
+  "us": "https://apps.apple.com/us/app/secondyes-second-date-planner/id6806461390",
+  "ca": "https://apps.apple.com/ca/app/secondyes-second-date-planner/id6806461390",
+  "offer": "",
+  "description": "Turn a good first date into a private invitation with three ideas.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/92/a5/0992a56d-68bf-0d9e-8476-04c788633eff/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "people",
+  "title": "Turning a date idea into a plan",
+  "cards": [
+   [
+    "Your date mentioned loving used bookstores and needing to leave by six. Draft a second-date invitation that uses both details.",
+    "For example, 'Would you like to browse the used bookstore Saturday from 3 to 4? We could grab tea nearby if you have time.' It uses the shared interest and fits before six."
+   ],
+   [
+    "You suggest an outdoor film. The other person says they would rather meet somewhere quieter. What follow-up uses that answer?",
+    "For example, 'Would a quiet café on Sunday afternoon suit you better?' Offer one quieter option and let them choose."
+   ],
+   [
+    "The plan is a picnic at one, with a chance of rain. Write one message that makes the fallback clear without making two competing dates.",
+    "For example, 'Picnic at one by the fountain? If it rains, same time at the café across from it.' Keep the time and the weather-dependent locations explicit."
+   ],
+   [
+    "Your invitation says 'meet at Central Market at seven.' There are two markets with that name. Which missing detail matters most before either person leaves?",
+    "Confirm the branch or street address, plus a meeting spot if useful. A time alone won't resolve which market."
+   ]
+  ]
+ },
+ {
+  "id": "6800187784",
+  "app": "BookingSolved: Client Booking",
+  "us": "https://apps.apple.com/us/app/bookingsolved-client-booking/id6800187784",
+  "ca": "https://apps.apple.com/ca/app/bookingsolved-client-booking/id6800187784",
+  "offer": "BookingSolved Pro has monthly and yearly options.",
+  "description": "Turn a client’s text into a proposed Apple Calendar appointment.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/a4/4d/b1a44d7b-6d9b-631a-5bda-ea100444214d/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "work",
+  "title": "Appointment scheduling and buffers",
+  "cards": [
+   [
+    "A client asks, 'Can you do Wednesday the 12th at noon or Friday the 14th at ten?' You can do Friday. What belongs in a proposed booking and what still needs confirming?",
+    "Propose Friday the 14th at 10:00, include the service and location if known, and wait for the client to agree. The original message offered two times."
+   ],
+   [
+    "A service runs 9:40–10:25. Travel to the next client takes 20 minutes. What is the earliest arrival if you leave as soon as the service ends?",
+    "10:45. Add 20 minutes to the finish at 10:25."
+   ],
+   [
+    "A client says their video call is at 4:00 p.m. in a fixed UTC−5 zone. Your fixed zone is UTC−3. What event time belongs on your calendar that day?",
+    "6:00 p.m. in UTC−3. Your clock is two hours ahead of the client's for this example."
+   ],
+   [
+    "You proposed a 90-minute visit for 1:15. The client confirms a 30-minute later start with the same duration. What are the revised start and end?",
+    "1:45 to 3:15. Move the start forward 30 minutes, then keep the full 90-minute service block."
+   ]
+  ]
+ },
+ {
+  "id": "6798048163",
+  "app": "EarnCheck: Shift & Pay Tracker",
+  "us": "https://apps.apple.com/us/app/earncheck-shift-pay-tracker/id6798048163",
+  "ca": "https://apps.apple.com/ca/app/earncheck-shift-pay-tracker/id6798048163",
+  "offer": "",
+  "description": "Compare the shifts you actually worked with the hours on your pay statement.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/d4/14/e8d41498-9de2-68a2-4aee-e749f2f0de1f/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "work",
+  "title": "Shift length and paid hours",
+  "cards": [
+   [
+    "Monday's logged work is 3 hours 45 minutes and Tuesday's is 4 hours 30 minutes. A statement lists 8.25 hours. Do those totals match?",
+    "Yes. The shifts total 8 hours 15 minutes, and 15 minutes is 0.25 hour."
+   ],
+   [
+    "A statement shows 7.8 hours and your log shows 7 hours 48 minutes. What difference is there?",
+    "Zero. The decimal 0.8 hour equals 48 minutes; the records match."
+   ],
+   [
+    "A worked shift begins Tuesday at 10:30 p.m. and ends Wednesday at 2:00 a.m. How much clock time passed before any break deduction?",
+    "3 hours 30 minutes. It is 1 hour 30 minutes to midnight plus 2 hours after midnight."
+   ],
+   [
+    "Your log totals 19 hours 40 minutes for the pay period. The statement shows 19.25 hours. How many minutes apart are the records?",
+    "25 minutes. Convert 0.25 hour to 15 minutes, then compare 19:15 with 19:40."
+   ]
+  ]
+ },
+ {
+  "id": "6796729890",
+  "app": "ScopeBid: Estimate & Invoice",
+  "us": "https://apps.apple.com/us/app/scopebid-estimate-invoice/id6796729890",
+  "ca": "https://apps.apple.com/ca/app/scopebid-estimate-invoice/id6796729890",
+  "offer": "Your first three quotes include full PDFs free. ScopeBid Pro adds unlimited quotes, job costing and invoicing on a monthly or annual plan.",
+  "description": "Reuse a past job’s pricing and see the margin before sending a quote.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/97/a5/aa97a5e7-6760-f5e1-191a-1fc9f9e98429/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "work",
+  "title": "Quote margin and pricing maths",
+  "cards": [
+   [
+    "A service quote includes three units at $45 each and $85 of labour. What's the quoted subtotal before any taxes or discounts?",
+    "$220. Three times $45 is $135; add the $85 labour line."
+   ],
+   [
+    "Two quotes have the same $150 gross profit. One sells for $500 and the other sells for $750. Which has the higher gross margin?",
+    "The $500 quote. Its gross margin is $150 ÷ $500 = 30%, versus $150 ÷ $750 = 20%."
+   ],
+   [
+    "You copy an old quote for four shelves at $30 each. The new customer needs six at the same unit price. By how much should the shelf line increase?",
+    "$60. The old line was $120 and the new one is $180, a difference of two shelves at $30."
+   ],
+   [
+    "A quoted job sells for $900. Actual direct costs turn out to be $510 instead of the estimated $450. If the selling price holds, what happens to gross profit?",
+    "It drops by $60, from $450 to $390. Subtract the respective direct costs from the same $900 selling price."
+   ]
+  ]
+ },
+ {
+  "id": "6796910918",
+  "app": "DoseBeacon: Pill Reminder",
+  "us": "https://apps.apple.com/us/app/dosebeacon-pill-reminder/id6796910918",
+  "ca": "https://apps.apple.com/ca/app/dosebeacon-pill-reminder/id6796910918",
+  "offer": "",
+  "description": "Record whether a dose was reported taken, delayed or uncertain.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/b9/3c/33b93c85-8f87-1b33-1ab9-73cedfad12e6/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Medication handoff recordkeeping",
+  "cards": [
+   [
+    "A reminder sounded at 8:00. A household member later reports taking the dose at 8:25. Which time describes the reminder and which describes their report of the dose?",
+    "Record 8:00 as the reminder time and 8:25 as the reported dose time. Keep the source of the report clear."
+   ],
+   [
+    "A shared note has a blank on Friday. Is 'skipped' a faithful transcription of that blank?",
+    "No. Record 'no entry' or 'status unknown.' A blank alone does not establish that a dose was skipped."
+   ],
+   [
+    "At handoff, one person says 'I set the reminder' and another says 'I saw it pop up.' What have both observations established?",
+    "They establish that a reminder was set and displayed. Neither observation establishes that the dose was taken."
+   ],
+   [
+    "Two entries appear for the same 7:30 reminder, one made by a caregiver and one made by the person keeping the log. Can a summary count two doses from those entries alone?",
+    "No. They could describe the same event. Record the two sources and the unresolved duplication without assuming how many doses were taken."
+   ]
+  ]
+ },
+ {
+  "id": "6796299594",
+  "app": "Sleepward: Bedtime Routine",
+  "us": "https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594",
+  "ca": "https://apps.apple.com/ca/app/sleepward-bedtime-routine/id6796299594",
+  "offer": "",
+  "description": "Close out the day and choose tomorrow’s three priorities.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/a8/6e/a8a86e8f-117b-fc00-6480-5237d534206f/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "focus",
+  "title": "Planning a bedtime routine",
+  "cards": [
+   [
+    "You must leave home at 7:40. Finding your notes is taking up headspace tonight. Which bedtime preparation would remove that decision in the morning?",
+    "For example, place the notes inside the bag you will take and leave the bag by the door. The answer should identify a concrete item and a ready location."
+   ],
+   [
+    "Two of tomorrow's items are 'send slides' and 'get the final chart for slide 4.' The chart is required before the slides can go out. Which comes first?",
+    "Get the final chart, then finish and send the slides. The sending task depends on receiving the chart."
+   ],
+   [
+    "A worry on your night list says, 'Will the office have my form?' Rewrite it as a check with a time and a clear endpoint.",
+    "For example, 'At 9:00 tomorrow, call the office and ask whether it received the form.' A reply or recorded follow-up closes this first step."
+   ],
+   [
+    "You have five minutes before your planned wind-down. Packing lunch takes eight minutes; putting the reusable container beside the fridge takes one. Which task can you finish within the time?",
+    "Set out the container. It fits in five minutes and leaves a visible starting point for packing lunch later."
+   ]
+  ]
+ },
+ {
+  "id": "6795311726",
+  "app": "Attention Age: Focus Test",
+  "us": "https://apps.apple.com/us/app/attention-age-focus-test/id6795311726",
+  "ca": "https://apps.apple.com/ca/app/attention-age-focus-test/id6795311726",
+  "offer": "",
+  "description": "Compare this week’s focus challenge with your own earlier result.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/23/c5/bb23c5d6-c635-f45a-6959-b9bbd745f371/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "focus",
+  "title": "Comparing timed focus scores",
+  "cards": [
+   [
+    "Round A has 16 correct responses out of 20. Round B has 18 out of 25. Which round has the higher accuracy?",
+    "Round A at 80%. Round B is 72%. More correct responses did not produce a higher percentage in this example."
+   ],
+   [
+    "Your home test lasted 60 seconds; a later round lasted 90 seconds. What is the simplest change for a future comparison of raw target counts?",
+    "Use the same duration, task and difficulty for both rounds. The longer round otherwise offers more time to find targets."
+   ],
+   [
+    "Scores in three comparable rounds are 12, 20 and 13. Which value is the median and how do you find it?",
+    "13. Sort the scores to get 12, 13, 20 and take the middle one."
+   ],
+   [
+    "Yesterday you completed a focus round uninterrupted. Today a phone call split the round in two. What should you add beside today's score?",
+    "Note that the round was interrupted by a call. Keep the score and the testing condition together when comparing it with yesterday's result."
+   ]
+  ]
+ },
+ {
+  "id": "6795713307",
+  "app": "SkillArena: Focus Training",
+  "us": "https://apps.apple.com/us/app/skillarena-focus-training/id6795713307",
+  "ca": "https://apps.apple.com/ca/app/skillarena-focus-training/id6795713307",
+  "offer": "",
+  "description": "Play four quick skill challenges and try to beat your personal best.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/44/94/5444941a-052c-48aa-6f7a-edca2ee437b7/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Reading reaction-time results",
+  "cards": [
+   [
+    "In a challenge where a shorter time wins, your best is 0.72 seconds. A new round takes 690 milliseconds. Did you beat the best, and by how much?",
+    "Yes, by 30 milliseconds. Convert 0.72 seconds to 720 milliseconds and subtract 690."
+   ],
+   [
+    "A round awards 2 points for a hit and subtracts 1 for a miss. You record 8 hits and 3 misses. What is the score?",
+    "13 points: 8 × 2 − 3 = 13."
+   ],
+   [
+    "Two same-length rounds each have 15 attempts. You miss four in round one and two in round two. How many more hits did you score in the second?",
+    "Two more hits. The totals are 11 and 13, respectively."
+   ],
+   [
+    "A target score must be strictly greater than 40 to set a new best. Your next three scores are 38, 40 and 41. Which earns the first new best?",
+    "41. A score of 40 ties the existing best; the rule requires a higher score."
+   ]
+  ]
+ },
+ {
+  "id": "6794488304",
+  "app": "Now: ADHD Task Starter",
+  "us": "https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304",
+  "ca": "https://apps.apple.com/ca/app/now-adhd-task-starter/id6794488304",
+  "offer": "",
+  "description": "Break the task you’re avoiding into one first step and start a timer.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/83/be/e483beab-3170-85ef-eba8-ff620c238815/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "focus",
+  "title": "Breaking down a stalled task",
+  "cards": [
+   [
+    "A sticky note says 'deal with returns.' You have one unopened parcel and two minutes. Name a first action whose completion would be easy to see.",
+    "For example, find the order number and write it on the sticky note. The first step is done when the number is on the note."
+   ],
+   [
+    "You're ready to book a repair but missing the model number. Which first step directly removes the obstacle?",
+    "Find the model label and copy or photograph the number. You can then use it when you contact the repair service."
+   ],
+   [
+    "You set a four-minute timer to sort a drawer and stop after the first section. What restart note would be more useful than 'finish later'?",
+    "For example, 'Top-left section done. Start with the batteries in the right-hand tray.' It names where you stopped and exactly where to restart."
+   ],
+   [
+    "A task says 'decide what to donate.' You see a jacket that belongs to someone else. What can you do in one minute without making their decision for them?",
+    "Put it in an 'ask owner' pile or send one question to its owner. This moves the decision forward while leaving the final choice with them."
+   ]
+  ]
+ },
+ {
+  "id": "6794421070",
+  "app": "UnFight: Couples & Marriage",
+  "us": "https://apps.apple.com/us/app/unfight-couples-marriage/id6794421070",
+  "ca": "https://apps.apple.com/ca/app/unfight-couples-marriage/id6794421070",
+  "offer": "",
+  "description": "Find calmer words before restarting a difficult conversation.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/35/bf/1c35bfe5-6d07-a06c-c480-7c1798f28caa/Placeholder.mill/100x100Icon.ApSiOS01-75.webp",
+  "topic": "people",
+  "title": "Restarting a difficult conversation",
+  "cards": [
+   [
+    "Rewrite 'You always change the plan' using one checkable event and one question.",
+    "For example, 'Dinner moved from seven to eight tonight. When could we check in about timing next time?' It names a specific change and asks for a conversation."
+   ],
+   [
+    "Your partner says, 'I was embarrassed when the story came up at dinner.' Which reply checks your understanding before explaining your own intent?",
+    "For example, 'Did it feel like I put you on the spot when I told that story?' Reflect the specific concern and leave room for correction."
+   ],
+   [
+    "You want a pause at 7:10 and can return in 20 minutes. Write a pause request that gives a concrete return time.",
+    "For example, 'Could we pause for twenty minutes and meet back here at 7:30?' A complete answer includes the pause and the return."
+   ],
+   [
+    "A message reads, 'You left the dishes because you don't care.' Which part can be directly observed, and which part assumes a motive?",
+    "The dishes being left is observable. 'Because you don't care' assigns a motive. A conversation can start with the dishes and ask what happened."
+   ]
+  ]
+ },
+ {
+  "id": "6792827344",
+  "app": "Dear You: Daily Letters",
+  "us": "https://apps.apple.com/us/app/dear-you-daily-letters/id6792827344",
+  "ca": "https://apps.apple.com/ca/app/dear-you-daily-letters/id6792827344",
+  "offer": "",
+  "description": "Seal a letter to your future self for a date you choose.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/9e/c5/bf9ec576-7963-da62-e754-905193de6e1a/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "people",
+  "title": "Writing a letter to your future self",
+  "cards": [
+   [
+    "You want the letter from the first night in a new flat to sound like that night. Add one detail a future reader couldn't learn from the date alone.",
+    "For example, 'We ate noodles sitting on the unopened box marked books.' Name a small sensory or concrete detail tied to that specific evening."
+   ],
+   [
+    "A letter is meant to capture what you believe before an interview. What wording will help your future self distinguish a prediction from an outcome?",
+    "For example, 'I think they may ask about the school project; I don't know yet.' Use language that makes the uncertainty at the time clear."
+   ],
+   [
+    "You write a letter on November 25 to open ten days later. Excluding the day it is written, what opening date should you set?",
+    "December 5. November 26 through 30 accounts for five days, and December 1 through 5 adds five more."
+   ],
+   [
+    "A letter asks, 'Did it work out?' but doesn't say what 'it' is. Rewrite the question so someone opening it next year can answer.",
+    "For example, 'Did the Saturday walking group I started this September meet again in October?' Name the project and one outcome the reader can recognize."
+   ]
+  ]
+ },
+ {
+  "id": "6794772046",
+  "app": "FORGED: Daily Bible for Men",
+  "us": "https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046",
+  "ca": "https://apps.apple.com/ca/app/forged-daily-bible-for-men/id6794772046",
+  "offer": "FORGED Premium has monthly and yearly options.",
+  "description": "Start a ten-minute men’s devotional with a passage, prayer and challenge.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/f7/b8/e0f7b8fa-945e-4ab1-5abf-bd911b5c8a5f/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "faith",
+  "title": "Applying a devotional reading",
+  "cards": [
+   [
+    "In James 1:19, 'quick to listen' comes before 'slow to speak.' Turn that order into an action you can practice in one meeting.",
+    "For example, 'I will let the speaker finish, then summarize their point before I give my response.' The action puts listening before speaking."
+   ],
+   [
+    "A reflection on the Good Samaritan says, 'I should help more.' Give it one recipient, one act and one time.",
+    "For example, 'After work today, I will ask the neighbour carrying boxes if they would like a hand.' A complete answer identifies who, what and when."
+   ],
+   [
+    "A group reads a passage and someone says, 'The writer must have felt ashamed.' What question would invite them to support that interpretation from the text?",
+    "Ask, 'Which words or actions in the passage lead you to that reading?' It gives the group a way to distinguish what the passage says from an inference."
+   ],
+   [
+    "Yesterday's devotional challenge was 'send Lee a thank-you before lunch.' Today's note says 'I felt grateful.' What detail is still needed to check completion?",
+    "Whether the thank-you was actually sent or expressed to Lee before lunch. Gratitude describes a feeling; the challenge specified an action and deadline."
+   ]
+  ]
+ },
+ {
+  "id": "6792393696",
+  "app": "Time Debt: Screen Time Limit",
+  "us": "https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696",
+  "ca": "https://apps.apple.com/ca/app/time-debt-screen-time/id6792393696",
+  "offer": "",
+  "description": "See what ten extra minutes on your phone would cost tomorrow.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/3e/b3/c83eb3ed-0860-e65d-0063-f572a5a01529/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "focus",
+  "title": "Adding up screen time",
+  "cards": [
+   [
+    "You plan to stop scrolling at 8:35. You actually close the app at 8:52. How much time went beyond the planned stop?",
+    "17 minutes. Count 5 minutes to 8:40 and another 12 to 8:52."
+   ],
+   [
+    "Your planned phone budget this evening is 30 minutes. Two sessions last 12 and 11 minutes. How much time remains inside the plan?",
+    "7 minutes. The sessions used 23 of the 30 planned minutes."
+   ],
+   [
+    "You can watch a 24-minute episode or three 9-minute clips before a 9:00 start. It is 8:35. Which option fits if you don't add any transition time?",
+    "The episode fits with one minute left. The three clips take 27 minutes, two minutes more than the 25-minute window."
+   ],
+   [
+    "You cut a usual 14-minute late-night scroll to 6 minutes on each of four nights. How much time did you recover across all four nights?",
+    "32 minutes. You saved 8 minutes each night for four nights."
+   ]
+  ]
+ },
+ {
+  "id": "6792019825",
+  "app": "Family Ready: Emergency Plan",
+  "us": "https://apps.apple.com/us/app/family-ready-emergency-plan/id6792019825",
+  "ca": "https://apps.apple.com/ca/app/family-ready-emergency-plan/id6792019825",
+  "offer": "",
+  "description": "Keep household contacts together on an offline emergency card.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/1b/3c/2d1b3c33-2d03-d7c5-52d8-5eec4ea61a78/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Family meeting-point practice",
+  "cards": [
+   [
+    "A contact card says 'Uncle Jay' and lists two phone numbers with no labels. What two details would help a family member use the card if you were unavailable?",
+    "Add Jay's identifying name or relationship and label each number, such as home or mobile. Use details the household has confirmed."
+   ],
+   [
+    "The family plan only contains a link to an online document. What simple check shows whether someone can actually read the information offline?",
+    "Open the saved copy on the intended device with its network connection off and check that the contact and meeting details are visible."
+   ],
+   [
+    "Two family cards list different numbers for the same contact. One is dated February and one is dated October. Which action settles which number to keep?",
+    "Confirm the current number with the contact or a trusted current record and date the verified entry. A newer date alone does not prove the number is correct."
+   ],
+   [
+    "The card tells everyone to call Rosa first. Rosa will be away next week. Which edit would make the contact order clearer for that week?",
+    "Add the agreed alternate contact and label when to use them, for example, 'Next week call Pat first, then Rosa.' Confirm both the person and the dates with the household."
+   ]
+  ]
+ },
+ {
+  "id": "6787609925",
+  "app": "Cash Empire Clicker",
+  "us": "https://apps.apple.com/us/app/cash-empire-clicker/id6787609925",
+  "ca": "https://apps.apple.com/ca/app/cash-empire-clicker/id6787609925",
+  "offer": "",
+  "description": "Build a cash-printing business and decide when to automate it.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/ea/2b/0eea2bf7-6ce6-62e9-35a2-b955871aec7b/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Idle game upgrade payback",
+  "cards": [
+   [
+    "A fictional idle machine produces 4 coins per second. You have 90 coins and need 150. With no other income, how long until you can afford the next machine?",
+    "15 seconds. You need 60 more coins, and 60 ÷ 4 = 15."
+   ],
+   [
+    "Upgrade A adds 5 coins per second for 50 coins. Upgrade B adds 8 per second for 64 coins. Which adds more income per coin spent?",
+    "B. A adds 0.10 coin per second per coin spent; B adds 0.125."
+   ],
+   [
+    "A manual round pays 9 coins per tap. Automation pays 3 coins per second unattended. In a 30-second comparison, how many manual taps tie the unattended total?",
+    "10 taps. Automation earns 90 coins in 30 seconds, and 90 ÷ 9 = 10."
+   ],
+   [
+    "A round doubles only the base rate of 6 coins per second. A separate bonus stays at 2 coins per second. What's the new total rate?",
+    "14 coins per second: 2 × 6 from the base plus the unchanged 2-coin bonus."
+   ]
+  ]
+ },
+ {
+  "id": "6787641780",
+  "app": "Fluxo: Gravity Runner",
+  "us": "https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780",
+  "ca": "https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780",
+  "offer": "",
+  "description": "Flip from floor to ceiling before the next obstacle reaches you.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/8c/6b/208c6b89-89b5-3995-5e90-667b347c114f/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "arcade",
+  "title": "Gravity flips and two-lane puzzles",
+  "cards": [
+   [
+    "In a two-lane gravity puzzle, you start on the ceiling. Tap once to switch lanes. The first two gates both block the ceiling. What is the minimum number of taps to pass both?",
+    "One. Tap to move to the floor before the first gate, then hold that lane through the second."
+   ],
+   [
+    "Start on the floor. Each tap swaps floor and ceiling. After five taps, which lane are you on?",
+    "The ceiling. An odd number of switches puts you in the opposite lane; an even number returns you to the start."
+   ],
+   [
+    "A practice track's safe lanes are floor, ceiling, ceiling, floor, in that order. You start on the floor. How many lane changes are required at minimum?",
+    "Two: change to the ceiling before the second gate, hold for the third, then return to the floor for the fourth."
+   ],
+   [
+    "A training orb takes 0.4 seconds to change lanes. The next gate is 0.3 seconds away and bars the current lane. Is there enough time to complete a new switch under that rule?",
+    "No. The switch needs 0.1 second more than the time remaining. It would have to start earlier."
+   ]
+  ]
+ },
+ {
+  "id": "6788619891",
+  "app": "Brainy Bucks: Math & Reading",
+  "us": "https://apps.apple.com/us/app/brainy-bucks-math-reading/id6788619891",
+  "ca": "https://apps.apple.com/ca/app/brainy-bucks-math-reading/id6788619891",
+  "offer": "",
+  "description": "Bring a short math, reading or phonics quest into the after-school routine.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/73/1d/84731dd4-8dad-6897-52c9-c38998d07b7c/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "learn",
+  "title": "Phonics and reading patterns",
+  "cards": [
+   [
+    "A child has 14 counters and puts 5 in a cup. How can making ten help find the number still on the table?",
+    "Take away 4 to reach 10, then take away 1 more. There are 9 counters left."
+   ],
+   [
+    "Say 'ship' and count the individual speech sounds, treating 'sh' as one sound. How many sounds do you hear?",
+    "Three: /sh/, the short i sound, and /p/. The four written letters represent three sounds."
+   ],
+   [
+    "Read: 'Mara shut her umbrella and stepped inside. Water dripped from her coat.' Which detail supports the idea that she has just been outside in rain?",
+    "Either the umbrella she shuts or the water dripping from her coat. Both details support the inference; the text does not say how long it rained."
+   ],
+   [
+    "A sticker sheet has four equal rows of six stars. Three stars have been used. How many are left, and which calculation shows it?",
+    "21 stars. Four times six is 24, then subtract the three used."
+   ]
+  ]
+ },
+ {
+  "id": "6787461078",
+  "app": "CraveBreaker: Quit Vaping",
+  "us": "https://apps.apple.com/us/app/cravebreaker-quit-vaping/id6787461078",
+  "ca": "https://apps.apple.com/ca/app/cravebreaker-quit-vaping/id6787461078",
+  "offer": "",
+  "description": "Start a short craving reset and keep track of your own triggers.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/b8/fe/9eb8fed7-7a0c-cf22-f25f-aed4a812702e/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "home",
+  "title": "Recording cues and routines",
+  "cards": [
+   [
+    "A craving note reads '5:20, waiting for the bus, saw someone vaping.' Which part is the setting and which is the possible cue?",
+    "The setting is waiting for the bus at 5:20. Seeing someone vaping is a possible cue. The note records what coincided without proving a cause."
+   ],
+   [
+    "Your plan says 'If I want to vape while a game loads, then …' Finish it with one action you could begin right there and record afterward.",
+    "For example, 'I will set the controller down and stretch my hands until the loading screen finishes.' The action is specific and possible in that setting."
+   ],
+   [
+    "Monday's note rates a craving 4 on a five-point scale. Tuesday's says 6 on a ten-point scale. Can you directly compare the raw numbers 4 and 6?",
+    "No. The ratings use different scales. Keep the scale beside each observation and use a consistent one for future comparisons."
+   ],
+   [
+    "A reset log contains 'started at 2:14' and 'finished at 2:18.' What can you report from those entries without guessing how the person felt?",
+    "The recorded reset lasted four minutes. Those times alone do not establish whether the craving became weaker or stronger."
+   ]
+  ]
+ },
+ {
+  "id": "6787559121",
+  "app": "MoneyShield: Sub Tracker",
+  "us": "https://apps.apple.com/us/app/moneyshield-sub-tracker/id6787559121",
+  "ca": "https://apps.apple.com/ca/app/moneyshield-sub-tracker/id6787559121",
+  "offer": "",
+  "description": "Spot the next subscription renewal before deciding what to keep.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/54/29/3b542910-c595-1db0-46a6-e5fc9d32af16/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "topic": "work",
+  "title": "Subscription dates and renewals",
+  "cards": [
+   [
+    "One subscription is $84 per year and another is $8 per month. If both run for twelve months at those prices before tax, which costs less and by how much?",
+    "The annual subscription costs $12 less over the year. The monthly one totals $96 versus $84."
+   ],
+   [
+    "Your list has a $12 renewal on May 4, an $8 renewal on May 18, and a $30 renewal on June 1. What total is scheduled in May?",
+    "$20. Count the two May dates and leave the June charge out of May's total."
+   ],
+   [
+    "A plan costs $24 every three months. What monthly equivalent belongs in a comparison, and how much is actually charged on each renewal date?",
+    "The monthly equivalent is $8. The scheduled charge is still $24 every three months."
+   ],
+   [
+    "A renewal entry shows 'July 10, $15' but no currency. You're comparing it with a charge in Canadian dollars. What missing detail should you verify first?",
+    "Verify the billing currency of the $15 charge. The same dollar symbol can refer to different currencies, so the amounts may not yet be comparable."
+   ]
+  ]
+ }
+]

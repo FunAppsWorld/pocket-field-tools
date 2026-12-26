@@ -1,0 +1,53 @@
+::Logos 1::What is the dictionary form of λόγον? {
+~ῥῆμα
+=λόγος
+~πρῶτον
+}
+
+::Logos 2::Which form appears three times in John 1:1? {
+=λόγος
+~λόγον
+~λόγου
+}
+
+::Logos 3::Which later verse describes the Word becoming flesh? {
+~Matthew 12:36
+~Acts 1:1
+=John 1:14
+}
+
+::Logos 4::Which noun refers to the careless utterance in Matthew 12:36? {
+~λόγον
+=ῥῆμα
+~λόγος
+}
+
+::Logos 5::In Matthew 12:36, what do speakers give on the day of judgment? {
+=An account
+~An earlier book
+~A title
+}
+
+::Logos 6::In Acts 1:1, who is addressed? {
+~John
+~Matthew
+=Theophilus
+}
+
+::Logos 7::What does πρῶτον help identify in Acts 1:1? {
+~A careless remark
+=A previous account
+~A court appearance
+}
+
+::Logos 8::Which two verses both use λόγον? {
+=Matthew 12:36 and Acts 1:1
+~John 1:1 and Acts 1:1
+~John 1:1 and Matthew 12:36
+}
+
+::Logos 9::Which evidence distinguishes the two uses of λόγον most clearly? {
+~The final letter alone
+~The shared dictionary number alone
+=The action and setting in each passage
+}

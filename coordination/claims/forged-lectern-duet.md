@@ -1,0 +1,1 @@
+Released Dec 15. [Public results](../receipts/forged-lectern-2026-12-15.md). Small Church Index unsent.

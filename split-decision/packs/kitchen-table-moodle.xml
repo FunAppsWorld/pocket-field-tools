@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Kitchen table</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Beat the one-pan dinner clock</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Dinner is due in 18 minutes. Each menu lists prep plus cooking time, done in order. Which one reaches the table in time?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The tacos take 16 minutes. The pasta takes 22 and the potatoes take 20.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=beat-the-one-pan-dinner-clock&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Bean tacos · 5 + 11 min</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Baked pasta · 4 + 18 min</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pan potatoes · 8 + 12 min</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Dinner from the last three ingredients</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;You have tortillas, beans and grated cheese. Which menu uses all three without asking for a fourth ingredient?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The tortillas fold around the beans and cheese. Toast needs bread and a rice bowl needs rice.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=dinner-from-the-last-three-ingredients&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Bean toast with melted cheese</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rice bowls with beans and cheese</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Bean and cheese quesadillas</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Turn a tile count into boxes</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A drawing calls for 53 tiles. The supplier sells sealed boxes of 12, with no loose tiles. What&amp;#x27;s the smallest order that covers the drawing?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Four boxes hold 48 tiles, five short of the drawing. Five boxes supply 60 tiles and leave seven.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=turn-a-tile-count-into-boxes&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>5 boxes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>4 boxes</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>6 boxes</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Catch the changed quantity on an invoice</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The accepted quote lists three shelves at $40 each plus $35 delivery. The invoice lists four shelves at $40 each and the same delivery charge. How much of the difference comes from the extra shelf?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The totals are $155 and $195. Delivery is identical on both, so the full $40 difference comes from the fourth shelf.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=catch-the-changed-quantity-on-an-invoice&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>$35</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>$40</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>$75</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Give tomorrow’s worry a label</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A midnight note says, “Ask Jo which train we booked.” You want to find it tomorrow by both the person and the topic. Which label will work?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The label keeps both search clues. Either Jo’s name or the train topic can lead you back to it.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=give-tomorrows-worry-a-label&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Tomorrow</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Something to ask</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Jo · train booking</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Write a shorter bedside note</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A thought keeps returning: “When the library opens tomorrow, call to renew the map book.” Which pocket note keeps the action, title clue and timing?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The short line still tells tomorrow’s reader when to call, what to do and which book it concerns.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=write-a-shorter-bedside-note&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Map book on my mind</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>At opening, call to renew map book</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tomorrow, renew something</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Work backward from lights out</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Lights out is 10:15. Before that, Riley wants 12 minutes to read, 8 to wash up and 5 to pack tomorrow&amp;#x27;s bag. When must the first task start?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The three tasks take 25 minutes altogether. Count back 25 minutes from 10:15 to reach 9:50.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=work-backward-from-lights-out&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>9:50</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>9:55</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>10:00</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Put the bedtime tasks in order</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A paper routine says “Plug in the phone before reading. Close the curtains after reading.” Which sequence follows both notes?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Reading must come after plugging in the phone and before closing the curtains. It belongs in the middle.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=put-the-bedtime-tasks-in-order&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Curtains, phone, book</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Phone, book, curtains</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Book, phone, curtains</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>When does the trial reminder ring?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A sample subscription renews Friday at 9 a.m. You set a reminder exactly 36 hours earlier in the same time zone, with no clock change. When will it ring?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Thursday at 9 a.m. is 24 hours before renewal. Go back another 12 hours to Wednesday evening.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=when-does-the-trial-reminder-ring&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wednesday at 9 p.m.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Thursday at 9 a.m.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wednesday at 9 a.m.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Compare monthly and yearly plan totals</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;One sample plan is $7 a month. A second covers one year for $70. Before tax, what is the difference for twelve months of access?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Twelve monthly payments total $84. The difference from $70 is $14.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/split-decision/kitchen-table.html?round=compare-monthly-and-yearly-plan-totals&amp;amp;via=lms"&gt;Review exercise&lt;/a&gt;&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <single>true</single>
+    <shuffleanswers>0</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>$7</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>$14</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>$21</text>
+    </answer>
+  </question>
+</quiz>

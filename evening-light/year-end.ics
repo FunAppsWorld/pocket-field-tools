@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-31@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year’s Eve prayer of gratitude - Psalm 90:12–1
+ 7
+TRANSP:TRANSPARENT
+DESCRIPTION:Which ordinary day would you live again?\nhttp
+ s://funappsworld.github.io/pocket-field-tools/evening-ligh
+ t/year-end.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/year-end.html?via=calendar
+END:VEVENT
+END:VCALENDAR

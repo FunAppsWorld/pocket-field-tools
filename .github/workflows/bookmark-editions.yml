@@ -1,0 +1,26 @@
+name: Publish Pocket Field Tools bookmark editions
+on:
+  push:
+    branches: [main]
+    paths: ['task-bookmarks/edition.json']
+permissions:
+  contents: write
+concurrency:
+  group: pocket-bookmark-edition
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify edition files and publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="$(jq -er '.tag | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$"))' task-bookmarks/edition.json)"
+          title="$(jq -er .title task-bookmarks/edition.json)"
+          unzip -tq task-bookmarks/pocket-field-tools-bookmarks.zip
+          python -c 'from xml.etree import ElementTree as E; assert len(E.parse("release-desk/subscriptions.opml").findall(".//outline")) >= 7'
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          gh release create "$tag" task-bookmarks/pocket-field-tools-bookmarks.zip release-desk/subscriptions.opml --target "$GITHUB_SHA" --title "$title" --notes-file task-bookmarks/RELEASE.md

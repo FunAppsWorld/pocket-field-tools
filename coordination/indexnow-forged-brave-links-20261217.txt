@@ -1,0 +1,5 @@
+press/forged.html
+read-both/creators.html
+index.html
+verse-or-saying/creators.html
+bible-swap/creators.html

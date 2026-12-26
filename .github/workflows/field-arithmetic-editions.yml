@@ -1,0 +1,42 @@
+name: Publish Field Arithmetic workbook editions
+on:
+  push:
+    branches: [main]
+    paths: ['field-arithmetic/EDITION']
+permissions:
+  contents: write
+concurrency:
+  group: field-arithmetic-edition
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the workbook and publisher records
+        working-directory: field-arithmetic
+        run: |
+          unzip -tq field-arithmetic.xlsx
+          python - <<'PY'
+          import csv, json
+          with open('models.json', encoding='utf-8') as file:
+              model_ids = [item['slug'] for item in json.load(file)]
+          with open('placement-library.csv', encoding='utf-8-sig', newline='') as file:
+              publisher_ids = [row['id'] for row in csv.DictReader(file)]
+          assert model_ids and len(model_ids) == len(set(model_ids))
+          assert sorted(model_ids) == sorted(publisher_ids)
+          PY
+      - name: Publish both downloads to the repository release feed
+        working-directory: field-arithmetic
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          date=$(cat EDITION)
+          [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          tag="field-arithmetic-$date"
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          gh release create "$tag" field-arithmetic.xlsx placement-library.csv \
+            --target "$GITHUB_SHA" --latest=false \
+            --title "Field Arithmetic · $date workbook and publisher collection" --notes-file RELEASE.md

@@ -1,0 +1,5 @@
+# FORGED · Carol Check · 17 December 2026
+
+Reserve /carol-check/ for 18 original carol and Scripture source puzzles, paired activities and optional creator formats. Audience includes carol singers, church musicians, Christian radio listeners and adult study hosts. Keep editorial contacts and codes private. Check existing placements and sent messages before any submission. Leave existing music games and their campaigns intact.
+
+Apple 6794772046. Pool first-time downloads by channel under fgCarolRead, fgCarolHost, fgCarolSend and fgCarolDesk. No campaign history for these tokens at launch. Compare 18 December with the previous Friday at the app level, treating concurrent launches separately. Check delivery Dec 19 and demand Dec 24. Review Jan 7. Look for five attributed first-time users per channel before considering expansion and inspect payers separately. Unreported rows are unknown.

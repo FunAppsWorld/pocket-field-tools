@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Revisit a weekly devotional commitment,,,,,,,,,,,,
+task,Find the action written after the previous reading.,,4,1,,,,,,,,,
+task,Describe what happened without grading the week.,,4,1,,,,,,,,,
+task,Read the original passage again.,,4,1,,,,,,,,,
+task,Choose whether to repeat or revise the action.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/read.html?via=todoist#revisit-a-weekly-devotional-commitment,4,1,,,,,,,,,

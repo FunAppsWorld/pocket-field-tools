@@ -1,0 +1,149 @@
+@6832183767|sound
+Melody relay card|First four notes=C D G E|Hand-off note=E|Response rule=answer with three falling notes|Play {a}. Leave {b} hanging. The next player must {c}.
+Silent bar rehearsal|Starting phrase=G G A G|Silent beat=beat three|Return note=D|Play {a}. Keep {b} silent, then land on {c}. Mark the first take that holds together.
+@6830919010|home
+Parking spot text|Landmark=blue stairwell|Level and bay=P2, bay 18|Paid until=4:35 pm|Parked by the {a}, {b}. The meter is paid until {c}.
+Meter receipt note|Meter ID=H27|Receipt reference=8042|Expiry shown=2:10 pm|Meter {a} · receipt {b}. The ticket shows an expiry of {c}.
+@6830901901|people
+Two-city call invitation|Time at my end=Sunday 6 pm in Toronto|Time at your end=Monday 10 am in Sydney|Call length=15 minutes|Can we talk {a} / {b}? I have {c}.
+Missed-call fallback|Missed slot=Saturday morning|Next shared window=Sunday, 7 pm London / 2 pm Toronto|Backup channel=a voice note|Sorry we missed {a}. My next opening is {b}. If that slips, how about {c}?
+Clock-change check|Date to check=March 15|First local time=2 pm Toronto|Second local time=6 pm London|For {a} only, the call is {b} / {c}. Please check your calendar before making this a weekly series.
+@6826415429|home
+Leftover lunch label|Dish=roast vegetables|Packed on=Monday evening|Lunch idea=fold into a wrap with hummus|{a} · packed {b}. Lunch idea: {c}.
+Dinner station handoff|Already done=rice is cooked|Still to do=slice the peppers|Serve with=yogurt and lemon|Kitchen handoff: {a}. Next, {b}. Finish with {c}.
+@6830896466|routine
+Night thought parking note|Loose thought=the envelope by the door|Morning cue=after breakfast|Small action=put a stamp on it|For tomorrow: {a}. When it is {b}, {c}.
+Bedside voice memo label|Keyword=library book|What it refers to=the blue copy in the hall|Where to pick it up=on the way out after breakfast|{a} — {b}. Pick this back up {c}.
+@6825758988|play
+Jump route notation|Launch tile=moss ledge|Landing tile=short stone|Return route=two small hops left|{a} → {b}. For the way back: {c}.
+Missed jump replay|Last safe spot=the low branch|What missed=the far edge of the leaf|One change=launch from the tip|From {a}, I missed {b}. Next run: {c}.
+@6819138224|home
+Trailhead car note|Trail and start=Birch Loop, east entrance|Vehicle location=lot B near the kiosk|Expected return=Sunday 3 pm local time|Plan: {a}. Vehicle: {b}. Expected back: {c}.
+Trip return message|Person to update=Sam|Trip name=the river loop|Return detail=back at the east parking lot|Hi {a}, I have finished {b}. I am {c}.
+@6819705249|play
+Rotating gate notation|Gate landmark=striped gate by the fork|Before the turn=opening faces east|After the turn=opening faces south|{a}: {b} before rotating, {c} afterwards.
+Maze dead-end annotation|Fork marker=double stone|Dead branch=right at the first turn|Route to try=left at the marker|At {a}, cross out “{b}”. Next run, try {c}.
+@6826991814|play
+Bridge crossing order|Waiting pieces=yellow, red, blue|First across=red|Hold back=blue until yellow has cleared|Queue: {a}. Send {b} first. Hold {c}.
+Bottleneck replay|Crossing=the narrow middle bridge|Piece that stalled=second red piece|Space to leave free=first tile after the bridge|At {a}, the {b} stalled. Leave {c} clear on the replay.
+@6826941663|read
+Bible map caption|Passage=Acts 16:11–12|Two named places=Troas and Neapolis|Map question=which stop comes before Philippi?|{a} · Find {b} on the map. Trace the journey to answer: {c}
+Place-name cross-reference|Place=Bethlehem|First reference=Ruth 1:22|Second reference=Luke 2:4|{a} appears in {b} and {c}. Read both passages and note who arrives each time.
+@6824098747|sound
+Correction listening script|Original detail=Platform four|Spoken correction=Sorry, platform fourteen|Detail to repeat=platform fourteen|Speaker: “{a}. {b}.” Listener: repeat only the corrected detail. Answer key: {c}.
+Listen-back cue slip|Phrase heard=I'll meet you at a quarter to six|What I first wrote=6:15|Correct meaning=5:45|Heard: “{a}.” My first note was {b}. On replay I would write {c}.
+@6823844166|play
+Town incident bulletin|Odd event=the clock rang at noon twice|First witness=the baker|Visible consequence=a second lunch queue formed|Town notice: {a}. Witness: {b}. By the time the bell stopped, {c}.
+Chain-reaction storyboard|First domino=a cart lost a wheel|Second domino=apples rolled down the hill|Final scene=the ducks blocked the bridge|Panel 1: {a}. Panel 2: {b}. Last panel: {c}.
+@6823566932|play
+Habitat change log|Habitat corner=the shaded pond|Single change=move one lantern nearer the reeds|What to watch=visits to the pond edge|At {a}, {b}. During the next round, count {c}.
+Creature sighting entry|Creature marker=small striped visitor|Where it appeared=by the second mushroom|What happened next=it circled the pond once|Field sighting: {a}, {b}. Then {c}.
+@6821770165|read
+Bible story scene cards|Opening=the younger son leaves home|Turning point=he decides to return|Closing=his father welcomes him|Cut the story into three spoken cues: “{a}” → “{b}” → “{c}”.
+Retelling relay prompt|Story reference=Luke 15:4–6|First narrator's stopping point=the shepherd finds the sheep|Next narrator's question=what happens when he gets home?|Read {a}. Stop when {b}. Pass the story on with “{c}”
+@6806471522|routine
+Bottle refill tally|Bottle volume=650 mL|Completed bottles=2|Amount in current bottle consumed=150 mL|Record {b} full bottles of {a}, plus {c} consumed from the current bottle.
+Shared jug handoff|Container=blue jug|Last refill=12:20 pm|Amount left on the mark=about 900 mL|{a} was refilled at {b}. At handoff the side mark read {c}.
+@6795610975|routine
+Phone unlock intention|App to open=Messages|One task=send Lee the address|Exit cue=the sent checkmark appears|Open {a} to {b}. Close it when {c}.
+Study block interruption slip|Work paused at=exercise four|Phone interruption=look up a bus time|Restart action=write the first line of the answer|Paused at {a} to {b}. When back at the desk, {c}.
+@6829238551|numbers
+Island balance ledger|Island pair=west 8, east 4|Transfer=2 from west to east|Predicted totals=6 and 6|Start: {a}. Move {b}. Before flipping the bridge, predict {c}.
+Bridge move undo card|Move to reverse=sent 3 from A to B|Current pair=A 4, B 9|Restored pair=A 7, B 6|To undo “{a}”, reverse the same transfer. Check {b} before and {c} after.
+@6829816144|numbers
+Sum-path checkpoint|Path so far=3 → 5 → 2|Running total=10|Amount still needed=4|Path {a} totals {b}. The next unused stretch must add {c}.
+One-line puzzle hint|Target total=12|Start clue=begin on the corner 4|Second hint=look for two cells that add to 8|Aim for {a}. First hint: {b}. If still stuck: {c}.
+@6820775927|people
+Quiet reply rehearsal|Words I heard=You never help with this|Feeling to acknowledge=you felt left carrying it|Specific offer=I can take the dishes tonight|When I hear “{a}”, try: “It sounds like {b}. {c}.”
+Gentle boundary text|What I can do=bring the supplies|What I cannot do=stay through cleanup|When I can confirm=Thursday evening|I can {a}. I cannot {b}. I can confirm by {c}.
+@6820304462|read
+Repeated word tracing|Passage=Psalm 121|Word or image=keep|Where it recurs=verses 3–5, depending on translation|In {a}, mark each appearance of “{b}”. Compare {c} in the translation you have.
+Verse observation bookmark|Reference=Mark 4:39|Action in the verse=Jesus speaks to the wind|Question for rereading=what changes in the next sentence?|{a} · Underline where {b}. Reread with this question: {c}
+@6817125699|numbers
+Make-ten partner card|Starting number=8|Number to split=7|Split that makes ten=2 and 5|Start with {a} + {b}. Cover this key until the second player has split {b}: {c}.
+Carry-the-rest cue|Number launched=9|Amount needed by first target=4|Remainder=5|Send {a}. The first target takes {b}. Tell the next player to expect {c}.
+@6819697945|play
+Marble weather switch cue|Track landmark=the orange arch|Switch to test=rain|First result to watch=the exit lane after the bend|Switch to {b} at {a}. Record {c} before changing anything else.
+Marble race prediction slip|Split on the track=the fork below the ramp|Prediction=the inside lane wins|Evidence to watch=which orb clears the hinge first|At {a}, predict “{b}”. Keep your eyes on {c} for the replay.
+@6806044403|home
+Sunset location scout|Viewpoint=the west footbridge|Foreground subject=the old willow|Access detail=enter from the south path|Scout {a} for a frame with {b}. Access note: {c}.
+Second-frame shot list|First composition=wide view from the steps|One adjustment=move left to separate the trees|Feature to keep=skyline below the upper third|Frame one: {a}. For frame two, {b}. Keep {c}.
+@6819135509|read
+Anatomy diagram cover-up|Diagram topic=the ear|Label to hide=cochlea|Visual clue=the spiral shape|On the {a} diagram, cover “{b}”. Ask the learner to use {c} to locate it.
+Look-alike label pair|First structure=tendon|Second structure=ligament|Distinguishing cue=muscle-to-bone versus bone-to-bone|Compare {a} with {b}. Cover the key and name one difference. Key: {c}.
+@6818795908|read
+Historical source caption|Item=a 1912 exhibition ticket|Evidence visible=admission price and opening date|Question still open=who attended?|{a}. The object shows {b}. It leaves one question open: {c}
+Timeline evidence tag|Event to place=the local bridge opening|Earliest clue=a 1931 construction photo|Latest clue=a 1934 postcard showing traffic|Date {a} between the two clues: {b} and {c}. Look for a dated opening notice.
+@6820106548|home
+Repair photo caption|Room and fixture=hall closet hinge|Visible issue=top screw pulls free|Photo viewpoint=looking up from the inside|{a} — {b}. Photo taken {c}.
+Contractor access note|Repair location=upstairs bathroom|How to find it=second door on the left|Item to inspect=the loose towel rail near the sink|Repair visit: {a}, {b}. Please look at {c}.
+@6820778195|read
+Fruit-of-the-Spirit practice card|Fruit=patience|Moment to practise=the school pickup line|Visible action=let the other driver merge|Practise {a} in {b}. One action someone could see: {c}.
+Evening gratitude witness|Quality I noticed=kindness|Who showed it=a neighbour|What they did=carried a parcel upstairs|Today I saw {a} when {b} {c}.
+@6814637835|routine
+Symptom timeline note|Time and date=Monday, 3:10 pm|What I noticed=a warm flush|Duration I observed=about four minutes|{a} · I noticed {b}. It lasted {c}.
+Appointment question card|Pattern to discuss=waking during the night|Example from my notes=awake at 3 am on two nights|What I want to ask=what details should I record next?|I would like to discuss {a}. One example: {b}. My question is “{c}”
+@6808798253|numbers
+Memory chunk cue|Original string=531804|Chunks to try=53 / 18 / 04|What to hide=the original six digits|Read {a} once. Rehearse {b}. Cover {c} and write the string from memory.
+Recall error annotation|Prompt=repeat 5 3 8 1|My answer=5 8 3 1|First mismatch=second digit|Prompt: {a}. I answered {b}. Mark the {c} before another attempt.
+@6800233450|routine
+Gym set handoff|Exercise=goblet squat|Set actually completed=8 reps at 16 kg|Setup to repeat=heels on the same floor marks|{a} · {b}. Setup for comparison next time: {c}.
+Equipment setting log|Machine=seated row|Seat or pin=seat 4, pin 5|Handle used=short neutral grip|{a} setup: {b}. Attachment: {c}.
+@6806461390|people
+Date invitation with a rain plan|Main idea=walk along the harbour|Rain plan=cards at the café|Meeting time=Saturday at 2 pm|Want to {a} {c}? If it rains, how about {b}?
+Date-night memory ticket|Place=the corner diner|Small thing to remember=we split the last slice of pie|Next time=try the booth by the window|Keep this from {a}: {b}. Next time, {c}.
+@6800187784|work
+Appointment delay text|Original time=2:00 pm|New time=2:20 pm|Customer option=a different day|Your appointment was set for {a}. Can you make {b}, or would you prefer {c}?
+Waitlist opening message|Open slot=Tuesday at 4 pm|Service that fits=a 30-minute consultation|Hold expires=noon Monday|A slot opened {a} for {b}. Reply before {c} if you want it.
+@6798048163|work
+Missing break timesheet query|Shift date=November 12|Recorded break=45 minutes|Break I took=30 minutes|Could you check my break on {a}? The timesheet shows {b}. My notes show {c}.
+Midnight shift split note|Shift begins=Sunday 10 pm|Date changes at=Monday midnight|Shift ends=Monday 6 am|Shift ran from {a} to {c}. Split the record at {b} before checking daily totals.
+@6796729890|work
+Fixed-price scope line|Included work=hang two interior doors|Price and currency=CAD 480 before tax|Excluded work=painting or new hardware|Quote: {a} for {b}. This price excludes {c}.
+Change-order approval text|Original scope=replace one shelf|Requested addition=fit a matching second shelf|Extra price=CAD 85 before tax|The original quote covers “{a}”. Adding “{b}” costs {c} more. Please confirm before work begins.
+Estimate assumption slip|Measured quantity=18 square metres|Allowance included=two litres of primer|Reprice trigger=the existing finish needs stripping|Estimate assumes {a} and includes {b}. Reprice if {c}.
+@6796910918|routine
+Medication record clarification|Date and time to check=Tuesday, 8 am|What the record shows=two entries with the same time|Question for the care team=which entry is the duplicate?|At {a}, the log shows {b}. Please clarify: {c}
+Refill call memo|Item on the label=prescription ending 4821|Supply note=one unopened pack remains|Question for the pharmacy=when can the next refill be collected?|Calling about {a}. My count shows {b}. Could you tell me: {c}
+@6796299594|routine
+Bedtime room reset|First room cue=dim the reading lamp|Item to prepare=water by the bed|Last quiet activity=read two pages|Tonight: {a}, leave {b}, then {c}.
+Morning sleep diary line|Lights out=10:45 pm|Awake for the day=6:40 am|One observation=traffic woke me once|Lights out {a}. Up for the day {b}. My note: {c}.
+@6795311726|numbers
+Focus test conditions card|Task length=60 seconds|Condition=with notifications muted|Detail to match next time=same chair and time of day|Run for {a} {b}. Match {c} at the retest.
+Focus score comparison|First score=18 correct in 60 seconds|Second score=21 correct in 60 seconds|Condition that changed=a quieter room|First: {a}. Next: {b}. Record the difference alongside {c}.
+@6795713307|numbers
+Reaction trial exception|Trial number=round three|What happened=my finger slipped off the button|How to label it=accidental input|Flag {a}: {b}. Label it “{c}” before comparing trials.
+Head-to-head game terms|Challenge=a ten-tap reaction round|Device rule=same phone on the table|Tie rule=one extra round each|Play {a}. Both players use {b}. For a tie: {c}.
+@6794488304|work
+Stuck task restart ticket|Task I avoided=send the invoice|Smallest visible move=open the invoice draft|Done signal=the draft is on screen|To restart “{a}”, {b}. This first step is done when {c}.
+Desk shutdown bookmark|File or tab=the March budget sheet|Last finished step=entered the travel receipts|Next empty spot=cell D18|Reopen {a}. I already {b}. Start at {c}.
+@6794421070|people
+Conversation return agreement|Pause begins=7:10 pm|Return time=7:30 pm|One issue to discuss=how to divide Saturday chores|Let’s pause at {a} and come back at {b}. I would like to talk about {c}.
+Repair message after interrupting|What I did=interrupted your explanation|Effect I heard=you lost your train of thought|Repair I can make=listen while you finish|I {a}. You said {b}. If you are willing, I would like to {c}.
+@6792827344|people
+Future-self envelope|Open when=the first week of the new job ends|Detail from today=my coffee went cold rehearsing the call|Question for later=what surprised you about the team?|Open when {a}. Today, {b}. When you read this: {c}
+Letter to mark a first|Milestone=your first day at a new school|Small detail=the yellow lunch box|Wish=you find someone kind to sit beside|I want to remember {a}, especially {b}. My wish for you is that {c}.
+@6794772046|read
+Men’s group check-in prompt|Reading=James 1:19|Question for the group=when was listening harder than answering?|Action to revisit=let one person finish before replying|Read {a}. Ask the room: {b} At the next meeting, revisit this practice: {c}.
+Weekly devotional follow-through|Reading day=Wednesday|Commitment I made=call a neighbour who lives alone|When to check back=Sunday after lunch|On {a}, I wrote “{b}”. Check back {c} and record what happened.
+@6792393696|work
+Screen-time receipt|Activity=scrolling after lunch|Minutes observed=18 minutes|What it displaced=the first page of a report|{a} took {b}. The task waiting at the end was {c}.
+Weeknight time swap|Habit slot=the first ten minutes after dinner|Old default=check short videos|New use=call my sister|For {a}, swap “{b}” for “{c}”. Record what actually happens once.
+@6792019825|home
+Family rendezvous card|Primary meeting place=the library entrance|Backup meeting place=the community centre desk|Contact person=Aunt Lee|Our first meeting place is {a}. Backup: {b}. Household contact: {c}.
+Household practice debrief|Scenario we practised=finding the meeting card|What worked=both children knew the first location|One revision=write the backup location larger|Practice: {a}. Keep this: {b}. Change this: {c}.
+@6787609925|play
+Idle upgrade payback entry|Upgrade price=120 coins|Extra income=6 coins per minute|Time to earn back cost=20 minutes|Cost: {a}. Added income: {b}. Payback at that rate: {c}.
+Factory bottleneck handoff|Machine waiting=packing table|Input it lacks=finished boxes|Upgrade to test=one faster cutter|{a} is waiting for {b}. Test {c} and watch the queue again.
+@6787641780|play
+Gravity flip cue sheet|Approach landmark=the second arch|Flip cue=when the front edge meets the stripe|Landing lane=ceiling lane|At {a}, flip {b}. Aim for the {c}.
+Runner replay challenge|Start marker=first purple gate|Rule=one flip only|Finish line=the next floor marker|Start at {a}. Rule: {b}. A run counts when you reach {c}.
+@6788619891|sound
+Sound swap prompt|Starting word=map|Sound to replace=first sound, m to t|New word=tap|Say “{a}”. Change the {b}. Hide the answer until the learner says “{c}”.
+Read-and-build word family|Ending to keep=at|Starting sounds=c, h, s|Words to check=cat, hat, sat|Keep “{a}”. Try these beginnings: {b}. Check your words against {c}.
+@6787461078|routine
+Routine cue observation|Time and place=after lunch at my desk|Cue I noticed=the conversation ended|What I did next=stepped outside for a minute|{a} · I noticed {b}. Then I {c}.
+Support check-in request|Moment to check in=after Friday lunch|What helps=a quick hello|What to ask=how did the afternoon start?|Could you check in {a}? {b} helps. You can ask “{c}”
+@6787559121|work
+Renewal reminder wording|Service=music plan|Next charge=CAD 11 on December 14|Review day=December 10|Review {a} on {c}. The next charge shown is {b}.
+Cancellation confirmation record|Service cancelled=the puzzle subscription|Confirmation reference=CX-481|Access through=December 31|Cancelled {a}. Reference: {b}. The confirmation says access continues through {c}.

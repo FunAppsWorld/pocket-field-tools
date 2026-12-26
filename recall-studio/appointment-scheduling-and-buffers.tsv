@@ -1,0 +1,4 @@
+A client asks, 'Can you do Wednesday the 12th at noon or Friday the 14th at ten?' You can do Friday. What belongs in a proposed booking and what still needs confirming?	Propose Friday the 14th at 10:00, include the service and location if known, and wait for the client to agree. The original message offered two times.
+A service runs 9:40–10:25. Travel to the next client takes 20 minutes. What is the earliest arrival if you leave as soon as the service ends?	10:45. Add 20 minutes to the finish at 10:25.
+A client says their video call is at 4:00 p.m. in a fixed UTC−5 zone. Your fixed zone is UTC−3. What event time belongs on your calendar that day?	6:00 p.m. in UTC−3. Your clock is two hours ahead of the client's for this example.
+You proposed a 90-minute visit for 1:15. The client confirms a 30-minute later start with the same duration. What are the revised start and end?	1:45 to 3:15. Move the start forward 30 minutes, then keep the full 90-minute service block.

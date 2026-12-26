@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Reverse a three-item memory sequence,,,,,,,,,,,,
+task,Choose three distinct objects and name them in order.,,4,1,,,,,,,,,
+task,Cover the objects.,,4,1,,,,,,,,,
+task,Name them from last to first.,,4,1,,,,,,,,,
+task,"Uncover and compare the order, one position at a time.",https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#reverse-a-three-item-memory-sequence,4,1,,,,,,,,,

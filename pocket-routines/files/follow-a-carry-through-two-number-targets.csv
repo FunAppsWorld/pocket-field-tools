@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Follow a carry through two number targets,,,,,,,,,,,,
+task,Write down the launch value before the move.,,4,1,,,,,,,,,
+task,Read how much the first target needs.,,4,1,,,,,,,,,
+task,Subtract what that first target takes.,,4,1,,,,,,,,,
+task,Predict the value arriving at the next target.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#follow-a-carry-through-two-number-targets,4,1,,,,,,,,,

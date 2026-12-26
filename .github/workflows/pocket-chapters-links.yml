@@ -1,0 +1,21 @@
+name: Verify 19 new printable invitations and notify search engines
+on:
+  push:
+    branches: [main]
+    paths: ['checks/pocket-chapters-links.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            checks/pocket-chapters-links.py
+          sparse-checkout-cone-mode: false
+      - name: Verify the 19 new contextual links are visible before submitting changed pages
+        run: python3 checks/pocket-chapters-links.py

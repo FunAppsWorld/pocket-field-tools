@@ -1,0 +1,120 @@
+NewQuestion,MC
+Title,Which bug is closer on the grid?
+QuestionText,"A gecko starts at (2,2). It moves one square horizontally or vertically. Which snack is closer?"
+Points,1
+Option,0,"Bug at (4,4)"
+Option,100,"Bug at (2,5)"
+Feedback,"<p>The first bug takes three moves. The second takes four.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/gecko-grid-games-and-snack-routes.html?from=brightspace#which-bug-is-closer-on-the-grid"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Which gate is reachable in one move?
+QuestionText,"A one-way hall allows A→B and B→C. From B, which room can you enter directly?"
+Points,1
+Option,100,C
+Option,0,A
+Feedback,"<p>The arrow from A points into B. The arrow from B points into C.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/one-way-maze-gates-and-key-puzzles.html?from=brightspace#which-gate-is-reachable-in-one-move"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Spot a dead end before entering
+QuestionText,The exit is D. Junction A leads to B or C. B returns only to A. C leads to D. Which passage advances?
+Points,1
+Option,0,A to B
+Option,100,A to C
+Feedback,"<p>The C branch gives access to D. The B branch adds a round trip.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/one-way-maze-gates-and-key-puzzles.html?from=brightspace#spot-a-dead-end-before-entering"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Choose a consequence for a missing parade sign
+QuestionText,A town loses its only parade arrow. Which consequence follows directly?
+Points,1
+Option,100,The next float takes the wrong street
+Option,0,The bakery changes its opening time
+Feedback,"<p>The first consequence follows from missing directions without inventing another event.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/small-town-comedy-writing-games.html?from=brightspace#choose-a-consequence-for-a-missing-parade-sign"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Identify a creature from two clues
+QuestionText,Only one visitor has spotted ears and a plain tail. Which card fits both clues?
+Points,1
+Option,0,"Plain ears, spotted tail"
+Option,100,"Spotted ears, plain tail"
+Feedback,"<p>Both the pattern and where it appears matter.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/creature-field-notes-and-memory-games.html?from=brightspace#identify-a-creature-from-two-clues"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Spot an anvil shape in a weather sketch
+QuestionText,A tower of cloud spreads into a flat shelf at the top. Which outline fits the description?
+Points,1
+Option,100,Tall tower with a broad flat top
+Option,0,A uniform low sheet
+Feedback,"<p>The word anvil describes the spreading top. This is a shape-identification exercise.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/weather-symbols-and-north-up-map-reading.html?from=brightspace#spot-an-anvil-shape-in-a-weather-sketch"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Read the direction of a map arrow
+QuestionText,An arrow runs from the lower left to upper right on a north-up map. Which direction does it point?
+Points,1
+Option,0,Northwest
+Option,100,Northeast
+Feedback,"<p>Up is north and right is east on this map.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/weather-symbols-and-north-up-map-reading.html?from=brightspace#read-the-direction-of-a-map-arrow"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Spot the broken repeating pattern
+QuestionText,"The rule repeats A, B, B. Read A B B A B A. Which position breaks the rule?"
+Points,1
+Option,100,Sixth
+Option,0,Fourth
+Feedback,"<p>Positions four through six should repeat A B B.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/word-patterns-and-short-term-recall-games.html?from=brightspace#spot-the-broken-repeating-pattern"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Sort words by a hidden rule
+QuestionText,"The set includes noon, level and rotor. Which new word fits?"
+Points,1
+Option,0,River
+Option,100,Civic
+Feedback,"<p>Each fitting word reads the same forwards and backwards.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/word-patterns-and-short-term-recall-games.html?from=brightspace#sort-words-by-a-hidden-rule"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Count the exact targets in a letter row
+QuestionText,Read once from left to right: Q O Q Q O O Q. How many Qs?
+Points,1
+Option,100,4
+Option,0,3
+Feedback,"<p>The Qs appear in positions 1, 3, 4 and 7.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/visual-attention-challenges-with-letters-and-arrows.html?from=brightspace#count-the-exact-targets-in-a-letter-row"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the lowercase exception
+QuestionText,"In this exact string, b b b d b b, which position contains d?"
+Points,1
+Option,0,Fifth
+Option,100,Fourth
+Feedback,"<p>The fourth symbol changes. This is a visual drill with no diagnostic score.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/visual-attention-challenges-with-letters-and-arrows.html?from=brightspace#find-the-lowercase-exception"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Switch rules halfway through a focus round
+QuestionText,For A count letters. For B count vowels. The card reads B: TRAIN. What is the score?
+Points,1
+Option,100,2
+Option,0,5
+Feedback,"<p>The B rule counts A and I, the two vowels in TRAIN.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/focus-drills-for-rule-switching-and-reaction-times.html?from=brightspace#switch-rules-halfway-through-a-focus-round"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Find the pair that follows the new rule
+QuestionText,The old rule matched colour. The new rule matches shape. Which pair qualifies?
+Points,1
+Option,0,"Two blue pieces, a circle and a triangle"
+Option,100,Blue square and red square
+Feedback,"<p>The squares match on shape even though the colours differ.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/focus-drills-for-rule-switching-and-reaction-times.html?from=brightspace#find-the-pair-that-follows-the-new-rule"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Read the next move in a gravity-flip lane
+QuestionText,Your runner is on the floor. The floor ahead is blocked and the ceiling is open. Which move clears the obstacle?
+Points,1
+Option,100,Flip to the ceiling
+Option,0,Stay on the floor
+Feedback,"<p>The open lane is above. This is a simplified two-lane practice scenario.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/gravity-runner-lane-changes-and-flip-counts.html?from=brightspace#read-the-next-move-in-a-gravity-flip-lane"">Replay the exercise</a></p>",HTML
+
+NewQuestion,MC
+Title,Count flips without wasting a tap
+QuestionText,"Start on the floor. The next open lanes are ceiling, ceiling, floor. What is the minimum number of flips?"
+Points,1
+Option,0,3
+Option,100,2
+Feedback,"<p>Flip once to reach the ceiling, stay there, then flip down.</p><p><a href=""https://funappsworld.github.io/pocket-field-tools/casebook/gravity-runner-lane-changes-and-flip-counts.html?from=brightspace#count-flips-without-wasting-a-tap"">Replay the exercise</a></p>",HTML
+

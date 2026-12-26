@@ -1,0 +1,6 @@
+james-in-practice/perseverance.html
+james-in-practice/wisdom.html
+james-in-practice/wealth.html
+james-in-practice/temptation.html
+james-in-practice/speech.html
+james-in-practice/index.html

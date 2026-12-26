@@ -1,0 +1,287 @@
+[
+  {
+    "name": "Parking return text",
+    "text": "We parked at [level and row], beside [landmark]. Come back through [entrance]. Parking is paid until [time].",
+    "keyword": ":note-parking"
+  },
+  {
+    "name": "Two-time-zone call invitation",
+    "text": "Can we call on [first day and time] in [first city]? That is [second day and time] in [second city]. If it slips, our backup is [alternative].",
+    "keyword": ":note-call"
+  },
+  {
+    "name": "Four-bar melody notebook",
+    "text": "Opening notes: [notes or syllables]\nThe rest falls on [beat].\nOn the repeat, change [one note or rhythm].\nWorking title: [name]",
+    "keyword": ":note-loop"
+  },
+  {
+    "name": "Use-it-first dinner note",
+    "text": "Use [ingredient] first. Tonight it goes into [meal]. Set aside [amount] before adding [finishing ingredient] so tomorrow can be [second meal].",
+    "keyword": ":note-dinner"
+  },
+  {
+    "name": "Middle-of-the-night parking note",
+    "text": "Tomorrow I can deal with [thought] when [cue]. The first thing to check is [small action].",
+    "keyword": ":note-night"
+  },
+  {
+    "name": "Arcade route challenge",
+    "text": "Start at [landmark]. Collect [target] before crossing [boundary]. Finish when [condition]. My best clean run was [score].",
+    "keyword": ":note-gecko"
+  },
+  {
+    "name": "Trail outing handoff note",
+    "text": "Outing on [date]. Starting at [trailhead]. Planned route: [route and direction]. Backup: [alternative]. Expect a check-in by [time and zone]. If it is missed, we agreed that [next step].",
+    "keyword": ":note-trail"
+  },
+  {
+    "name": "Gate-state puzzle log",
+    "text": "Start state: [open gates]. I moved [piece and direction]. This closed [gate] and opened [path]. Before repeating it, check [condition].",
+    "keyword": ":note-gate"
+  },
+  {
+    "name": "Turn-order replay note",
+    "text": "Run A: [first order]. Run B: [second order]. The first difference appears when [event]. Next I will swap [pair].",
+    "keyword": ":note-order"
+  },
+  {
+    "name": "Bible place study note",
+    "text": "Place: [place]. Passage: [reference]. Who arrives or leaves? [people]. One detail that ties this place to the scene: [detail]. My map question: [question]",
+    "keyword": ":note-atlas"
+  },
+  {
+    "name": "Appointment read-back script",
+    "text": "Let me read that back. I have [date and time], under [name], at [location]. You said to use [entrance or instruction]. Have I got that right?",
+    "keyword": ":note-readback"
+  },
+  {
+    "name": "Cause-and-effect story chain",
+    "text": "A character [small choice]. Because of that, [first consequence]. Trying to fix it, they [second action], which leaves [ending].",
+    "keyword": ":note-ripple"
+  },
+  {
+    "name": "Idle-game upgrade comparison",
+    "text": "Upgrade [name] costs [coins] and adds [extra income] per turn. Payback: [turns]. The runner-up [alternative] pays back in [other turns]. My pick: [choice].",
+    "keyword": ":note-upgrade"
+  },
+  {
+    "name": "Gravity runner practice log",
+    "text": "Section: [landmark]. I flipped when [visual cue] and landed [result]. Next run I will flip [new cue].",
+    "keyword": ":note-flip"
+  },
+  {
+    "name": "Missing-addend number talk",
+    "text": "The whole is [whole]. I can see [part]. The hidden part is [missing]. I know because [reason]. Another way to make the whole is [other pair].",
+    "keyword": ":note-bond"
+  },
+  {
+    "name": "Sum puzzle elimination note",
+    "text": "Target [total] in [spaces] spaces. Allowed values: [allowed]. [candidate] cannot go with [partner] because [reason]. Test [next combination].",
+    "keyword": ":note-sum"
+  },
+  {
+    "name": "History source comparison",
+    "text": "Question: [question]. Source A says [observation]. Source B adds [difference]. They agree on [shared point]. I still cannot verify [gap].",
+    "keyword": ":note-source"
+  },
+  {
+    "name": "Creature habitat observation",
+    "text": "Habitat: [setting]. I changed [one feature] and kept [other feature] constant. Before: [before]. After: [after]. Next trial: [test].",
+    "keyword": ":note-grove"
+  },
+  {
+    "name": "Wind-drift prediction card",
+    "text": "Start: [cell]. Push: [direction and spaces]. Wind: [drift]. My prediction: [predicted cell]. Actual landing: [result]. Difference: [what changed].",
+    "keyword": ":note-drift"
+  },
+  {
+    "name": "Number-path checkpoint note",
+    "text": "From [anchor A] to [anchor B] there are [moves] moves. Available cells: [cells]. The path must pass [forced cell] because [reason].",
+    "keyword": ":note-path"
+  },
+  {
+    "name": "Interruption tally for one task",
+    "text": "I was working on [task]. [cue] pulled me away. My next visible step is [step]. By the end of the block I counted [switches] switches.",
+    "keyword": ":note-switch"
+  },
+  {
+    "name": "Client reschedule text",
+    "text": "Hi [name], I can move [service] to [date, time and zone]. I can hold that opening until [reply deadline]. Would you like me to confirm it?",
+    "keyword": ":note-slot"
+  },
+  {
+    "name": "Count-back change practice",
+    "text": "The price is [price]. The customer hands over [tender]. Count to the next whole dollar with [first jump], then up to the amount paid with [second jump]. Change due: [total].",
+    "keyword": ":note-change"
+  },
+  {
+    "name": "Delayed-recall practice note",
+    "text": "Three cues: [items]. First recall: [first try]. After [interval], I remembered [second try]. The association that helped: [association].",
+    "keyword": ":note-recall"
+  },
+  {
+    "name": "Missed clock-out correction note",
+    "text": "For [shift date], the record shows [recorded entry]. My actual finish was [time], with [unpaid break]. [Supporting detail] can help verify it. Please let me know when the entry is updated.",
+    "keyword": ":note-shift"
+  },
+  {
+    "name": "Focus block exception list",
+    "text": "Until [end time], I am working on [deliverable]. [channel] can wait. I will interrupt this block only for [exception]. When time is up, open [next item].",
+    "keyword": ":note-block"
+  },
+  {
+    "name": "Two-minute task starter",
+    "text": "I can start [project] by [visible action]. I need [item]. At the two-minute mark I can stop after [small finish line].",
+    "keyword": ":note-start"
+  },
+  {
+    "name": "Change-order request text",
+    "text": "The original quote covers [included work]. You also asked for [new work]. That would add [amount] and change the finish to [date]. Please confirm the change in writing before I schedule it.",
+    "keyword": ":note-scope"
+  },
+  {
+    "name": "Rule-switch practice card",
+    "text": "Rule A: [first rule]. On the word [cue], switch to [second rule]. Use [sequence]. Errors before the switch: [first count]. After: [second count].",
+    "keyword": ":note-rule"
+  },
+  {
+    "name": "Screen-time swap plan",
+    "text": "When I usually open [app] after [cue], I will spend [minutes] on [alternative]. My finish line is [result]. I will check how it went on [day].",
+    "keyword": ":note-screen"
+  },
+  {
+    "name": "A letter about an ordinary moment",
+    "text": "Dear [person], today you [small moment]. What I want to remember is [specific detail]. It made me think of [connection]. Love, [signature]",
+    "keyword": ":note-letter"
+  },
+  {
+    "name": "Men’s Bible group check-in",
+    "text": "This week we read [passage]. I kept coming back to [detail]. Before we meet again, I want to [action]. When you check in, ask me [question].",
+    "keyword": ":note-men"
+  },
+  {
+    "name": "Bible passage application note",
+    "text": "In [passage], I noticed [detail]. In today’s situation, [parallel]. One action I can take is [action]. I will revisit it [time].",
+    "keyword": ":note-apply"
+  },
+  {
+    "name": "Fruit of the Spirit reflection",
+    "text": "This week’s fruit: [quality]. A moment to practise it: [situation]. The words or action I want to try: [response]. What happened afterward: [observation].",
+    "keyword": ":note-fruit"
+  },
+  {
+    "name": "Bible scene sequencing note",
+    "text": "Read [passage]. First [action one]. Then [action two]. Finally [action three]. The transition I want to discuss is [question].",
+    "keyword": ":note-scene"
+  },
+  {
+    "name": "Second-date invitation text",
+    "text": "I liked [detail from last time]. Would you be up for [activity] at [place] on [day and time]? If [constraint], we could [simple alternative].",
+    "keyword": ":note-date"
+  },
+  {
+    "name": "Conversation restart text",
+    "text": "I have been thinking about [moment]. I heard you say [their point]. I would like to understand [question]. Would [time] work to talk without rushing?",
+    "keyword": ":note-repair"
+  },
+  {
+    "name": "Read a verse in context",
+    "text": "Reference: [verse]. Just before it, [context before]. Just after it, [context after]. Reading all three together makes me ask [question].",
+    "keyword": ":note-context"
+  },
+  {
+    "name": "Sunset photo scouting note",
+    "text": "Stand at [spot] facing [direction or landmark]. Frame [foreground] below [background]. For this visit, arrive by [time]. Next time, check [detail].",
+    "keyword": ":note-light"
+  },
+  {
+    "name": "Body atlas study card",
+    "text": "Structure: [name]. Find it in [source or diagram]. An adjacent structure is [neighbour]. My recall question: [question]. Check the answer against [reference].",
+    "keyword": ":note-body"
+  },
+  {
+    "name": "Habit cue observation note",
+    "text": "At [time] I noticed [cue]. I was [setting]. My next action was [action]. One detail I want to remember is [detail].",
+    "keyword": ":note-urge"
+  },
+  {
+    "name": "Pharmacy refill inquiry",
+    "text": "Hello, I am checking the status of [refill reference]. I requested it on [date]. Could you confirm [question] and the best time to [pickup or call back]?",
+    "keyword": ":note-refill"
+  },
+  {
+    "name": "Water bottle refill tally",
+    "text": "Bottle capacity: [size]. Full bottles finished: [count]. Last bottle started at [amount] and ended at [amount left]. Total consumed from these bottles: [total].",
+    "keyword": ":note-bottle"
+  },
+  {
+    "name": "Family meeting-place reminder",
+    "text": "Our first meeting spot is [precise landmark]. If that spot is unavailable, our backup is [second landmark]. The person updating the family group is [contact]. Last reviewed together on [date].",
+    "keyword": ":note-meet"
+  },
+  {
+    "name": "Subscription cancellation follow-up",
+    "text": "I cancelled [service] on [date]. My confirmation is [reference]. The account still shows [status]. Please confirm the final access date and whether any further charge is scheduled.",
+    "keyword": ":note-renew"
+  },
+  {
+    "name": "Appointment question list",
+    "text": "Since [when], I have noticed [observation]. It matters to me because [impact]. My main question is [question]. Before I leave, I want to write down [follow-up].",
+    "keyword": ":note-visit"
+  },
+  {
+    "name": "One-room walkthrough note",
+    "text": "Room: [room]. I found [issue] at [exact location]. [person] will handle [action]. We will check it on [day]. Finished looks like [visible result].",
+    "keyword": ":note-room"
+  },
+  {
+    "name": "Bedtime routine handoff",
+    "text": "Tonight we start with [first step], then [second step]. The familiar ending is [last step]. If the usual item is missing, [backup].",
+    "keyword": ":note-bed"
+  },
+  {
+    "name": "Strength session repeat note",
+    "text": "Movement: [exercise]. Setup: [equipment and position]. Completed sets × reps: [record]. One detail that affected the comparison: [detail]. Next time record [measure].",
+    "keyword": ":note-lift"
+  },
+  {
+    "name": "Waitlist opening text",
+    "text": "A [service] spot has opened on [date and time]. It is available until [deadline]. Reply [reply word] if you would like it. I will send a separate confirmation once it is booked.",
+    "keyword": ":note-waitlist"
+  },
+  {
+    "name": "Makeup lesson confirmation",
+    "text": "We have moved the missed [original session] to [new session]. This uses [credit or arrangement]. Meet at [location]. Please reply if any detail is different from your record.",
+    "keyword": ":note-makeup"
+  },
+  {
+    "name": "Estimate allowance clarification",
+    "text": "The estimate allows [amount] for [item and quantity], based on [assumption]. Your selected option is [actual price]. The difference is [change]. Would you like the quote revised before ordering?",
+    "keyword": ":note-allowance"
+  },
+  {
+    "name": "Site visit preparation request",
+    "text": "Ahead of [visit time], could you send a photo of [view] and the [measurement]? On arrival I will need [access detail]. That will let me check [decision] on site.",
+    "keyword": ":note-sitevisit"
+  },
+  {
+    "name": "Shift swap confirmation",
+    "text": "I can cover [their shift] if you cover [my shift]. [Approver] needs to confirm before the schedule changes. Once approved, I will [handoff].",
+    "keyword": ":note-cover"
+  },
+  {
+    "name": "Unfinished job shift handoff",
+    "text": "At handoff, [completed work] is finished. [remaining item] is still open because [reason]. Start with [next action]. The supporting record is [location].",
+    "keyword": ":note-handoff"
+  },
+  {
+    "name": "Duplicate charge inquiry",
+    "text": "I see two entries for [service or order], dated [first date] and [second date], for [amounts]. I expected [expected charge]. Could you check whether both are final and identify the order behind each?",
+    "keyword": ":note-billing"
+  },
+  {
+    "name": "Small-job completion handoff",
+    "text": "Completed today: [finished work]. The open item is [item], assigned to [person]. We agreed to check it on [date]. The relevant photo or job reference is [reference].",
+    "keyword": ":note-closeout"
+  }
+]

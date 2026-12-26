@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-17@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:O Wisdom - Isaiah 11:1–5
+TRANSP:TRANSPARENT
+DESCRIPTION:What would change if you couldn't see who sent
+  the message?\nhttps://funappsworld.github.io/pocket-field
+ -tools/evening-light/wisdom.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/wisdom.html?via=calendar
+END:VEVENT
+END:VCALENDAR

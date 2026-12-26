@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Catch the corrected number in an announcement,,,,,,,,,,,,
+task,"Have a speaker say “gate sixteen, sorry, gate sixty.”",,4,1,,,,,,,,,
+task,Write only the final gate number.,,4,1,,,,,,,,,
+task,Read your answer back as two digits.,,4,1,,,,,,,,,
+task,Swap roles and make a new number correction.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#catch-the-corrected-number-in-an-announcement,4,1,,,,,,,,,

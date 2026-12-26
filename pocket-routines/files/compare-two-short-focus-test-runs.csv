@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Compare two short focus-test runs,,,,,,,,,,,,
+task,Choose one task and a fixed duration.,,4,1,,,,,,,,,
+task,Record correct answers and skipped items in the first run.,,4,1,,,,,,,,,
+task,Repeat under the same timing rules.,,4,1,,,,,,,,,
+task,Compare accuracy alongside the score.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#compare-two-short-focus-test-runs,4,1,,,,,,,,,

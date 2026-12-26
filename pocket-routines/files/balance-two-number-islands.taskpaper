@@ -1,0 +1,6 @@
+Balance two number islands:
+	https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=taskpaper#balance-two-number-islands
+	- Read both starting totals aloud.
+	- Work out which island has the surplus.
+	- Test a transfer that conserves the combined total.
+	- Check both islands against their targets.

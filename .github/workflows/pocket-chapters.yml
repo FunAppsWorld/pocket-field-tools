@@ -1,0 +1,21 @@
+name: Verify Pocket Chapters print and reading links
+on:
+  push:
+    branches: [main]
+    paths: ['checks/pocket-chapters.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            checks/pocket-chapters.py
+          sparse-checkout-cone-mode: false
+      - name: Check public journal pages, printable copies and article feed
+        run: python3 checks/pocket-chapters.py

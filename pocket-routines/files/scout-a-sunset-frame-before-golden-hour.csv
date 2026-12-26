@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Scout a sunset frame before golden hour,,,,,,,,,,,,
+task,Stand at the intended camera position.,,4,1,,,,,,,,,
+task,Check the sunset direction for that date and location.,,4,1,,,,,,,,,
+task,Look for a building or tree that could block the view.,,4,1,,,,,,,,,
+task,Save a second nearby viewpoint before leaving.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/away.html?via=todoist#scout-a-sunset-frame-before-golden-hour,4,1,,,,,,,,,

@@ -1,0 +1,79 @@
+name: Verify and submit new music and math pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - music-and-math-sitemap.txt
+      - .github/workflows/notify-worked-examples.yml
+permissions:
+  contents: read
+jobs:
+  verify-and-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify published teaching pages and notify IndexNow
+        shell: python
+        run: |
+          import csv
+          import io
+          import json
+          import os
+          import re
+          import time
+          from html.parser import HTMLParser
+          from urllib.request import Request, urlopen
+
+          base = "https://funappsworld.github.io/pocket-field-tools/"
+          host = "funappsworld.github.io"
+          key = "22951b62ae5d49c39eaec1f664625328"
+          key_url = base + key + ".txt"
+          def read(url):
+              request = Request(url, headers={"User-Agent": "FunAppsWorld public link check"})
+              with urlopen(request, timeout=12) as result:
+                  return result.read().decode("utf-8-sig")
+
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.canonical = None
+                  self.app_ids = set()
+              def handle_starttag(self, tag, attrs):
+                  fields = dict(attrs)
+                  if tag == "link" and fields.get("rel") == "canonical":
+                      self.canonical = fields.get("href")
+                  if tag == "a" and "ct=lesson-web" in fields.get("href", ""):
+                      matched = re.match(r"https://apps[.]apple[.]com/app/id([0-9]+)[?]", fields["href"])
+                      assert matched is not None
+                      self.app_ids.add(matched.group(1))
+
+          for attempt in range(7):
+              try:
+                  urls = read(base + "music-and-math-sitemap.txt").splitlines()
+                  assert len(urls) == len(set(urls)) == 9
+                  assert all(url.startswith(base + "worked-example-bank/") or url == base + "chord-progression-key-finder/" for url in urls)
+                  break
+              except Exception:
+                  if attempt == 6:
+                      raise
+                  time.sleep(12)
+          assert read(key_url).strip() == key
+          registry = list(csv.DictReader(io.StringIO(read(base + "worked-example-bank/app-download-paths.csv"))))
+          seen = set()
+          for url in urls:
+              page = Page()
+              page.feed(read(url))
+              assert page.canonical == url, (url, page.canonical)
+              if url.endswith(".html"):
+                  assert page.app_ids and not (seen & page.app_ids)
+                  seen.update(page.app_ids)
+          assert len(seen) == 49 and seen == {row["Apple ID"] for row in registry}
+          payload = json.dumps({"host": host, "key": key, "keyLocation": key_url, "urlList": urls}).encode()
+          request = Request("https://api.indexnow.org/indexnow", data=payload, headers={"Content-Type": "application/json; charset=utf-8"})
+          with urlopen(request, timeout=20) as result:
+              assert result.status in (200, 202)
+              detail = f"Verified {len(urls)} live canonical pages and {len(seen)} distinct app destinations. IndexNow HTTP {result.status}."
+          print(detail)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write(detail + "\n")

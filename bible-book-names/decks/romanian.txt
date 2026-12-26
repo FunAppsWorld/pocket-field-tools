@@ -1,0 +1,68 @@
+#separator:tab
+#html:true
+Romanian · Genesis	<bdi lang="ro">Geneza</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=1&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Exodus	<bdi lang="ro">Exodul</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=2&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Leviticus	<bdi lang="ro">Leviticul</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=3&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Numbers	<bdi lang="ro">Numeri</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=4&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Deuteronomy	<bdi lang="ro">Deuteronomul</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=5&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Joshua	<bdi lang="ro">Iosua</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=6&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Judges	<bdi lang="ro">Judecători</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=7&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Ruth	<bdi lang="ro">Rut</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=8&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Samuel	<bdi lang="ro">1 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=9&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Samuel	<bdi lang="ro">2 Samuel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=10&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Kings	<bdi lang="ro">1 Împărați</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=11&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Kings	<bdi lang="ro">2 Împărați</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=12&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Chronicles	<bdi lang="ro">1 Cronici</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=13&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Chronicles	<bdi lang="ro">2 Cronici</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=14&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Ezra	<bdi lang="ro">Ezra</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=15&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Nehemiah	<bdi lang="ro">Neemia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=16&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Esther	<bdi lang="ro">Estera</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=17&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Job	<bdi lang="ro">Iov</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=18&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Psalms	<bdi lang="ro">Psalmii</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=19&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Proverbs	<bdi lang="ro">Proverbe</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=20&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Ecclesiastes	<bdi lang="ro">Eclesiastul</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=21&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Song of Songs	<bdi lang="ro">Cântarea Cântărilor</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=22&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Isaiah	<bdi lang="ro">Isaia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=23&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Jeremiah	<bdi lang="ro">Ieremia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=24&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Lamentations	<bdi lang="ro">Plângerile lui Ieremia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=25&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Ezekiel	<bdi lang="ro">Ezechiel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=26&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Daniel	<bdi lang="ro">Daniel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=27&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Hosea	<bdi lang="ro">Osea</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=28&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Joel	<bdi lang="ro">Ioel</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=29&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Amos	<bdi lang="ro">Amos</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=30&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Obadiah	<bdi lang="ro">Obadia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=31&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Jonah	<bdi lang="ro">Iona</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=32&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Micah	<bdi lang="ro">Mica</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=33&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Nahum	<bdi lang="ro">Naum</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=34&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Habakkuk	<bdi lang="ro">Habacuc</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=35&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Zephaniah	<bdi lang="ro">Ţefania</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=36&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Haggai	<bdi lang="ro">Hagai</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=37&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Zechariah	<bdi lang="ro">Zaharia</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=38&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Malachi	<bdi lang="ro">Maleahi</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=39&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Matthew	<bdi lang="ro">Matei</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=40&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Mark	<bdi lang="ro">Marcu</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=41&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Luke	<bdi lang="ro">Luca</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=42&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · John	<bdi lang="ro">Ioan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=43&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Acts	<bdi lang="ro">Faptele Apostolilor</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=44&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Romans	<bdi lang="ro">Romani</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=45&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Corinthians	<bdi lang="ro">1 Corinteni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=46&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Corinthians	<bdi lang="ro">2 Corinteni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=47&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Galatians	<bdi lang="ro">Galateni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=48&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Ephesians	<bdi lang="ro">Efeseni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=49&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Philippians	<bdi lang="ro">Filipeni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=50&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Colossians	<bdi lang="ro">Coloseni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=51&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Thessalonians	<bdi lang="ro">1 Tesaloniceni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=52&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Thessalonians	<bdi lang="ro">2 Tesaloniceni</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=53&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Timothy	<bdi lang="ro">1 Timotei</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=54&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Timothy	<bdi lang="ro">2 Timotei</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=55&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Titus	<bdi lang="ro">Titus</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=56&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Philemon	<bdi lang="ro">Filimon</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=57&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Hebrews	<bdi lang="ro">Evrei</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=58&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · James	<bdi lang="ro">Iacov</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=59&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 Peter	<bdi lang="ro">1 Petru</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=60&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 Peter	<bdi lang="ro">2 Petru</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=61&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 1 John	<bdi lang="ro">1 Ioan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=62&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 2 John	<bdi lang="ro">2 Ioan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=63&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · 3 John	<bdi lang="ro">3 Ioan</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=64&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Jude	<bdi lang="ro">Iuda</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=65&amp;via=deck#focus">See this pair and its neighbours</a>
+Romanian · Revelation	<bdi lang="ro">Apocalipsa</bdi><br><a href="https://funappsworld.github.io/pocket-field-tools/bible-book-names/romanian.html?book=66&amp;via=deck#focus">See this pair and its neighbours</a>

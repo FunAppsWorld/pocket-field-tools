@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Refill a cancelled appointment slot,,,,,,,,,,,,
+task,Confirm the time and service length that reopened.,,4,1,,,,,,,,,
+task,Find a waitlisted client whose request fits.,,4,1,,,,,,,,,
+task,Offer the slot with a clear reply deadline.,,4,1,,,,,,,,,
+task,Update both calendars after the client accepts.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#refill-a-cancelled-appointment-slot,4,1,,,,,,,,,

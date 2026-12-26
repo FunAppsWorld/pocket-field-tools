@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-23@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:O Emmanuel - Matthew 1:18–25
+TRANSP:TRANSPARENT
+DESCRIPTION:What did Joseph do after the dream?\nhttps://f
+ unappsworld.github.io/pocket-field-tools/evening-light/emm
+ anuel.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/emmanuel.html?via=calendar
+END:VEVENT
+END:VCALENDAR

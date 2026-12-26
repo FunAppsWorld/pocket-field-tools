@@ -1,0 +1,191 @@
+$CATEGORY: Second Look/Puzzles and game strategy
+
+::Can the gecko still fit through the keyhole?::[html]<p>A paper gecko starts two squares wide. A seed adds one square of width. A keyhole admits a gecko no wider than two. The seed and the keyhole are both reachable now. The finish requires eating the seed, and it can also be reached on the other side of the keyhole. Which plan works?</p>{
+~Eat first, then cross
+=Cross first, then eat
+~Eat twice before crossing
+####<p>At width two the gecko fits. At width three it no longer does. Crossing preserves both actions.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6825758988.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Build the shortest stepping-stone chain::[html]<p>A toy gecko can jump at most three positions at a time. It starts on bank 0 and must reach bank 10. You can add stones at whole-number positions. What is the fewest stones you must add between the banks?</p>{#3:0
+####<p>Three jumps can cover at most nine positions. Four jumps cover ten via 0, 3, 6, 9, 10, so three intermediate stones suffice.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6825758988.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Which camera shot makes a giant gecko look tiny?::[html]<p>You have a close-up of a gecko eating a crumb, followed by a wide shot of the gecko eating a cake. Which extra shot makes the change of scale clearest if the camera distance changes between shots?</p>{
+~A plain backdrop in both shots
+=The same fork beside the gecko in both shots
+~Two different-sized plates with no fixed reference
+####<p>A fork of unchanged size acts as a ruler across the cut. A different camera distance alone can mimic growth.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6825758988.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Can three quarter-turns undo one turn?::[html]<p>A dial points north. Someone turns it one quarter-turn clockwise to east. The dial only turns clockwise. How many more quarter-turns return it to north?</p>{#3:0
+####<p>East goes to south, then west, then north. The lock needs three more turns because reversal is unavailable.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819705249.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Which pen can a linked pair of gates reach?::[html]<p>Two dials are linked and always advance one quarter-turn clockwise together. They start at north and east. Which target pair can they reach?</p>{
+~South and east
+=West and north
+~East and west
+####<p>Their relative gap stays one quarter-turn. Three turns produce west and north; the other pairs change the gap.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819705249.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Restore the keeper’s four-step gate log::[html]<p>Four log entries lost their timestamps. The keeper must first enter an empty room; the gate must face the pen before the Fang moves; the latch can close only once the Fang is inside. Put the entries in order.</p><p>Match each step to its position in the sequence.</p>{
+=Move the Fang into the pen -> Step 3
+=Enter the empty room -> Step 1
+=Close the latch -> Step 4
+=Turn the gate toward the pen -> Step 2
+####<p>Entry precedes all moves. Turning establishes the route, moving fills the pen, and only then can the latch close.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819705249.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Find the change that started the block-party chain::[html]<p>A town bulletin contains four events. Each happens because of the previous one. The last bus moves only because the square is closed. The square closes only because a parade forms. The parade starts when a bakery sign goes up.</p><p>Match each step to its position in the sequence.</p>{
+=The town square closes -> Step 3
+=The bakery posts its sign -> Step 1
+=A parade forms at the bakery -> Step 2
+=The last bus changes route -> Step 4
+####<p>Read the three &\#x27;only because&\#x27; clues backwards. The sign is the only event that needs no event from the list before it.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6823844166.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Which rumor still has a reliable source?::[html]<p>The florist saw a marching band leave at noon. The baker heard the florist’s account and guessed it was heading to the dock. The driver repeated the baker’s story. Which claim is supported by a firsthand observation?</p>{
+=The band left at noon
+~The band reached the dock
+~The driver saw the parade
+####<p>The florist witnessed the departure. The dock is an inference that gained no evidence when the driver repeated it.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6823844166.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::How many houses never received the news?::[html]<p>A fictional street has 12 houses. The baker delivers invitations to houses 1 through 7. The florist delivers to houses 5 through 10. How many houses received no invitation?</p>{#2:0
+####<p>Together the routes cover houses 1 through 10. Homes 5, 6 and 7 got two invitations; homes 11 and 12 got none.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6823844166.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::When does a fictional printer upgrade pay for itself?::[html]<p>A pretend printer upgrade costs 54 game coins and adds 6 coins of output per minute. Ignore all other upgrades. How many minutes of extra output recover the cost?</p>{#9:0
+####<p>Each minute adds 6 above the old output. After 9 minutes the extra output is 54 coins.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787609925.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Which upgrade wins before a six-minute game timer ends?::[html]<p>You have six minutes left. You can spend 20 game coins to gain 5 extra coins per minute, spend 6 to gain 3 extra per minute, or keep the coins. Which option leaves the most extra coins at the end?</p>{
+~Spend 20 for +5/min
+=Spend 6 for +3/min
+~Buy nothing
+####<p>The expensive option nets 30 minus 20 \= 10. The cheaper one nets 18 minus 6 \= 12. Doing nothing nets zero.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787609925.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Put a toy factory’s automation prerequisites in order::[html]<p>A toy factory needs a working printer before it can earn its first game coin. The first coin pays for training. Only a trained operator can run it automatically. Order the milestones.</p><p>Match each step to its position in the sequence.</p>{
+=Switch on automatic production -> Step 4
+=Repair the printer -> Step 1
+=Train the operator -> Step 3
+=Print the first coin -> Step 2
+####<p>Each milestone supplies the prerequisite for the next. Automatic production cannot precede either the training or the coin.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787609925.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::How many gravity flips does this five-gate run require?::[html]<p>A runner starts on the floor. The five gates require floor, ceiling, ceiling, floor, ceiling in that order. You may switch sides between gates. What is the minimum number of flips?</p>{#3:0
+####<p>There is no flip before the first gate. Change for gates 2, 4 and 5. Adjacent gates on the same side need no extra move.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787641780.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Read the missing floor-or-ceiling instruction::[html]<p>A runner starts on the ceiling. The commands are flip, hold, unknown, flip. It must finish on the floor. A hold keeps the current side. What must the unknown command be?</p>{
+~Hold
+=Flip
+~Either command works
+####<p>The first flip reaches the floor. Hold keeps it there. A flip in the missing slot reaches the ceiling so the last flip ends on the floor.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787641780.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Can you simplify a gravity-runner input string?::[html]<p>During a safe stretch there are no obstacles or checkpoints. Six flips end on the same side as which shorter input?</p>{
+~One flip
+~Three flips
+=Zero flips
+####<p>Every pair of flips cancels when only the ending side matters. Six is three pairs. Intermediate positions would matter on an actual obstacle course.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6787641780.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which number clears two make-ten beasts in one shot?::[html]<p>Two beasts in a straight line show 7 and 8. Each consumes exactly enough of your shot to reach 10. Any leftover travels to the next beast. What single starting shot clears both with nothing left over?</p>{#5:0
+####<p>The first beast needs 3, the second needs 2. A shot of 5 leaves 2 after the first hit, then ends exactly at the second beast.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6817125699.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Spot the mistake in this number-bond explanation::[html]<p>A child says, &\#x27;My shot of 4 hit a beast showing 3. It popped because I had some left.&\#x27; The target is 10 and only reaching or passing 10 pops a beast. What actually happened?</p>{
+=The beast became 7 and stayed
+~The beast popped and a 7 carried on
+~The shot cleared two beasts
+####<p>Three plus four is seven, below ten. The beast now needs three more. Carrying starts only when a shot exceeds the amount needed.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6817125699.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Which beast order carries exactly one into the last target?::[html]<p>A shot of 8 meets beasts labeled 9, 7 and 6. Arrange them so that after the first hit 4 remains, and after the second hit 1 remains. Each beast consumes enough to reach 10.</p><p>Match each step to its position in the sequence.</p>{
+=Beast 7 -> Step 2
+=Beast 9 -> Step 3
+=Beast 6 -> Step 1
+####<p>To leave 4 from 8, the first beast must take 4, so it shows 6. The next takes 3, so it shows 7. The final 9 takes the last 1.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6817125699.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which closed bridge cannot balance these two islands?::[html]<p>Two islands start with 4 and 9 stones. Their targets are 7 and 7. A bridge only transfers stones between the islands. Which statement is true?</p>{
+~Move three stones from right to left
+~Move two stones from right to left
+=No transfer can reach both targets
+####<p>There are 13 stones, but the targets require 14. A transfer changes the split without changing the total.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829238551.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::How many crates must cross the middle bridge?::[html]<p>Three islands lie in a line, A–B–C. They start with 8, 1 and 3 crates and need 4 each. Crates can cross only between neighbours. How many crates must move from A to B if none move back?</p>{#4:0
+####<p>A starts with 8 and must end with 4, so 4 leave it. B keeps 3 and passes the last crate to C.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829238551.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Balance both tide schedules with the same move::[html]<p>Both tides permit one transfer of the same number from West to East. Tide A starts at 9 and 3 and needs 6 and 6. Tide B starts at 8 and 2 and needs 5 and 5. What works for both tides?</p>{
+~Transfer two west to east
+=Transfer three west to east
+~Transfer four east to west
+####<p>West exceeds its target by three in each tide, and East needs three in each. The same move satisfies both schedules.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829238551.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which grove experiment changes just one variable?::[html]<p>A virtual pet usually rests beside a log. You want to test whether moving the log affects its next resting spot. Which comparison makes the clearest first test?</p>{
+~Move the log and add two chimes
+=Move only the log; observe the same pet
+~Replace the pet and remove every object
+####<p>Moving only the log leaves the other deliberate changes out of the comparison. One observation still cannot establish a stable pattern.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6823566932.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Read a tiny pet journal without overclaiming::[html]<p>A pet journal reads\: &\#x27;Monday\: sniffed the pond once. Tuesday\: sniffed the pond twice. Wednesday\: slept beside the log.&\#x27; Which sentence sticks to the observations?</p>{
+~The pet hates the pond
+=The pet sniffed the pond three times across Monday and Tuesday
+~The log made the pet sleepy
+####<p>One plus two gives three recorded sniffs. Preference and cause are separate claims that the entries alone cannot establish.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6823566932.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Which grove got more visits per minute?::[html]<p>A fictional pet makes 8 pond visits in 4 observed minutes. Another makes 9 visits in 3 observed minutes. How many more visits per minute did the second pet make?</p>{#1:0
+####<p>The first rate is 8 ÷ 4 \= 2 per minute. The second is 9 ÷ 3 \= 3. The gap is 1 visit per minute.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6823566932.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which weather card leaves enough charge for the last gate?::[html]<p>In this paper course, you begin with 7 charge. Mist costs 1, gale costs 3, and the last gate costs 4. You must buy exactly one of mist or gale and still have at least 2 after the last gate. Which card works?</p>{
+=Mist only
+~Gale only
+~Either card
+####<p>Mist leaves 7 − 1 − 4 \= 2. Gale leaves 7 − 3 − 4 \= 0. These are the rules of this challenge.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819697945.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::Predict which storm beacon lights on beat 14::[html]<p>A practice beacon repeats fog, rain, wind, starting with fog on beat one. Which weather signal appears on beat fourteen?</p>{
+~Fog
+=Rain
+~Wind
+####<p>Beats 12, 13, 14 are wind, fog, rain. Equivalently, 14 leaves remainder 2 on division by 3.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819697945.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Find the lowest number of weather changes on a six-section route::[html]<p>Start in sun. Sections require, in order\: sun, either, rain, either, sun, sun. Each change from sun to rain or back counts once. What is the minimum number of switches?</p>{#2:0
+####<p>You must reach rain for section 3 and return to sun by section 5. Waiting through the flexible sections achieves both with exactly two switches.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6819697945.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which first step keeps the number path alive?::[html]<p>A written map starts at S. S connects to A\=2 or B\=4. A connects only to C\=3; B connects only to D\=3. Stop when your running total first equals 5; no revisits. Which first step succeeds?</p>{
+=A
+~B
+~Either
+####<p>A then C totals 2 + 3 \= 5. B then D totals 7 and there is no further move on that branch.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829816144.html?via\=moodle\#case-1">Open the browser case</a></p>
+}
+
+::How much is missing between two running-sum checkpoints?::[html]<p>Your running total starts at 6. You cross one hidden tile, then a tile worth 4. The checkpoint reads 17. What value was on the hidden tile?</p>{#7:0
+####<p>From 6 to 17 you gained 11. The visible tile accounts for 4, leaving 7 for the hidden tile.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829816144.html?via\=moodle\#case-2">Open the browser case</a></p>
+}
+
+::Restore a path from its checkpoint totals::[html]<p>Three successive positive tiles produce cumulative totals 2, 7 and 10, starting from zero. Arrange the tiles in route order.</p><p>Match each step to its position in the sequence.</p>{
+=Tile 2 -> Step 1
+=Tile 3 -> Step 3
+=Tile 5 -> Step 2
+####<p>The first tile is 2. The next adds 7 − 2 \= 5. The last adds 10 − 7 \= 3.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829816144.html?via\=moodle\#case-3">Open the browser case</a></p>
+}
+
+::Which path clue is enough to rule out a route?::[html]<p>A route uses positive numbers only, and the next required running total is 12. Your current total is 10. Which next tile makes that target impossible on this route?</p>{
+~A tile worth 1
+~A tile worth 2
+=A tile worth 3
+####<p>A 3 jumps from 10 to 13. With only positive later tiles, the total cannot go back to 12. A 1 leaves a possible gap of 1, and 2 hits the target immediately.</p><p><a href\="https\://funappsworld.github.io/pocket-field-tools/second-look/app-6829816144.html?via\=moodle\#case-4">Open the browser case</a></p>
+}

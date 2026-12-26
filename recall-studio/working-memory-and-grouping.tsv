@@ -1,0 +1,4 @@
+Start with the letters B–D–C–A. Read them backward, then swap the first two letters of that result. What sequence remains?	C–A–D–B. Reversing gives A–C–D–B, then swapping its first two letters gives the answer.
+A three-by-three grid has a dot in the top-left square. Rotate the whole grid clockwise a quarter-turn, then reflect it across its horizontal middle line. Where is the dot?	Bottom right. The rotation moves the dot to top right; reflecting top to bottom moves it to bottom right.
+Look at the list pear, drum, lime, harp, fig. Cover it. Which items occupied positions two and four, in that order?	Drum, then harp. Both are instruments, and the question asks for their original order.
+A code repeats two moves: add 3, then subtract 1. Starting at 4, the first three results are 7, 6, 9. What are the next two results?	8 and 11. The next move after reaching 9 is subtract 1; adding 3 then produces 11.

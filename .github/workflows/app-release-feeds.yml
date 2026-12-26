@@ -1,0 +1,44 @@
+name: Refresh public App Store release feeds
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 11 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/release-desk/**'
+      - 'scripts/app-fit/catalog.json'
+      - '.github/workflows/app-release-feeds.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: app-release-feeds
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read public releases and build feeds
+        run: node scripts/release-desk/build.cjs
+      - name: Publish changed release data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- release-desk
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh verified App Store release notes and topic feeds'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 2
+          done
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

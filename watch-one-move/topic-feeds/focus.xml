@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
+  <channel>
+    <title>Watch One Move — Focus and sleep</title>
+    <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    <language>en</language>
+    <description>Follow the focus and sleep lessons from Honest Little Apps. Each short video presents a question, a worked answer and its companion iPhone app.</description>
+    <copyright>Honest Little Apps</copyright>
+    <itunes:author>Honest Little Apps</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:image href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg" />
+    <atom:link href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/topic-feeds/focus.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>51e23925-ccf0-5e83-b8c6-b790aa84d5a9</podcast:guid>
+    <image>
+      <url>https://funappsworld.github.io/pocket-field-tools/watch-one-move/show-cover.jpg</url>
+      <title>Watch One Move — Focus and sleep</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/</link>
+    </image>
+    <item>
+      <title>Turn a middle-of-the-night thought into a morning note</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.html</link>
+      <guid isPermaLink="false">urn:uuid:5273061f-e4d9-53bb-ba27-3d626a891b0c</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;An unfinished task keeps coming back at night. Can you leave yourself one specific line? Try writing “After breakfast, find the receipt for the form.” It gives tomorrow a starting point.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: DozeFold: Fall Back Asleep. &lt;a href="https://apps.apple.com/us/app/dozefold-fall-back-asleep/id6830896466?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/dozefold-fall-back-asleep/id6830896466?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.mp4" length="121997" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6830896466.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Turn a middle-of-the-night thought into a morning note" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.jpg" />
+        <psc:chapter start="9.5" title="Give tomorrow one starting point" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/74/99/c9749966-d8e5-2664-d85f-f03e1e3bf7ce/01_night_kit.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/turn-a-middle-of-the-night-thought-into-a-morning-note.html?t=9.5" />
+        <psc:chapter start="21" title="Open DozeFold on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/12/48/261248cd-51d0-d812-9352-e4e128a21271/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6830896466?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Set an exit condition before opening a distracting app</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.html</link>
+      <guid isPermaLink="false">urn:uuid:2cc8f6c2-659b-5f35-9d18-225ee240d215</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“Check messages” has no finish line. What would count as done when you open the app? Choose the one reply first. A timed pass and a clear stopping point give the session a defined end.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: FocusPass: App Blocker. &lt;a href="https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/focuspass-app-blocker/id6795610975?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.mp4" length="119765" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6795610975.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Set an exit condition before opening a distracting app" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.jpg" />
+        <psc:chapter start="9.5" title="Choose the one reply" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/7f/09/217f09fd-a264-a346-c8eb-4fe7a0276b71/01_home_wallet.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/set-an-exit-condition-before-opening-a-distracting-app.html?t=9.5" />
+        <psc:chapter start="21" title="Open FocusPass on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/dd/dc/98dddcd9-e130-988d-d8ba-7947f0cae3a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6795610975?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Choose one first action for tomorrow before bed</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.html</link>
+      <guid isPermaLink="false">urn:uuid:c9dd04af-b5b8-52cf-9db4-903cb9096aac</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Tomorrow&amp;#x27;s list says “prepare lesson.” What could you put on the list that has an obvious finish? Name the opening action before bed. Tomorrow you can start with one slide, then decide what comes next.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Sleepward: Bedtime Routine. &lt;a href="https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/sleepward-bedtime-routine/id6796299594?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.mp4" length="124882" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6796299594.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Choose one first action for tomorrow before bed" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.jpg" />
+        <psc:chapter start="9.5" title="Name tomorrow’s first action" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b3/fb/ecb3fb9f-d343-265d-04a6-d2eb7b9b7eaf/01_evening_reset.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/choose-one-first-action-for-tomorrow-before-bed.html?t=9.5" />
+        <psc:chapter start="21" title="Open Sleepward on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/5d/4b/f95d4b80-a8d5-96d0-5f78-3c992484951c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6796299594?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Compare focus scores without losing the baseline</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.html</link>
+      <guid isPermaLink="false">urn:uuid:ce93714c-c688-548d-b82d-5a28b4c7d3c5</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You found 18 targets last week and 21 this week on the same timed task. What changed? You found three more targets on this task. Keep timing and difficulty alike for a useful comparison.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Attention Age: Focus Test. &lt;a href="https://apps.apple.com/us/app/attention-age-focus-test/id6795311726?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/attention-age-focus-test/id6795311726?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.mp4" length="122596" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6795311726.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Compare focus scores without losing the baseline" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.jpg" />
+        <psc:chapter start="9.5" title="Three more targets" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/5d/af/785daf7e-3af3-028a-700d-61a7c75cc972/01_baseline.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/compare-focus-scores-without-losing-the-baseline.html?t=9.5" />
+        <psc:chapter start="21" title="Open Attention Age on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/cd/58/ffcd58f8-7b26-58fc-2cf1-2b0bc15790ce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6795311726?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Shrink an avoided task to a two-minute first step</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html</link>
+      <guid isPermaLink="false">urn:uuid:f2578c0b-607d-52dc-9795-885cb6ed51e3</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;“Finish the report” feels too big to start. What action leaves a visible trace within two minutes? Choose a step you can see afterward. One saved heading gives you a specific place to resume.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Now: ADHD Task Starter. &lt;a href="https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/now-adhd-task-starter/id6794488304?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.mp4" length="118494" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6794488304.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Shrink an avoided task to a two-minute first step" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.jpg" />
+        <psc:chapter start="9.5" title="Choose a first step you can see" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/ce/9e/bbce9e65-1d3b-3b45-8596-58b26df2883c/01_now_screen.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/shrink-an-avoided-task-to-a-two-minute-first-step.html?t=9.5" />
+        <psc:chapter start="21" title="Open Now on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/b0/c4/02b0c42f-1848-a167-e09d-0bba4cde03c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6794488304?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Calculate the weekly cost of one more scroll</title>
+      <link>https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.html</link>
+      <guid isPermaLink="false">urn:uuid:95ca13e7-bcd3-5fd7-b35e-9c3f29849fa6</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You add ten minutes after your planned stop on five evenings. What does that add up to? Five small extensions add up to 50 minutes. Compare the weekly total with the activity you wanted time for.&lt;/p&gt;&lt;p&gt;&lt;a href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.html"&gt;Watch with captions and read the worked example&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Companion app: Time Debt: Screen Time Limit. &lt;a href="https://apps.apple.com/us/app/time-debt-screen-time-limit/id6792393696?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;US App Store&lt;/a&gt; · &lt;a href="https://apps.apple.com/ca/app/time-debt-screen-time/id6792393696?pt=129123876&amp;amp;ct=wom-rss-focus&amp;amp;mt=8"&gt;Canadian App Store&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.mp4" length="121492" type="video/mp4" />
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.vtt" type="text/vtt" language="en" />
+      <podcast:chapters url="https://funappsworld.github.io/pocket-field-tools/watch-one-move/chapters/6792393696.json" type="application/json+chapters" />
+      <psc:chapters version="1.2">
+        <psc:chapter start="0" title="Calculate the weekly cost of one more scroll" image="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.jpg" />
+        <psc:chapter start="9.5" title="Five extensions make 50 minutes" image="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/00/0a/62000adb-c386-4440-621f-802b651fe7aa/01_mechanism.png/320x480bb.jpg" href="https://funappsworld.github.io/pocket-field-tools/watch-one-move/calculate-the-weekly-cost-of-one-more-scroll.html?t=9.5" />
+        <psc:chapter start="21" title="Open Time Debt on iPhone" image="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/b8/5e/eeb85e4d-2bfc-f49b-3daf-820cd608290f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" href="https://apps.apple.com/app/id6792393696?pt=129123876&amp;ct=wom-chapter&amp;mt=8" />
+      </psc:chapters>
+    </item>
+    </channel>
+</rss>

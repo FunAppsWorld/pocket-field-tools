@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Island A has 12 and needs 9. Island B has 5 and needs 8. Which number should cross?
+
+00:00:06.000 --> 00:00:09.500
+A · 12 to 9 / Move 3
+
+00:00:09.500 --> 00:00:15.500
+Move 3 from A to B.
+
+00:00:15.500 --> 00:00:21.000
+The same move must cover the surplus on one side and the shortage on the other.
+
+00:00:21.000 --> 00:00:28.000
+Number Puzzles: Sumbriska. Move a number across a bridge until both islands reach their sums.

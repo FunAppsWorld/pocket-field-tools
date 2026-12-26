@@ -1,0 +1,4 @@
+A gate turns one quarter-turn clockwise per tap. Its arrow points west. After three taps, which way does it point?	South. West turns to north, then east, then south.
+A straight gate joins opposite sides only. A Fang enters from the south. Which exit is available if the gate is lined up north–south?	North. South is the entry end of that same straight passage.
+A pen can be entered only from its west side. If the Fang is immediately east of the pen, which side must it reach before its final move?	The west side. From there it can enter the pen by moving east.
+A gate repeats four positions A, B, C, D. Starting at C, what is the fewest forward turns that will return it to B?	Three. The forward positions are D, A, then B.

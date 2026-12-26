@@ -1,0 +1,5 @@
+# FORGED · One Brave Text · 17 December 2026
+
+Reserve one-brave-text/ and its downloadable referral QR invitations for Joshua 1:9. Link from the existing press and partner pages. Four distinct conversation diagrams for organic distribution. Keep the public download and official InfluTo signup separate. Check ClicksAffiliate (Dec 16 reserved, no receipt found, verify eligibility before using), Promotable and AffiliationList for new, free placement only. No repeat for earlier submissions.
+
+The new links start with no exposure. Historic Apple denominator unavailable. Pool by channel fgBravePin, fgBraveWeb, fgBraveCard, fgBraveHost, fgBravePost. Compare weekly store visits and first-time downloads with previous weeks if visible. Keep payment, activated creators and first downloads separate. Review delivery by Dec 19, traffic by Dec 24 and qualified conversion Dec 31–Jan 14. Look for at least five attributable first downloads plus one subscription or a creator with a verified conversion before expansion. Small suppressed rows remain unknown.

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2027-01-02@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:John the Baptist and identity - John 1:19–28
+TRANSP:TRANSPARENT
+DESCRIPTION:What can you stop pretending to be?\nhttps://f
+ unappsworld.github.io/pocket-field-tools/evening-light/voi
+ ce.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/voice.html?via=calendar
+END:VEVENT
+END:VCALENDAR

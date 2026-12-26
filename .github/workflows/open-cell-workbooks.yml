@@ -1,0 +1,29 @@
+name: Publish Open Cell workbooks
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/open-cell-workbooks.yml']
+permissions:
+  contents: write
+concurrency: open-cell-workbooks-v1
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release the nine topic workbooks and collection
+        working-directory: open-cell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=open-cell-workbooks-v1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          workbooks=(xlsx/*.xlsx)
+          test "${#workbooks[@]}" -eq 9
+          unzip -tq open-cell-excel.zip
+          for file in "${workbooks[@]}"; do unzip -tq "$file"; done
+          gh release create "$tag" open-cell-excel.zip "${workbooks[@]}" --target "$GITHUB_SHA" --latest=false \
+            --title "Open Cell · 100 calculators in nine Excel workbooks" \
+            --notes "Price an extra hour of crew time, check a booking overlap, or count the frames in a sunset shoot. Download one topic below, or choose **open-cell-excel.zip** for all nine. Open the index, pick a tab and edit the yellow cells. [Try the calculators in your browser](https://funappsworld.github.io/pocket-field-tools/open-cell/?via=github)."

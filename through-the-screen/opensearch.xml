@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>HLA App Guides</ShortName>
+  <Description>Find iPhone app guides by name or task and see real screenshots.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image height="16" width="16" type="image/png">data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAh0lEQVR4nGMUd7P5z0ABYKJEMwMDAwMLNsHLO0tR+Lru3cS7AF0zLjGsBiAr1HXvRrEZlyFYwwBZIz7n4zSAFIDVAGTn4vM/AwMDAyN6OsClAZdXMFyATSFM7MXOw4RdgAsga5Zwt8XtAlwAWRMyICkWYIYgu4bsaIQZQrIBMFfAaKIDERcAAFGnKxsetJCMAAAAAElFTkSuQmCC</Image>
+  <Url type="text/html" method="GET" template="https://funappsworld.github.io/pocket-field-tools/through-the-screen/?q={searchTerms}&amp;from=browser-search#find"/>
+  <SearchForm>https://funappsworld.github.io/pocket-field-tools/through-the-screen/#find</SearchForm>
+</OpenSearchDescription>

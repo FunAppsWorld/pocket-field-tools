@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Clear a stalled email from drafts,,,,,,,,,,,,
+task,Open the draft and identify who needs the reply.,,4,1,,,,,,,,,
+task,Write the one answer or decision they need.,,4,1,,,,,,,,,
+task,Check that the attachment mentioned is actually present.,,4,1,,,,,,,,,
+task,Send it or schedule a specific review time.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#clear-a-stalled-email-from-drafts,4,1,,,,,,,,,

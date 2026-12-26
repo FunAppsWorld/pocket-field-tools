@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "title": "Write a hiking return note someone can use",
+  "author": "Honest Little Apps",
+  "podcastName": "Watch One Move",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Write a hiking return note someone can use",
+      "img": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.jpg"
+    },
+    {
+      "startTime": 9.5,
+      "title": "Name the route and return time",
+      "url": "https://funappsworld.github.io/pocket-field-tools/watch-one-move/write-a-hiking-return-note-someone-can-use.html?t=9.5",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/18/c5/bd18c538-a74c-98ba-919e-14d20022d839/01_slip.png/320x480bb.jpg"
+    },
+    {
+      "startTime": 21,
+      "title": "Open Leaveword on iPhone",
+      "url": "https://apps.apple.com/app/id6819138224?pt=129123876&ct=wom-chapter&mt=8",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/74/9b/d9749ba4-fd22-80c3-d036-c169a98e939d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

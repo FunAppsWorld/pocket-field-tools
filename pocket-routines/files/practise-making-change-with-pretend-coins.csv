@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Practise making change with pretend coins,,,,,,,,,,,,
+task,Set a pretend price below one dollar.,,4,1,,,,,,,,,
+task,Choose the coin or note the customer hands over.,,4,1,,,,,,,,,
+task,Count up from the price to the amount paid.,,4,1,,,,,,,,,
+task,Switch roles and check the change together.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/practice.html?via=todoist#practise-making-change-with-pretend-coins,4,1,,,,,,,,,

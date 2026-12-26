@@ -1,0 +1,23 @@
+name: Publish the Pocket Routines task-manager pack
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pocket-routines-edition.yml']
+permissions:
+  contents: write
+concurrency: pocket-routines-first-edition
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the validated project files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag=pocket-routines-v1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          unzip -tq pocket-routines/pocket-routines.zip
+          gh release create "$tag" pocket-routines/pocket-routines.zip --target "$GITHUB_SHA" --latest=false --title "Pocket Routines · 100 four-step checklists" --notes "Import a single four-step project into Todoist or OmniFocus. The free pack contains 100 CSVs and 100 matching TaskPaper files. To send just the unfinished steps to someone, [open the browser checklists](https://funappsworld.github.io/pocket-field-tools/pocket-routines/)."

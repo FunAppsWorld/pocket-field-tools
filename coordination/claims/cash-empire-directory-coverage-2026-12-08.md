@@ -1,0 +1,7 @@
+# Cash Empire Clicker · directory coverage, Dec 8
+
+- Use Apple App Store numeric IDs for the public portfolio count: 50 matching U.S. and Canada, including Quiz My Page and Cash Empire Clicker.
+- [Get Indie Apps](https://getindieapps.com/developer/james-gray) reports 49 across three pages and includes Quiz My Page. Cash Empire Clicker is the apparent omission; earlier moderation review is already pending. No duplicate submission or outreach. The count is directory coverage, not Apple availability.
+- Separately, [Indie Apps](https://indie-apps.com/developer/james-gray) reports 50 and has a [Cash Empire Clicker listing](https://indie-apps.com/apps/cash-empire-clicker-609925) dated October 17. A normal browser click on its App Store button went through its own outbound URL to https://apps.apple.com/us/app/cash-empire-clicker/id6787609925. No publisher campaign parameters observed; candidate for exact-host Web Referrer readback only. Existing route, not newly published.
+- Indie Apps labels six paid apps US$2.99 upfront at profile level, verified specifically for its Number Beasts detail. Get Indie Apps still shows Number Beasts as Free; existing correction request covers that discrepancy. Do not infer all current detail prices from a profile.
+- No new placement, search indexing, human referral, install, paid conversion or MRR measured. No change to historical placement dates. No spend.

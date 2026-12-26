@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//Evening Light//EN
+BEGIN:VEVENT
+UID:el2026-12-28@funappsworld.github.io
+DTSTAMP:20261216T170000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Flight into Egypt family reflection - Matthew 2:13
+ –15
+TRANSP:TRANSPARENT
+DESCRIPTION:What would you miss if you had to leave tonigh
+ t?\nhttps://funappsworld.github.io/pocket-field-tools/even
+ ing-light/egypt.html?via=calendar
+URL:https://funappsworld.github.io/pocket-field-tools/even
+ ing-light/egypt.html?via=calendar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Balance two number islands,,,,,,,,,,,,
+task,Read both starting totals aloud.,,4,1,,,,,,,,,
+task,Work out which island has the surplus.,,4,1,,,,,,,,,
+task,Test a transfer that conserves the combined total.,,4,1,,,,,,,,,
+task,Check both islands against their targets.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/numbers.html?via=todoist#balance-two-number-islands,4,1,,,,,,,,,

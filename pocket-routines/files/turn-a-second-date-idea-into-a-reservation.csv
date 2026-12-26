@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Turn a second-date idea into a reservation,,,,,,,,,,,,
+task,Offer two specific times.,,4,1,,,,,,,,,
+task,Confirm which time works for both people.,,4,1,,,,,,,,,
+task,Check availability before promising the venue.,,4,1,,,,,,,,,
+task,Send the booking time and meeting spot together.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/people.html?via=todoist#turn-a-second-date-idea-into-a-reservation,4,1,,,,,,,,,

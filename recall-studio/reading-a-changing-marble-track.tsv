@@ -1,0 +1,4 @@
+In this practice marble run, Rain opens the blue lane and Sun opens the gold lane. The next two gates are gold then blue. Which weather settings do you need in order?	Sun, then Rain. Match the first weather to gold and the second to blue.
+An orb course repeats coast, climb, jump in that order, starting with coast on tile 1. What is on tile 8?	Climb. Tiles 1, 4 and 7 are coast, so the next tile is climb.
+A track splits into red and green lanes. Red is clear at the first barrier but blocked at the second. Green is blocked at the first but clear at the second. You may switch once between barriers. Which route works?	Enter red, then switch to green between barriers. Each lane is clear at the barrier where you use it.
+A practice storm lasts three beats, including the beat it starts on. To cover both beats 6 and 8, on which beat must you trigger it?	Beat 6. A three-beat storm starting on 6 covers 6, 7 and 8 exactly.

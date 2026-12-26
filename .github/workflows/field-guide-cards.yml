@@ -1,0 +1,31 @@
+name: Render field guide cards
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/field-guide-cards/**', '.github/workflows/field-guide-cards.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - run: python scripts/field-guide-cards/build.py
+      - name: Publish eight illustrated activities
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- field-guides/cards
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish eight illustrated field guide exercises"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              git push origin HEAD:main && exit 0
+            done
+            exit 1
+          fi

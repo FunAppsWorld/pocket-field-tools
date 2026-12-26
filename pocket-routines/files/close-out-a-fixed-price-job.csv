@@ -1,0 +1,6 @@
+﻿TYPE,CONTENT,DESCRIPTION,PRIORITY,INDENT,AUTHOR,RESPONSIBLE,DATE,DATE_LANG,TIMEZONE,DURATION,DURATION_UNIT,DEADLINE,DEADLINE_LANG
+section,Close out a fixed-price job,,,,,,,,,,,,
+task,Retrieve the accepted estimate and any approved changes.,,4,1,,,,,,,,,
+task,Record the actual labour and material totals.,,4,1,,,,,,,,,
+task,Compare the result with the estimate.,,4,1,,,,,,,,,
+task,Save one revised assumption for the next similar job.,https://funappsworld.github.io/pocket-field-tools/pocket-routines/work.html?via=todoist#close-out-a-fixed-price-job,4,1,,,,,,,,,

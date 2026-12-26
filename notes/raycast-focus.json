@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Interruption tally for one task",
+    "text": "I was working on [task]. [cue] pulled me away. My next visible step is [step]. By the end of the block I counted [switches] switches.",
+    "keyword": ":note-switch"
+  },
+  {
+    "name": "Focus block exception list",
+    "text": "Until [end time], I am working on [deliverable]. [channel] can wait. I will interrupt this block only for [exception]. When time is up, open [next item].",
+    "keyword": ":note-block"
+  },
+  {
+    "name": "Two-minute task starter",
+    "text": "I can start [project] by [visible action]. I need [item]. At the two-minute mark I can stop after [small finish line].",
+    "keyword": ":note-start"
+  },
+  {
+    "name": "Rule-switch practice card",
+    "text": "Rule A: [first rule]. On the word [cue], switch to [second rule]. Use [sequence]. Errors before the switch: [first count]. After: [second count].",
+    "keyword": ":note-rule"
+  },
+  {
+    "name": "Screen-time swap plan",
+    "text": "When I usually open [app] after [cue], I will spend [minutes] on [alternative]. My finish line is [result]. I will check how it went on [day].",
+    "keyword": ":note-screen"
+  }
+]

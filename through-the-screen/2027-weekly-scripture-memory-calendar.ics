@@ -1,0 +1,638 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Honest Little Apps//2027 Weekly Scripture Memory//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Scripture Memory
+BEGIN:VEVENT
+UID:forged-memory-2027-1@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Scripture memory: Joshua 1:9
+DESCRIPTION:Read in context\, recall the verse\, and practise: Name one d
+ ifficult task and take its first small step.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-old-testament-stories.html#joshua-1-9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-2@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Scripture memory: Lamentations 3:23
+DESCRIPTION:Read in context\, recall the verse\, and practise: Start the 
+ morning without replaying yesterday's mistake.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#lamentations-3-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-3@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Scripture memory: Psalm 5:3
+DESCRIPTION:Read in context\, recall the verse\, and practise: Before che
+ cking your phone\, set aside one quiet minute.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-5-3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-4@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Scripture memory: Proverbs 3:5
+DESCRIPTION:Read in context\, recall the verse\, and practise: Name one d
+ ecision you can hold with open hands.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-3-5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-5@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Scripture memory: Matthew 6:33
+DESCRIPTION:Read in context\, recall the verse\, and practise: Put one li
+ fe-giving priority ahead of the day's noise.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#matthew-6-33
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-6@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Scripture memory: Psalm 119:105
+DESCRIPTION:Read in context\, recall the verse\, and practise: Choose onl
+ y the next step\, not every outcome.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-119-105
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-7@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Scripture memory: James 1:22
+DESCRIPTION:Read in context\, recall the verse\, and practise: Turn one i
+ nstruction you read into a real action.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#james-1-22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-8@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Scripture memory: Proverbs 16:9
+DESCRIPTION:Read in context\, recall the verse\, and practise: Make a pla
+ n and leave room for the unexpected.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-16-9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-9@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Scripture memory: Romans 12:2
+DESCRIPTION:Read in context\, recall the verse\, and practise: Notice one
+  habitual thought and consider a better response.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#romans-12-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-10@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Scripture memory: Psalm 90:12
+DESCRIPTION:Read in context\, recall the verse\, and practise: Set aside 
+ time for what matters most.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-90-12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-11@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Scripture memory: Matthew 7:24
+DESCRIPTION:Read in context\, recall the verse\, and practise: Keep a sma
+ ll promise nobody will notice.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#matthew-7-24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-12@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Scripture memory: Psalm 27:14
+DESCRIPTION:Read in context\, recall the verse\, and practise: Practise w
+ aiting without demanding a quick answer.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-27-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-13@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Scripture memory: John 15:5
+DESCRIPTION:Read in context\, recall the verse\, and practise: Pause to p
+ ray before solving a problem alone.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#john-15-5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-14@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Scripture memory: Proverbs 15:1
+DESCRIPTION:Read in context\, recall the verse\, and practise: Choose a g
+ entler first sentence.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-15-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-15@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Scripture memory: Proverbs 18:13
+DESCRIPTION:Read in context\, recall the verse\, and practise: Let the ot
+ her person finish speaking.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-18-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-16@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Scripture memory: Psalm 141:3
+DESCRIPTION:Read in context\, recall the verse\, and practise: Ask whethe
+ r your next words will help.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-141-3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-17@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Scripture memory: Ephesians 4:29
+DESCRIPTION:Read in context\, recall the verse\, and practise: Give speci
+ fic encouragement someone can use.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#ephesians-4-29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-18@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Scripture memory: Colossians 4:6
+DESCRIPTION:Read in context\, recall the verse\, and practise: Respond to
+  one sharp message with patience.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#colossians-4-6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-19@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Scripture memory: Matthew 5:9
+DESCRIPTION:Read in context\, recall the verse\, and practise: Find one r
+ epair you can make without winning.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#matthew-5-9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-20@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Scripture memory: Romans 12:18
+DESCRIPTION:Read in context\, recall the verse\, and practise: Take respo
+ nsibility for your part of an argument.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#romans-12-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-21@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Scripture memory: Mark 11:25
+DESCRIPTION:Read in context\, recall the verse\, and practise: Bring one 
+ unresolved grievance into prayer.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#mark-11-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-22@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Scripture memory: Philippians 2:4
+DESCRIPTION:Read in context\, recall the verse\, and practise: Ask a frie
+ nd what would actually help this week.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#philippians-2-
+ 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-23@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Scripture memory: Galatians 6:2
+DESCRIPTION:Read in context\, recall the verse\, and practise: Offer one 
+ practical task to someone carrying too much.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#galatians-6-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-24@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Scripture memory: 1 John 3:18
+DESCRIPTION:Read in context\, recall the verse\, and practise: Choose an 
+ act of kindness over a vague promise.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#1-john-3-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-25@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Scripture memory: 1 Thessalonians 5:11
+DESCRIPTION:Read in context\, recall the verse\, and practise: Send a not
+ e naming someone's good work.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#1-thessalonian
+ s-5-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-26@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Scripture memory: 1 Corinthians 16:14
+DESCRIPTION:Read in context\, recall the verse\, and practise: Ask how lo
+ ve might shape one task.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#1-corinthians-
+ 16-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-27@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Scripture memory: Psalm 46:1
+DESCRIPTION:Read in context\, recall the verse\, and practise: Name a per
+ son or place that reminds you of God's care.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-46-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-28@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Scripture memory: Psalm 56:3
+DESCRIPTION:Read in context\, recall the verse\, and practise: Name a fea
+ r honestly in prayer.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-56-3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-29@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Scripture memory: 1 Peter 5:7
+DESCRIPTION:Read in context\, recall the verse\, and practise: Write down
+  a worry and set it aside for a moment.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#1-peter-5-7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-30@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Scripture memory: Philippians 4:6
+DESCRIPTION:Read in context\, recall the verse\, and practise: Bring one 
+ concern and one thank-you into prayer.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#philippians-4-
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-31@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Scripture memory: Matthew 11:28
+DESCRIPTION:Read in context\, recall the verse\, and practise: Make a rea
+ sonable boundary around work tonight.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#matthew-11-28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-32@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Scripture memory: Mark 6:31
+DESCRIPTION:Read in context\, recall the verse\, and practise: Take a qui
+ et break without filling it with scrolling.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#mark-6-31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-33@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Scripture memory: 2 Corinthians 12:9
+DESCRIPTION:Read in context\, recall the verse\, and practise: Ask for he
+ lp with something you usually do alone.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#2-corinthians-
+ 12-9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-34@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Scripture memory: Psalm 34:18
+DESCRIPTION:Read in context\, recall the verse\, and practise: Check on a
+  grieving friend without trying to fix it.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-34-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-35@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Scripture memory: Galatians 6:9
+DESCRIPTION:Read in context\, recall the verse\, and practise: Finish one
+  overlooked responsibility.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#galatians-6-9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-36@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Scripture memory: Colossians 3:23
+DESCRIPTION:Read in context\, recall the verse\, and practise: Do an ordi
+ nary job carefully even without credit.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#colossians-3-2
+ 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-37@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Scripture memory: Micah 6:8
+DESCRIPTION:Read in context\, recall the verse\, and practise: Look for o
+ ne fair choice that matters to another person.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#micah-6-8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-38@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Scripture memory: Proverbs 16:32
+DESCRIPTION:Read in context\, recall the verse\, and practise: Pause befo
+ re reacting to one frustration.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-16-32
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-39@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Scripture memory: 1 Chronicles 16:11
+DESCRIPTION:Read in context\, recall the verse\, and practise: Return to 
+ prayer before the day's busiest part.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-old-testament-stories.html#1-chronicles-16-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-40@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Scripture memory: Proverbs 17:17
+DESCRIPTION:Read in context\, recall the verse\, and practise: Check in w
+ ith a friend facing a hard season.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-17-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-41@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Scripture memory: Ecclesiastes 4:10
+DESCRIPTION:Read in context\, recall the verse\, and practise: Ask someon
+ e where they could use practical support.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#ecclesiastes-4-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-42@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Scripture memory: Proverbs 27:17
+DESCRIPTION:Read in context\, recall the verse\, and practise: Invite a t
+ rusted friend to offer honest feedback.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-proverbs-and-prophets.html#proverbs-27-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-43@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Scripture memory: Hebrews 10:25
+DESCRIPTION:Read in context\, recall the verse\, and practise: Make space
+  for a meaningful gathering.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#hebrews-10-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-44@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Scripture memory: 2 Corinthians 9:7
+DESCRIPTION:Read in context\, recall the verse\, and practise: Choose a g
+ enerous act you can freely afford.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-new-testament-letters.html#2-corinthians-
+ 9-7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-45@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Scripture memory: Luke 16:10
+DESCRIPTION:Read in context\, recall the verse\, and practise: Keep an or
+ dinary commitment that feels small.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#luke-16-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-46@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Scripture memory: Psalm 103:2
+DESCRIPTION:Read in context\, recall the verse\, and practise: Name three
+  gifts of the past week.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-psalms.html#psalm-103-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-47@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Scripture memory: Deuteronomy 8:18
+DESCRIPTION:Read in context\, recall the verse\, and practise: Thank some
+ one who helped you with your work.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-old-testament-stories.html#deuteronomy-8-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-48@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Scripture memory: Matthew 5:16
+DESCRIPTION:Read in context\, recall the verse\, and practise: Help witho
+ ut making yourself the center.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#matthew-5-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-49@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Scripture memory: John 13:34
+DESCRIPTION:Read in context\, recall the verse\, and practise: Show love 
+ through a concrete action at home.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#john-13-34
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-50@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Scripture memory: Luke 1:38
+DESCRIPTION:Read in context\, recall the verse\, and practise: Leave room
+  for God's will in a personal plan.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#luke-1-38
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-51@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Scripture memory: Luke 2:10
+DESCRIPTION:Read in context\, recall the verse\, and practise: Invite som
+ eone who might spend the holiday alone.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#luke-2-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forged-memory-2027-52@funappsworld.github.io
+DTSTAMP:20261224T201600Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Scripture memory: John 1:14
+DESCRIPTION:Read in context\, recall the verse\, and practise: End the ye
+ ar with a prayer of gratitude for Christ.
+URL:https://funappsworld.github.io/pocket-field-tools/through-the-screen/
+ memorize-bible-verses-from-the-gospels.html#john-1-14
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
