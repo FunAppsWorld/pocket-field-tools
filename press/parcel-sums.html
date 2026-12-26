@@ -1,0 +1,52 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Parcel Sums • Free Daily Number Grid Puzzle</title><meta name=description content="Pick the numbered parcels that match every row and column total. Three free logic puzzles each day, from a 3×3 warm-up to a 5×5 challenge. No sign-up."><link rel=canonical href="https://funappsworld.github.io/pocket-field-tools/press/parcel-sums.html"><meta property="og:title" content="Parcel Sums • Can you balance every row?"><meta property="og:image" content="https://honest-practice-tools.rubberducked.chatgpt.site/release-assets/cognilo-2026-12-24-icon.webp"><meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/press/parcel-sums.html"><link rel=icon href="https://honest-practice-tools.rubberducked.chatgpt.site/release-assets/cognilo-2026-12-24-icon.webp"><style>
+*{box-sizing:border-box}body{margin:auto;padding:20px 16px 50px;max-width:550px;background:#fff7e9;color:#112f2b;font:16px/1.42 system-ui}header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:7px}header{font-size:12px;font-weight:800;letter-spacing:.09em}h1{letter-spacing:-.07em;font-size:clamp(40px,10vw,56px);line-height:1;margin:22px 0 10px}i{display:inline-block;width:22px;height:22px;border-radius:6px;background:#3baefa;box-shadow:13px 6px #ff96bd,26px 0 #c3df28;margin-right:32px;transform:rotate(-8deg)}p{margin:10px 0 16px}button,a{font:inherit;font-weight:750;color:inherit;cursor:pointer}button{border:0;border-radius:13px;background:#f1e5d5;min-height:42px;padding:7px 10px;touch-action:manipulation}nav button{flex:1;font-size:14px}nav button[aria-current=true]{background:#122f2a;color:#fff}#board{display:grid;gap:clamp(5px,1.5vw,9px);margin:15px auto;padding:12px;background:#fffef8;border-radius:24px;border:1px solid #eadbca;box-shadow:0 5px #eadbca;max-width:428px}#board>*{display:grid;place-items:center;aspect-ratio:1;min-width:0;font-variant-numeric:tabular-nums;padding:0}#board button{font-weight:850;font-size:clamp(19px,6vw,29px);background:#f4edde;box-shadow:inset 0 -4px #0001;position:relative;transition:transform .12s}#board button[aria-pressed=true]{background:var(--tile);transform:translateY(2px);outline:2px solid #142d2a}#board button[aria-pressed=true]:before{content:'✓';font-size:11px;position:absolute;top:1px;left:5px}#board b{font-size:clamp(12px,3vw,16px);border-radius:12px;line-height:1.1}b span{font-size:11px;font-weight:550}.ok{background:#dcf397}.over{background:#ffd1d4;color:#811a29}#msg{font-weight:750;margin:14px 0}.gold{background:#ffc230}aside{border-top:2px solid #e6dccb;margin-top:22px;padding-top:18px;display:flow-root}aside img{width:94px;border-radius:13px;float:right;margin-left:16px}small{font-weight:750}details{margin:16px 0}summary{cursor:pointer;font-weight:700}a{ text-underline-offset:3px}button:focus-visible{outline:3px dashed #2b4499!important}@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style>
+<header><span><i></i> DAILY LOGIC</span><time></time></header><h1>Parcel Sums</h1><p>Tap parcels to hit the target at the end of <strong>every row and column.</strong> Tap again to unpack.</p><nav aria-label="Board size"></nav><div id=board></div><div id=msg role=status></div><div class=line><button id=reset>Reset</button><button id=hint>Show a hint</button><button id=share class=gold>Share</button></div>
+<details><summary>How do I start?</summary><p>The bold number is your target. The small number shows how much you’ve packed. Start with a low target. If a row needs 4 and holds 2, 4 and 7, only the 4 fits. That parcel also counts toward its column.</p><p>Each board has one solution. All three change at midnight UTC. Progress stays in this browser when storage is available.</p></details>
+<aside><img src="https://honest-practice-tools.rubberducked.chatgpt.site/release-assets/cognilo-2026-12-24-1.webp" alt="Cognilo Daily Mosaic on iPhone"><small>FROM THE MAKERS OF COGNILO</small><p>Prefer a mix of puzzles? Complete five to reveal a picture in Cognilo. Eight games are free. Pro is optional.</p><a href="https://apps.apple.com/us/app/id6808798253?pt=129123876&amp;ct=cgParcelUS&amp;mt=8">Get Cognilo on iPhone or iPad ↗</a> · <a href="https://apps.apple.com/ca/app/id6808798253?pt=129123876&amp;ct=cgParcelCA&amp;mt=8">Canada</a></aside><p><a href="missing-number-puzzles.html">Try five missing number puzzles</a></p><small>Honest Little Apps · Independent web game</small>
+<script>
+function puzzle(seed,n){
+ let x=seed>>>0;
+ function rand(m){x=(Math.imul(1664525,x)+1013904223)>>>0;return Math.floor(x/4294967296*m)}
+ const ids=Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((t,v)=>t+v,0);
+ for(let attempt=0;attempt<500;attempt++){
+ let values=ids.map(()=>ids.map(()=>1+rand(9))),answer=ids.map(()=>1+rand((1<<n)-2));
+ if(ids.some(c=>answer.every(row=>row&(1<<c))||answer.every(row=>!(row&(1<<c)))))continue;
+ let rows=ids.map(r=>sum(values[r].filter((_,c)=>answer[r]&(1<<c)))),cols=ids.map(c=>sum(ids.map(r=>answer[r]&(1<<c)?values[r][c]:0)));
+ let ways=rows.map((goal,r)=>Array.from({length:1<<n},(_,m)=>m).filter(m=>sum(values[r].filter((_,c)=>m&(1<<c)))===goal));
+ if(ways.filter(a=>a.length>1).length<n-2)continue;
+ let solutions=0;
+ function search(r,left){if(solutions>1)return;if(r===n){if(left.every(v=>!v))solutions++;return}
+ for(let m of ways[r]){let next=left.map((v,c)=>v-((m&(1<<c))?values[r][c]:0));if(next.every(v=>v>=0))search(r+1,next)}}
+ search(0,cols);if(solutions===1)return {values,answer,rows,cols,ids,sum}
+ }
+ return puzzle(seed+111,n)
+}
+const $=s=>document.querySelector(s),day=Math.floor(Date.now()/86400000),key='parcel-v1-'+day;
+$('time').textContent=new Date(day*86400000).toISOString().slice(0,10)+' UTC';
+let state={},n=3;
+try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}
+function draw(size){
+ n=size;let {values,rows,cols,answer,ids,sum}=puzzle(day*37+n,n);
+ let s=state[n]??={p:ids.map(()=>0),h:0,m:0};let board=$('#board'),nav=$('nav');
+ nav.replaceChildren();board.replaceChildren();board.style.gridTemplateColumns='repeat('+(n+1)+',minmax(0,1fr))';
+ function button(parent,label,act){let el=document.createElement('button');el.textContent=label;el.onclick=act;parent.append(el);return el}
+ for(let z of [3,4,5])button(nav,z+' × '+z,()=>draw(z)).setAttribute('aria-current',z===n);
+ let tiles=[],totals=[],won=false;
+ function total(){let el=document.createElement('b');totals.push(el);board.append(el)}
+ for(let r of ids){for(let c of ids){let el=button(board,values[r][c],()=>{if(won)return;s.p[r]^=1<<c;s.m++;paint()});el.style.setProperty('--tile',['#ff98bf','#4bb7ff','#c5df2c','#ffbf37'][(r+2*c)%4]);el.setAttribute('aria-label','Row '+(r+1)+', column '+(c+1)+', '+values[r][c]);tiles.push(el)}total()}
+ ids.forEach(total);let last=document.createElement('b');last.textContent='Σ';board.append(last);
+ function paint(){
+ let good=0;let count=ids.map(r=>sum(values[r].filter((_,c)=>s.p[r]&(1<<c)))).concat(ids.map(c=>sum(ids.map(r=>s.p[r]&(1<<c)?values[r][c]:0))));
+ totals.forEach((el,j)=>{let goal=rows.concat(cols)[j],v=count[j];el.innerHTML=goal+'<span>'+(v===goal?'✓ ':v>goal?'+ ':'')+v+'</span>';el.className=v===goal?'ok':v>goal?'over':'';if(v===goal)good++});
+ tiles.forEach((el,j)=>el.setAttribute('aria-pressed',!!(s.p[Math.floor(j/n)]&(1<<(j%n)))));
+ won=good===2*n;$('#msg').textContent=won?'Packed! '+s.m+' taps · '+s.h+' hints. '+(n<5?'Try the next size.':'See you tomorrow.') : good+' of '+2*n+' targets matched';
+ $('#hint').disabled=won;$('#share').textContent=won?'Share result':'Share';
+ try{localStorage.setItem(key,JSON.stringify(state))}catch{}
+ }
+ $('#reset').onclick=()=>{s.p.fill(0);s.m=s.h=0;paint()};
+ $('#hint').onclick=()=>{for(let r of ids)for(let c of ids)if((answer[r]^s.p[r])&(1<<c)){s.h++;paint();$('#msg').textContent=(answer[r]&(1<<c)?'Pack':'Remove')+' the '+values[r][c]+' in row '+(r+1)+', column '+(c+1)+'.';return}};
+ $('#share').onclick=async()=>{let text='Parcel Sums '+$('time').textContent+' · '+n+'×'+n+' · '+(won?s.m+' taps, '+s.h+' hints':'Can you balance every row?')+' https://funappsworld.github.io/pocket-field-tools/press/parcel-sums.html#'+n;try{await navigator.clipboard.writeText(text);$('#share').textContent='Copied'}catch{prompt('Copy challenge',text)}};
+ paint()
+}
+draw([4,5].includes(+location.hash.slice(1))?+location.hash.slice(1):3)
+</script></html>
