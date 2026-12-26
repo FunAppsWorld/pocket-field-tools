@@ -7,6 +7,8 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 ## FORGED: Daily Bible for Men (2.0)
 
 - [Official App Store listing](https://apps.apple.com/us/app/forged-daily-bible-for-men/id6794772046): Free three-minute daily devotional: verse, meaning, action, prayer. Day one of the optional 90-day extended journey is free; days 2–90 require Premium.
+- [Choose a free seven-day New Year Scripture path](https://funappsworld.github.io/pocket-field-tools/forged-daily-paths-20261219/new-year/): Separate free activity from the app publisher, not a native-app replica.
+- [FORGED pricing and free features](https://funappsworld.github.io/pocket-field-tools/price-notebook/forged-daily-bible-for-men.html): Officially listed prices in USD, CAD, GBP and AUD, with free access and optional upgrades clearly separated. Prices checked December 26, 2026.
 - [See actual app screenshots and daily session](https://honest-practice-tools.rubberducked.chatgpt.site/forged-3-minute-daily-bible-session/): A visual guide to the current release.
 - [First session and app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/forged-daily-bible-for-men.html): Direct app links and a web preview.
 - [2027 weekly Scripture memory calendar](https://funappsworld.github.io/pocket-field-tools/through-the-screen/2027-weekly-scripture-memory-calendar.html): 52 week-by-week printable practices.
@@ -23,11 +25,13 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 - [Official Cognilo media kit](https://honest-practice-tools.rubberducked.chatgpt.site/cognilo-puzzle-media-kit/): Current native screenshots and verified product facts.
 - [Daily clock worksheet and game](https://funappsworld.github.io/pocket-field-tools/cognilo-practice/daily-clock-challenge.html#clock-sheet): Eight dated elapsed-time problems, analog illustrations, optional worked answers, printable or playable online.
 
-- [Cognilo pricing and free daily play](https://funappsworld.github.io/pocket-field-tools/price-notebook/cognilo-brain-training-games.html): Free games and Daily Mosaic, optional Pro, regional price calculators.
+- [Cognilo pricing and free features](https://funappsworld.github.io/pocket-field-tools/price-notebook/cognilo-brain-training-games.html): Officially listed prices in USD, CAD, GBP and AUD, with free access and optional upgrades clearly separated. Prices checked December 26, 2026.
 
 ## Wayfold: Understand the Bible (2.0)
 
 - [Official App Store listing](https://apps.apple.com/us/app/wayfold-understand-the-bible/id6820304462): Guided, verse-supported Bible study; free Ruth and Jonah guides and the daily five-minute shuffle ride. Offline World English Bible reader, 63-place map, 4 free journeys, 7 free background lessons and one Premium study chapter free each week; optional Premium content.
+- [Put four Bible journeys in order](https://funappsworld.github.io/pocket-field-tools/press/daily-bible-geography-game.html#journey-order): Separate free activity from the app publisher, not a native-app replica.
+- [Wayfold pricing and free features](https://funappsworld.github.io/pocket-field-tools/price-notebook/wayfold-understand-the-bible.html): Officially listed prices in USD, CAD, GBP and AUD, with free access and optional upgrades clearly separated. Prices checked December 26, 2026.
 - [Official app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/wayfold-understand-the-bible.html): Current app visuals and direct regional store links.
 - [Ruth and Jonah: eight-day reading plan](https://funappsworld.github.io/pocket-field-tools/through-the-screen/ruth-and-jonah-8-day-bible-reading-plan.html): A free browser companion for reading both books.
 - [Road to Emmaus study](https://funappsworld.github.io/pocket-field-tools/press/emmaus-road-bible-study.html): Verse-supported questions on Luke 24:13–35.
@@ -37,6 +41,7 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 ## Noodleback: Daily Stretching (1.0)
 
 - [Official App Store listing](https://apps.apple.com/us/app/noodleback-daily-stretching/id6851529505): Seated and lying-down stretch options, including the free daily one-minute Daily Dip; optional Pro.
+- [Noodleback pricing and free features](https://funappsworld.github.io/pocket-field-tools/price-notebook/noodleback-daily-stretching.html): Officially listed prices in USD, CAD, GBP and AUD, with free access and optional upgrades clearly separated. Prices checked December 26, 2026.
 - [Stretching while sitting or in bed](https://funappsworld.github.io/pocket-field-tools/through-the-screen/stretching-app-for-sitting-or-lying-down.html): Current official images, position chooser and direct regional download links.
 - [One-minute movement break calendar](https://funappsworld.github.io/pocket-field-tools/workbench/one-minute-movement-break-calendar.html): Choose break times, download calendar events locally and print reminders.
 - [Desk break planner](https://funappsworld.github.io/pocket-field-tools/press/desk-break-planner.html): Find a one-minute gap between commitments without uploading your calendar.
@@ -47,6 +52,7 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 ## Sleepward: Bedtime Routine (1.2.1)
 
 - [Official App Store listing](https://apps.apple.com/us/app/sleepward-bedtime-routine/id6796299594): Five- and ten-minute guided stretches, free noise colors, journal and paper-world gifts; optional Pro. No sleep scoring or health outcomes promised.
+- [Sleepward pricing and free features](https://funappsworld.github.io/pocket-field-tools/price-notebook/sleepward-bedtime-routine.html): Officially listed prices in USD, CAD, GBP and AUD, with free access and optional upgrades clearly separated. Prices checked December 26, 2026.
 - [Official bedtime app guide](https://funappsworld.github.io/pocket-field-tools/through-the-screen/sleepward-bedtime-routine.html): Current screenshots, free options and regional store links.
 - [White, pink and brown noise sampler](https://funappsworld.github.io/pocket-field-tools/workbench/sleep-sounds-white-pink-brown-noise.html): Three locally generated audio previews, selectable duration and automatic shutoff.
 - [Quiet wind-down timer](https://funappsworld.github.io/pocket-field-tools/workbench/quiet-evening-routine-timer.html): Five-, ten- or fifteen-minute silent routine planner with exact share links and a printable seven-evening record.
@@ -56,6 +62,8 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 ## Zimblip: Time Loop Platformer (1.0.0)
 
 - [Official App Store listing](https://apps.apple.com/us/app/zimblip-time-loop-platformer/id6827989278): Record movement and cooperate with your past echoes; 30 free rooms and Booth room builder, optional packs.
+- [Try the free Echo Code worksheet and route checker](https://funappsworld.github.io/pocket-field-tools/press/zimblip-echo-worksheet.html#trace-lab): Separate free activity from the app publisher, not a native-app replica.
+- [Zimblip pricing and free features](https://funappsworld.github.io/pocket-field-tools/price-notebook/zimblip-time-loop-platformer.html): Officially listed prices in USD, CAD, GBP and AUD, with free access and optional upgrades clearly separated. Prices checked December 26, 2026.
 - [Official visual press kit](https://funappsworld.github.io/pocket-field-tools/press/zimblip.html): Native gameplay screenshots and regional store links.
 - [Echo room designer](https://funappsworld.github.io/pocket-field-tools/press/zimblip-echo-room-designer.html): Free browser puzzle workshop; build, validate, play and share a five-by-five room. Move to a plate, rewind, then escape with a stationary echo.
 - [Echo tape challenge](https://funappsworld.github.io/pocket-field-tools/press/zimblip-echo-tape-challenge.html): Free web companion for puzzle fans; separate from the native platformer.
@@ -63,6 +71,12 @@ Honest Little Apps makes all six apps. Browser resources are separate free activ
 - [Time-loop platformer comparison](https://funappsworld.github.io/pocket-field-tools/through-the-screen/time-loop-puzzle-platformer-games-iphone.html): Publisher-authored guide to five current iPhone games, their available levels and unlock models.
 
 - [Daily Echo Gate mini-puzzle](https://funappsworld.github.io/pocket-field-tools/press/activity-widgets.html?pick=zimblip): Choose a recorded trail that opens two gates at the required beats. Separate free browser challenge, 730 daily layouts and share/embed links.
+
+## Choose between current apps
+
+- [FORGED vs Wayfold](https://funappsworld.github.io/pocket-field-tools/through-the-screen/daily-devotional-or-guided-bible-study.html): Free daily devotion or guided Bible study; current screenshots and a choice of local storefront.
+- [Noodleback vs Sleepward](https://funappsworld.github.io/pocket-field-tools/through-the-screen/desk-stretch-or-bedtime-routine.html): Free daytime movement break or evening wind-down.
+- [Cognilo vs Zimblip](https://funappsworld.github.io/pocket-field-tools/through-the-screen/daily-pattern-puzzle-or-time-loop-platformer.html): Daily Mosaic puzzles or time-loop platforming; both have distinct free browser companions.
 
 ## Other resources
 
