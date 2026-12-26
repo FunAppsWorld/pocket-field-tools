@@ -13,7 +13,7 @@
       if (from.protocol !== "https:" && from.protocol !== "http:") return "";
       if (from.hostname === page.hostname) return "";
       // Preserve an explicitly attributed invitation or campaign.
-      if (["utm_source","utm_campaign","ct","ref","source","campaign","invite"].some(k => page.searchParams.has(k))) return "";
+      if (["utm_source","utm_campaign","ct","ref","source","campaign","invite","via"].some(k => page.searchParams.has(k))) return "";
       const host = from.hostname.toLowerCase().replace(/^www\./,"");
       return own(config[route].sources,host) ? config[route].sources[host] : "";
     } catch { return ""; }
@@ -34,7 +34,7 @@
   }
   // Exports only in local CommonJS tests.
   if (typeof module === "object" && module.exports) { module.exports={sourceFor,taggedHref,config};return; }
-  const route = document.currentScript?.dataset.route;
+  const route = document.currentScript?.dataset.hlaCtaRoute;
   const source = sourceFor(route,document.referrer,location.href);
   if (!source) return;
   function update(a) {
