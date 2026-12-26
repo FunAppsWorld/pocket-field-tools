@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "coordination/indexnow-four-app-activities-20261225.txt"
       - "coordination/indexnow-forged-ride-home-20261222.txt"
       - "coordination/indexnow-forged-charades-20261220.txt"
       - "coordination/indexnow-forged-huddle-search-20261220.txt"
@@ -431,6 +432,7 @@ jobs:
               if len(planned) != 236: raise ValueError("Incomplete prayer finder release")
               focus_changes.update(planned)
           exact_batches = {
+              "coordination/indexnow-four-app-activities-20261225.txt": set(["press/devotions-for-men-after-work.html","press/missing-number-puzzles.html","press/desk-break-planner.html","press/emmaus-road-bible-study.html","press/parcel-sums.html","game-day/pregame-team-prayer.html","acts-map/philippi-in-acts.html","workbench/one-minute-movement-break-calendar.html","cognilo-practice/elapsed-time-mental-math.html","men-of-the-bible/index.html"]),
               "coordination/indexnow-forged-ride-home-20261222.txt": set(["game-day/pregame-team-prayer.html","game-day/sports-dad-drive-home.html","game-day/soccer-bench.html","game-day/basketball-free-throws.html","game-day/referee-postgame.html","game-day/baseball-after-error.html","game-day/team-prayer-after-a-loss.html","game-day/coaches-prayer-before-a-game.html","game-day/team-captain.html","game-day/prayer-for-team-building.html","game-day/hockey-line-change.html","game-day/volleyball-serve-receive.html","game-day/football-coach-halftime.html","game-day/hosts.html","game-day/index.html"]),
               "coordination/indexnow-forged-charades-20261220.txt": set(["bible-charades/genesis-and-moses.html","bible-word-search/origins.html","bible-charades/old-testament.html","bible-word-search/old.html","bible-charades/matthew-and-mark.html","bible-word-search/mattmark.html","bible-charades/luke-and-john.html","bible-word-search/lukejohn.html","bible-charades/acts.html","bible-word-search/acts.html","bible-charades/index.html","through-the-screen/forged-first-ten-minutes.html","index.html","bible-rebus/index.html","men-of-the-bible/index.html","bible-rebus/printable-bible-rebus-puzzles.html"]),
               "coordination/indexnow-forged-huddle-search-20261220.txt": set(["game-day/prayer-for-team-building.html","game-day/prayer-before-a-game-for-nerves.html","game-day/coaches-prayer-before-a-game.html","game-day/team-prayer-after-a-loss.html","bible-rebus/printable-bible-rebus-puzzles.html","game-day/pregame-team-prayer.html","game-day/index.html","bible-rebus/index.html","men-of-the-bible/index.html","through-the-screen/forged-first-ten-minutes.html","index.html"]),
