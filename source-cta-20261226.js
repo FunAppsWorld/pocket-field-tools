@@ -23,8 +23,9 @@
     try {
       const url = new URL(href);
       if (url.protocol !== "https:" || url.hostname !== "apps.apple.com" || url.port || url.username || url.password) return href;
-      const match = url.pathname.match(/^\/(?:(us|ca|gb|au)\/)?app\/(?:[^/]+\/)?id(\d+)\/?$/);
+      const match = url.pathname.match(/^\/(?:(us|ca|gb|au|ie|nz|sg|za|in|ph|hk|my)\/)?app\/(?:[^/]+\/)?id(\d+)\/?$/);
       if (!match || !own(config[route].apps,match[2])) return href;
+      if (match[1] && !['us','ca','gb','au'].includes(match[1]) && route !== 'wayfoldGeo') return href;
       const app = config[route].apps[match[2]];
       if (url.searchParams.getAll("ct").length !== 1 || url.searchParams.get("pt")!=="129123876" || url.searchParams.get("mt")!=="8") return href;
       if (!app.tags.includes(url.searchParams.get("ct"))) return href;
