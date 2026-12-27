@@ -13,7 +13,12 @@ const directoryLane=()=>{if(standalone)return '';
  }
  return ''
 };
-const sourceLane=fromBox?'vgb':directoryLane()||lane;
+function observedSearchLane(standalone, embedded, via, param, referrer){
+ if(standalone||embedded||via)return '';
+ try{const u=new URL(referrer);if(u.protocol==='https:'){const host=u.hostname.replace(/^www\./,'');if(host==='wordleverse.net')return 'wordleverse';if(/^(google\.(com|ca|co\.uk|com\.au|co\.nz|ie|co\.in))$/.test(host))return 'google';if(host==='bing.com')return 'bing';}}catch{}
+ return param.getAll('utm_source').length===1&&param.get('utm_source')==='wordleverse.net'?'wordleverse-tag':'';
+}
+const sourceLane=fromBox?'vgb':directoryLane()||observedSearchLane(standalone,window.top!==window.self,via,param,document.referrer)||lane;
 const dlesReferral=!standalone&&window.top===window.self&&/^https:\/\/(www\.)?dles\.today\//i.test(document.referrer);
 function versePreviewEntry(standalone, embedded, source){
  if(standalone||embedded)return '';
