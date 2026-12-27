@@ -4,12 +4,16 @@
  */
 (function () {
   "use strict";
-  const config = {"wayfoldGeo":{"sources":{"dles.today":"DlesToday","playlin.io":"Playlin","sameroundgames.com":"SameRound"},"apps":{"6820304462":{"prefix":"wf","tags":["wfDailyGeo25","wfGeoFinish26"]}}},"zimblipTape":{"sources":{"boredbubble.com":"BoredBubble","browsergamesdaily.org":"BrowserGamesDaily","webscult.tech":"Endless","gggames.cc":"GGGames","promptforgekits.com":"PromptForgeKits","murdercartel.com":"MurderCartel","geeksandgrounds.com":"GeeksGrounds"},"apps":{"6827989278":{"prefix":"zb","tags":["zbTape25US","zbTape25CA","zbTape25GB","zbTape25AU"]}}},"zimblipSheet":{"sources":{"sharely.awpge.com":"Sharely","freesourceedu.com":"FreeSource"},"apps":{"6827989278":{"prefix":"zb","tags":["zbEchoCode25US","zbEchoCode25CA","zbEchoCode25GB","zbEchoCode25AU"]}}},"breakCalendar":{"sources":{"kis.tools":"KisTools","freenosignup.com":"FreeNoSignup","moderemote.com":"ModeRemote"},"apps":{"6851529505":{"prefix":"nb","tags":["nbBreakCal25US","nbBreakCal25CA","nbBreakCal25GB","nbBreakCal25AU","nbCalendarFinish26"]},"6796299594":{"prefix":"sw","tags":["swBreakCal25US","swBreakCal25CA","swBreakCal25GB","swBreakCal25AU"]}}},"deskTimer":{"sources":{"pithmark.com":"Pithmark"},"apps":{"6851529505":{"prefix":"nb","tags":["nbWorkBreak26","nbWorkBreakFinish26"]}}},"noodlebackPress":{"sources":{"diflowrin.com":"Diflowrin"},"apps":{"6851529505":{"prefix":"nb","tags":["nbPressUS","nbPressCA","nbPressGB","nbPressAU"]}}},"quietTimer":{"sources":{"culturehealthandwellbeing.org.uk":"CHWA","altftool.com":"AltFDetour"},"apps":{"6796299594":{"prefix":"sw","tags":["swQuietFinish25US","swQuietFinish25CA","swQuietFinish25GB","swQuietFinish25AU","swQuietTimer25US","swQuietTimer25CA","swQuietTimer25GB","swQuietTimer25AU"]}}},"forgedLock":{"sources":{"nanolobster.com":"NanoLobster"},"apps":{"6794772046":{"prefix":"fg","tags":["fgLockPlay"]}}},"cogniloCheckout":{"sources":{"techtools.cz":"TechTools","lorikroo.com":"LorikRoo","publictools.live":"PublicTools","thefreetoolsdirectory.com":"FreeToolsDir","teacherresourcehaven.com":"TeacherHaven"},"apps":{"6808798253":{"prefix":"cg","tags":["cgCheckoutUS","cgCheckoutCA","cgCheckoutGB","cgCheckoutAU"]}}},"cogniloTile":{"sources":{"raidcade.games":"Raidcade","mydailydle.com":"MyDailyDle","redfoolsstudio.com":"RedFools","dlegameshub.com":"DleGamesHub"},"apps":{"6808798253":{"prefix":"cg","tags":["cgTileCodeUS","cgTileCodeCA","cgTileCodeGB","cgTileCodeAU"]}}}};
+  const config = {"wayfoldGeo":{"sources":{"dles.today":"DlesToday","playlin.io":"Playlin","sameroundgames.com":"SameRound"},"apps":{"6820304462":{"prefix":"wf","tags":["wfDailyGeo25","wfGeoFinish26"]}}},"zimblipTape":{"sources":{"boredbubble.com":"BoredBubble","browsergamesdaily.org":"BrowserGamesDaily","webscult.tech":"Endless","gggames.cc":"GGGames","promptforgekits.com":"PromptForgeKits","murdercartel.com":"MurderCartel","geeksandgrounds.com":"GeeksGrounds","vibegamer.io":"VibeGamer"},"apps":{"6827989278":{"prefix":"zb","tags":["zbTape25US","zbTape25CA","zbTape25GB","zbTape25AU"]}}},"zimblipSheet":{"sources":{"sharely.awpge.com":"Sharely","freesourceedu.com":"FreeSource"},"apps":{"6827989278":{"prefix":"zb","tags":["zbEchoCode25US","zbEchoCode25CA","zbEchoCode25GB","zbEchoCode25AU"]}}},"breakCalendar":{"sources":{"kis.tools":"KisTools","freenosignup.com":"FreeNoSignup","moderemote.com":"ModeRemote"},"apps":{"6851529505":{"prefix":"nb","tags":["nbBreakCal25US","nbBreakCal25CA","nbBreakCal25GB","nbBreakCal25AU","nbCalendarFinish26"]},"6796299594":{"prefix":"sw","tags":["swBreakCal25US","swBreakCal25CA","swBreakCal25GB","swBreakCal25AU"]}}},"deskTimer":{"sources":{"pithmark.com":"Pithmark"},"apps":{"6851529505":{"prefix":"nb","tags":["nbWorkBreak26","nbWorkBreakFinish26"]}}},"noodlebackPress":{"sources":{"diflowrin.com":"Diflowrin"},"apps":{"6851529505":{"prefix":"nb","tags":["nbPressUS","nbPressCA","nbPressGB","nbPressAU"]}}},"quietTimer":{"sources":{"culturehealthandwellbeing.org.uk":"CHWA","altftool.com":"AltFDetour"},"apps":{"6796299594":{"prefix":"sw","tags":["swQuietFinish25US","swQuietFinish25CA","swQuietFinish25GB","swQuietFinish25AU","swQuietTimer25US","swQuietTimer25CA","swQuietTimer25GB","swQuietTimer25AU"]}}},"forgedLock":{"sources":{"nanolobster.com":"NanoLobster"},"apps":{"6794772046":{"prefix":"fg","tags":["fgLockPlay"]}}},"cogniloCheckout":{"sources":{"techtools.cz":"TechTools","lorikroo.com":"LorikRoo","publictools.live":"PublicTools","thefreetoolsdirectory.com":"FreeToolsDir","teacherresourcehaven.com":"TeacherHaven"},"apps":{"6808798253":{"prefix":"cg","tags":["cgCheckoutUS","cgCheckoutCA","cgCheckoutGB","cgCheckoutAU"]}}},"cogniloTile":{"sources":{"raidcade.games":"Raidcade","mydailydle.com":"MyDailyDle","redfoolsstudio.com":"RedFools","dlegameshub.com":"DleGamesHub"},"apps":{"6808798253":{"prefix":"cg","tags":["cgTileCodeUS","cgTileCodeCA","cgTileCodeGB","cgTileCodeAU"]}}}};
   const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
   function sourceFor(route, referrer, landing) {
-    if (!own(config, route) || !referrer) return "";
+    if (!own(config, route)) return "";
     try {
-      const from = new URL(referrer), page = new URL(landing);
+      const page = new URL(landing), from = referrer ? new URL(referrer) : null;
+      // VibeGamer’s verified public Start Game link appends these two literal parameters.
+      // Keep share, score, QR and any other campaign parameters untouched.
+      if (route === "zimblipTape" && page.protocol === "https:" && page.hostname === "funappsworld.github.io" && page.pathname === "/pocket-field-tools/press/zimblip-echo-tape-challenge.html" && [...page.searchParams.keys()].length === 2 && page.searchParams.getAll("utm_source").length === 1 && page.searchParams.get("utm_source") === "vibegamer.io" && page.searchParams.getAll("utm_medium").length === 1 && page.searchParams.get("utm_medium") === "referral" && (!from || (["https:","http:"].includes(from.protocol) && from.hostname.toLowerCase().replace(/^www\./,"") === "vibegamer.io"))) return "VibeGamer";
+      if (!from) return "";
       if (from.protocol !== "https:" && from.protocol !== "http:") return "";
       if (from.hostname === page.hostname) return "";
       // Preserve an explicitly attributed invitation or campaign.
@@ -23,12 +27,15 @@
     try {
       const url = new URL(href);
       if (url.protocol !== "https:" || url.hostname !== "apps.apple.com" || url.port || url.username || url.password) return href;
-      const match = url.pathname.match(/^\/(?:(us|ca|gb|au|ie|nz|sg|za|in|ph|hk|my)\/)?app\/(?:[^/]+\/)?id(\d+)\/?$/);
+      const match = url.pathname.match(/^\/(?:(us|ca|gb|au|ie|nz|sg|za|in|ph|hk|my|jp|kr)\/)?app\/(?:[^/]+\/)?id(\d+)\/?$/);
       if (!match || !own(config[route].apps,match[2])) return href;
-      if (match[1] && !['us','ca','gb','au'].includes(match[1]) && route !== 'wayfoldGeo') return href;
+      const vibe = route === 'zimblipTape' && source === 'VibeGamer';
+      if (match[1] && !['us','ca','gb','au'].includes(match[1]) && route !== 'wayfoldGeo' && !vibe) return href;
+      if (route === 'wayfoldGeo' && ['jp','kr'].includes(match[1])) return href;
       const app = config[route].apps[match[2]];
       if (url.searchParams.getAll("ct").length !== 1 || url.searchParams.get("pt")!=="129123876" || url.searchParams.get("mt")!=="8") return href;
-      if (!app.tags.includes(url.searchParams.get("ct"))) return href;
+      const ct=url.searchParams.get("ct");
+      if (!app.tags.includes(ct) && !(vibe && ["zbTapeDaily27","zbAsiaTape27"].includes(ct))) return href;
       url.searchParams.set("ct", app.prefix + source + "26");
       return url.href;
     } catch { return href; }
