@@ -5,6 +5,23 @@ let seed=day*71+17,rand=()=>((seed=seed*16807%2147483647)/2147483647);
 function mix(list){let a=list.slice();for(let k=a.length-1;k>0;k--){let i=Math.floor(rand()*(k+1));[a[k],a[i]]=[a[i],a[k]]}return a}
 const round=one?[cities[one-1]]:mix(cities).slice(0,3),date=new Date(day*86400000).toISOString().slice(0,10);
 let n=0,marks=[],active=true;
+const optionalRegions=[['ie','Ireland'],['nz','New Zealand'],['sg','Singapore'],['za','South Africa'],['in','India'],['ph','Philippines'],['hk','Hong Kong'],['my','Malaysia']];
+function wayfoldURL(region,tag){const u=new URL('https://apps.apple.com/'+region+'/app/wayfold-understand-the-bible/id6820304462');u.searchParams.set('pt','129123876');u.searchParams.set('ct',tag);u.searchParams.set('mt','8');return u.href}
+function tagWayfoldFinish(href){try{const u=new URL(href);if(u.protocol==='https:'&&u.hostname==='apps.apple.com'&&u.pathname.endsWith('/id6820304462')&&u.searchParams.get('pt')==='129123876'&&u.searchParams.get('mt')==='8'){u.searchParams.set('ct','wfActsFinish27');return u.href}}catch{}return href}
+function placeInvite(city,dayValue){const u=new URL(root+city.slug);u.searchParams.set('via','friend');u.searchParams.set('day',String(dayValue));return 'Can you put '+city.city+' on the map? Try the same Acts '+city.ref+' field study. '+u.href}
+const wayfold=$('wayfold-acts-map');
+function addWayfoldChoices(){
+ if(!wayfold||wayfold.querySelector('.wf-extra-regions'))return;
+ const old=wayfold.querySelector('[aria-label="Choose your App Store country"]');if(!old)return;
+ const menu=document.createElement('details');menu.className='wf-extra-regions';menu.style.margin='8px 0 12px';
+ const summary=document.createElement('summary');summary.textContent='More App Store countries';summary.style.cursor='pointer';menu.append(summary);
+ const list=document.createElement('div');list.setAttribute('aria-label','Eight additional App Store countries');
+ for(const [code,label] of optionalRegions){const a=document.createElement('a');a.className='wf-map-store';a.href=wayfoldURL(code,'wfActsMapMore27');a.textContent=label+' ↗';a.style.minHeight='44px';list.append(a)}
+ menu.append(list);old.after(menu)
+}
+function showWayfoldAfterFinish(){if(!wayfold)return;for(const a of wayfold.querySelectorAll('a[href*="apps.apple.com"]'))a.href=tagWayfoldFinish(a.href);$('finish').after(wayfold)}
+addWayfoldChoices();
+
 function distance(a,b){let rad=Math.PI/180;return Math.round(12742*Math.asin(Math.sqrt(Math.sin((a.lat-b.lat)*rad/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin((a.lon-b.lon)*rad/2)**2)))}
 function track(stage){for(let a of document.querySelectorAll('[data-store]')){let u=new URL(a.href);u.searchParams.set('ct','fgActs'+(a.dataset.stage||stage)+suffix);a.href=u.href}}
 function copy(b,t){if(!$(b))return;$(b).onclick=async()=>{let box=$(t);box.select();try{await navigator.clipboard.writeText(box.value);$(b).textContent='Copied'}catch{$(b).textContent='Select text and copy'}}}
@@ -47,8 +64,8 @@ function draw(){
  $('prompt').textContent=target.act;$('more').href=one?'#story':target.slug+'?via='+(['quiz','dlestoday','mapcard'].includes(via)?via:'daily')+'#story';$('more').textContent='Read the story behind '+target.city+' →';$('answer').hidden=false;
  if(n+1<round.length){$('next').hidden=false}else{
  $('finish').hidden=false;$('score').textContent=marks.filter(m=>m==='●').length+' / '+marks.length+'   '+marks.join(' ');
- $('scorelink').value=(one?target.hook+'. Can you put '+target.city+' on the map? '+root+target.slug+'?via=friend':'Acts Bearings · '+date+' · '+marks.join(' ')+'  Can you find the same three cities? '+root+'index.html?via=friend&day='+day);
- $('finish').after($('app'));if($('map-scan'))$('map-scan').hidden=false;track(one?'Place'+one:'Finish')}
+ $('scorelink').value=(one?placeInvite(target,day):'Acts Bearings · '+date+' · '+marks.join(' ')+'  Can you find the same three cities? '+root+'index.html?via=friend&day='+day);
+ $('finish').after($('app'));showWayfoldAfterFinish();if($('map-scan'))$('map-scan').hidden=false;track(one?'Place'+one:'Finish')}
  $('answer').focus({preventScroll:true});$('answer').scrollIntoView({block:n+1===round.length && matchMedia('(max-width:739px)').matches?'start':'nearest'})
  }
  })
