@@ -14,6 +14,8 @@ function values(){return {duration:+$('duration').value,block:+$('block').value,
 function link(v){let u=new URL(location.pathname,location.origin);for(let k of keys)u.searchParams.set(k,v[k]);u.hash='planner';return u.href}
 function handoff(v,tag){return 'https://apps.apple.com/'+v.region+'/app/id6851529505?pt=129123876&ct=nbMeeting'+tag+'&mt=8'}
 const shared=params.has('duration')&&params.has('block')&&params.has('pause');
+function sourceLane(ref){try{const host=new URL(ref).hostname.toLowerCase().replace(/^www\./,'');if(host==='unscripted.tools')return 'Unscripted27';if(host==='google.com'||host==='google.ca'||host==='google.co.uk'||host==='google.com.au')return 'Google27';if(host==='bing.com')return 'Bing27';}catch{}return '27'}
+const source=sourceLane(document.referrer);
 function render(){
  const v=values(), rows=agenda(v.duration,v.block,v.pause,startMinutes(v.start),v.meal), breaks=rows.filter(r=>r.kind==='Break'), meal=rows.find(r=>r.kind==='Meal'), work=rows.filter(r=>r.kind==='Session').reduce((a,b)=>a+b.min,0);$('meal-label').hidden=$('meal-note').hidden=v.duration<240;
  $('summary').textContent=breaks.length+' planned '+(breaks.length===1?'break':'breaks')+(meal?' + '+meal.min+' min meal':'')+' · '+work+' minutes for your agenda · finish '+time(rows.at(-1).to);
@@ -21,7 +23,7 @@ function render(){
  for(let r of rows){let tr=document.createElement('tr');tr.className=r.kind==='Break'?'break':r.kind==='Meal'?'meal':'';for(let value of [time(r.from)+' – '+time(r.to),r.kind==='Break'?'Break (optional movement)':r.kind==='Meal'?'Meal break':'Session block',r.min+' min']){let td=document.createElement('td');td.textContent=value;tr.append(td)}$('timeline').append(tr)}
  $('note').textContent=(breaks.length||meal)?'We’ll pause at '+rows.filter(r=>r.kind!=='Session').map(r=>(r.kind==='Meal'?'meal at ':'')+time(r.from)+' (back '+time(r.to)+')').join('; ')+'. Please take additional breaks when you need them. Movement is optional; you are welcome to stay seated or step away. No discussion or tasks during the planned breaks.':'No break fits before the end with these settings. Shorten a block, choose a longer meeting, or plan a pause manually.';
  $('step').textContent=(breaks.length||meal)?'Copy the note into your invite, or share this exact plan.':'Adjust the settings or schedule a pause explicitly.';
- $('store').href=handoff(v,shared?'Share27':'27');$('store').textContent='Open Noodleback · '+regions[v.region]+' ↗';
+ $('store').href=handoff(v,shared?'Share27':source);$('store').textContent='Open Noodleback · '+regions[v.region]+' ↗';
  $('paperlink').href=handoff(v,'Print27');$('paperlink').textContent='Noodleback for iPhone/iPad · '+regions[v.region];
  $('repeat').href=link(v);$('status').textContent='';
 }
