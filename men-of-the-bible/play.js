@@ -9,6 +9,9 @@ let seed=batch%2147483646+1;
 function shuffle(a,random=false){for(let i=a.length-1;i>0;i--){let j=Math.floor((random?Math.random():(seed=seed*16807%2147483647)/2147483647)*(i+1));[a[j],a[i]]=[a[i],a[j]]}return a}
 let pool=shuffle(d.map((_,i)=>i)),daily=pool.slice(day%6*3,day%6*3+3);
 let order,round,mode,correct,finished;
+function exactPracticeSet(raw,m,total){const count=m==='teams'?6:m==='practice'?total:0;if(!count||typeof raw!=='string')return null;const items=raw.split('.');if(items.length!==count||items.some(x=>!/^\d{1,2}$/.test(x)))return null;const nums=items.map(Number);return new Set(nums).size===count&&nums.every(n=>n>=0&&n<total)?nums:null}
+function scoreChallengeURL(m,stamp,selected){const u=new URL(root);u.searchParams.set('via','share');u.searchParams.set('day',stamp);if(m==='teams'||m==='practice'){u.searchParams.set('mode',m);u.searchParams.set('set',selected.join('.'))}return u.href}
+
 const share=async(msg,el)=>{try{await navigator.clipboard.writeText(msg);let b=el.textContent;el.textContent='Copied ✓';setTimeout(()=>el.textContent=b,2300)}catch{window.prompt("Copy this text",msg)}};
 const tagged=/^(p|d|s)(0[1-9]|1[0-8])$/.test(via)||['calendar','share','feed','deck','wall'].includes(via);
 function persistLinks(){
@@ -110,9 +113,10 @@ if (idx >= 0 && dailyActions[idx]) {
     button.after(preview);
   }
 }
-function start(m){
+function start(m,useShared=false){
 mode=m;round=0;correct=[];finished=false;
-order=idx>=0?[idx]:m==='daily'?daily.slice():shuffle(pool.slice(),true).slice(0,m==='teams'?6:18);
+const incoming=idx<0&&useShared?exactPracticeSet(params.get('set'),m,d.length):null;
+order=idx>=0?[idx]:m==='daily'?daily.slice():incoming||shuffle(pool.slice(),true).slice(0,m==='teams'?6:18);
 tag(idx>=0?'Study'+pad(idx):m);
 all('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.mode===m)));
 show()
@@ -154,8 +158,8 @@ if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#list
 function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
-$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Share this exact three-question set, even if a friend plays tomorrow. The regular daily quiz resets at midnight UTC.':'Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
-persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':'practice')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn. '+root+'?via=share'+(mode==='daily'?'&day='+today:'&mode='+mode),$('#score'));
+$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Copy score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Share this exact three-question set, even if a friend plays tomorrow. The regular daily quiz resets at midnight UTC.':'Share the same question set and date for up to 365 days. Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Days 2–90 require Premium</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
+persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':mode==='teams'?'Teams · '+today+' UTC':'All 18 · '+today+' UTC')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn: try the exact same questions. '+scoreChallengeURL(mode,today,order),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }
 all('[data-mode]').forEach(el=>el.onclick=()=>start(el.dataset.mode));
@@ -176,5 +180,5 @@ let c=document.createElement('canvas');c.width=1080;c.height=1350;let g=c.getCon
 g.fillStyle='#101718';g.fillRect(0,0,1080,1350);g.strokeStyle='#b37b40';g.lineWidth=3;g.strokeRect(38,38,1004,1274);g.fillStyle='#edb673';g.font='bold 32px monospace';g.fillText('MEN OF THE BIBLE    /    '+pad(idx),100,145);
 g.font='84px Georgia';g.fillStyle='#fff4dd';let y=318,line='';for(let w of s[6].split(' ')){if(g.measureText(line+w).width>862){g.fillText(line,100,y);line='';y+=99}line+=w+' '}g.fillText(line,100,y);g.fillStyle='#edb673';g.font='bold 44px Georgia';g.fillText(s[2],100,1020);g.font='33px system-ui';g.fillText('Take a guess before you look.',100,1100);g.font='bold 28px monospace';g.fillText('FORGED   /   DAILY BIBLE FOR MEN',100,1240);const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download=s[0]+'.png';a.click()
 };
-persistLinks();refresh();window.addEventListener('pageshow',refresh);start(['teams','practice'].includes(params.get('mode'))?params.get('mode'):'daily')
+persistLinks();refresh();window.addEventListener('pageshow',refresh);start(['teams','practice'].includes(params.get('mode'))?params.get('mode'):'daily',true)
 })();
