@@ -19,7 +19,7 @@ $('choices').querySelectorAll('button').forEach(b=>b.disabled=true);$('hint').di
 $('feedback-ref').textContent=v.ref;$('feedback-note').textContent=v.note;$('feedback-action').textContent=v.act;$('study').href=v.slug;$('progress').value=step+1;$('next').hidden=false;$('next').textContent=step===2?'See your result':'Next clue';
 $('feedback-title').focus({preventScroll:true});
 }
-function restart(){chosen=Math.max(0,packs.findIndex(x=>x[0]===$('pack').value));step=score=hinted=revealed=0;render()}
+function restart(){chosen=Math.max(0,packs.findIndex(x=>x[0]===$('pack').value));step=score=hinted=revealed=0;$('copy').hidden=true;$('copy').value='';$('status').textContent='';render()}
 function shareLink(){const u=new URL(location.origin+location.pathname);u.searchParams.set('three',packs[chosen][0]);u.searchParams.set('via','three-friend');u.hash='three-clue';return u.href}
 $('pack').onchange=restart;$('restart').onclick=restart;$('hint').onclick=()=>{if(!done){help=true;$('hint-text').textContent=data[packs[chosen][2][step]].hint}};$('reveal').onclick=()=>finish(-1);
 $('next').onclick=()=>{if(!done)return;if(step<2){step++;render();$('count').focus({preventScroll:true})}else{$('round').hidden=true;$('complete').hidden=false;$('summary').textContent=score+' / 3 without a hint';$('detail').textContent=hinted+' solved with a hint · '+revealed+' revealed · '+(3-score-hinted-revealed)+' incorrect. Compare the passages, or try another set.';$('summary').focus({preventScroll:true})}};
