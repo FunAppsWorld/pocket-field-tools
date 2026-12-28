@@ -26,4 +26,4 @@ $('next').onclick=()=>{if(!done)return;if(step<2){step++;render();$('count').foc
 $('again').onclick=restart;$('share').onclick=async()=>{const msg='Three Bible picture clues: '+packs[chosen][1]+'. Can you solve all three without a hint? '+shareLink();$('copy').hidden=false;$('copy').value=msg;try{await navigator.clipboard.writeText(msg);$('status').textContent='Challenge copied. Send it to a friend or group.'}catch{$('copy').focus();$('copy').select();$('status').textContent='Select and copy this challenge.'}};
 if(query.get('via')==='three-friend')for(const a of root.querySelectorAll('[data-tc-store]')){const u=new URL(a.href);u.searchParams.set('ct','fgRebusThreeFriend27');a.href=u.href}
 render();
-})();</script></body></html>
+})();</script><script defer src="../krilldex-referral-20261228.js"></script></body></html>
