@@ -29,9 +29,48 @@ function tagged(route,href){
   return u.href;
  }catch{return href}
 }
-if(typeof module==="object"&&module.exports){module.exports={routes,match,tagged};return;}
-const route=match(document.referrer,location.href,window.self!==window.top);if(!route)return;
-const change=a=>{if(!a.matches('a[href]'))return;const href=a.getAttribute("href"),next=tagged(route,href);if(next!==href)a.setAttribute("href",next);};
+/* Dec 30: consolidate the two observed discovery paths. A query-string
+ * label is not a verified referral; give it a different campaign from the
+ * actual Wordleverse referrer. No network analytics requests or persistence. */
+function puzzleCampaign(ref,landing,embedded){
+ if(embedded)return "";
+ try{
+  const p=new URL(landing);
+  if(p.protocol!=="https:"||p.hostname!=="funappsworld.github.io"||p.port||p.username||p.password||p.hash||!p.pathname.startsWith(root))return "";
+  const path=p.pathname.slice(root.length).replace(/\/index\.html$/,"/");
+  if(path!=="bible-rebus/"&&path!=="men-of-the-bible/")return "";
+  const q=p.searchParams;
+  const allowed=path==="men-of-the-bible/"?["via","utm_source"]:["utm_source"];
+  if([...q.keys()].some(key=>!allowed.includes(key)||q.getAll(key).length!==1))return "";
+  if(q.has("via")&&q.get("via")!=="d08")return "";
+  if(q.has("utm_source")&&q.get("utm_source")!=="wordleverse.net")return "";
+  try{
+   const u=new URL(ref);
+   if(u.protocol==="https:"&&!u.port&&!u.username&&!u.password){
+    if(["wordleverse.net","www.wordleverse.net"].includes(u.hostname))return "fgBiblePuzzleWV27";
+    if(/^(www\.)?google\.(com|ca|co\.uk|com\.au|co\.nz|ie|co\.in)$/.test(u.hostname)||/^(www\.)?bing\.com$/.test(u.hostname))return "fgBiblePuzzleSearch27";
+   }
+  }catch{}
+  return q.get("utm_source")==="wordleverse.net"?"fgBiblePuzzleTag27":"";
+ }catch{return ""}
+}
+function puzzleTagged(campaign,href){
+ if(!["fgBiblePuzzleWV27","fgBiblePuzzleSearch27","fgBiblePuzzleTag27"].includes(campaign))return href;
+ try{
+  const u=new URL(href),m=u.pathname.match(/^\/(?:(us|ca|gb|au|ie|nz|za|ph|in|sg|hk|my)\/)?app\/(?:[^/]+\/)?id6794772046\/?$/);
+  if(u.protocol!=="https:"||u.hostname!=="apps.apple.com"||u.port||u.username||u.password||!m||u.searchParams.has("eventid"))return href;
+  if(u.searchParams.getAll("ct").length!==1||u.searchParams.getAll("pt").length!==1||u.searchParams.get("pt")!=="129123876"||u.searchParams.getAll("mt").length!==1||u.searchParams.get("mt")!=="8")return href;
+  const old=u.searchParams.get("ct");
+  if(old===campaign)return href;
+  // Only known generic entry/conversion tags on these two exact pages.
+  // Preserve deliberate paper, share, creator, third-party and event links.
+  if(!/^(?:fgRebus(?:Home|Finish|(?:WV|WVTag|Google|Bing)(?:Home|Finish)|Three(?:WV|WVTag|Google|Bing)?27)|fgGsc(?:Rebus|MenBible)(?:US|CA|GB|AU)|mb(?:daily|d08|Wordleverse|QuizGoogle|QuizBing))$/.test(old))return href;
+  u.searchParams.set("ct",campaign);return u.href;
+ }catch{return href}
+}
+if(typeof module==="object"&&module.exports){module.exports={routes,match,tagged,puzzleCampaign,puzzleTagged};return;}
+const embedded=window.self!==window.top,route=match(document.referrer,location.href,embedded),puzzle=route?"":puzzleCampaign(document.referrer,location.href,embedded);if(!route&&!puzzle)return;
+const change=a=>{if(!a.matches('a[href]'))return;const href=a.getAttribute("href"),next=route?tagged(route,href):puzzleTagged(puzzle,href);if(next!==href)a.setAttribute("href",next);};
 const inspect=node=>{if(node.nodeType!==1)return;change(node);node.querySelectorAll('a[href*="apps.apple.com"]').forEach(change);};
 function start(){if(!document.body)return;inspect(document.body);new MutationObserver(records=>records.forEach(r=>{if(r.type==="attributes")change(r.target);else r.addedNodes.forEach(inspect)})).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["href"]});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
