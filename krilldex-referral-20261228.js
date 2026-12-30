@@ -64,7 +64,7 @@ function puzzleTagged(campaign,href){
   if(old===campaign)return href;
   // Only known generic entry/conversion tags on these two exact pages.
   // Preserve deliberate paper, share, creator, third-party and event links.
-  if(!/^(?:fgRebus(?:Home|Finish|(?:WV|WVTag|Google|Bing)(?:Home|Finish)|Three(?:WV|WVTag|Google|Bing)?27)|fgGsc(?:Rebus|MenBible)(?:US|CA|GB|AU)|mb(?:daily|d08|Wordleverse|QuizGoogle|QuizBing))$/.test(old))return href;
+  if(!/^(?:fgRebus(?:Home|Finish|(?:WV|WVTag|Google|Bing)(?:Home|Finish)|Three(?:WV|WVTag|Google|Bing)?27)|fgGsc(?:Rebus|MenBible|RefWordleverse|RefGoogle|RefBing)(?:US|CA|GB|AU)|mb(?:daily|d08|Wordleverse|QuizGoogle|QuizBing))$/.test(old))return href;
   u.searchParams.set("ct",campaign);return u.href;
  }catch{return href}
 }
