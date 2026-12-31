@@ -40,6 +40,12 @@ function puzzleCampaign(ref,landing,embedded){
   const path=p.pathname.slice(root.length).replace(/\/index\.html$/,"/");
   if(path!=="bible-rebus/"&&path!=="men-of-the-bible/")return "";
   const q=p.searchParams;
+  // Exact maker-submitted Men of the Bible campaign, not a claim of traffic.
+  if(path==="men-of-the-bible/"&&[...q.keys()].length===2&&q.getAll("utm_source").length===1&&q.get("utm_source")==="dledir"&&q.getAll("utm_medium").length===1&&q.get("utm_medium")==="referral"){
+   if(!ref)return "fgBibleQuizDledir27";
+   try{const u=new URL(ref);if(u.protocol==="https:"&&["dledir.com","www.dledir.com"].includes(u.hostname)&&!u.port&&!u.username&&!u.password)return "fgBibleQuizDledir27";}catch{}
+   return "";
+  }
   const allowed=path==="men-of-the-bible/"?["via","utm_source"]:["utm_source"];
   if([...q.keys()].some(key=>!allowed.includes(key)||q.getAll(key).length!==1))return "";
   if(q.has("via")&&q.get("via")!=="d08")return "";
@@ -55,7 +61,7 @@ function puzzleCampaign(ref,landing,embedded){
  }catch{return ""}
 }
 function puzzleTagged(campaign,href){
- if(!["fgBiblePuzzleWV27","fgBiblePuzzleSearch27","fgBiblePuzzleTag27"].includes(campaign))return href;
+ if(!["fgBiblePuzzleWV27","fgBiblePuzzleSearch27","fgBiblePuzzleTag27","fgBibleQuizDledir27"].includes(campaign))return href;
  try{
   const u=new URL(href),m=u.pathname.match(/^\/(?:(us|ca|gb|au|ie|nz|za|ph|in|sg|hk|my)\/)?app\/(?:[^/]+\/)?id6794772046\/?$/);
   if(u.protocol!=="https:"||u.hostname!=="apps.apple.com"||u.port||u.username||u.password||!m||u.searchParams.has("eventid"))return href;
