@@ -29,12 +29,18 @@ function isWordleverse(source,referrer,code,embedded,topLevel){
 function searchVisit(){try{const h=new URL(document.referrer).hostname;if(/^(www\.)?google\.(com|ca|co\.uk|com\.au|co\.nz|ie|co\.in)$/.test(h))return 'Google';if(/^(www\.)?bing\.com$/.test(h))return 'Bing'}catch{}return ''}
 const searchOrigin=!embed&&self===top&&(!via||via==='d08')?searchVisit():'';
 const wordleverse=isWordleverse(params.get('utm_source'),document.referrer,via,embed,self===top);
+function currentEventMarkup(now=Date.now()){
+ if(now<Date.parse('2026-12-29T05:00:00Z')||now>=Date.parse('2027-01-28T05:00:00Z')||!Number.isFinite(now))return '';
+ const base='https://apps.apple.com/';
+ const links=[['us','US'],['ca','Canada'],['gb','UK'],['au','Australia']].map(([r,label])=>'<a target="_blank" rel="noopener" href="'+base+r+'/app/forged-daily-bible-for-men/id6794772046?eventid=6833324898">'+label+'</a>').join(' · ');
+ return '<details class="panel" style="margin-top:1rem"><summary>January challenge on iPhone or iPad</summary><img src="https://is1-ssl.mzstatic.com/image/thumb/-I_fLtyROBL92TvEDlCwhw/1200x630fo.jpg" width="1200" height="630" alt="Official FORGED New Year Bible Challenge artwork" loading="lazy" style="width:100%;max-width:240px;height:auto;border-radius:8px;display:block;margin:.75rem 0"><p>New Year Bible Challenge runs through January 27 (Toronto). The free daily devotional stays available afterward. Premium is optional.</p><p>View the current App Store event: '+links+'</p></details>';
+}
 function previewHref(){if(searchOrigin)return '../through-the-screen/forged-first-ten-minutes.html?entry=men-'+searchOrigin+'#try-one-minute';
  const u=new URL('../through-the-screen/forged-daily-bible-for-men.html#day-one-preview',location.href);
  if(wordleverse)u.searchParams.set('from','men-of-the-bible-wordleverse');
  return u.href
 }
-if(wordleverse)all('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{a.href=previewHref()});
+if(wordleverse||searchOrigin)all('a[href$="forged-daily-bible-for-men.html#day-one-preview"]').forEach(a=>{a.href=previewHref()});
 function tag(code){all('a.store').forEach(a=>{let u=new URL(a.href);u.searchParams.set('ct',searchOrigin?'mbQuiz'+searchOrigin:wordleverse?'mbWordleverse':'mb'+(tagged?via:embed?'embed':code));a.href=u})}
 // Keep existing referral campaigns intact. Give untagged study buttons a topic.
 const dailyActions = [
@@ -158,7 +164,7 @@ if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){$('#list
 function finish(){
 finished=true;const score=correct.filter(Boolean).length,team=n=>correct.filter((x,i)=>x&&i%2===n).length;const headline=mode==='teams'?`A ${team(0)} · B ${team(1)}`:score+' / '+order.length;
 const target=order[Math.max(0,correct.indexOf(false))],s=d[target];
-$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Share score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Share this exact three-question set, even if a friend plays tomorrow. The regular daily quiz resets at midnight UTC.':'Share the same question set and date for up to 365 days. Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Free devotional and verse game every day · Optional Premium: days 2–90 of the extended journey</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>`}`;
+$('#game').innerHTML=`<div class="meta">Men of the Bible · ${mode==='daily'?today+' UTC':mode}</div><h2 tabindex="-1">${headline}</h2><p>${correct.map(x=>x?'🟩':'⬜').join(' ')}</p><p>${score===order.length?'One to take with you':'Revisit a missed story'} &nbsp;·&nbsp; <a target="_blank" rel="noopener" href="${s[0]}.html">${s[1]}</a></p><blockquote>${s[11]}</blockquote><div class="row"><button class="solid" id="score">Share score challenge</button><button id="replay">Play again</button></div><p class="tiny">${mode==='daily'?'Share this exact three-question set, even if a friend plays tomorrow. The regular daily quiz resets at midnight UTC.':'Share the same question set and date for up to 365 days. Play again for a new order.'}</p><a class="btn store" target="_blank" rel="noopener" href="${$('aside .store').href}">Try FORGED daily free ↗</a><small>Turn a story into a daily habit. Start with Joshua 1:9, one act of courage and quiet prayer.<br>iPhone and iPad · No account · Free devotional and verse game every day · Optional Premium: days 2–90 of the extended journey</small>${embed?'':`<p><a id="after-score-preview" href="${previewHref()}">Preview Day 1 first, no install needed →</a></p>${currentEventMarkup()}`}`;
 persistLinks();$('#score').onclick=()=>share('Men of the Bible · '+(mode==='daily'?today+' UTC':mode==='teams'?'Teams · '+today+' UTC':'All 18 · '+today+' UTC')+' · '+headline+'\n'+correct.map(x=>x?'🟩':'⬜').join('')+'\nYour turn: try the exact same questions. '+scoreChallengeURL(mode,today,order),$('#score'));
 $('#replay').onclick=()=>start(mode)
 }
@@ -168,7 +174,7 @@ function get(){try{return JSON.parse(localStorage.getItem(key))||[]}catch{return
 function refresh(){if($('#follow'))$('#follow').hidden=!get().includes(idx);if($('#save'))$('#save').textContent=get().includes(idx)?'Marked done ✓  ·  Undo':'Mark this action done';if($('#counter'))$('#counter').textContent=get().length+' of 18 actions done on this device';all('[data-i]').forEach(el=>{el.querySelector('small').textContent=get().includes(+el.dataset.i)?'✓ Done here':'Open story →'})}
 if($('#save')){
  const follow=document.createElement('div');follow.id='follow';follow.className='panel';follow.hidden=true;
- follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Try a free daily verse, meaning, action and prayer session in FORGED. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Try FORGED daily free ↗</a><a href="./">Play the daily three</a></div><small>No account needed · Daily session free · Days 2–90 of the full journey require Premium</small>';
+ follow.innerHTML='<div class="meta">After today’s action</div><h3>What will you do tomorrow?</h3><p>Try a free daily verse, meaning, action and prayer session in FORGED. You can also play three more questions here.</p><div class="row"><a class="btn solid store" href="'+$('aside .store').href+'">Try FORGED daily free ↗</a><a href="./">Play the daily three</a></div><small>No account needed · Daily session free · Days 2–90 of the full journey require Premium</small>'+currentEventMarkup();
  $('#save').closest('section').appendChild(follow)
 }
 if($('#save'))$('#save').onclick=()=>{const ar=get();try{localStorage.setItem(key,JSON.stringify(ar.includes(idx)?ar.filter(x=>x!==idx):[...ar,idx]));refresh()}catch{$('#save').textContent='Local saving unavailable'}};
