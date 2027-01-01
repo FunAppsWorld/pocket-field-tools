@@ -4,10 +4,12 @@ const form=document.querySelector('.panel'), el=id=>document.getElementById(id);
 const query=new URLSearchParams(location.search);
 const campaigns={sheets:'oc-sheets',workbook:'oc-workbook',share:'oc-share',club:'oc-photo-club',template:'oc-template',hub:'oc-hub',github:'oc-github',guide:'oc-guide'};
 const via=Object.hasOwn(campaigns,query.get('via'))?query.get('via'):null;
+const privateExample=form?.hasAttribute('data-private-example');
+const scopedCampaign=privateExample?form.dataset.appCampaign:null;
 function tagged(raw){const u=new URL(raw,location.href);if(via)u.searchParams.set('via',via);return u.href}
 if(via){
  document.querySelectorAll('[data-route]').forEach(a=>a.href=tagged(a.href));
- document.querySelectorAll('[data-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',campaigns[via]);a.href=u.href});
+ document.querySelectorAll('[data-store]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',via==='share'&&scopedCampaign?scopedCampaign+'Share'+(a.dataset.region||'').toUpperCase():campaigns[via]);a.href=u.href});
 }
 if(via==='club')document.querySelectorAll('[data-region="gb"]').forEach(a=>a.parentElement.prepend(a));
 function calculate(node,values){
@@ -40,17 +42,17 @@ if(form){
   fields.forEach((f,i)=>f.setAttribute('aria-invalid',String(!valid(vals[i],f))));
   note.textContent=bad<0?'':'Enter a whole number from '+fields[bad].min+' to '+fields[bad].max+' for '+fields[bad].closest('label').firstElementChild.textContent+'.';
   out.forEach((o,i)=>o.textContent=bad<0?fmt.format(calculate(m.exprs[i],vals)):'—');
-  form.querySelector('[data-share]').disabled=bad>=0;return bad<0;
+  form.querySelector('[data-share]').disabled=bad>=0&&!privateExample;return bad<0;
  }
  fields.forEach(f=>f.addEventListener('input',()=>{form.querySelector('.message').replaceChildren();draw()}));
  form.querySelector('[data-reset]').addEventListener('click',()=>{fields.forEach((f,i)=>f.value=m.values[i]);form.querySelector('.message').replaceChildren();draw()});
  form.querySelector('[data-share]').addEventListener('click',async()=>{
-  if(!draw())return;
-  const url=new URL(m.slug+'.html',location.href);url.searchParams.set('via','share');url.searchParams.set('v',values().join(','));
+  if(!draw()&&!privateExample)return;
+  const url=new URL(m.slug+'.html',location.href);url.searchParams.set('via','share');if(!privateExample)url.searchParams.set('v',values().join(','));
   const msg=form.querySelector('.message');msg.replaceChildren();
-  if(navigator.share){try{await navigator.share({url:url.href,title:document.title});return}catch(e){if(e.name==='AbortError')return}}
-  try{await navigator.clipboard.writeText(url.href);msg.textContent='Copied a link with these numbers.'}
-  catch{const input=document.createElement('input');input.readOnly=true;input.value=url.href;input.setAttribute('aria-label','Copy this example link');msg.append(input);input.select()}
+  if(navigator.share){try{await navigator.share({url:url.href,title:document.title});return}catch(e){if(e.name==='AbortError'&&!privateExample)return}}
+  try{await navigator.clipboard.writeText(url.href);msg.textContent=privateExample?'Copied the public example. Your job numbers were not included.':'Copied a link with these numbers.'}
+  catch{const input=document.createElement('input');input.readOnly=true;input.value=url.href;input.setAttribute('aria-label',privateExample?'Copy the public example without your numbers':'Copy this example link');msg.append(input);input.select()}
  });draw();
 }
 if(el('search')){
