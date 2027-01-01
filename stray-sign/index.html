@@ -7,7 +7,7 @@ function strayWordleverse(ref,landing,embedded){
  if(embedded)return false;
  try{
   const r=new URL(ref),p=new URL(landing);
-  return r.protocol==="https:"&&["wordleverse.net","www.wordleverse.net"].includes(r.hostname)&&!r.port&&!r.username&&!r.password&&p.protocol==="https:"&&p.hostname==="funappsworld.github.io"&&!p.port&&!p.username&&!p.password&&p.pathname==="/pocket-field-tools/stray-sign/"&&p.search==="?via=qorble"&&!p.hash;
+  return r.protocol==="https:"&&["wordleverse.net","www.wordleverse.net"].includes(r.hostname)&&!r.port&&!r.username&&!r.password&&p.protocol==="https:"&&p.hostname==="funappsworld.github.io"&&!p.port&&!p.username&&!p.password&&p.pathname==="/pocket-field-tools/stray-sign/"&&(p.search==="?via=qorble&utm_source=wordleverse.net"||p.search==="?via=qorble")&&!p.hash;
  }catch{return false}
 }
 function strayWVLink(href){
