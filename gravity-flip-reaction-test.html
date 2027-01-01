@@ -10,7 +10,9 @@
   <meta property="og:title" content="Gravity Flip Reaction Test">
   <meta property="og:description" content="Can your thumb beat 300 ms? Five flips. One clean score.">
   <meta property="og:url" content="https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/9c/5c/939c5c67-9edc-0a25-5a0f-4bd1fb20cfd3/01_gameplay.png/600x1300bb.webp">
+  <meta property="og:image:alt" content="Official Fluxo Gravity Runner iPhone screenshot">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#07111c">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebApplication","name":"Gravity Flip Reaction Test","url":"https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html","applicationCategory":"GameApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free five-round tap reaction-time test with best, average and consistency scores.","isAccessibleForFree":true}
@@ -78,7 +80,7 @@
     <h1>Can your thumb beat 300 ms?</h1>
     <p class="lead">Wait for gravity to flip, then tap. Five rounds reveal your best time, average and consistency. Nothing is uploaded.</p>
 
-    <section class="game" aria-labelledby="game-title">
+    <section class="game" id="play" aria-labelledby="game-title">
       <div class="statusbar"><span id="game-title">Gravity flip reaction test</span><span>Round <strong id="round">0</strong>/5</span></div>
       <div id="arena" class="arena" role="button" tabindex="0" aria-live="polite" aria-label="Start the gravity flip reaction test">
         <div>
@@ -99,19 +101,24 @@
       <div class="scoregrid">
         <div class="score"><span>Best</span><strong id="best">—</strong></div>
         <div class="score"><span>Average</span><strong id="average">—</strong></div>
-        <div class="score"><span>Consistency</span><strong id="consistency">—</strong></div>
+        <div class="score"><span>Time spread</span><strong id="consistency">—</strong></div>
       </div>
       <ol class="rounds" id="rounds"></ol>
       <div class="actions" style="padding:18px 0 0">
         <button id="share" type="button">Share result</button>
         <button id="again" type="button" class="secondary">Run it again</button>
       </div>
+      <p id="share-status" role="status" class="fine" hidden></p><label for="share-link" id="share-label" hidden>Challenge link</label><input id="share-link" type="url" readonly hidden style="width:100%;padding:12px;color:inherit;background:#0a1723;border:1px solid var(--line);border-radius:12px">
       <aside class="cta">
-        <h3>Ready for moving obstacles?</h3>
-        <p>Fluxo turns the same one-tap decision into an offline gravity runner with Quick Play, Daily Challenge, Classic, Hyper and Zen modes. Free to download; optional upgrades are one-time purchases, not a subscription.</p>
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/9c/5c/939c5c67-9edc-0a25-5a0f-4bd1fb20cfd3/01_gameplay.png/600x1300bb.webp" alt="Actual Fluxo gameplay in a neon tunnel" loading="lazy" width="96" style="float:right;margin:0 0 12px 14px;border-radius:12px;height:auto;max-width:30%">
+        <h3>Beat your ghost in a real run.</h3>
+        <p>Flip between floor and ceiling in Fluxo. Try the same daily course as friends, chain three near-misses for Fever, or race your own best run. Free on iPhone (iOS 18+); optional one-time purchases.</p>
         <div class="stores">
           <a class="store" href="https://apps.apple.com/us/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;ct=fluxo-gravity-reflex-us&amp;mt=8" rel="noopener">Get Fluxo · US</a>
           <a class="store ca" href="https://apps.apple.com/ca/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;ct=fluxo-gravity-reflex-ca&amp;mt=8" rel="noopener">Get Fluxo · Canada</a>
+          <a class="store" href="https://apps.apple.com/gb/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;ct=fluxo-gravity-reflex-gb&amp;mt=8" rel="noopener">UK</a>
+          <a class="store ca" href="https://apps.apple.com/au/app/fluxo-gravity-runner/id6787641780?pt=129123876&amp;ct=fluxo-gravity-reflex-au&amp;mt=8" rel="noopener">Australia</a>
+          <a href="https://fluxrun.rork.app">Play Fluxo in browser</a>
         </div>
       </aside>
     </section>
@@ -122,6 +129,7 @@
       <li><strong>One simple input</strong>Mouse, keyboard or touchscreen.</li>
       <li><strong>Useful comparison</strong>Best, average and spread in ms.</li>
     </ul>
+    <p><a href="through-the-screen/fluxo-gravity-runner.html">See the real Fluxo gameplay screens</a> · <a href="practice-shelf/fluxo.html">Try more gravity-runner challenges</a></p>
     <p class="fine">Reaction time varies with device latency, fatigue and attention. This is a casual game benchmark, not a medical or neurological test.</p>
   </main>
   <footer class="wrap"><a href="./">Pocket Field Tools</a> · A small, free browser exercise from Honest Little Apps.</footer>
@@ -137,6 +145,9 @@
       const share = document.getElementById('share');
       const results = document.getElementById('results');
       const times = [];
+      const friend = new URLSearchParams(location.search).get('via') === 'friend';
+      if(friend){document.querySelectorAll('a.store').forEach(a=>{const u=new URL(a.href);u.searchParams.set('ct',u.searchParams.get('ct')+'-friend');a.href=u.href;});}
+      const status=document.getElementById('share-status'), field=document.getElementById('share-link'), label=document.getElementById('share-label');
       let state = 'idle', timer = null, shownAt = 0;
 
       function setState(next){
@@ -146,7 +157,7 @@
       }
 
       function begin(){
-        clearTimeout(timer); times.length = 0; results.classList.remove('show'); roundEl.textContent = '1'; start.disabled = true; queueRound();
+        clearTimeout(timer); times.length = 0; results.classList.remove('show'); status.hidden=field.hidden=label.hidden=true; roundEl.textContent = '1'; start.disabled = true; queueRound();
       }
 
       function queueRound(){
@@ -181,7 +192,7 @@
         const spread = Math.max(...times) - best;
         document.getElementById('best').textContent = best + ' ms';
         document.getElementById('average').textContent = avg + ' ms';
-        document.getElementById('consistency').textContent = '±' + Math.round(spread/2) + ' ms';
+        document.getElementById('consistency').textContent = spread + ' ms';
         const verdict = avg < 230 ? 'Lightning fast' : avg < 300 ? 'Sharp reflexes' : avg < 380 ? 'Steady timing' : 'A clean baseline';
         document.getElementById('verdict').textContent = verdict;
         document.getElementById('resultLine').textContent = `Average ${avg} ms across five gravity flips.`;
@@ -196,10 +207,12 @@
       start.addEventListener('click', e => {e.stopPropagation();begin();});
       reset.addEventListener('click', resetGame); again.addEventListener('click', begin);
       share.addEventListener('click', async () => {
-        if(!times.length) return;
+        if(times.length !== 5) return;
         const avg = Math.round(times.reduce((a,b)=>a+b,0)/times.length); const best = Math.min(...times);
         const text = `Gravity Flip Reaction Test: ${avg} ms average, ${best} ms best. Can you beat it?`;
-        try{ if(navigator.share) await navigator.share({title:'Gravity Flip Reaction Test',text,url:location.href}); else {await navigator.clipboard.writeText(text+' '+location.href); share.textContent='Copied'; setTimeout(()=>share.textContent='Share result',1500);} }catch(_e){}
+        const url = new URL('https://funappsworld.github.io/pocket-field-tools/gravity-flip-reaction-test.html'); url.searchParams.set('via','friend'); url.hash='play';
+        if(navigator.share){try{await navigator.share({title:'Gravity Flip Reaction Test',text,url:url.href});return;}catch(e){if(e && e.name==='AbortError')return;}}
+        try{await navigator.clipboard.writeText(text+' '+url.href);status.textContent='Challenge copied.';status.hidden=false;field.hidden=label.hidden=true;}catch(e){field.value=url.href;field.hidden=label.hidden=false;status.textContent='Copy the challenge link below.';status.hidden=false;field.focus();field.select();}
       });
     })();
   </script>
