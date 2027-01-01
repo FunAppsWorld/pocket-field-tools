@@ -10,6 +10,7 @@ function rebusReferral(ref, isEmbedded, explicit){
   if(url.hostname==='wordleverse.net'||url.hostname==='www.wordleverse.net')return 'WV';
   if(url.hostname==='mooncurio.com'||url.hostname==='www.mooncurio.com')return 'Moon';
   if(url.hostname==='boredombash.com'||url.hostname==='www.boredombash.com')return 'BBash';
+  if(['bibletrivia.co.uk','www.bibletrivia.co.uk','biblepuzzles.com','www.biblepuzzles.com'].includes(url.hostname))return 'BibleTrivia';
  }catch{}
  return '';
 }
@@ -27,7 +28,7 @@ for(const el of $$('a.store')){
 }
 if(rebusSource)for(const el of $$('[data-forged-rebus-preview]')){
  const u=new URL(el.href);
- u.searchParams.set('entry',['Google','Bing','WVTag'].includes(rebusSource)?'rebus-'+rebusSource:rebusSource==='Moon'?'word-in-sight-moon':rebusSource==='BBash'?'word-in-sight-boredombash':'word-in-sight-wordleverse');
+ u.searchParams.set('entry',['Google','Bing','WVTag'].includes(rebusSource)?'rebus-'+rebusSource:rebusSource==='Moon'?'word-in-sight-moon':rebusSource==='BBash'?'word-in-sight-boredombash':rebusSource==='BibleTrivia'?'rebus-bibletrivia':'word-in-sight-wordleverse');
  el.href=u.href;
 }
 async function copy(s,b){
