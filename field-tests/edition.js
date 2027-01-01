@@ -7,13 +7,14 @@ const on=(id,fn)=>$(id).addEventListener('click',fn);
 const say=s=>$('msg').textContent=s;
 function copyText(s,slot){const el=$(slot);if(!s.trim()){el.textContent='Write a line first.';return}const fallback=()=>{let t=$('manual'+slot);if(!t){t=document.createElement('textarea');t.id='manual'+slot;t.readOnly=true;el.after(t)}t.value=s;t.select();el.textContent='Select and copy the text below.'};if(!navigator.clipboard)return fallback();navigator.clipboard.writeText(s).then(()=>{el.textContent='Copied.'},fallback)}
 const canonical=document.querySelector('link[rel=canonical]').href;
-on('share',()=>{const url=canonical+'?via=friend',text=$('share').dataset.invite; if(navigator.share){navigator.share({title:document.title,text,url}).catch(e=>{if(e.name!=='AbortError')copyText(text+' '+url,'shared')})}else copyText(text+' '+url,'shared')});
+on('share',()=>{const url=canonical+'?via=friend',text=$('share').dataset.invite; if(navigator.share){navigator.share({title:document.title,text,url}).catch(e=>{if(e.name!=='AbortError'||key==='scopebid')copyText(text+' '+url,'shared')})}else copyText(text+' '+url,'shared')});
 function action(game,btn,fn){on(btn,fn);on(game,fn);document.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!e.target.closest('button,input,a,summary,textarea,select')){e.preventDefault();fn()}})}
 if(key==='scopebid'){
 const update=()=>{const [p,c,d]=['price','cost','off'].map(i=>$(i).valueAsNumber),r=$('result'),money=x=>x.toLocaleString('en-US',{style:'currency',currency:'USD'});if(![p,c,d].every(Number.isFinite)||p<=0||c<0||d<0||d>100||p>1e9||c>1e9){r.textContent='Enter a positive quote, a cost of zero or more and a discount between 0% and 100%. Use values up to one billion.';return}
 const cents=x=>Math.round((x+1e-9)*100),u=cents(p),v=cents(c),q=Math.round(u*(100-d)/100),a=u-v,b=q-v;
 let line=a<=0?'The original quote already leaves no positive gross profit.':b<=0?'At that price, repeating this job cannot recover your original profit.':a===b?'There is no loss of gross profit at this precision.':'You would need '+Math.ceil(a/b)+' jobs at this price to earn at least the original gross profit. That is '+(Math.ceil(a/b)-1)+' extra.';
-r.innerHTML='<strong>Discounted price '+money(q/100)+'</strong><p>Gross profit goes from '+money(a/100)+' to '+money(b/100)+'. '+(a>0?'That is a '+(100*(a-b)/a).toFixed(1)+'% reduction.':'')+'</p>'+line};
+const margin=(profit,price)=>price>0?(100*profit/price).toFixed(1)+'%':'not defined at a zero selling price';
+r.innerHTML='<strong>Discounted price '+money(q/100)+'</strong><p>Gross profit goes from '+money(a/100)+' to '+money(b/100)+'. '+(a>0?'That is a '+(100*(a-b)/a).toFixed(1)+'% reduction.':'')+'</p><p>Gross margin: '+margin(a,u)+' before · '+margin(b,q)+' after.</p>'+line};
 for(const i of ['price','cost','off'])$(i).oninput=update;on('restore',()=>{['price','cost','off'].forEach((k,i)=>$(k).value=[1000,800,10][i]);update()});update()}
 if(key==='now'){
 let left,end,t;const paint=()=>{let s=Math.ceil(left/1000);$('clock').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
