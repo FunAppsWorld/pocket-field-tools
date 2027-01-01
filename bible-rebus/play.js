@@ -20,7 +20,7 @@ for(const el of $$('a.store')){
  if(u.origin==='https://apps.apple.com'&&u.pathname.endsWith('/id6794772046')){
   if(rebusSource){
    const surface=u.searchParams.get('ct');
-   if(surface==='fgRebusFinish'||surface==='fgRebusHome')u.searchParams.set('ct','fgRebus'+rebusSource+(surface==='fgRebusFinish'?'Finish':'Home'));
+   if(['fgRebusFinish','fgRebusHome','fgRebusRead'].includes(surface))u.searchParams.set('ct','fgRebus'+rebusSource+surface.slice('fgRebus'.length));
   }else if(Object.prototype.hasOwnProperty.call(tags,via))u.searchParams.set('ct','fgRebus'+tags[via]);
  }
  el.href=u.href;
@@ -33,6 +33,45 @@ if(rebusSource)for(const el of $$('[data-forged-rebus-preview]')){
 async function copy(s,b){
  try{await navigator.clipboard.writeText(s);b.textContent='Copied ✓'}catch{prompt('Copy this text',s)}
 }
+
+// A challenge link goes straight to the playable clue, never its answer page.
+function clueLink(number){
+ const u=new URL('./',location.href);
+ u.searchParams.set('p',String(number).padStart(2,'0'));
+ u.searchParams.set('via','pal');
+ u.hash='round';
+ return u.href;
+}
+async function shareClue(button,container,number,score){
+ const url=clueLink(number), message='Bible picture clue '+String(number).padStart(2,'0')+' of 18.'+(score?' '+score+'.':'')+' Can you name the phrase without a hint?';
+ let status=container.querySelector('[data-invite-status]');
+ let field=container.querySelector('[data-invite-copy]');
+ if(!status){status=document.createElement('small');status.dataset.inviteStatus='';status.setAttribute('role','status');status.style.display='block';container.append(status)}
+ if(field)field.hidden=true;
+ if(typeof navigator.share==='function'){
+  try{await navigator.share({title:'Bible picture clue',text:message,url});status.textContent='Shared the playable clue, not the answer.';return}
+  catch(e){if(e&&e.name==='AbortError'){status.textContent='Share cancelled.';return}}
+ }
+ const full=message+' '+url;
+ try{await navigator.clipboard.writeText(full);status.textContent='Challenge copied. No answer included.'}
+ catch{
+  if(!field){field=document.createElement('textarea');field.dataset.inviteCopy='';field.readOnly=true;field.rows=3;field.setAttribute('aria-label','Copy the challenge invitation');field.style.cssText='width:100%;max-width:100%;box-sizing:border-box;margin-top:8px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:6px;padding:8px;font:inherit';container.append(field)}
+  field.value=full;field.hidden=false;field.focus();field.select();status.textContent='Select and copy the invitation below.'
+ }
+}
+if(!$('#round')){
+ const clue=$('main .grid > div > a[href^="./?p="]');
+ if(clue){
+  const parsed=new URL(clue.href), number=Number(parsed.searchParams.get('p'));
+  if(Number.isInteger(number)&&number>=1&&number<=18&&parsed.hash==='#round'){
+   const group=document.createElement('div');group.style.cssText='display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin:12px 0 20px';
+   const button=document.createElement('button');button.type='button';button.textContent='Challenge a friend';button.style.cssText='min-height:44px;max-width:100%;padding:8px 14px';button.onclick=()=>shareClue(button,group,number,'');
+   const hint=document.createElement('small');hint.textContent='Send the playable picture, not this explanation.';
+   group.append(button,hint);clue.after(group);
+  }
+ }
+}
+
 if($('#round')){
  const day=Math.floor(Date.now()/86400000),pick=Number(params.get('p')),pos=pick>=1&&pick<=18&&Number.isInteger(pick)?pick-1:((day-20804)%18+18)%18;
  const v=data[pos],words=v.a.toUpperCase().split(' '),used=[],label=$('#status'),bank=$('#bank'),tray=$('#tray');
@@ -59,7 +98,7 @@ if($('#round')){
  $('#score').textContent=score+'   /   '+v.ref;$('#phrase').textContent=v.a;$('#brief').textContent=v.note;
  $('#step').textContent=v.act;$('#study').href=v.slug+(tags[via]?'?via='+via:'');$('#study').textContent=v.q+' →';
  $('#next').href='?p='+data[(pos+1)%18].n+(tags[via]?'&via='+via:'')+'#round';
- $('#share').onclick=async e=>{let url=location.origin+location.pathname+'?p='+v.n+'&via=pal',text='Word in Sight '+v.n+' • '+score+'. Can you solve this Bible picture puzzle before using a hint?';try{if(navigator.share){await navigator.share({text,url});return}}catch(x){if(x.name==='AbortError')return}copy(text+' '+url,e.target)};
+ $('#share').onclick=e=>shareClue(e.target,e.target.parentElement,v.n,score);
  $('#phrase').focus({preventScroll:true});$('#result').scrollIntoView({block:'nearest'});
  }
 }
