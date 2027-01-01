@@ -12,7 +12,7 @@ let order,round,mode,correct,finished;
 function exactPracticeSet(raw,m,total){const count=m==='teams'?6:m==='practice'?total:0;if(!count||typeof raw!=='string')return null;const items=raw.split('.');if(items.length!==count||items.some(x=>!/^\d{1,2}$/.test(x)))return null;const nums=items.map(Number);return new Set(nums).size===count&&nums.every(n=>n>=0&&n<total)?nums:null}
 function scoreChallengeURL(m,stamp,selected){const u=new URL(root);u.searchParams.set('via','share');u.searchParams.set('day',stamp);if(m==='teams'||m==='practice'){u.searchParams.set('mode',m);u.searchParams.set('set',selected.join('.'))}return u.href}
 
-const share=async(msg,el)=>{try{await navigator.clipboard.writeText(msg);let b=el.textContent;el.textContent='Copied ✓';setTimeout(()=>el.textContent=b,2300)}catch{window.prompt("Copy this text",msg)}};
+const share=async(msg,el)=>{if(typeof navigator.share==='function'){try{const match=msg.match(/https:\/\/[^\s]+$/);await navigator.share(match?{title:'Men of the Bible',text:msg.slice(0,match.index).trim(),url:match[0]}:{title:'Men of the Bible',text:msg});let b=el.textContent;el.textContent='Share opened';setTimeout(()=>el.textContent=b,2300);return}catch(e){if(e&&e.name==='AbortError')return}}try{await navigator.clipboard.writeText(msg);let b=el.textContent;el.textContent='Copied ✓';setTimeout(()=>el.textContent=b,2300)}catch{window.prompt("Copy this text",msg)}};
 const tagged=/^(p|d|s)(0[1-9]|1[0-8])$/.test(via)||['calendar','share','feed','deck','wall'].includes(via);
 function persistLinks(){
  if(!tagged)return;
