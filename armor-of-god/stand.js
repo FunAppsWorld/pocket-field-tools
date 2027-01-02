@@ -95,16 +95,17 @@ if(page===2){
  const fromOpen=via==='openplayer'||/^https:\/\/(www\.)?openplayer\.one\//i.test(document.referrer);
  const fromDle=via==='dledir'||/^https:\/\/(www\.)?dledir\.com\//i.test(document.referrer);
  const fromKrill=via==='krillionverse'||/^https:\/\/(www\.)?krillionverse\.com\//i.test(document.referrer);
- const world=fromDle||fromKrill||params.get('daily')==='utc';
+ const fromAtlas=window.self===window.top&&!params.has('via')&&(()=>{const src=params.getAll('utm_source');if(src.length)return src.length===1&&src[0]==='dailygamesatlas';try{const u=new URL(document.referrer);return u.protocol==='https:'&&['dailygamesatlas.com','www.dailygamesatlas.com'].includes(u.hostname)}catch{return false}})();
+ const world=fromAtlas||fromDle||fromKrill||params.get('daily')==='utc';
  if(world&&el('day-rule'))txt('day-rule','Everyone on the world board gets the same layout. A new deal opens at midnight UTC.');
- const source=typeof cam==='string'?cam:fromKrill?'fgKrillPairs':fromDle?'fgDlePairs':fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
+ const source=typeof cam==='string'?cam:fromAtlas?'fgAtlasPairs27':fromKrill?'fgKrillPairs':fromDle?'fgDlePairs':fromSlow?'fgSlowPairs':fromYok?'fgYokPairs':fromOpen?'fgOpenPairs':fromMap?'fgGameMap':'fgStand';
  const link=document.querySelector('#app a.store');
  if(link){
   const u=new URL(link.href);u.searchParams.set('ct',source);link.href=u.href;
   if(window.self!==window.top){link.target='_blank';link.rel='noopener'}
   if(el('pair-codes')&&el('qr')){
    const png=JSON.parse(el('pair-codes').textContent)[source];
-   if(png){el('qr').src=png;el('qr').alt='Scan to open FORGED in the App Store'}
+   if(png){el('qr').src=png;el('qr').alt='Scan to open FORGED in the App Store'}else if(fromAtlas){el('qr').alt='Standard FORGED App Store QR code (untracked)'}
   }
  }
  if(window.self!==window.top)document.body.classList.add('in-player');
@@ -226,7 +227,8 @@ if(page===2){
     const result=duo?(points[0]===points[1]?'A draw.':'Player '+(points[0]>points[1]?'A':'B')+' wins.'):'Six pairs in '+turns+' turns.';
     const gap=Math.abs(turns-rival);
     const comparison=!rival?'':gap===0?(turns===6?'Two perfect rounds.':'You tied on the same board.'):(turns<rival?'You won by ':'Your friend won by ')+gap+(gap===1?' turn.':' turns.');
-    answer('<h2>'+result+'</h2>'+(comparison?'<p><strong>'+comparison+'</strong></p>':'')+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Take that idea into the quiet prayer on free Day 1 of FORGED. The Belt of Truth is the first paid armor milestone on Day 7.</p><a href="#app">See Day 1 and prices ↓</a>',true);
+    answer('<h2>'+result+'</h2>'+(comparison?'<p><strong>'+comparison+'</strong></p>':'')+ref(p)+'<p><strong>'+p[0]+'</strong> was the last match. '+(duo?'Each of you gets one sentence. ':'')+'Where could you use it before tonight?</p><blockquote>'+p[7]+'</blockquote><p>Try one verse, its meaning, an action and a prayer in FORGED. The short devotional is free every day; the longer armor journey is optional Premium after Day 1.</p><a class="button hot" id="pairs-finish" href="#app">Try today’s free devotional ↗</a> <a href="#app">See app and prices ↓</a>',true);
+    const finish=el('pairs-finish');if(link&&finish){finish.href=link.href;if(fromAtlas){const u=new URL(finish.href);u.searchParams.set('ct','fgAtlasPairsFinish27');finish.href=u.href}if(window.self!==window.top){finish.target='_blank';finish.rel='noopener'}}
     lastPrayer(p);
     if(el('recall-pair')){
      const max=Math.max(...misses);
